@@ -23,7 +23,7 @@ jobs:
       - name: Секреты и личные данные
         run: python code/tools/check_public.py
       - name: Тесты опубликованных данных
-        run: python -m pytest -q code
+        run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
       - name: Полная пересборка основной модели
         run: |
           python code/elite/src/layout.py
@@ -40,7 +40,7 @@ jobs:
       - name: Пересобранные данные совпадают с опубликованными
         run: python code/tools/check_rebuild.py
       - name: Тесты после пересборки
-        run: python -m pytest -q code
+        run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
       - uses: actions/upload-artifact@v4
         with:
           name: rebuilt-data-and-pages
