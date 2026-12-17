@@ -1,0 +1,62 @@
+{
+ "companies": 75,
+ "owner_unknown": 1,
+ "owner_groups": 56,
+ "list_threshold_usd_m": 95.0,
+ "list_people_2026": 75,
+ "companies_by_rank": [
+  {
+   "band": "1–25",
+   "companies": 25,
+   "listed_2026": 24,
+   "ever_listed": 24
+  },
+  {
+   "band": "26–50",
+   "companies": 24,
+   "listed_2026": 16,
+   "ever_listed": 16
+  },
+  {
+   "band": "51–75",
+   "companies": 25,
+   "listed_2026": 12,
+   "ever_listed": 13
+  }
+ ],
+ "groups_by_revenue": [
+  {
+   "band": "от 200 млрд ₸",
+   "companies": 22,
+   "listed_2026": 20,
+   "ever_listed": 20
+  },
+  {
+   "band": "100–200 млрд ₸",
+   "companies": 6,
+   "listed_2026": 4,
+   "ever_listed": 4
+  },
+  {
+   "band": "меньше 100 млрд ₸",
+   "companies": 28,
+   "listed_2026": 10,
+   "ever_listed": 11
+  }
+ ],
+ "median_revenue_listed": 228.85,
+ "median_revenue_not_listed": 74.38,
+ "mannwhitney_p": 7.8e-05,
+ "over_under_100bn": [
+  [
+   24,
+   4
+  ],
+  [
+   10,
+   18
+  ]
+ ],
+ "fisher_p": 0.00027,
+ "note": "Одна группа владельцев считается один раз, по самой большой компании"
+}

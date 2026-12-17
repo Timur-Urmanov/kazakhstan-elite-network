@@ -8,8 +8,8 @@ ALL = [p.stem for p in sorted((R/"data/beyond").glob("*.json"))]
 
 def test_tables_match_code(tmp_path, monkeypatch):
     monkeypatch.setattr(build, "D", tmp_path); build.main()
-    assert {p.stem for p in tmp_path.glob("*.json")} == set(ALL)
-    for n in ALL: assert json.loads((tmp_path/f"{n}.json").read_text(encoding="utf-8")) == L(n), n
+    assert {p.stem for p in tmp_path.glob("*.json")} == set(ALL)-{"companies75_summary"}
+    for n in sorted(set(ALL)-{"companies75_summary"}): assert json.loads((tmp_path/f"{n}.json").read_text(encoding="utf-8")) == L(n), n
 def test_report_matches_code(): assert (R/"reports/v8/BEYOND_FORBES.md").read_text(encoding="utf-8") == report.text()
 def test_sources_defined_and_present():
     ids = {s["id"] for s in L("sources")}
@@ -64,3 +64,9 @@ def test_yearly_input_complete_without_personal_ids():
     Q = list(csv.DictReader(open(R/"code/beyond/input/top_suppliers_by_year.csv", encoding="utf-8")))
     assert len(Q) == 1100 and all(r["bin"][4] in "456" for r in Q if r["bin"]) and sum("ИИН скрыты" in r["supplier"] for r in Q) == 2
 def test_missing_year_is_not_zero(): assert all(r["sum_kzt_bn"] is None or r["sum_kzt_bn"] > 0 for r in L("suppliers_groups_by_year"))
+def test_companies75_is_aggregate_only():
+    F = L("companies75_summary"); assert F["companies"] == 75 and sum(r["companies"] for r in F["companies_by_rank"]) == 75-F["owner_unknown"]
+    assert sum(r["companies"] for r in F["groups_by_revenue"]) == F["owner_groups"] == sum(map(sum, F["over_under_100bn"]))
+    assert not (R/"data/beyond/companies75.json").exists() and "private/" in (R/".gitignore").read_text()
+    if (R/"private/companies75_2026.csv").exists():
+        import companies75; assert json.loads(json.dumps(companies75.main())) == F
