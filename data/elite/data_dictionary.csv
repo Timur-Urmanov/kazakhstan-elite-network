@@ -63,6 +63,22 @@ capital_origins,capital_generation,str,93,93,"Период первого кру
 capital_origins_summary,by_channel,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 capital_origins_summary,by_capital_generation,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 capital_origins_summary,age_by_capital,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,name,str,127,127,"Имя, как в реестре"
+capital_registry,first_confirmed,int,127,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,first_business,str,6,127,Первый бизнес по источнику
+capital_registry,first_major_asset,str,30,127,Первый найденный крупный актив
+capital_registry,initial_capital,str,10,127,Источник первоначального капитала по прочитанным материалам
+capital_registry,privatisation,str,3,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,state_contracts,str,7,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,state_aid,str,23,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,partners,str,63,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,inheritance,str,1,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,soviet_career,,0,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,loans_and_guarantees,,0,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,source_level,str,127,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,fields_found,int,127,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,fields_total,int,127,127,"Служебный или расчётный показатель, см. код и отчёт"
+capital_registry,source_ids,list,33,127,Номера источников из таблицы sources
 career_summary,step,str,13,13,"Служебный или расчётный показатель, см. код и отчёт"
 career_summary,kind,str,13,13,Вид записи
 career_summary,count,int,13,13,"Служебный или расчётный показатель, см. код и отчёт"

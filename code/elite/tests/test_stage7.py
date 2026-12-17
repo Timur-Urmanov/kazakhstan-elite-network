@@ -65,7 +65,7 @@ def test_kaplan_meier_against_hand_count():
     for y in range(2014,2027): cur = {n for n in cur if n in {S.can(m) for m in list(ANNUAL[y])[:50]}}; assert round(len(cur)/50,4)==c[y-2013]["survival"]
 def test_leavers_reasons_have_sources():
     for x in L("former_participants"):
-        assert x["name"] not in ANNUAL[2026] and (x["reason"].startswith(("неизвестно","ниже порога")) or x["reason_source"]) and (x["reason_status"].startswith("названа") or x["reason"].startswith(("неизвестно","ниже порога")))
+        assert x["name"] not in ANNUAL[2026] and (x["reason"]=="неизвестно" or x["reason_source"]) and ((x["reason"]=="неизвестно")==(x["reason_status"]!="названа"))
 def test_no_mobility_probability():
     q = {x["parameter"]:x["status"] for x in L("identifiability")}; assert q["Вероятность попасть в список для жителя, выпускника или предпринимателя"]=="не идентифицируется"
 def test_education_kinds_kept_apart():

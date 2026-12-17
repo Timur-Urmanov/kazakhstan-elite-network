@@ -1,5 +1,18 @@
 # Журнал изменений
 
+## Версия 7, рабочая ветка `research/v7-elite-reproduction` (17.12.2026)
+
+**Исправлено**
+- Временная утечка в `political_definitions()`: признаки 2013 года строились по связям за все годы. Новый расчёт — `stage7.political_timing()`, пять вариантов, поправки внутри варианта и на все 25 проверок. Прежняя таблица `political_sensitivity` сохранена и помечена.
+- Первый год в списке у 37 из 49 новых участников: раньше он брался из четырёх рейтингов. «Связь до входа» теперь у 7 человек с 5,3% капитала, было 9 с 6,5%; у Абулгазиных и Гарбера время связи стало неизвестным.
+
+**Добавлено**
+- Рейтинги 2014–2019 и 2022–2025 годов: панель сплошная, 774 записи.
+- Таблицы: `annual_panel`, `presence`, `transitions`, `yearly_stability`, `retention`, `survival`, `exit_hazard`, `people_vs_groups`, `former_participants`, `order_of_events`, `asset_moves`, `capital_registry`, `education_registry`, `education_order`, `admin_denominators`, `distance_to_power`, `identifiability`, `tie_timing_2013`, `political_timing`, `political_bounds`.
+- Страница `docs/v7`, три инфографики, четыре отчёта в `reports/v7`, 15 тестов.
+
+**Не менялось:** граф, 478 связей, нулевые модели. Ветка `main`, архивы, теги и Pages не тронуты.
+
 ## Версия 6.0.0-beta.1 (17.12.2026), предварительная
 
 **Добавлено**

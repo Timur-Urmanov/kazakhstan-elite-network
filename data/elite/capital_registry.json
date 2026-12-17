@@ -219,6 +219,24 @@
   ]
  },
  {
+  "name": "Субханбердин",
+  "first_confirmed": 2013,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": "Казкоммерцбанк, 2009",
+  "partners": "Halyk Bank; Алшинбаев; Жусупова; Нуриева; Ракишев; С. Мынбаев; Фельд; ЦАИК",
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 2,
+  "fields_total": 10,
+  "source_ids": []
+ },
+ {
   "name": "Сарсеновы",
   "first_confirmed": 2013,
   "first_business": "Торговля парфюмерией",
@@ -240,24 +258,6 @@
   ]
  },
  {
-  "name": "Субханбердин",
-  "first_confirmed": 2013,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": "Казкоммерцбанк, 2009",
-  "partners": "Halyk Bank; Алшинбаев; Жусупова; Нуриева; Ракишев; С. Мынбаев; Фельд; ЦАИК",
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 2,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
   "name": "Ракишев",
   "first_confirmed": 2013,
   "first_business": null,
@@ -272,24 +272,6 @@
   "loans_and_guarantees": null,
   "source_level": "нет сведений",
   "fields_found": 3,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
-  "name": "Нуриева",
-  "first_confirmed": 2013,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": "Казкоммерцбанк, 2009",
-  "partners": "Halyk Bank; Алшинбаев; Артыкбаев; Есенов; Жусупова; Казкоммерцбанк; Ракишев; Сатыбалды; Субханбердин; ЦАИК",
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 2,
   "fields_total": 10,
   "source_ids": []
  },
@@ -314,6 +296,24 @@
    "FN24",
    "KRST25"
   ]
+ },
+ {
+  "name": "Нуриева",
+  "first_confirmed": 2013,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": "Казкоммерцбанк, 2009",
+  "partners": "Halyk Bank; Алшинбаев; Артыкбаев; Есенов; Жусупова; Казкоммерцбанк; Ракишев; Сатыбалды; Субханбердин; ЦАИК",
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 2,
+  "fields_total": 10,
+  "source_ids": []
  },
  {
   "name": "Лаврентьев",
@@ -491,24 +491,6 @@
   "source_ids": []
  },
  {
-  "name": "Джуманбаев",
-  "first_confirmed": 2020,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": null,
-  "partners": "Огай; Т. Кулибаев",
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 1,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
   "name": "Новачук",
   "first_confirmed": 2013,
   "first_business": null,
@@ -528,6 +510,24 @@
    "HK11",
    "KZMH"
   ]
+ },
+ {
+  "name": "Джуманбаев",
+  "first_confirmed": 2020,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": null,
+  "partners": "Огай; Т. Кулибаев",
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 1,
+  "fields_total": 10,
+  "source_ids": []
  },
  {
   "name": "Идрисов",
@@ -759,26 +759,6 @@
   "source_ids": []
  },
  {
-  "name": "Толбасы",
-  "first_confirmed": 2013,
-  "first_business": null,
-  "first_major_asset": "TS Development",
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": null,
-  "partners": null,
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 1,
-  "fields_total": 10,
-  "source_ids": [
-   "F13"
-  ]
- },
- {
   "name": "Сейтжановы",
   "first_confirmed": 2013,
   "first_business": null,
@@ -796,6 +776,26 @@
   "fields_total": 10,
   "source_ids": [
    "F20"
+  ]
+ },
+ {
+  "name": "Толбасы",
+  "first_confirmed": 2013,
+  "first_business": null,
+  "first_major_asset": "TS Development",
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": null,
+  "partners": null,
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 1,
+  "fields_total": 10,
+  "source_ids": [
+   "F13"
   ]
  },
  {
@@ -1019,7 +1019,7 @@
   ]
  },
  {
-  "name": "Мынбаев",
+  "name": "Молдабеков",
   "first_confirmed": 2013,
   "first_business": null,
   "first_major_asset": null,
@@ -1037,7 +1037,7 @@
   "source_ids": []
  },
  {
-  "name": "Молдабеков",
+  "name": "Мынбаев",
   "first_confirmed": 2013,
   "first_business": null,
   "first_major_asset": null,
@@ -1659,8 +1659,8 @@
   "source_ids": []
  },
  {
-  "name": "Апсалямов",
-  "first_confirmed": 2013,
+  "name": "Алагузов",
+  "first_confirmed": 2025,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
@@ -1677,8 +1677,8 @@
   "source_ids": []
  },
  {
-  "name": "Алагузов",
-  "first_confirmed": 2025,
+  "name": "Апсалямов",
+  "first_confirmed": 2013,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
@@ -1857,24 +1857,6 @@
   "source_ids": []
  },
  {
-  "name": "Арутюнян",
-  "first_confirmed": 2024,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": null,
-  "partners": null,
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 0,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
   "name": "Мамыт",
   "first_confirmed": 2026,
   "first_business": null,
@@ -1893,20 +1875,20 @@
   "source_ids": []
  },
  {
-  "name": "Каныбековы",
-  "first_confirmed": 2019,
+  "name": "Арутюнян",
+  "first_confirmed": 2024,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
   "privatisation": null,
   "state_contracts": null,
   "state_aid": null,
-  "partners": "Сейтжановы",
+  "partners": null,
   "inheritance": null,
   "soviet_career": null,
   "loans_and_guarantees": null,
   "source_level": "нет сведений",
-  "fields_found": 1,
+  "fields_found": 0,
   "fields_total": 10,
   "source_ids": []
  },
@@ -1920,6 +1902,24 @@
   "state_contracts": null,
   "state_aid": null,
   "partners": "Досаева; Е. Досаев; Каниев; Каппарова; Пак",
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 1,
+  "fields_total": 10,
+  "source_ids": []
+ },
+ {
+  "name": "Каныбековы",
+  "first_confirmed": 2019,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": null,
+  "partners": "Сейтжановы",
   "inheritance": null,
   "soviet_career": null,
   "loans_and_guarantees": null,
@@ -1965,24 +1965,6 @@
   "source_ids": []
  },
  {
-  "name": "Е. Досаев",
-  "first_confirmed": 2013,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": null,
-  "partners": "Досаева; Каниев; Каппарова; Н. Каппаров; Пак",
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 1,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
   "name": "Каппарова",
   "first_confirmed": 2013,
   "first_business": null,
@@ -1997,6 +1979,24 @@
   "loans_and_guarantees": null,
   "source_level": "нет сведений",
   "fields_found": 2,
+  "fields_total": 10,
+  "source_ids": []
+ },
+ {
+  "name": "Е. Досаев",
+  "first_confirmed": 2013,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": null,
+  "partners": "Досаева; Каниев; Каппарова; Н. Каппаров; Пак",
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 1,
   "fields_total": 10,
   "source_ids": []
  },
@@ -2055,8 +2055,8 @@
   "source_ids": []
  },
  {
-  "name": "Е. Сулейменов",
-  "first_confirmed": 2025,
+  "name": "Дулат Кожамжаров",
+  "first_confirmed": 2024,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
@@ -2073,8 +2073,8 @@
   "source_ids": []
  },
  {
-  "name": "Дулат Кожамжаров",
-  "first_confirmed": 2024,
+  "name": "Е. Сулейменов",
+  "first_confirmed": 2025,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
@@ -2183,6 +2183,24 @@
   "source_ids": []
  },
  {
+  "name": "Джунусовы",
+  "first_confirmed": 2015,
+  "first_business": null,
+  "first_major_asset": null,
+  "initial_capital": null,
+  "privatisation": null,
+  "state_contracts": null,
+  "state_aid": null,
+  "partners": null,
+  "inheritance": null,
+  "soviet_career": null,
+  "loans_and_guarantees": null,
+  "source_level": "нет сведений",
+  "fields_found": 0,
+  "fields_total": 10,
+  "source_ids": []
+ },
+ {
   "name": "Конакбаев",
   "first_confirmed": 2025,
   "first_business": null,
@@ -2201,7 +2219,7 @@
   "source_ids": []
  },
  {
-  "name": "Джунусовы",
+  "name": "Побияхо",
   "first_confirmed": 2015,
   "first_business": null,
   "first_major_asset": null,
@@ -2237,8 +2255,8 @@
   "source_ids": []
  },
  {
-  "name": "Побияхо",
-  "first_confirmed": 2015,
+  "name": "Тугельбаев",
+  "first_confirmed": 2024,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,
@@ -2257,24 +2275,6 @@
  {
   "name": "Попелюшко",
   "first_confirmed": 2014,
-  "first_business": null,
-  "first_major_asset": null,
-  "initial_capital": null,
-  "privatisation": null,
-  "state_contracts": null,
-  "state_aid": null,
-  "partners": null,
-  "inheritance": null,
-  "soviet_career": null,
-  "loans_and_guarantees": null,
-  "source_level": "нет сведений",
-  "fields_found": 0,
-  "fields_total": 10,
-  "source_ids": []
- },
- {
-  "name": "Тугельбаев",
-  "first_confirmed": 2024,
   "first_business": null,
   "first_major_asset": null,
   "initial_capital": null,

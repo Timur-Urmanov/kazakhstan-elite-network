@@ -1,5 +1,7 @@
 # Kazakhstan Elite Network, 1991–2026
 
+> **This is the working branch `research/v7-elite-reproduction`.** The audit is not finished. The public version is on `main`. It adds all 14 annual Forbes Kazakhstan rankings (2013–2026) and fixes a look-ahead bias in the v6 test of political ties: with ties dated before the 2013 ranking only, 10 of 19 linked and 13 of 31 unlinked members stayed in the top 50 (p = 0.56).
+
 [![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [Русский](README.md) · [Interactive page (Russian)](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Report (Russian)](reports/elite/REPORT.md)
 
 > **Pre-release 6.0.0-beta.1.** Not independently reviewed yet. Expect errors. Sourced corrections are welcome: [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -9,7 +11,7 @@ An open registry of ties among members of the Forbes Kazakhstan rankings, compan
 ## Findings
 The question: is the elite being renewed, or are earlier networks reproducing themselves?
 
-- **Most of the capital stayed with earlier members.** People on the 2013 list hold 73% of the wealth in the top 50 rows of 2026. Newcomers with a tie to them before entry hold another 6.5%. Depending on how a group is defined, the share kept by earlier groups ranges from 73% to 91%.
+- **Most of the capital stayed with earlier members.** People on the 2013 list hold 73% of the wealth in the top 50 rows of 2026. Newcomers with a tie to them before entry hold another 5.3%. Depending on how a group is defined, the share kept by earlier groups ranges from 73% to 91%.
 - **Names change faster.** 23 of the 50 people on the 2013 list remain in the 2026 top 50.
 - **The data do not show a single group.** In 2026 the largest connected part of the network holds 20% of the wealth, counting documented periods only.
 - **How independent the newcomers are is unknown.** $0.9–8.3 billion belongs to newcomers with no tie found before entry. Not finding a tie does not prove there was none.

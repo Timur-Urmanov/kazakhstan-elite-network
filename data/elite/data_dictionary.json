@@ -640,6 +640,162 @@
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
+  "table": "capital_registry",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 127,
+  "rows": 127,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "capital_registry",
+  "field": "first_confirmed",
+  "types": [
+   "int"
+  ],
+  "filled": 127,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "first_business",
+  "types": [
+   "str"
+  ],
+  "filled": 6,
+  "rows": 127,
+  "meaning": "Первый бизнес по источнику"
+ },
+ {
+  "table": "capital_registry",
+  "field": "first_major_asset",
+  "types": [
+   "str"
+  ],
+  "filled": 30,
+  "rows": 127,
+  "meaning": "Первый найденный крупный актив"
+ },
+ {
+  "table": "capital_registry",
+  "field": "initial_capital",
+  "types": [
+   "str"
+  ],
+  "filled": 10,
+  "rows": 127,
+  "meaning": "Источник первоначального капитала по прочитанным материалам"
+ },
+ {
+  "table": "capital_registry",
+  "field": "privatisation",
+  "types": [
+   "str"
+  ],
+  "filled": 3,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "state_contracts",
+  "types": [
+   "str"
+  ],
+  "filled": 7,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "state_aid",
+  "types": [
+   "str"
+  ],
+  "filled": 23,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "partners",
+  "types": [
+   "str"
+  ],
+  "filled": 63,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "inheritance",
+  "types": [
+   "str"
+  ],
+  "filled": 1,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "soviet_career",
+  "types": [],
+  "filled": 0,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "loans_and_guarantees",
+  "types": [],
+  "filled": 0,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "source_level",
+  "types": [
+   "str"
+  ],
+  "filled": 127,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "fields_found",
+  "types": [
+   "int"
+  ],
+  "filled": 127,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "fields_total",
+  "types": [
+   "int"
+  ],
+  "filled": 127,
+  "rows": 127,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "capital_registry",
+  "field": "source_ids",
+  "types": [
+   "list"
+  ],
+  "filled": 33,
+  "rows": 127,
+  "meaning": "Номера источников из таблицы sources"
+ },
+ {
   "table": "career_summary",
   "field": "step",
   "types": [
