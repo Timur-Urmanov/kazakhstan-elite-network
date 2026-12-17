@@ -1,0 +1,446 @@
+{
+ "by_year": [
+  {
+   "fiscal_year": 2017,
+   "ends": "2017-03-31",
+   "currency": "USD млн",
+   "revenue": 19.386,
+   "net_income": 6.296,
+   "cumulative_net_income": 6.3,
+   "total_assets": 120,
+   "total_liabilities": 77.1,
+   "equity": 43.9,
+   "operating_cash_flow": null,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 11.2,
+   "market_cap_dec_prev_year": null,
+   "price_to_book": null,
+   "turlov_share": null,
+   "free_float_share": null,
+   "trading_volume": null,
+   "equity_to_assets": 0.3658,
+   "return_on_equity": 0.1434,
+   "source_ids": [
+    "K18",
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2018,
+   "ends": "2018-03-31",
+   "currency": "USD млн",
+   "revenue": 55.224,
+   "net_income": 18.197,
+   "cumulative_net_income": 24.5,
+   "total_assets": 350.902,
+   "total_liabilities": 223.87,
+   "equity": 127.032,
+   "operating_cash_flow": -19.2,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 58.033,
+   "market_cap_dec_prev_year": null,
+   "price_to_book": null,
+   "turlov_share": null,
+   "free_float_share": null,
+   "trading_volume": null,
+   "equity_to_assets": 0.362,
+   "return_on_equity": 0.1432,
+   "source_ids": [
+    "K18",
+    "K19",
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2019,
+   "ends": "2019-03-31",
+   "currency": "USD млн",
+   "revenue": 74.3,
+   "net_income": 7.1,
+   "cumulative_net_income": 31.6,
+   "total_assets": 351,
+   "total_liabilities": 233,
+   "equity": 118,
+   "operating_cash_flow": 58.5,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 58,
+   "market_cap_dec_prev_year": null,
+   "price_to_book": null,
+   "turlov_share": null,
+   "free_float_share": null,
+   "trading_volume": null,
+   "equity_to_assets": 0.3362,
+   "return_on_equity": 0.0602,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2020,
+   "ends": "2020-03-31",
+   "currency": "USD млн",
+   "revenue": 83.4,
+   "net_income": 24.8,
+   "cumulative_net_income": 56.4,
+   "total_assets": 454,
+   "total_liabilities": 324,
+   "equity": 129,
+   "operating_cash_flow": 82.6,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 58.4,
+   "market_cap_dec_prev_year": 840,
+   "price_to_book": 6.5116,
+   "turlov_share": 0.7261,
+   "free_float_share": 0.2739,
+   "trading_volume": null,
+   "equity_to_assets": 0.2841,
+   "return_on_equity": 0.1922,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2021,
+   "ends": "2021-03-31",
+   "currency": "USD млн",
+   "revenue": 347,
+   "net_income": 150,
+   "cumulative_net_income": 206.4,
+   "total_assets": 2100,
+   "total_liabilities": 1825,
+   "equity": 277,
+   "operating_cash_flow": 529,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 58.4,
+   "market_cap_dec_prev_year": 2990,
+   "price_to_book": 10.7942,
+   "turlov_share": 0.726,
+   "free_float_share": 0.274,
+   "trading_volume": null,
+   "equity_to_assets": 0.1319,
+   "return_on_equity": 0.5415,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2022,
+   "ends": "2022-03-31",
+   "currency": "USD млн",
+   "revenue": 690,
+   "net_income": 227,
+   "cumulative_net_income": 433.4,
+   "total_assets": 3230,
+   "total_liabilities": 2684,
+   "equity": 554,
+   "operating_cash_flow": -406,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 59.5,
+   "market_cap_dec_prev_year": 4120,
+   "price_to_book": 7.4368,
+   "turlov_share": 0.726,
+   "free_float_share": 0.274,
+   "trading_volume": null,
+   "equity_to_assets": 0.1715,
+   "return_on_equity": 0.4097,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2023,
+   "ends": "2023-03-31",
+   "currency": "USD млн",
+   "revenue": 799,
+   "net_income": 205,
+   "cumulative_net_income": 638.4,
+   "total_assets": 5085,
+   "total_liabilities": 4314,
+   "equity": 777,
+   "operating_cash_flow": -952,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 59.7,
+   "market_cap_dec_prev_year": 3460,
+   "price_to_book": 4.453,
+   "turlov_share": 0.712,
+   "free_float_share": 0.288,
+   "trading_volume": null,
+   "equity_to_assets": 0.1528,
+   "return_on_equity": 0.2638,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2024,
+   "ends": "2024-03-31",
+   "currency": "USD млн",
+   "revenue": 1647,
+   "net_income": 379,
+   "cumulative_net_income": 1017.4,
+   "total_assets": 8302,
+   "total_liabilities": 7135,
+   "equity": 1164,
+   "operating_cash_flow": -1064,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 60.3,
+   "market_cap_dec_prev_year": 4800,
+   "price_to_book": 4.1237,
+   "turlov_share": 0.711,
+   "free_float_share": 0.289,
+   "trading_volume": null,
+   "equity_to_assets": 0.1402,
+   "return_on_equity": 0.3256,
+   "source_ids": [
+    "SOTW"
+   ]
+  },
+  {
+   "fiscal_year": 2025,
+   "ends": "2025-03-31",
+   "currency": "USD млн",
+   "revenue": 2004.2,
+   "net_income": 76.3,
+   "cumulative_net_income": 1093.7,
+   "total_assets": 9915,
+   "total_liabilities": 8691,
+   "equity": 1224,
+   "operating_cash_flow": 1681,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 61,
+   "market_cap_dec_prev_year": 7860,
+   "price_to_book": 6.4216,
+   "turlov_share": 0.698,
+   "free_float_share": 0.302,
+   "trading_volume": null,
+   "equity_to_assets": 0.1234,
+   "return_on_equity": 0.0623,
+   "source_ids": [
+    "SOTW",
+    "K26"
+   ]
+  },
+  {
+   "fiscal_year": 2026,
+   "ends": "2026-03-31",
+   "currency": "USD млн",
+   "revenue": 2191.3,
+   "net_income": 153.3,
+   "cumulative_net_income": 1247.0,
+   "total_assets": 13155,
+   "total_liabilities": 11666,
+   "equity": 1489,
+   "operating_cash_flow": 185,
+   "financing_cash_flow": null,
+   "client_assets_off_balance": null,
+   "shares_outstanding_m": 61.3,
+   "market_cap_dec_prev_year": 8030,
+   "price_to_book": 5.3929,
+   "turlov_share": 0.695,
+   "free_float_share": 0.305,
+   "trading_volume": null,
+   "equity_to_assets": 0.1132,
+   "return_on_equity": 0.103,
+   "source_ids": [
+    "SOTW",
+    "K26"
+   ]
+  }
+ ],
+ "decomposition": [
+  {
+   "window": "декабрь 2019 — декабрь 2025",
+   "stake_start": 610,
+   "stake_end": 5581,
+   "growth": 4971,
+   "from_ownership": -98,
+   "from_equity": 5493,
+   "of_which_reported_profit": 4808,
+   "of_which_other_equity": 684,
+   "from_multiple": -423,
+   "price_to_book_start": 6.51,
+   "price_to_book_end": 5.39,
+   "equity_growth_x": 11.5,
+   "cap_growth_x": 9.6,
+   "net_income_sum": 1190.6,
+   "equity_change": 1360
+  },
+  {
+   "window": "декабрь 2020 — декабрь 2025",
+   "stake_start": 2171,
+   "stake_end": 5581,
+   "growth": 3410,
+   "from_ownership": -158,
+   "from_equity": 6074,
+   "of_which_reported_profit": 5215,
+   "of_which_other_equity": 859,
+   "from_multiple": -2506,
+   "price_to_book_start": 10.79,
+   "price_to_book_end": 5.39,
+   "equity_growth_x": 5.4,
+   "cap_growth_x": 2.7,
+   "net_income_sum": 1040.6,
+   "equity_change": 1212
+  },
+  {
+   "window": "декабрь 2019 — декабрь 2020",
+   "stake_start": 610,
+   "stake_end": 2171,
+   "growth": 1561,
+   "from_ownership": 0,
+   "from_equity": 940,
+   "of_which_reported_profit": 940,
+   "of_which_other_equity": 0,
+   "from_multiple": 621,
+   "price_to_book_start": 6.51,
+   "price_to_book_end": 10.79,
+   "equity_growth_x": 2.1,
+   "cap_growth_x": 3.6,
+   "net_income_sum": 150,
+   "equity_change": 148
+  }
+ ],
+ "stake": {
+  "shares": 42405112,
+  "by_price": [
+   {
+    "date": "2019-10-15",
+    "price": 14.42,
+    "stake_usd_m": 611,
+    "note": "первый день на Nasdaq",
+    "source_ids": [
+     "NAS"
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "price": 175.62,
+    "stake_usd_m": 7447,
+    "note": "до иска SEC",
+    "source_ids": [
+     "INTC"
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "price": 131.01,
+    "stake_usd_m": 5555,
+    "note": "закрытие в день иска",
+    "source_ids": [
+     "INTC"
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "price": 172.6,
+    "stake_usd_m": 7319,
+    "note": "через два торговых дня",
+    "source_ids": [
+     "INTC"
+    ]
+   }
+  ],
+  "book_value_of_stake": 1030,
+  "one_day_loss_2026_12_04": 1892,
+  "forbes": [
+   {
+    "year": 2021,
+    "usd_m": 2000,
+    "source_ids": [
+     "F21"
+    ]
+   },
+   {
+    "year": 2026,
+    "usd_m": 5200,
+    "source_ids": [
+     "F26"
+    ]
+   }
+  ],
+  "market_value_2025_12": 5581,
+  "premium_over_book_share": 0.8146,
+  "free_float_shares_m": 18.9,
+  "liquid_wealth": null,
+  "cash": null,
+  "note": "Оценка Forbes — расчётная величина. Продать контрольный пакет по биржевой цене нельзя: он вдвое больше всего свободного обращения. Личные деньги Турлова неизвестны.",
+  "sec_liability_to_equity": 2.6864,
+  "sec_note": "SEC оценивает незаписанное обязательство почти в $4 млрд. Это утверждение истца; соотношение с капиталом показано только для масштаба, а не как скорректированный капитал."
+ },
+ "related_parties": [
+  {
+   "fiscal_year": 2020,
+   "fact": "Доля одного клиента — связанной компании — в выручке 67,5%",
+   "basis": "расчёт Hindenburg по отчётам SEC",
+   "share": 0.675,
+   "usd_m": null,
+   "evidence": [
+    {
+     "source_id": "HIND",
+     "url": "https://hindenburgresearch.com/freedom/",
+     "date": "2023-08-15",
+     "place": "часть II; автор держал короткую позицию",
+     "quote": "25% of Freedom’s reported revenue comes from this related party in Belize",
+     "kind": "investigation"
+    }
+   ]
+  },
+  {
+   "fiscal_year": 2023,
+   "fact": "Комиссии от белизской компании $196,3 млн: 60% комиссионных доходов и 25% выручки",
+   "basis": "отчёт компании в изложении Hindenburg и CNBC",
+   "share": 0.25,
+   "usd_m": 196.3,
+   "evidence": [
+    {
+     "source_id": "HIND",
+     "url": "https://hindenburgresearch.com/freedom/",
+     "date": "2023-08-15",
+     "place": "часть II; автор держал короткую позицию",
+     "quote": "25% of Freedom’s reported revenue comes from this related party in Belize",
+     "kind": "investigation"
+    },
+    {
+     "source_id": "CNBC",
+     "url": "https://www.cnbc.com/2023/08/15/hindenburg-research-says-freedom-holding-helps-russians-evade-sanction.html",
+     "date": "2023-08-15",
+     "place": "текст",
+     "quote": "entity represented 60% of Freedom's fee and commission income",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "fiscal_year": 2026,
+   "fact": "Депозиты семейной структуры Турлова — 13% обязательств группы перед связанными сторонами",
+   "basis": "отчёт компании; сумма не прочитана",
+   "share": null,
+   "usd_m": null,
+   "evidence": [
+    {
+     "source_id": "ARS26",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000044/arsfy2026.pdf",
+     "date": "2026",
+     "place": "примечание о связанных сторонах",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  }
+ ],
+ "missing": {
+  "financing_cash_flow": "В своде нет; нужны отчёты 10-K по годам",
+  "client_assets": "Клиентские активы вне баланса в прочитанных текстах не найдены; часть клиентских денег входит в обязательства",
+  "liquidity": "Средний дневной оборот акций не собран",
+  "fair_value_stake_cash": "Личные денежные средства Турлова неизвестны"
+ }
+}

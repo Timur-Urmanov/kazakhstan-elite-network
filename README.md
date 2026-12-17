@@ -27,6 +27,8 @@
 Таблицы связей прежних версий лежат в [`history/`](history), полные версии — в ветках `archive/v1`–`archive/v5`. Что и почему менялось: [CHANGELOG.md](CHANGELOG.md).
 
 ## Отдельное исследование: Тимур Турлов
+**Вы в ветке `research/turlov`**: [отчёт](reports/turlov/TURLOV_REPORT.md), [страница](https://timur-urmanov.github.io/kazakhstan-elite-network/turlov/), [всё остальное](reports/turlov/README.md).
+
 Ветка [`research/turlov`](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/turlov). Там же [иск SEC и позиция Freedom Holding](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/turlov/reports/turlov/SEC_LAWSUIT.md). Утверждения иска судом не установлены.
 
 ## Запуск

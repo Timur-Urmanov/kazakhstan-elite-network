@@ -1,0 +1,177 @@
+[
+ {
+  "topic": "Лицензии",
+  "fact": "Freedom RU — четыре российские лицензии, кипрская компания — лицензия CySEC, казахстанский брокер — надзор Нацбанка",
+  "comparison": "Сам факт лицензии не говорит о льготе",
+  "evidence": [
+   {
+    "source_id": "K17",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+    "date": "2017-06-29",
+    "place": "Item 1",
+    "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "topic": "Покупка банка",
+  "fact": "Регулятор разрешил покупку Kassa Nova; от договора до разрешения около пяти месяцев",
+  "comparison": "Сроки сопоставимых сделок не собраны",
+  "evidence": [
+   {
+    "source_id": "KURKN",
+    "url": "https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",
+    "date": "2020-12-21",
+    "place": "текст",
+    "quote": "сообщило о выдаче АО «Фридом Финанс» разрешения",
+    "kind": "press"
+   },
+   {
+    "source_id": "8K20",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+    "date": "2020-12-28",
+    "place": "Item 2.01",
+    "quote": "which was paid in cash",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "topic": "Государственное финансирование",
+  "fact": "Облигации до $1,16 млрд под 7,8% на пять лет покупает фонд Kokzhiyek, которым управляет компания группы «Байтерек». Деньги идут через счёт эскроу на семь проектов; есть гарантии холдинга и лично Турлова, залоги проектов и требование вложить не меньше 20% своих средств",
+  "comparison": "Условия раскрыты в отчёте SEC. Ставки для других заёмщиков фонда не найдены, сравнить нельзя",
+  "evidence": [
+   {
+    "source_id": "8K26O",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm",
+    "date": "2026-10-29",
+    "place": "Investment Agreement от 23.10.2026",
+    "quote": "the Fund may require the Company to issue shares of its common stock",
+    "kind": "primary"
+   },
+   {
+    "source_id": "ULB",
+    "url": "https://ulysmedia.kz/news/86604-baiterek-prizvali-raskryt-usloviia-milliardnoi-sdelki-s-freedom/",
+    "date": "2026-12",
+    "place": "со слов депутата Мурата Абенова",
+    "quote": "Гарантами выступают Freedom Holding, Freedom Kazakhstan и лично Тимур Турлов",
+    "kind": "press"
+   },
+   {
+    "source_id": "KTB",
+    "url": "https://www.kt.kz/rus/ekonomika/freedom_privlekla_finansirovanie_ot_investitsionnogo_fonda_1378003433.html",
+    "date": "2026-10-30",
+    "place": "пресс-релиз",
+    "quote": "подписали соглашение об облигационном финансировании инвестиционных проектов",
+    "kind": "party"
+   }
+  ]
+ },
+ {
+  "topic": "Инфраструктура",
+  "fact": "ИИ-хаб на $2 млрд с министерством: Freedom финансирует и управляет",
+  "comparison": "Был ли конкурс, в источниках не сказано",
+  "evidence": [
+   {
+    "source_id": "INS22",
+    "url": "https://inbusiness.kz/ru/news/istoriya-freedom-finance-ot-nebolshogo-brokera-do-mezhdunarodnogo-holdinga",
+    "date": "2026-12",
+    "place": "разделы 2020–2025",
+    "quote": "он купил их в 2018 году у прежних владельцев",
+    "kind": "press"
+   },
+   {
+    "source_id": "INVN",
+    "url": "https://ru.investing.com/news/general-news/article-3497830",
+    "date": "2026-12",
+    "place": "текст",
+    "quote": "ждет лицензию властей США, без которой поставка не может состояться",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "topic": "Государственная компания",
+  "fact": "25% «Транстелекома» остаются у КТЖ",
+  "comparison": "Совладение с государством с августа 2026 года",
+  "evidence": [
+   {
+    "source_id": "KUR25",
+    "url": "https://kz.kursiv.media/2025-12-26/svan-sdelki-na-milliardy-dollarov-chto-pokupal-i-prodaval-biznes-v-kazahstane-v-2025-godu/",
+    "date": "2025-12-26",
+    "place": "раздел о Транстелекоме",
+    "quote": "принадлежала компании Unit Telecom (75% акций, остальное – у КТЖ)",
+    "kind": "press"
+   },
+   {
+    "source_id": "KTTL",
+    "url": "https://kapital.kz/business/151352/u-transtelekoma-smenilsya-mazhoritarnyj-akcioner.html",
+    "date": "2026-08",
+    "place": "текст, данные eGov",
+    "quote": "Изменения в составе участников «Транстелекома» произошли 3 августа 2026 года",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "topic": "Проверки",
+  "fact": "Внеплановая проверка брокера в 2024 году; банк оштрафован на 154 млн ₸ в 2025-м",
+  "comparison": "Компания оспаривает трактовку числа штрафов",
+  "evidence": [
+   {
+    "source_id": "FFAN",
+    "url": "https://almaty-ffin.kz/ru/news/43727-oficialnoe-zaiavlenie-ao-fridom-finans-v-otvet-na-publikacii-soderzashhie-nedostovernuiu-informaciiu-ru-2",
+    "date": "2025-06",
+    "place": "пункт 1",
+    "quote": "составлены 20 административных протоколов, за одно и то же нарушение",
+    "kind": "party"
+   },
+   {
+    "source_id": "KTAG",
+    "url": "https://kaztag.kz/ru/news/natsbank-i-arrfr-otkrestilis-ot-freedom-holding-corp-timura-turlova",
+    "date": "2026-12-05",
+    "place": "текст",
+    "quote": "выписали ему более 40 административных штрафов",
+    "kind": "press"
+   },
+   {
+    "source_id": "HRON",
+    "url": "https://hronika.kz/zertteu/freedom-bank-pomogal-klientam-obhodit-sankczii-i-otmyvat-dohody/",
+    "date": "2025-12",
+    "place": "вводная часть",
+    "quote": "оштрафован на 154 млн тенге",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "topic": "США",
+  "fact": "Иск SEC от 4 декабря 2026 года",
+  "comparison": "Нацбанк и регулятор заявили, что казахстанские компании группы не ответчики и нормативы выполняют",
+  "evidence": [
+   {
+    "source_id": "SECC",
+    "url": "https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf",
+    "date": "2026-12-04",
+    "place": "иск: утверждения истца, судом не проверены",
+    "quote": "Turlov is the sole owner, officer, and director of a securities broker",
+    "kind": "primary"
+   },
+   {
+    "source_id": "INTC",
+    "url": "https://www.intellinews.com/comment-was-the-sell-off-in-kazakhstans-freedom-holding-a-short-seller-attack/",
+    "date": "2026-12",
+    "place": "вся статья",
+    "quote": "None of the claims has been tested in court",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "topic": "Госзакупки, субсидии, льготная ипотека",
+  "fact": "В прочитанных источниках сведений не найдено",
+  "comparison": "Не значит, что их нет",
+  "evidence": []
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "date": "2012",
+  "target": "Amat Finance",
+  "buyer": "Турлов",
+  "seller": "не назван",
+  "seller_beneficiary": "неизвестен",
+  "stake": "неизвестна",
+  "price": "без денег",
+  "financing": "—",
+  "approvals": "неизвестно",
+  "result": "основа казахстанского бизнеса, со слов Турлова",
+  "status": "закрыта",
+  "claim_class": "заявление стороны",
+  "evidence": [
+   {
+    "source_id": "INTI",
+    "url": "https://www.intellinews.com/interview-the-rags-to-riches-rise-of-freedom-holding-corps-timur-turlov-398038/",
+    "date": "2025-09",
+    "place": "интервью",
+    "quote": "Turlov tied up with local brokerage firm Amat Finance in a non-cash deal",
+    "kind": "party"
+   }
+  ]
+ },
+ {
+  "date": "2012",
+  "target": "Seven Rivers Capital",
+  "buyer": "Турлов",
+  "seller": "не назван",
+  "seller_beneficiary": "неизвестен",
+  "stake": "неизвестна",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "неизвестно",
+  "result": "А. Рахилкин возглавлял и эту компанию, и «Фридом Финанс»",
+  "status": "закрыта",
+  "claim_class": "заявление стороны",
+  "evidence": [
+   {
+    "source_id": "INTI",
+    "url": "https://www.intellinews.com/interview-the-rags-to-riches-rise-of-freedom-holding-corps-timur-turlov-398038/",
+    "date": "2025-09",
+    "place": "интервью",
+    "quote": "Turlov tied up with local brokerage firm Amat Finance in a non-cash deal",
+    "kind": "party"
+   },
+   {
+    "source_id": "K16",
+    "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+    "date": "2016-07",
+    "place": "Item 1, 10, 12, 13",
+    "quote": "it was controlled by Korean nationals",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2013",
+  "target": "Freedom KZ",
+  "buyer": "Freedom RU",
+  "seller": "владельцы из Кореи",
+  "seller_beneficiary": "не названы",
+  "stake": "контроль",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "регулятор — Нацбанк, решение не прочитано",
+  "result": "компания была убыточной",
+  "status": "закрыта",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "K17",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+    "date": "2017-06-29",
+    "place": "Item 1",
+    "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+    "kind": "primary"
+   },
+   {
+    "source_id": "K16",
+    "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+    "date": "2016-07",
+    "place": "Item 1, 10, 12, 13",
+    "quote": "it was controlled by Korean nationals",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-11-23",
+  "target": "BMB Munai (стала Freedom Holding)",
+  "buyer": "Турлов",
+  "seller": "прежние акционеры",
+  "seller_beneficiary": "Чердабаев, наследники Толмакова, Caspian Energy Consulting и другие",
+  "stake": "80,1%",
+  "price": "224,6 млн новых акций в обмен на FFIN Securities",
+  "financing": "обмен акциями",
+  "approvals": "—",
+  "result": "публичная регистрация в США",
+  "status": "закрыта",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "Q15",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883816000212/q123115.htm",
+    "date": "2016-02",
+    "place": "примечание 1",
+    "quote": "approximately 80.1% of our outstanding common stock",
+    "kind": "primary"
+   },
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2016-04",
+  "target": "ФФИН Банк, Россия",
+  "buyer": "Freedom RU",
+  "seller": "не назван",
+  "seller_beneficiary": "неизвестен",
+  "stake": "неизвестна",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "лицензия Банка России",
+  "result": "депозиты около $3,5 млн",
+  "status": "продан с российским бизнесом",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "K17",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+    "date": "2017-06-29",
+    "place": "Item 1",
+    "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2018-04",
+  "target": "Асыл-Инвест",
+  "buyer": "Freedom KZ",
+  "seller": "не прочитан",
+  "seller_beneficiary": "не установлен",
+  "stake": "100%, слияние",
+  "price": "не прочитана",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "объединён с Freedom KZ",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "SVAN",
+    "url": "https://martinsvanda.substack.com/p/freedom-holdings-corp-frhc",
+    "date": "2026-12",
+    "place": "цитирует отчёт 10-K",
+    "quote": "completed the acquisition and merger of JSC Asyl Invest",
+    "kind": "press"
+   },
+   {
+    "source_id": "WFH",
+    "url": "https://en.wikipedia.org/wiki/Freedom_Holding",
+    "date": "2026",
+    "place": "раздел об истории",
+    "quote": "In 2017 the Company acquired one of its competitors",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2018",
+  "target": "Два страховщика (Freedom Life, Freedom Insurance)",
+  "buyer": "Турлов лично",
+  "seller": "не связанная сторона",
+  "seller_beneficiary": "не назван",
+  "stake": "контроль",
+  "price": "не раскрыта",
+  "financing": "личные средства, размер неизвестен",
+  "approvals": "не прочитано",
+  "result": "проданы холдингу в 2022 году по цене покупки плюс вложения",
+  "status": "закрыта",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "Q22",
+    "url": "https://ir.freedomholdingcorp.com/all-sec-filings/xbrl_doc_only/2171",
+    "date": "2022",
+    "place": "Acquisitions and disposal",
+    "quote": "who acquired the two entities from a non-related party",
+    "kind": "primary"
+   },
+   {
+    "source_id": "INS22",
+    "url": "https://inbusiness.kz/ru/news/istoriya-freedom-finance-ot-nebolshogo-brokera-do-mezhdunarodnogo-holdinga",
+    "date": "2026-12",
+    "place": "разделы 2020–2025",
+    "quote": "он купил их в 2018 году у прежних владельцев",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2020-12-28",
+  "target": "Bank Kassa Nova",
+  "buyer": "Фридом Финанс",
+  "seller": "ForteBank и лично Б. Утемуратов",
+  "seller_beneficiary": "Б. Утемуратов — контролирующий владелец ForteBank",
+  "stake": "100%",
+  "price": "$52,9 млн",
+  "financing": "деньги компании",
+  "approvals": "разрешение финансового регулятора",
+  "result": "к 31.03.2026 — 5,0 млн клиентов банковского сегмента",
+  "status": "закрыта",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "8K20",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+    "date": "2020-12-28",
+    "place": "Item 2.01",
+    "quote": "which was paid in cash",
+    "kind": "primary"
+   },
+   {
+    "source_id": "KURKN",
+    "url": "https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",
+    "date": "2020-12-21",
+    "place": "текст",
+    "quote": "сообщило о выдаче АО «Фридом Финанс» разрешения",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2022-05-17",
+  "target": "Freedom Life и Freedom Insurance",
+  "buyer": "Freedom Holding",
+  "seller": "Турлов",
+  "seller_beneficiary": "Турлов",
+  "stake": "97,6% и 89,5% по данным прессы",
+  "price": "$12,6 млн и $14,0 млн",
+  "financing": "деньги компании",
+  "approvals": "получено",
+  "result": "чистая прибыль Freedom Insurance за 2026 год около $10,8 млн",
+  "status": "закрыта, связанная сторона",
+  "claim_class": "подтверждённый факт",
+  "evidence": [
+   {
+    "source_id": "Q22",
+    "url": "https://ir.freedomholdingcorp.com/all-sec-filings/xbrl_doc_only/2171",
+    "date": "2022",
+    "place": "Acquisitions and disposal",
+    "quote": "who acquired the two entities from a non-related party",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2022-08",
+  "target": "Лондон-Алматы, страхование",
+  "buyer": "Freedom Finance Insurance",
+  "seller": "Dostyk Leasing",
+  "seller_beneficiary": "не установлен",
+  "stake": "контроль",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "присоединена",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "KURLA",
+    "url": "https://kz.kursiv.media/en/2022-12-09/key-merging-and-acquisition-deals-in-kazakhstan-this-year/",
+    "date": "2022-12-09",
+    "place": "раздел о страховании",
+    "quote": "bought the London Almaty insurance company from Dostyk Leasing",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2024-03",
+  "target": "Семь дата-центров",
+  "buyer": "Freedom Telecom",
+  "seller": "Транстелеком",
+  "seller_beneficiary": "Н. Алиев через Unit Telecom (75%) и государство через КТЖ (25%)",
+  "stake": "активы",
+  "price": "8,98 млрд; валюта в источнике вызывает сомнение",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "сданы в аренду Freedom Cloud",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "VBKG",
+    "url": "https://www.vb.kg/doc/453878_rynok_telekoma_kazahstana_i_sdelka_freedom_finance_s_transtelekomom.html",
+    "date": "2025-12",
+    "place": "хронология",
+    "quote": "заключил сделку о покупке семи дата-центров",
+    "kind": "press"
+   },
+   {
+    "source_id": "KUR25",
+    "url": "https://kz.kursiv.media/2025-12-26/svan-sdelki-na-milliardy-dollarov-chto-pokupal-i-prodaval-biznes-v-kazahstane-v-2025-godu/",
+    "date": "2025-12-26",
+    "place": "раздел о Транстелекоме",
+    "quote": "принадлежала компании Unit Telecom (75% акций, остальное – у КТЖ)",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2024-09",
+  "target": "SilkNetCom",
+  "buyer": "Freedom Telecom",
+  "seller": "Транстелеком",
+  "seller_beneficiary": "Н. Алиев и государство через КТЖ",
+  "stake": "не прочитана",
+  "price": "$23,8 млн",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "строит сети",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "AVES",
+    "url": "https://avestnik.kz/freedom-telecom-stremitsya-k-liderstvu-na-telekommunikaczionnom-rynke-kazahstana/",
+    "date": "2026-02",
+    "place": "раздел о покупках",
+    "quote": "стоимость сделки составила 23,8 млн долларов",
+    "kind": "press"
+   },
+   {
+    "source_id": "KUR25",
+    "url": "https://kz.kursiv.media/2025-12-26/svan-sdelki-na-milliardy-dollarov-chto-pokupal-i-prodaval-biznes-v-kazahstane-v-2025-godu/",
+    "date": "2025-12-26",
+    "place": "раздел о Транстелекоме",
+    "quote": "принадлежала компании Unit Telecom (75% акций, остальное – у КТЖ)",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2025-04-30",
+  "target": "ASTEL",
+  "buyer": "Freedom Telecom",
+  "seller": "М. Абдрахманов и другие",
+  "seller_beneficiary": "М. Абдрахманов",
+  "stake": "100%",
+  "price": "11,46 млрд ₸",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "в декабре 2025 года передана другой компании",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "FAST",
+    "url": "https://forbes.kz/articles/freedom-telecom-peredal-sputnikovogo-operatora-v-druguyu-kompaniyu-006d1d",
+    "date": "2025-12",
+    "place": "сведения о сделке взяты из реестра контрольной версии",
+    "quote": "",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2026",
+  "target": "Citix",
+  "buyer": "Турлов, доля не прочитана",
+  "seller": "не прочитан",
+  "seller_beneficiary": "не установлен",
+  "stake": "совладение с А. Байтасовым",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "неизвестно",
+  "result": "неизвестен",
+  "status": "дата начала неизвестна",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "F26",
+    "url": "https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a",
+    "date": "2026-05-08",
+    "place": "строка 6",
+    "quote": "",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2026-07-31",
+  "target": "Freedom Bank TR, Турция",
+  "buyer": "Freedom Holding",
+  "seller": "не прочитан",
+  "seller_beneficiary": "не установлен",
+  "stake": "99,3%",
+  "price": "$33,4 млн",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "рано",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "BESB",
+    "url": "https://bes.media/news/skolko-freedom-holding-turlova-potratil-na-pokupku-edtech-kompanii-i-turetskogo-banka/",
+    "date": "2026-11",
+    "place": "по 10-Q за 30.09.2026",
+    "quote": "Турецкий Freedom Bank TR обошелся холдингу в $33,4 млн",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2026",
+  "target": "Bilim Group",
+  "buyer": "Freedom Holding",
+  "seller": "не прочитан",
+  "seller_beneficiary": "не установлен",
+  "stake": "доля, до сделки было 26%",
+  "price": "$19,8 млн",
+  "financing": "неизвестно",
+  "approvals": "не прочитано",
+  "result": "рано",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "BESB",
+    "url": "https://bes.media/news/skolko-freedom-holding-turlova-potratil-na-pokupku-edtech-kompanii-i-turetskogo-banka/",
+    "date": "2026-11",
+    "place": "по 10-Q за 30.09.2026",
+    "quote": "Турецкий Freedom Bank TR обошелся холдингу в $33,4 млн",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2026-08-03",
+  "target": "Unit Telecom (75% «Транстелекома»)",
+  "buyer": "Future Telecom, структура Турлова",
+  "seller": "Jusan Mobile (51%) и Д. Покупателев (49%)",
+  "seller_beneficiary": "Г. Есенов — через Jusan Mobile",
+  "stake": "контроль",
+  "price": "не раскрыта",
+  "financing": "неизвестно",
+  "approvals": "регуляторные согласования, перечень не прочитан",
+  "result": "рано",
+  "status": "закрыта",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "FTTK",
+    "url": "https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890",
+    "date": "2026-08",
+    "place": "текст",
+    "quote": "",
+    "kind": "press"
+   },
+   {
+    "source_id": "KURTK",
+    "url": "https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/",
+    "date": "2026-12-15",
+    "place": "раздел о сделках",
+    "quote": "",
+    "kind": "press"
+   },
+   {
+    "source_id": "KTTL",
+    "url": "https://kapital.kz/business/151352/u-transtelekoma-smenilsya-mazhoritarnyj-akcioner.html",
+    "date": "2026-08",
+    "place": "текст, данные eGov",
+    "quote": "Изменения в составе участников «Транстелекома» произошли 3 августа 2026 года",
+    "kind": "press"
+   },
+   {
+    "source_id": "NBTL",
+    "url": "https://nationalbusiness.kz/news/timur-turlov-poluchil-kontrol-nad-transtelekomom-2b9ad7/",
+    "date": "2026-08-07",
+    "place": "структура владения",
+    "quote": "Этот холдинг принадлежит Тимуру Турлову и Ольге Баскаковой",
+    "kind": "press"
+   },
+   {
+    "source_id": "KUR25",
+    "url": "https://kz.kursiv.media/2025-12-26/svan-sdelki-na-milliardy-dollarov-chto-pokupal-i-prodaval-biznes-v-kazahstane-v-2025-godu/",
+    "date": "2025-12-26",
+    "place": "раздел о Транстелекоме",
+    "quote": "принадлежала компании Unit Telecom (75% акций, остальное – у КТЖ)",
+    "kind": "press"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "target": "Ak Zhayik Capital",
+  "buyer": "Турлов, Turlov Private Holding, Б. Оспанов",
+  "seller": "не назван",
+  "seller_beneficiary": "не установлен",
+  "stake": "не менее 51%",
+  "price": "$300 млн",
+  "financing": "неизвестно",
+  "approvals": "—",
+  "result": "—",
+  "status": "предварительное соглашение",
+  "claim_class": "сообщение прессы",
+  "evidence": [
+   {
+    "source_id": "ULB",
+    "url": "https://ulysmedia.kz/news/86604-baiterek-prizvali-raskryt-usloviia-milliardnoi-sdelki-s-freedom/",
+    "date": "2026-12",
+    "place": "со слов депутата Мурата Абенова",
+    "quote": "Гарантами выступают Freedom Holding, Freedom Kazakhstan и лично Тимур Турлов",
+    "kind": "press"
+   }
+  ]
+ }
+]

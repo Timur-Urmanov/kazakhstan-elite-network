@@ -1,0 +1,383 @@
+{
+ "control": "elite_network_kz v5, метрики графа совпадают с v4",
+ "v4_category_note": "Столбец «новые независимые» — ручная категория v4 «новый предприниматель». Она не измеряет независимость и оставлена только для сравнения версий.",
+ "independence_bounds": [
+  {
+   "bound": "нижняя",
+   "people": 1,
+   "usd_m": 865,
+   "note": "Связь до входа не найдена, происхождение капитала описано источником"
+  },
+  {
+   "bound": "верхняя",
+   "people": 32,
+   "usd_m": 8294,
+   "note": "Связь до входа не найдена; у большинства происхождение капитала неизвестно, поэтому независимость не установлена"
+  },
+  {
+   "bound": "верхняя и случаи, где связь появилась уже при крупном капитале",
+   "people": 33,
+   "usd_m": 13494,
+   "note": "Добавлен Турлов"
+  }
+ ],
+ "turlov_usd_m": 5200.0,
+ "share_of_total": 0.0841,
+ "share_of_new_entrepreneurs": 0.8255,
+ "scenarios": [
+  {
+   "scenario": "Независимый предприниматель",
+   "meaning": "Как в v4",
+   "newcomers_usd_m": 18290,
+   "newcomers_share_of_total": 0.2958,
+   "categories": [
+    {
+     "category": "новый предприниматель",
+     "usd_m": 6299,
+     "share_of_newcomers": 0.3444
+    },
+    {
+     "category": "происхождение капитала не установлено",
+     "usd_m": 6171,
+     "share_of_newcomers": 0.3374
+    },
+    {
+     "category": "бывший или действующий партнёр",
+     "usd_m": 2346,
+     "share_of_newcomers": 0.1283
+    },
+    {
+     "category": "бывший менеджер прежней группы",
+     "usd_m": 1191,
+     "share_of_newcomers": 0.0651
+    },
+    {
+     "category": "родственник",
+     "usd_m": 1026,
+     "share_of_newcomers": 0.0561
+    },
+    {
+     "category": "перенёс бизнес из другой страны",
+     "usd_m": 865,
+     "share_of_newcomers": 0.0473
+    },
+    {
+     "category": "выходец из государственного сектора",
+     "usd_m": 392,
+     "share_of_newcomers": 0.0214
+    }
+   ],
+   "new_independent_usd_m": 6299,
+   "new_independent_share_of_newcomers": 0.3444,
+   "new_independent_share_of_total": 0.1019,
+   "concentration": {
+    "participants": 93,
+    "total_usd_m": 61833,
+    "top1": 0.1261,
+    "top5": 0.4836,
+    "top10": 0.6493,
+    "hhi": 592,
+    "gini": 0.6989
+   },
+   "group_stability": {
+    "lines": 50,
+    "capital_usd_m": 57244,
+    "groups_kept_usd_m": 43415,
+    "groups_kept": 0.7584,
+    "people_kept_usd_m": 42011,
+    "people_kept": 0.7339
+   }
+  },
+  {
+   "scenario": "Импортированный бизнес",
+   "meaning": "Капитал отнесён к переносу бизнеса из другой страны",
+   "newcomers_usd_m": 18290,
+   "newcomers_share_of_total": 0.2958,
+   "categories": [
+    {
+     "category": "происхождение капитала не установлено",
+     "usd_m": 6171,
+     "share_of_newcomers": 0.3374
+    },
+    {
+     "category": "перенёс бизнес из другой страны",
+     "usd_m": 6065,
+     "share_of_newcomers": 0.3316
+    },
+    {
+     "category": "бывший или действующий партнёр",
+     "usd_m": 2346,
+     "share_of_newcomers": 0.1283
+    },
+    {
+     "category": "бывший менеджер прежней группы",
+     "usd_m": 1191,
+     "share_of_newcomers": 0.0651
+    },
+    {
+     "category": "новый предприниматель",
+     "usd_m": 1099,
+     "share_of_newcomers": 0.0601
+    },
+    {
+     "category": "родственник",
+     "usd_m": 1026,
+     "share_of_newcomers": 0.0561
+    },
+    {
+     "category": "выходец из государственного сектора",
+     "usd_m": 392,
+     "share_of_newcomers": 0.0214
+    }
+   ],
+   "new_independent_usd_m": 1099,
+   "new_independent_share_of_newcomers": 0.0601,
+   "new_independent_share_of_total": 0.0178,
+   "concentration": {
+    "participants": 93,
+    "total_usd_m": 61833,
+    "top1": 0.1261,
+    "top5": 0.4836,
+    "top10": 0.6493,
+    "hhi": 592,
+    "gini": 0.6989
+   },
+   "group_stability": {
+    "lines": 50,
+    "capital_usd_m": 57244,
+    "groups_kept_usd_m": 43415,
+    "groups_kept": 0.7584,
+    "people_kept_usd_m": 42011,
+    "people_kept": 0.7339
+   }
+  },
+  {
+   "scenario": "Интегрирован в старые сети",
+   "meaning": "Поздние сделки с прежними участниками считаются преемственностью групп. Это верхняя граница",
+   "newcomers_usd_m": 18290,
+   "newcomers_share_of_total": 0.2958,
+   "categories": [
+    {
+     "category": "происхождение капитала не установлено",
+     "usd_m": 6171,
+     "share_of_newcomers": 0.3374
+    },
+    {
+     "category": "новый участник, вошедший в старые сети",
+     "usd_m": 5200,
+     "share_of_newcomers": 0.2843
+    },
+    {
+     "category": "бывший или действующий партнёр",
+     "usd_m": 2346,
+     "share_of_newcomers": 0.1283
+    },
+    {
+     "category": "бывший менеджер прежней группы",
+     "usd_m": 1191,
+     "share_of_newcomers": 0.0651
+    },
+    {
+     "category": "новый предприниматель",
+     "usd_m": 1099,
+     "share_of_newcomers": 0.0601
+    },
+    {
+     "category": "родственник",
+     "usd_m": 1026,
+     "share_of_newcomers": 0.0561
+    },
+    {
+     "category": "перенёс бизнес из другой страны",
+     "usd_m": 865,
+     "share_of_newcomers": 0.0473
+    },
+    {
+     "category": "выходец из государственного сектора",
+     "usd_m": 392,
+     "share_of_newcomers": 0.0214
+    }
+   ],
+   "new_independent_usd_m": 1099,
+   "new_independent_share_of_newcomers": 0.0601,
+   "new_independent_share_of_total": 0.0178,
+   "concentration": {
+    "participants": 93,
+    "total_usd_m": 61833,
+    "top1": 0.1261,
+    "top5": 0.4836,
+    "top10": 0.6493,
+    "hhi": 592,
+    "gini": 0.6989
+   },
+   "group_stability": {
+    "lines": 50,
+    "capital_usd_m": 57244,
+    "groups_kept_usd_m": 48615,
+    "groups_kept": 0.8493,
+    "people_kept_usd_m": 42011,
+    "people_kept": 0.7339
+   }
+  },
+  {
+   "scenario": "Отдельная категория",
+   "meaning": "Ни одна группа не растёт за его счёт",
+   "newcomers_usd_m": 18290,
+   "newcomers_share_of_total": 0.2958,
+   "categories": [
+    {
+     "category": "происхождение капитала не установлено",
+     "usd_m": 6171,
+     "share_of_newcomers": 0.3374
+    },
+    {
+     "category": "Турлов отдельно",
+     "usd_m": 5200,
+     "share_of_newcomers": 0.2843
+    },
+    {
+     "category": "бывший или действующий партнёр",
+     "usd_m": 2346,
+     "share_of_newcomers": 0.1283
+    },
+    {
+     "category": "бывший менеджер прежней группы",
+     "usd_m": 1191,
+     "share_of_newcomers": 0.0651
+    },
+    {
+     "category": "новый предприниматель",
+     "usd_m": 1099,
+     "share_of_newcomers": 0.0601
+    },
+    {
+     "category": "родственник",
+     "usd_m": 1026,
+     "share_of_newcomers": 0.0561
+    },
+    {
+     "category": "перенёс бизнес из другой страны",
+     "usd_m": 865,
+     "share_of_newcomers": 0.0473
+    },
+    {
+     "category": "выходец из государственного сектора",
+     "usd_m": 392,
+     "share_of_newcomers": 0.0214
+    }
+   ],
+   "new_independent_usd_m": 1099,
+   "new_independent_share_of_newcomers": 0.0601,
+   "new_independent_share_of_total": 0.0178,
+   "concentration": {
+    "participants": 93,
+    "total_usd_m": 61833,
+    "top1": 0.1261,
+    "top5": 0.4836,
+    "top10": 0.6493,
+    "hhi": 592,
+    "gini": 0.6989
+   },
+   "group_stability": {
+    "lines": 50,
+    "capital_usd_m": 57244,
+    "groups_kept_usd_m": 43415,
+    "groups_kept": 0.7584,
+    "people_kept_usd_m": 42011,
+    "people_kept": 0.7339
+   }
+  },
+  {
+   "scenario": "Без Турлова",
+   "meaning": "Исключён из числителей и знаменателей",
+   "newcomers_usd_m": 13090,
+   "newcomers_share_of_total": 0.2311,
+   "categories": [
+    {
+     "category": "происхождение капитала не установлено",
+     "usd_m": 6171,
+     "share_of_newcomers": 0.4714
+    },
+    {
+     "category": "бывший или действующий партнёр",
+     "usd_m": 2346,
+     "share_of_newcomers": 0.1792
+    },
+    {
+     "category": "бывший менеджер прежней группы",
+     "usd_m": 1191,
+     "share_of_newcomers": 0.091
+    },
+    {
+     "category": "новый предприниматель",
+     "usd_m": 1099,
+     "share_of_newcomers": 0.084
+    },
+    {
+     "category": "родственник",
+     "usd_m": 1026,
+     "share_of_newcomers": 0.0784
+    },
+    {
+     "category": "перенёс бизнес из другой страны",
+     "usd_m": 865,
+     "share_of_newcomers": 0.0661
+    },
+    {
+     "category": "выходец из государственного сектора",
+     "usd_m": 392,
+     "share_of_newcomers": 0.0299
+    }
+   ],
+   "new_independent_usd_m": 1099,
+   "new_independent_share_of_newcomers": 0.084,
+   "new_independent_share_of_total": 0.0194,
+   "concentration": {
+    "participants": 92,
+    "total_usd_m": 56633,
+    "top1": 0.1377,
+    "top5": 0.528,
+    "top10": 0.6326,
+    "hhi": 621,
+    "gini": 0.6889
+   },
+   "group_stability": {
+    "lines": 49,
+    "capital_usd_m": 52044,
+    "groups_kept_usd_m": 43415,
+    "groups_kept": 0.8342,
+    "people_kept_usd_m": 42011,
+    "people_kept": 0.8072
+   }
+  }
+ ],
+ "network": [
+  {
+   "mode": "documented",
+   "with_turlov": 0.1965,
+   "without_turlov": 0.2146,
+   "turlov_inside": false
+  },
+  {
+   "mode": "possible",
+   "with_turlov": 0.3418,
+   "without_turlov": 0.2814,
+   "turlov_inside": true
+  },
+  {
+   "mode": "cumulative",
+   "with_turlov": 0.831,
+   "without_turlov": 0.8155,
+   "turlov_inside": true
+  }
+ ],
+ "exclusion_with_refill": {
+  "lines": 50,
+  "capital_usd_m": 52242,
+  "groups_kept_usd_m": 43415,
+  "groups_kept": 0.831,
+  "people_kept_usd_m": 42011,
+  "people_kept": 0.8042
+ },
+ "note": "Список Forbes — не выборка населения Казахстана. Доли описывают только участников списка."
+}

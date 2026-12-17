@@ -1,0 +1,745 @@
+{
+ "edges": [
+  {
+   "source": "Турлов",
+   "target": "Бывшие коллеги, 2008",
+   "layer": "собственность",
+   "start": 2008,
+   "end": 2008,
+   "phase": "до крупного состояния",
+   "fact": "Совместное основание, имена неизвестны",
+   "claim_class": "заявление стороны",
+   "confidence": "низкая: заявление заинтересованной стороны",
+   "evidence": [
+    {
+     "source_id": "BFOC",
+     "url": "https://businessfocusmagazine.com/2026/08/25/timur-turlovs-journey-from-teenage-trader-to-the-forbes-list/",
+     "date": "2026-08-25",
+     "place": "биографический раздел",
+     "quote": "They used their own savings of $100,000 as seed capital",
+     "kind": "party"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Nettrade",
+   "layer": "профессиональные",
+   "start": 2010,
+   "end": 2011,
+   "phase": "до крупного состояния",
+   "fact": "Наёмный руководитель",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Freedom RU",
+   "layer": "собственность",
+   "start": 2010,
+   "end": 2017,
+   "phase": "до крупного состояния",
+   "fact": "100% до передачи холдингу",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K17",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+     "date": "2017-06-29",
+     "place": "Item 1",
+     "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+     "kind": "primary"
+    },
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Nomad Finance",
+   "layer": "профессиональные",
+   "start": 2012,
+   "end": 2013,
+   "phase": "до крупного состояния",
+   "fact": "Председатель",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "А. Рахилкин",
+   "layer": "профессиональные",
+   "start": 2013,
+   "end": 2016,
+   "phase": "до крупного состояния",
+   "fact": "Рахилкин — председатель «Фридом Финанс», Турлов — его советник",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom RU",
+   "target": "Владельцы Freedom KZ из Кореи",
+   "layer": "сделки",
+   "start": 2013,
+   "end": 2013,
+   "phase": "до крупного состояния",
+   "fact": "Покупка Freedom KZ",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K17",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+     "date": "2017-06-29",
+     "place": "Item 1",
+     "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "FST Belize",
+   "layer": "собственность",
+   "start": 2014,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "100%, вне холдинга",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "SECC",
+     "url": "https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf",
+     "date": "2026-12-04",
+     "place": "иск: утверждения истца, судом не проверены",
+     "quote": "Turlov is the sole owner, officer, and director of a securities broker",
+     "kind": "primary"
+    },
+    {
+     "source_id": "K23",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm",
+     "date": "2023-08-04",
+     "place": "Our Corporate History; Related Transactions",
+     "quote": "These acquisitions closed in several stages from November 2015 to November 2017",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Freedom Holding",
+   "layer": "собственность",
+   "start": 2015,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "Контроль, 80,1% → 69,2%",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "Q15",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883816000212/q123115.htm",
+     "date": "2016-02",
+     "place": "примечание 1",
+     "quote": "approximately 80.1% of our outstanding common stock",
+     "kind": "primary"
+    },
+    {
+     "source_id": "P26",
+     "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+     "date": "2026-07",
+     "place": "Shares Beneficially Owned",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Б. Чердабаев",
+   "layer": "профессиональные",
+   "start": 2015,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "Прежний председатель и акционер; в 2026 году указан среди директоров. Непрерывность не подтверждена",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "BMB15",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+     "date": "2015-06",
+     "place": "Item 1, 1A, 10, 12",
+     "quote": "We have no operations and minimal assets",
+     "kind": "primary"
+    },
+    {
+     "source_id": "P26",
+     "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+     "date": "2026-07",
+     "place": "Shares Beneficially Owned",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "А. Таштитов",
+   "layer": "профессиональные",
+   "start": 2015,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "Президент BMB Munai до 2015 года, остался директором",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    },
+    {
+     "source_id": "P26",
+     "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+     "date": "2026-07",
+     "place": "Shares Beneficially Owned",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Е. Лер",
+   "layer": "профессиональные",
+   "start": 2015,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "Финансовый директор с 2009 года до 25 июня 2026 года",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K16",
+     "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+     "date": "2016-07",
+     "place": "Item 1, 10, 12, 13",
+     "quote": "it was controlled by Korean nationals",
+     "kind": "primary"
+    },
+    {
+     "source_id": "P26",
+     "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+     "date": "2026-07",
+     "place": "Shares Beneficially Owned",
+     "quote": "",
+     "kind": "primary"
+    },
+    {
+     "source_id": "8K26C",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000924805&type=8-K",
+     "date": "2026-06-29",
+     "place": "отчёт от 29.06.2026 в списке отчётов 8-K; прямая ссылка не сохранена",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "FST Belize",
+   "layer": "финансирование",
+   "start": 2018,
+   "end": 2026,
+   "phase": "до крупного состояния",
+   "fact": "Комиссии, маржинальные займы; 2018 год — по докладу Hindenburg, 2022–2023 — по отчётам",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K23",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm",
+     "date": "2023-08-04",
+     "place": "Our Corporate History; Related Transactions",
+     "quote": "These acquisitions closed in several stages from November 2015 to November 2017",
+     "kind": "primary"
+    },
+    {
+     "source_id": "HIND",
+     "url": "https://hindenburgresearch.com/freedom/",
+     "date": "2023-08-15",
+     "place": "часть II; автор держал короткую позицию",
+     "quote": "25% of Freedom’s reported revenue comes from this related party in Belize",
+     "kind": "investigation"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Б. Утемуратов",
+   "layer": "сделки",
+   "start": 2020,
+   "end": 2020,
+   "phase": "в процессе",
+   "fact": "Покупка привилегированных акций Kassa Nova",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "8K20",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+     "date": "2020-12-28",
+     "place": "Item 2.01",
+     "quote": "which was paid in cash",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "ForteBank",
+   "layer": "сделки",
+   "start": 2020,
+   "end": 2020,
+   "phase": "в процессе",
+   "fact": "Покупка Kassa Nova",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "8K20",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+     "date": "2020-12-28",
+     "place": "Item 2.01",
+     "quote": "which was paid in cash",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Финансовый регулятор",
+   "layer": "государство",
+   "start": 2020,
+   "end": 2020,
+   "phase": "в процессе",
+   "fact": "Разрешение на покупку банка",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "KURKN",
+     "url": "https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",
+     "date": "2020-12-21",
+     "place": "текст",
+     "quote": "сообщило о выдаче АО «Фридом Финанс» разрешения",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Telecom",
+   "target": "Инвесторы AIX",
+   "layer": "финансирование",
+   "start": 2023,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Облигации на $200 млн",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "FTEL",
+     "url": "https://forbes.kz/articles/kak-timur-turlov-okazalsya-v-telekome-beac69",
+     "date": "2025-10",
+     "place": "хронология",
+     "quote": "разместил на AIX пятилетние облигации на $200 млн",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Freedom Telecom",
+   "layer": "собственность",
+   "start": 2023,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Телеком-структура; связанная сторона холдинга",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "K26",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000012/frhc-20260331.htm",
+     "date": "2026-06-01",
+     "place": "MD&A; связанные стороны",
+     "quote": "prepayment to Freedom Data Centers LLP",
+     "kind": "primary"
+    },
+    {
+     "source_id": "FTEL",
+     "url": "https://forbes.kz/articles/kak-timur-turlov-okazalsya-v-telekome-beac69",
+     "date": "2025-10",
+     "place": "хронология",
+     "quote": "разместил на AIX пятилетние облигации на $200 млн",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Telecom",
+   "target": "Транстелеком",
+   "layer": "сделки",
+   "start": 2024,
+   "end": 2024,
+   "phase": "после статуса миллиардера",
+   "fact": "Семь дата-центров, SilkNetCom",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "VBKG",
+     "url": "https://www.vb.kg/doc/453878_rynok_telekoma_kazahstana_i_sdelka_freedom_finance_s_transtelekomom.html",
+     "date": "2025-12",
+     "place": "хронология",
+     "quote": "заключил сделку о покупке семи дата-центров",
+     "kind": "press"
+    },
+    {
+     "source_id": "AVES",
+     "url": "https://avestnik.kz/freedom-telecom-stremitsya-k-liderstvu-na-telekommunikaczionnom-rynke-kazahstana/",
+     "date": "2026-02",
+     "place": "раздел о покупках",
+     "quote": "стоимость сделки составила 23,8 млн долларов",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "К. Келимбетов",
+   "layer": "профессиональные",
+   "start": 2024,
+   "end": 2025,
+   "phase": "после статуса миллиардера",
+   "fact": "Директор, бывший глава Нацбанка; год выхода не прочитан",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "KELI",
+     "url": "https://tengrinews.kz/money/eks-glava-natsbanka-kelimbetov-poluchil-doljnost-freedom-537310/",
+     "date": "2024-06-04",
+     "place": "текст",
+     "quote": "вошел в состав совета директоров компании Freedom Holding Corp.",
+     "kind": "press"
+    },
+    {
+     "source_id": "P26",
+     "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+     "date": "2026-07",
+     "place": "Shares Beneficially Owned",
+     "quote": "",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Финансовый регулятор",
+   "layer": "государство",
+   "start": 2024,
+   "end": 2024,
+   "phase": "после статуса миллиардера",
+   "fact": "Внеплановая проверка и штрафы",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "FFAN",
+     "url": "https://almaty-ffin.kz/ru/news/43727-oficialnoe-zaiavlenie-ao-fridom-finans-v-otvet-na-publikacii-soderzashhie-nedostovernuiu-informaciiu-ru-2",
+     "date": "2025-06",
+     "place": "пункт 1",
+     "quote": "составлены 20 административных протоколов, за одно и то же нарушение",
+     "kind": "party"
+    },
+    {
+     "source_id": "KTAG",
+     "url": "https://kaztag.kz/ru/news/natsbank-i-arrfr-otkrestilis-ot-freedom-holding-corp-timura-turlova",
+     "date": "2026-12-05",
+     "place": "текст",
+     "quote": "выписали ему более 40 административных штрафов",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Telecom",
+   "target": "М. Абдрахманов",
+   "layer": "сделки",
+   "start": 2025,
+   "end": 2025,
+   "phase": "после статуса миллиардера",
+   "fact": "Покупка ASTEL",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "FAST",
+     "url": "https://forbes.kz/articles/freedom-telecom-peredal-sputnikovogo-operatora-v-druguyu-kompaniyu-006d1d",
+     "date": "2025-12",
+     "place": "сведения о сделке взяты из реестра контрольной версии",
+     "quote": "",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Министерство ИИ и цифрового развития",
+   "layer": "государство",
+   "start": 2025,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "ИИ-хаб на $2 млрд",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "INS22",
+     "url": "https://inbusiness.kz/ru/news/istoriya-freedom-finance-ot-nebolshogo-brokera-do-mezhdunarodnogo-holdinga",
+     "date": "2026-12",
+     "place": "разделы 2020–2025",
+     "quote": "он купил их в 2018 году у прежних владельцев",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "А. Байтасов",
+   "layer": "собственность",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Совладельцы Citix, начало неизвестно",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "F26",
+     "url": "https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a",
+     "date": "2026-05-08",
+     "place": "строка 6",
+     "quote": "",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Г. Есенов",
+   "layer": "сделки",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Покупка Unit Telecom: 51% продала Jusan Mobile Есенова",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "FTTK",
+     "url": "https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890",
+     "date": "2026-08",
+     "place": "текст",
+     "quote": "",
+     "kind": "press"
+    },
+    {
+     "source_id": "KURTK",
+     "url": "https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/",
+     "date": "2026-12-15",
+     "place": "раздел о сделках",
+     "quote": "",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "КТЖ",
+   "layer": "собственность",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Совладелец «Транстелекома», 25% у КТЖ",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "KUR25",
+     "url": "https://kz.kursiv.media/2025-12-26/svan-sdelki-na-milliardy-dollarov-chto-pokupal-i-prodaval-biznes-v-kazahstane-v-2025-godu/",
+     "date": "2025-12-26",
+     "place": "раздел о Транстелекоме",
+     "quote": "принадлежала компании Unit Telecom (75% акций, остальное – у КТЖ)",
+     "kind": "press"
+    },
+    {
+     "source_id": "NBTL",
+     "url": "https://nationalbusiness.kz/news/timur-turlov-poluchil-kontrol-nad-transtelekomom-2b9ad7/",
+     "date": "2026-08-07",
+     "place": "структура владения",
+     "quote": "Этот холдинг принадлежит Тимуру Турлову и Ольге Баскаковой",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "Фонд «Байтерека» Kokzhiyek",
+   "layer": "финансирование",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Облигации до $1,16 млрд; личная гарантия Турлова",
+   "claim_class": "подтверждённый факт",
+   "confidence": "высокая: первичный документ",
+   "evidence": [
+    {
+     "source_id": "8K26O",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm",
+     "date": "2026-10-29",
+     "place": "Investment Agreement от 23.10.2026",
+     "quote": "the Fund may require the Company to issue shares of its common stock",
+     "kind": "primary"
+    },
+    {
+     "source_id": "ULB",
+     "url": "https://ulysmedia.kz/news/86604-baiterek-prizvali-raskryt-usloviia-milliardnoi-sdelki-s-freedom/",
+     "date": "2026-12",
+     "place": "со слов депутата Мурата Абенова",
+     "quote": "Гарантами выступают Freedom Holding, Freedom Kazakhstan и лично Тимур Турлов",
+     "kind": "press"
+    },
+    {
+     "source_id": "KTB",
+     "url": "https://www.kt.kz/rus/ekonomika/freedom_privlekla_finansirovanie_ot_investitsionnogo_fonda_1378003433.html",
+     "date": "2026-10-30",
+     "place": "пресс-релиз",
+     "quote": "подписали соглашение об облигационном финансировании инвестиционных проектов",
+     "kind": "party"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "Б. Оспанов",
+   "layer": "сделки",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Совместное предварительное соглашение по Ak Zhayik Capital",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "ULB",
+     "url": "https://ulysmedia.kz/news/86604-baiterek-prizvali-raskryt-usloviia-milliardnoi-sdelki-s-freedom/",
+     "date": "2026-12",
+     "place": "со слов депутата Мурата Абенова",
+     "quote": "Гарантами выступают Freedom Holding, Freedom Kazakhstan и лично Тимур Турлов",
+     "kind": "press"
+    }
+   ]
+  },
+  {
+   "source": "Freedom Holding",
+   "target": "SEC",
+   "layer": "государство",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Иск; утверждения не проверены судом",
+   "claim_class": "утверждение истца",
+   "confidence": "не оценивается: утверждение истца, спорится",
+   "evidence": [
+    {
+     "source_id": "SECC",
+     "url": "https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf",
+     "date": "2026-12-04",
+     "place": "иск: утверждения истца, судом не проверены",
+     "quote": "Turlov is the sole owner, officer, and director of a securities broker",
+     "kind": "primary"
+    }
+   ]
+  },
+  {
+   "source": "Турлов",
+   "target": "О. Баскакова",
+   "layer": "собственность",
+   "start": 2026,
+   "end": 2026,
+   "phase": "после статуса миллиардера",
+   "fact": "Совладелица Turlov Private Holding",
+   "claim_class": "сообщение прессы",
+   "confidence": "средняя: сообщение прессы",
+   "evidence": [
+    {
+     "source_id": "NBTL",
+     "url": "https://nationalbusiness.kz/news/timur-turlov-poluchil-kontrol-nad-transtelekomom-2b9ad7/",
+     "date": "2026-08-07",
+     "place": "структура владения",
+     "quote": "Этот холдинг принадлежит Тимуру Турлову и Ольге Баскаковой",
+     "kind": "press"
+    }
+   ]
+  }
+ ],
+ "empty_layers": {
+  "образовательные": "Связей с казахстанскими школами, вузами и выпускниками не найдено. Турлов учился в Москве.",
+  "личные": "Подтверждённых личных связей с участниками списка 2013 года не найдено."
+ }
+}

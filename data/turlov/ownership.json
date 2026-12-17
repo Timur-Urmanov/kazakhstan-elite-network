@@ -1,0 +1,316 @@
+[
+ {
+  "date": "2004",
+  "company": "BMB Munai",
+  "owner": "BMB Munai LLC: Байсеитов 33,34%, Чердабаев 33,33%, Кунаев 33,33%",
+  "percent": 27.1,
+  "shares": 7657143,
+  "note": "В прочитанном фрагменте только фамилии. Тот ли это Байсеитов, что владеет Банком ЦентрКредит, не проверено",
+  "evidence": [
+   {
+    "source_id": "BMB04",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883804000837/def14a.txt",
+    "date": "2004",
+    "place": "раздел о владельцах акций",
+    "quote": "may be deemed to be the beneficial owners of our shares",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2004",
+  "company": "BMB Munai",
+  "owner": "Т. Толмаков",
+  "percent": 12.4,
+  "shares": 3500000,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "BMB04",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883804000837/def14a.txt",
+    "date": "2004",
+    "place": "раздел о владельцах акций",
+    "quote": "may be deemed to be the beneficial owners of our shares",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2004",
+  "company": "BMB Munai",
+  "owner": "NAM Holdings",
+  "percent": 7.7,
+  "shares": 2196040,
+  "note": "Конечный владелец не прочитан",
+  "evidence": [
+   {
+    "source_id": "BMB04",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883804000837/def14a.txt",
+    "date": "2004",
+    "place": "раздел о владельцах акций",
+    "quote": "may be deemed to be the beneficial owners of our shares",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-06-12",
+  "company": "BMB Munai",
+  "owner": "Наследники Т. Толмакова",
+  "percent": 11.2,
+  "shares": 6251960,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-06-12",
+  "company": "BMB Munai",
+  "owner": "Б. Чердабаев",
+  "percent": 11.2,
+  "shares": 6248727,
+  "note": "Вице-президент «Казахойла» в 1998–2000 годах, директор «Тенгизшевройла» в 2000–2003",
+  "evidence": [
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-06-12",
+  "company": "BMB Munai",
+  "owner": "Caspian Energy Consulting",
+  "percent": 9.3,
+  "shares": 5197539,
+  "note": "Конечный владелец не установлен",
+  "evidence": [
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-06-12",
+  "company": "BMB Munai",
+  "owner": "А. Таштитов",
+  "percent": 0.9,
+  "shares": 480000,
+  "note": "Президент компании с 2006 года",
+  "evidence": [
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-11-23",
+  "company": "BMB Munai",
+  "owner": "Т. Турлов",
+  "percent": 80.1,
+  "shares": 224551913,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "Q15",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000103883816000212/q123115.htm",
+    "date": "2016-02",
+    "place": "примечание 1",
+    "quote": "approximately 80.1% of our outstanding common stock",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2015-11-23",
+  "company": "BMB Munai",
+  "owner": "Прежние акционеры вместе",
+  "percent": 19.9,
+  "shares": 55787554,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "K16",
+    "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm",
+    "date": "2016-07",
+    "place": "Item 1, 10, 12, 13",
+    "quote": "it was controlled by Korean nationals",
+    "kind": "primary"
+   },
+   {
+    "source_id": "BMB15",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883815000084/k033115.htm",
+    "date": "2015-06",
+    "place": "Item 1, 1A, 10, 12",
+    "quote": "We have no operations and minimal assets",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2017-06-29",
+  "company": "BMB Munai",
+  "owner": "Т. Турлов",
+  "percent": 88.6,
+  "shares": 434212446,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "K17",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+    "date": "2017-06-29",
+    "place": "Item 1",
+    "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2017-06-29",
+  "company": "BMB Munai",
+  "owner": "Прежние акционеры вместе",
+  "percent": 13.2,
+  "shares": null,
+  "note": "Так в отчёте; вместе с 88,6% даёт больше 100%, доли считаны на разных базах",
+  "evidence": [
+   {
+    "source_id": "K17",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000165495417006033/bmbm_10k.htm",
+    "date": "2017-06-29",
+    "place": "Item 1",
+    "quote": "Freedom RU acquired Freedom KZ in 2013 from unrelated parties",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2021",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 72.6,
+  "shares": 42405112,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "P21",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495421008338/frhc_def14a.htm",
+    "date": "2021",
+    "place": "Security Ownership",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2022",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 71.2,
+  "shares": 42405112,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "P22",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480522000037/freedomholdingcorpproxy.htm",
+    "date": "2022",
+    "place": "Shares Beneficially Owned",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2023",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 71.1,
+  "shares": 42405112,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "P23",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480523000097/fre-20230911.htm",
+    "date": "2023-09-11",
+    "place": "Security Ownership; Related Persons",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2024",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 69.8,
+  "shares": 42405112,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "P24",
+    "url": "https://ir.freedomholdingcorp.com/all-sec-filings/content/0000924805-24-000054/0000924805-24-000054.pdf",
+    "date": "2024-07",
+    "place": "биографии, владение",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2025",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 69.5,
+  "shares": 42405112,
+  "note": "",
+  "evidence": [
+   {
+    "source_id": "P25",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480525000025/fre-20250729.htm",
+    "date": "2025-07-29",
+    "place": "Security Ownership",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ },
+ {
+  "date": "2026-07",
+  "company": "Freedom Holding",
+  "owner": "Т. Турлов",
+  "percent": 69.2,
+  "shares": 42405112,
+  "note": "В том же документе есть и 66,5%; причина расхождения не прочитана",
+  "evidence": [
+   {
+    "source_id": "P26",
+    "url": "https://materials.proxyvote.com/Approved/356390/20260720/NPS_639569.PDF",
+    "date": "2026-07",
+    "place": "Shares Beneficially Owned",
+    "quote": "",
+    "kind": "primary"
+   }
+  ]
+ }
+]
