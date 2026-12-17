@@ -1,0 +1,29 @@
+{
+ "continuity": {
+  "bracketed": 89,
+  "kinship": 13,
+  "point": 112,
+  "term": 106,
+  "bounded": 37,
+  "fact": 53,
+  "past": 5,
+  "coincidence": 60
+ },
+ "start_event": 215,
+ "dated_links": 349,
+ "by_nature": {
+  "датированная связь": 349,
+  "родство": 13,
+  "исторический факт": 53,
+  "совпадение": 60
+ },
+ "start_unknown": 134,
+ "end_event": 242,
+ "end_unknown": 85,
+ "lag_median": 2,
+ "lag_over_5": 120,
+ "lag_known": 304,
+ "publishers_1": 290,
+ "publishers_2": 135,
+ "unobserved_link_years": 1061
+}

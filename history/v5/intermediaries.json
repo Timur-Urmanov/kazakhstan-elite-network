@@ -1,0 +1,1753 @@
+[
+ {
+  "node": "Н. Назарбаев",
+  "note": "первый президент, 1991–2019",
+  "links": 5,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_documented": 2019,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 111,
+  "pairs_lost_interpolated": 96,
+  "pairs_lost_possible": 90,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 93
+ },
+ {
+  "node": "Сатыбалды",
+  "note": "племянник президента",
+  "links": 5,
+  "layers": [
+   "kin",
+   "mgmt",
+   "office",
+   "own"
+  ],
+  "first_year": 2000,
+  "last_documented": 2022,
+  "office_orgs": 1,
+  "primary_links": 1,
+  "pairs_lost_documented": 33,
+  "pairs_lost_interpolated": 49,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 31
+ },
+ {
+  "node": "Болат Назарбаев",
+  "note": "брат президента",
+  "links": 2,
+  "layers": [
+   "kin",
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_documented": 2008,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 23,
+  "pairs_lost_interpolated": 18,
+  "pairs_lost_possible": 15,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 23
+ },
+ {
+  "node": "Масимов",
+  "note": "экс-премьер",
+  "links": 6,
+  "layers": [
+   "alumni",
+   "mgmt",
+   "office",
+   "school"
+  ],
+  "first_year": 1995,
+  "last_documented": 2016,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 9,
+  "pairs_lost_interpolated": 9,
+  "pairs_lost_possible": 9,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 9
+ },
+ {
+  "node": "Ержан Татишев",
+  "note": "банкир, 1967–2004",
+  "links": 6,
+  "layers": [
+   "faculty",
+   "friend",
+   "kin",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1993,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 9,
+  "pairs_lost_interpolated": 9,
+  "pairs_lost_possible": 4,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 9
+ },
+ {
+  "node": "Чукин",
+  "note": "финансист",
+  "links": 2,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_documented": 2023,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 7,
+  "pairs_lost_interpolated": 7,
+  "pairs_lost_possible": 39,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 8
+ },
+ {
+  "node": "Каниев",
+  "note": "Lancaster Group",
+  "links": 11,
+  "layers": [
+   "alumni",
+   "friend",
+   "group",
+   "klass",
+   "mgmt",
+   "own",
+   "school"
+  ],
+  "first_year": 1997,
+  "last_documented": 2026,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_documented": 4,
+  "pairs_lost_interpolated": 12,
+  "pairs_lost_possible": 48,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 62
+ },
+ {
+  "node": "Абдрахманов",
+  "note": "основатель ASTEL",
+  "links": 5,
+  "layers": [
+   "alumni",
+   "own",
+   "school",
+   "univ"
+  ],
+  "first_year": 1993,
+  "last_documented": 2025,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 4,
+  "pairs_lost_interpolated": 6,
+  "pairs_lost_possible": 90,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Нуриева",
+  "note": "бывший акционер",
+  "links": 3,
+  "layers": [
+   "own",
+   "univ"
+  ],
+  "first_year": 2012,
+  "last_documented": 2016,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 2,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 2
+ },
+ {
+  "node": "Павлов",
+  "note": "бывший министр финансов, банковский и горный менеджер",
+  "links": 4,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 1994,
+  "last_documented": 2004,
+  "office_orgs": 1,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 2,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Субханбердин",
+  "note": "сооснователь Казкома, №6 в 2013",
+  "links": 5,
+  "layers": [
+   "own",
+   "univ"
+  ],
+  "first_year": 1991,
+  "last_documented": 2015,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Алшинбаев",
+  "note": "сооснователь Казкома, №8 в 2013",
+  "links": 4,
+  "layers": [
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_documented": 2013,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жусупова",
+  "note": "сооснователь Казкома, №48 в 2013",
+  "links": 4,
+  "layers": [
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_documented": 2015,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "С. Мынбаев",
+  "note": "экс-министр",
+  "links": 3,
+  "layers": [
+   "office",
+   "own"
+  ],
+  "first_year": 1998,
+  "last_documented": 2013,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Н. Каппаров",
+  "note": "предприниматель и министр, 1970–2015",
+  "links": 16,
+  "layers": [
+   "alumni",
+   "friend",
+   "klass",
+   "marriage",
+   "mgmt",
+   "office",
+   "own",
+   "school",
+   "univ"
+  ],
+  "first_year": 1991,
+  "last_documented": 2015,
+  "office_orgs": 4,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 6
+ },
+ {
+  "node": "Е. Досаев",
+  "note": "предприниматель и госслужащий",
+  "links": 15,
+  "layers": [
+   "alumni",
+   "friend",
+   "klass",
+   "marriage",
+   "mgmt",
+   "office",
+   "own",
+   "school",
+   "univ"
+  ],
+  "first_year": 1994,
+  "last_documented": 2026,
+  "office_orgs": 5,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Пак",
+  "note": "Lancaster Group",
+  "links": 5,
+  "layers": [
+   "friend",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1997,
+  "last_documented": 2024,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Амирханов",
+  "note": "бывший совладелец ЦАТЭК",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2007,
+  "last_documented": 2018,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Аблязов",
+  "note": "бывший глава совета БТА",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "office",
+   "own"
+  ],
+  "first_year": 1993,
+  "last_documented": 2009,
+  "office_orgs": 1,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "А. Есимов",
+  "note": "экс-министр и аким",
+  "links": 3,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 2008,
+  "last_documented": 2021,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Тасмагамбетов",
+  "note": "экс-премьер",
+  "links": 3,
+  "layers": [
+   "marriage",
+   "office"
+  ],
+  "first_year": 2002,
+  "last_documented": 2015,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Т. Сулейменов",
+  "note": "первый министр иностранных дел",
+  "links": 2,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_documented": 1994,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Софья Сарсенова",
+  "note": "бывший владелец Нурбанка",
+  "links": 2,
+  "layers": [
+   "kin",
+   "own"
+  ],
+  "first_year": 2010,
+  "last_documented": 2016,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Ломтадзе",
+  "note": "глава Kaspi.kz",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2018,
+  "last_documented": 2021,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Машкевич",
+  "note": "сооснователь ERG, 1954–2025",
+  "links": 2,
+  "layers": [
+   "own"
+  ],
+  "first_year": 1994,
+  "last_documented": 2026,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Шодиев",
+  "note": "сооснователь ERG",
+  "links": 2,
+  "layers": [
+   "own"
+  ],
+  "first_year": 1994,
+  "last_documented": 2026,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Волож",
+  "note": "сооснователь Яндекса",
+  "links": 3,
+  "layers": [
+   "alumni",
+   "school"
+  ],
+  "first_year": 1999,
+  "last_documented": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жунусов",
+  "note": "выпускник РФМШ, роль неизвестна",
+  "links": 2,
+  "layers": [
+   "alumni",
+   "school"
+  ],
+  "first_year": 1999,
+  "last_documented": 1999,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Еренчинов",
+  "note": "выпускник РФМШ",
+  "links": 2,
+  "layers": [
+   "alumni",
+   "school"
+  ],
+  "first_year": 1999,
+  "last_documented": 1999,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Ахсамбиев",
+  "note": "выпускник РФМШ",
+  "links": 3,
+  "layers": [
+   "alumni",
+   "school"
+  ],
+  "first_year": 1999,
+  "last_documented": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Бисембаев",
+  "note": "вкладчик эндаумента РФМШ",
+  "links": 1,
+  "layers": [
+   "alumni"
+  ],
+  "first_year": 2017,
+  "last_documented": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Фельд",
+  "note": "совладелец Meridian Capital, №10 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2002,
+  "last_documented": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Розинов",
+  "note": "«Иволга-Холдинг», №12 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_documented": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Н. Бизаков",
+  "note": "№16 в 2013, №37 в 2020",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Тлеубаев",
+  "note": "зерновой бизнес, №20 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Молдабеков",
+  "note": "«Казэкспортастык», №22 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Бекшенов",
+  "note": "девелопмент, №25 в 2013",
+  "links": 1,
+  "layers": [
+   "univ"
+  ],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жумашов",
+  "note": "Capital Partners, №29 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_documented": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Апсалямов",
+  "note": "металлы, №37 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Даутов",
+  "note": "финансы, №38 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_documented": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "И. Школьник",
+  "note": "Орский НПЗ, №44 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сафин",
+  "note": "нефть, №49 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Балушкин",
+  "note": "«Азия Авто», №50 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_documented": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Боранбаев",
+  "note": "№10 в 2020, №14 в 2021",
+  "links": 1,
+  "layers": [
+   "univ"
+  ],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Владислав Ким",
+  "note": "акционер KAZ Minerals, №23 в 2020",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2020,
+  "last_documented": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Я. Клебанов",
+  "note": "№41 в 2020",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2020,
+  "last_documented": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сембаев",
+  "note": "глава Нацбанка 1993–1996, позже в совете Казкома",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_documented": 2005,
+  "office_orgs": 2,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жандосов",
+  "note": "глава Нацбанка с 1996",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1996,
+  "last_documented": 1999,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Абуов",
+  "note": "президент «Фирмы АЛМЭКС»",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2004,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сыргабекова",
+  "note": "глава Народного банка в 2004",
+  "links": 2,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 2002,
+  "last_documented": 2004,
+  "office_orgs": 1,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Святов",
+  "note": "банкир",
+  "links": 2,
+  "layers": [
+   "career",
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Мухамбетов",
+  "note": "банкир",
+  "links": 2,
+  "layers": [
+   "career",
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Исатаев",
+  "note": "глава АТФ Банка",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_documented": 2007,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Игорь Ким",
+  "note": "глава Банка Каспийский в 2004",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Гинатулин",
+  "note": "менеджер Central Asia Petroleum и ПНХЗ",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 1999,
+  "last_documented": 1999,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Келимбетов",
+  "note": "глава «Самрук-Казыны» 2008–2011",
+  "links": 3,
+  "layers": [
+   "office",
+   "school"
+  ],
+  "first_year": 2008,
+  "last_documented": 2015,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Шукеев",
+  "note": "глава «Самрук-Казыны» 2011–2017",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2007,
+  "last_documented": 2017,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Саткалиев",
+  "note": "глава «Самрук-Казыны» 2021–2023",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2021,
+  "last_documented": 2023,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жакупов",
+  "note": "глава «Самрук-Казыны» 2023–2026",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2023,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Касымбек",
+  "note": "глава «Самрук-Казыны» с ноября 2026",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2026,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Джакишев",
+  "note": "глава Казатомпрома",
+  "links": 3,
+  "layers": [
+   "office",
+   "school"
+  ],
+  "first_year": 1998,
+  "last_documented": 2009,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "В. Школьник",
+  "note": "глава Казатомпрома 2009–2014",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2009,
+  "last_documented": 2014,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Шаяхметов",
+  "note": "глава Казатомпрома 1996–1998",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1996,
+  "last_documented": 1998,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Касабеков",
+  "note": "глава Казатомпрома 2001–2002",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2001,
+  "last_documented": 2002,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жамаубаев",
+  "note": "министр финансов 2020–2024",
+  "links": 3,
+  "layers": [
+   "office",
+   "univ"
+  ],
+  "first_year": 2020,
+  "last_documented": 2026,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Султанов",
+  "note": "министр финансов",
+  "links": 2,
+  "layers": [
+   "office",
+   "school"
+  ],
+  "first_year": 2013,
+  "last_documented": 2018,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сагадиев",
+  "note": "экс-министр",
+  "links": 1,
+  "layers": [
+   "school"
+  ],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Кожамжаров",
+  "note": "экс-глава антикоррупционной службы",
+  "links": 1,
+  "layers": [
+   "school"
+  ],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Джаксыбековы",
+  "note": "семья, №19 в 2013",
+  "links": 2,
+  "layers": [
+   "office",
+   "own"
+  ],
+  "first_year": 2013,
+  "last_documented": 2017,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Куанышевы",
+  "note": "семья, №24 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Терещенко",
+  "note": "премьер-министр 1991–1994",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1991,
+  "last_documented": 1994,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Кажегельдин",
+  "note": "премьер-министр 1994–1997",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1994,
+  "last_documented": 1997,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Балгимбаев",
+  "note": "глава «Казахойла», премьер-министр 1997–1999",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1997,
+  "last_documented": 1999,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Токаев",
+  "note": "премьер-министр 1999–2002, президент с 2019",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1999,
+  "last_documented": 2002,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Д. Ахметов",
+  "note": "премьер-министр 2003–2007",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2003,
+  "last_documented": 2007,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "С. Ахметов",
+  "note": "премьер-министр 2012–2014",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2012,
+  "last_documented": 2014,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сагинтаев",
+  "note": "премьер-министр 2016–2019",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2016,
+  "last_documented": 2019,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Мамин",
+  "note": "премьер-министр 2019–2022",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2019,
+  "last_documented": 2022,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Смаилов",
+  "note": "премьер-министр 2022–2024",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2018,
+  "last_documented": 2024,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Бектенов",
+  "note": "премьер-министр с 2024",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2024,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Байназаров",
+  "note": "глава Нацбанка 1992–1993",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1992,
+  "last_documented": 1993,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Дамитов",
+  "note": "глава Нацбанка 1998–1999",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1998,
+  "last_documented": 1999,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Марченко",
+  "note": "глава Нацбанка 1999–2004 и 2009–2013",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1999,
+  "last_documented": 2013,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сайденов",
+  "note": "глава Нацбанка 2004–2009",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2004,
+  "last_documented": 2009,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Акишев",
+  "note": "глава Нацбанка 2015–2019",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2015,
+  "last_documented": 2019,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Пирматов",
+  "note": "глава Нацбанка 2022–2023",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2022,
+  "last_documented": 2023,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Т.М. Сулейменов",
+  "note": "глава Нацбанка с 2023",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2023,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Абдикадиров",
+  "note": "министр финансов 1990–1992",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1991,
+  "last_documented": 1992,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Дербисов",
+  "note": "министр финансов 1992–1994",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1992,
+  "last_documented": 1994,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Есенбаев",
+  "note": "министр финансов 1999–2002",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1999,
+  "last_documented": 2002,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Дунаев",
+  "note": "министр финансов 2004–2006",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2004,
+  "last_documented": 2006,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Коржова",
+  "note": "министр финансов 2006–2007",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2006,
+  "last_documented": 2007,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Жамишев",
+  "note": "министр финансов 2007–2013",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2007,
+  "last_documented": 2013,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Такиев",
+  "note": "министр финансов с 2024",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2024,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Солодченко",
+  "note": "бывший глава БТА Банка",
+  "links": 2,
+  "layers": [
+   "mgmt",
+   "school"
+  ],
+  "first_year": 2011,
+  "last_documented": 2011,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Сегалович",
+  "note": "сооснователь Яндекса",
+  "links": 1,
+  "layers": [
+   "school"
+  ],
+  "first_year": null,
+  "last_documented": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Нуркадилов",
+  "note": "аким Алматы 1992–1994",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1992,
+  "last_documented": 1994,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Кулмаханов",
+  "note": "аким Алматы 1994–1997",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1994,
+  "last_documented": 1997,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Храпунов",
+  "note": "аким Алматы 1997–2004",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1997,
+  "last_documented": 2004,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ },
+ {
+  "node": "Д. Сатыбалды",
+  "note": "аким Алматы с 2025",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2025,
+  "last_documented": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_documented": 0,
+  "pairs_lost_interpolated": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 0
+ }
+]

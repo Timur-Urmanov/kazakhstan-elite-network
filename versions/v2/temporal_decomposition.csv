@@ -1,7 +1,0 @@
-﻿mode,scenario,accumulated_ordered,simultaneous,successive_only,impossible,one_way_only,one_link_per_year,carried_by_people,carried_successive,causal_fidelity,widest_source,widest_source_share,widest_simultaneous_share,accumulated_share
-confirmed,econ,1992,420,547,1025,365,585,892,472,0.4854,Т. Кулибаев,0.7878,0.3651,0.831
-confirmed,social,1992,424,553,1015,367,622,898,474,0.4905,Т. Кулибаев,0.7878,0.3651,0.831
-confirmed,school,1992,712,613,667,405,824,1266,554,0.6652,Вяч. Ким,0.8136,0.4574,0.831
-possible,econ,1992,988,379,625,329,924,1367,379,0.6862,Смагулов,0.8052,0.536,0.831
-possible,social,1992,988,379,625,329,935,1367,379,0.6862,Смагулов,0.8052,0.536,0.831
-possible,school,1992,1306,343,343,285,1221,1649,343,0.8278,Смагулов,0.831,0.608,0.831
