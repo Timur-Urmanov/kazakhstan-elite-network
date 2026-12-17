@@ -2,28 +2,28 @@
  "continuity": {
   "bracketed": 89,
   "kinship": 13,
-  "point": 112,
+  "point": 114,
   "term": 106,
-  "bounded": 37,
+  "bounded": 38,
   "fact": 53,
   "past": 5,
   "coincidence": 60
  },
- "start_event": 215,
- "dated_links": 349,
+ "start_event": 217,
+ "dated_links": 352,
  "by_nature": {
-  "датированная связь": 349,
+  "датированная связь": 352,
   "родство": 13,
   "исторический факт": 53,
   "совпадение": 60
  },
- "start_unknown": 134,
- "end_event": 242,
+ "start_unknown": 135,
+ "end_event": 244,
  "end_unknown": 85,
  "lag_median": 2,
  "lag_over_5": 120,
- "lag_known": 304,
- "publishers_1": 290,
- "publishers_2": 135,
- "unobserved_link_years": 1061
+ "lag_known": 307,
+ "publishers_1": 291,
+ "publishers_2": 136,
+ "unobserved_link_years": 1066
 }

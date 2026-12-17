@@ -39,7 +39,7 @@ def test_transfers_match_registry():
         if x["relation"]=="successive": assert x["from_year"]<x["to_year"]
     for c in L("transfer_chains"): assert c["dates"][0][:4]<=c["dates"][1][:4]
 def test_nulls():
-    n = L("null_models"); assert n["reps"]==100_000 and n["tests_total"]==137 and (n["significant_raw"],n["significant_bh"],n["significant_holm"])==(45,15,4)
+    n = L("null_models"); assert n["reps"]==100_000 and n["tests_total"]==137 and (n["significant_raw"],n["significant_bh"],n["significant_holm"])==(45,18,3)
     for v in n["links"].values():
         for k,x in v.items():
             if isinstance(x,dict): assert x["reps"]==100_000 and 0<x["p_holm"]<=1 and x["p_two_sided"]<=x["p_holm"]+1e-4
@@ -67,11 +67,11 @@ def test_institutions_are_separate():
         assert all(v>=x["base"] for k in ("школа","вуз","объединения") for v in x[k].values())
 def test_page_numbers():
     d = {x["mode"]:x for x in L("temporal_decomposition") if x["scenario"]=="econ"}; f = lambda m:[round(100*d[m][k]/d[m]["accumulated_ordered"]) for k in ("simultaneous","successive_only","impossible")]
-    assert f("documented")==[12,31,57] and f("interpolated")==[20,28,52] and f("possible")==[50,20,31] and round(100*d["documented"]["carried_successive"]/1992)==18
+    assert f("documented")==[13,34,53] and f("interpolated")==[20,29,51] and f("possible")==[52,22,26] and round(100*d["documented"]["carried_successive"]/1992)==21
     assert round(100*max(metrics(y,"documented","econ")["share1"] for y in YEARS))==33
     from collections import Counter
-    assert Counter(x["relation"] for x in L("ownership_relations"))=={"simultaneous_direct":85,"simultaneous_interpolated":13,"transfer":17,"successive":14,"undetermined":7}
-    e = L("evidence_dating"); assert (e["start_unknown"],e["end_unknown"],e["continuity"]["bracketed"],e["publishers_1"])==(134,85,89,290)
+    assert Counter(x["relation"] for x in L("ownership_relations"))=={"simultaneous_direct":85,"simultaneous_interpolated":13,"transfer":19,"successive":15,"undetermined":7}
+    e = L("evidence_dating"); assert (e["start_unknown"],e["end_unknown"],e["continuity"]["bracketed"],e["publishers_1"])==(135,85,89,291)
 def test_browser_paths_match_python():
     js = open(PAGE+"/model.js").read()+"""const D=require(process.argv[1]),ls=JSON.parse(process.argv[2]),A=D.edges.filter(e=>!e.x&&ls.includes(e.l)),o={};for(const m of ['documented','interpolated','possible'])for(let i=0;i<93;i++)o[m+i]=Object.keys(earliest(D.nodes,A,i,null,m)).map(Number).filter(v=>v<93).sort((a,b)=>a-b);console.log(JSON.stringify(o))"""
     o = json.loads(subprocess.run(["node","-e",js,DATA+"/page_data.json",json.dumps(sorted(SCEN["econ"][1]))],capture_output=True,text=True,check=True).stdout); 

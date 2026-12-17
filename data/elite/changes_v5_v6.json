@@ -1,1 +1,31 @@
-[]
+[
+ {
+  "id": "E099",
+  "change": "изменена",
+  "what": "Есенов — Unit Telecom",
+  "fields": [
+   "end: None → 2026",
+   "fact: 51% через Jusan Mobile → 51% через Jusan Mobile, продано структуре Турлова",
+   "source_ids: ['F26'] → ['F26', 'FTTK']",
+   "end_date:  → 2026-08-03"
+  ]
+ },
+ {
+  "id": "E476",
+  "change": "добавлена",
+  "what": "Б. Утемуратов — Bank Kassa Nova: Владел банком через ForteBank и лично до продажи Freedom Holding",
+  "fields": []
+ },
+ {
+  "id": "E477",
+  "change": "добавлена",
+  "what": "Турлов — Bank Kassa Nova: Freedom Holding купил 100% банка за $52,9 млн",
+  "fields": []
+ },
+ {
+  "id": "E478",
+  "change": "добавлена",
+  "what": "Турлов — Unit Telecom: Структура Турлова купила 100% Unit Telecom, которой принадлежит 75% минус одна акция «Транстелекома»",
+  "fields": []
+ }
+]

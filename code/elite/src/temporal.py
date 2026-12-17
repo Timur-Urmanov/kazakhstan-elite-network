@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from model import *
 from registry import TRANSFERS, BORN, FOUNDED, CEASED
 H = os.path.dirname(os.path.abspath(__file__)); SO = os.path.join(tempfile.gettempdir(), f"elite_fast_{zlib.crc32(open(H+'/fast.c','rb').read()):08x}.so")
-if not os.path.exists(SO) or os.path.getmtime(SO) < os.path.getmtime(H+"/fast.c"): subprocess.run(["gcc","-O3","-march=native","-shared","-fPIC","-o",SO,H+"/fast.c"], check=True)
+if not os.path.exists(SO) or os.path.getmtime(SO) < os.path.getmtime(H+"/fast.c"): subprocess.run(["gcc","-O3","-shared","-fPIC","-o",SO,H+"/fast.c"], check=True)
 C = ctypes.CDLL(SO); C.share1.restype = ctypes.c_double
 NAMES = RANK + list(EXTRA); IX = {n:i for i,n in enumerate(NAMES)}; NN = len(NAMES); assert NN <= 512
 WV = np.array([W.get(n,0) for n in NAMES], float); TT = ctypes.c_double(TOTAL)

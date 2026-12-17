@@ -338,6 +338,22 @@
  {
   "id": "C22",
   "type": "факт",
+  "claim": "Freedom Holding оплатила Bank Kassa Nova деньгами",
+  "quote": "which was paid in cash",
+  "source_id": "SEC8K20",
+  "title": "Freedom Holding, отчёт 8-K о покупке Bank Kassa Nova",
+  "publisher": "SEC",
+  "published": "2020-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+  "place": "не указано",
+  "accessed": "2026-12-17",
+  "level": "подтверждено первичным документом",
+  "quote_basis": "пересказ страницы инструментом, цитата возвращена им же",
+  "refuted_by": "Договор купли-продажи"
+ },
+ {
+  "id": "C23",
+  "type": "факт",
   "claim": "Новый состав правительства января 2021 года мало отличался от прежнего",
   "quote": "Кардинальных изменений не произошло",
   "source_id": "INF21",

@@ -5,7 +5,7 @@ def test_ids_survive_v3():
 def test_changelog_replays():
     """Журнал изменений v3 → v4 полон."""
     c = json.load(open(f"{HISTORY}/v4/changes_v3_v4.json")); old = {e["id"] for e in json.load(open(f"{HISTORY}/v3/edges.json"))}; s = lambda k:{x["id"] for x in c if x["change"]==k}
-    assert old-s("снята")<=set(X) and set(X)-old==s("добавлена") and s("изменена")<=old
+    assert old-s("снята")<=set(X) and {i for i in X if int(i[1:])<476}-old==s("добавлена") and s("изменена")<=old
 def test_no_study_in_1991_by_default():
     for x in X.values():
         if x["nature"]=="исторический факт" and x["layer"] in STUDY_LAYERS:

@@ -354,7 +354,6 @@ HYP = [
 ("«Мангистаумунайгаз» в 1990-е принадлежал Рахату Алиеву","«Считался владельцем» — без документа.","KUR09","не включено"),
 ("Казкоммерцбанк финансировал создание ЦАТЭК","Слова бывшего совладельца, находящегося в конфликте с партнёрами.","KZTAM","не включено"),
 ("Анонимное утверждение об акционере банка","Анонимный источник СМИ.","AZHN","не включено"),
-("Турлов покупает «Транстелеком»","Сделка на дату отсечения не подтверждена как закрытая.","F26","не включено"),
 ("Случай частного лица","Непроверенные сведения о частном лице.","","исключено из исследования"),
 ]
 
@@ -547,6 +546,8 @@ TRANSFERS = [
 ("ASTEL","Абдрахманов","Турлов","2025-04-30","100%, вместе с другими продавцами","FAST"),
 ("Jusan / Alatau City Bank","Есенов","Вяч. Ким","2025-07","100%","KAPAC"),
 ("Unit Telecom","Н. Алиев","Есенов","2025-08","51%","F26"),
+("Bank Kassa Nova","Б. Утемуратов","Турлов","2020-12-28","100%, $52,9 млн деньгами","SEC8K20 KURKN"),
+("Unit Telecom","Есенов","Турлов","2026-08-03","51%, вместе со вторым владельцем, у которого было 49%; цена не раскрыта","FTTK KURTK"),
 ("Меломан-Марвин","Дериглазов","Итемгенов","2025","компания","F26"),
 ("Kcell (KC Holding)","Есенов","Вяч. Ким","2025-10","14,87% Kcell","F26"),
 ("Корпорация Казахмыс","Вл. Ким","Артыкбаев","2025-12-05","вместе с Огаем, 99,9%","KAPKC"),
@@ -668,6 +669,23 @@ for _e in EDGES:
             _e["note"] = (_e["note"]+". " if _e["note"] else "") + f"Не позже {CEASED[_n]}: {_n} — смерть или прекращение организации"
 for _e in EDGES:
     if _e["role"]=="past": _e["past_lo"]=max([1991]+[BORN[k]+21 for k in (_e["source"],) if k in BORN]+[FOUNDED[k] for k in (_e["target"],) if k in FOUNDED])
+# ===================== ВЕРСИЯ 6: подтверждённые сделки =====================
+SRC.update({
+"SEC8K20":("Freedom Holding, отчёт 8-K о покупке Bank Kassa Nova","SEC","2020-12-31","primary","https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",""),
+"SEC8K26O":("Freedom Holding, отчёт 8-K об облигациях и гарантиях","SEC","2026-10-29","primary","https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm","Freedom Bank Kazakhstan назван банком группы"),
+"KURKN":("Разрешение регулятора на покупку Kassa Nova","Курсив","2020-12-21","secondary","https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",""),
+"FTTK":("Тимур Турлов получил контроль над «Транстелекомом»","Forbes Kazakhstan","2026-08","secondary","https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890",""),
+"KURTK":("Телеком-рынок РК за 9 месяцев 2026 года: рост и сделки","Курсив","2026-12-15","secondary","https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/",""),
+"INFTK":("Турлов купил бывшую компанию Нурали Алиева: что сказали в министерстве","Informburo.kz","2026-08","secondary","https://informburo.kz/novosti/timur-turlov-kupil-byvsuiu-kompaniiu-nurali-alieva-o-sdelke-vyskazalis-v-mincifry",""),
+})
+EXTRA["Bank Kassa Nova"]=("company","с 2020 года в группе Freedom, теперь Freedom Bank Kazakhstan")
+V6=[]
+def e6(*a,**k): e(*a,**k); x=EDGES.pop(); x["end_date"]=k.get("end_date",""); x["derived"]=False; V6.append(x)
+_kn="Продавцом был ForteBank, которым владеет Утемуратов; часть привилегированных акций принадлежала ему лично. Начало владения в прочитанных источниках не указано"
+e6("Б. Утемуратов","Bank Kassa Nova","own",2020,"Владел банком через ForteBank и лично до продажи Freedom Holding","SEC8K20","A",end=2020,note=_kn); V6[-1].update(end_date="2020-12-28")
+e6("Турлов","Bank Kassa Nova","own",2020,"Freedom Holding купил 100% банка за $52,9 млн","SEC8K20 KURKN SEC8K26O","A",last=2026,sb=EV,prec="день",date="2020-12-28")
+e6("Турлов","Unit Telecom","own",2026,"Структура Турлова купила 100% Unit Telecom, которой принадлежит 75% минус одна акция «Транстелекома»","FTTK KURTK INFTK","B",last=2026,sb=EV,prec="день",date="2026-08-03",note="Покупатель — частная структура Турлова, а не Freedom Holding. Ещё 25% «Транстелекома» у КТЖ; эта доля в граф не внесена, как и при прежних владельцах")
+fix("Есенов","Unit Telecom","own",end=2026,end_status="confirmed",end_date="2026-08-03",sources=["F26","FTTK"],fact="51% через Jusan Mobile, продано структуре Турлова")
 # --- производные совпадения
 def _derive():
     out=[]; co={}
@@ -698,7 +716,7 @@ for _e in EDGES:
 # --- постоянные номера: номера v3 сохраняются, новым записям даются следующие
 import json as _j, os as _o
 def _ids():
-    old=_j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),"..","..","..","history","v3","edges.json"))); base=[x for x in old if not x["derived"]]; der={(x["source_label"],x["target_label"],x["fact"]):x["id"] for x in old if x["derived"]}; nxt=len(old); k=0
+    old=_j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),"..","..","..","history","v5","edges.json"))); base=[x for x in old if not x["derived"]]; der={(x["source_label"],x["target_label"],x["fact"]):x["id"] for x in old if x["derived"]}; nxt=max(int(x["id"][1:]) for x in old); k=0
     for x in EDGES:
         if not x["derived"] and k<len(base):
             assert (base[k]["source_label"],base[k]["target_label"])==(x["source"],x["target"]),(k,x["source"],x["target"]); x["id"]=base[k]["id"]; k+=1
@@ -706,4 +724,5 @@ def _ids():
             x["id"]=der.pop((x["source"],x["target"],x["fact"]),None) if x["derived"] else None
             if not x["id"]: nxt+=1; x["id"]=f"E{nxt:03d}"
     return sorted(der.values())
+EDGES += V6   # в конце, чтобы постоянные номера не сдвинулись
 RETIRED = _ids()

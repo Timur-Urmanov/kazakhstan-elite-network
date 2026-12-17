@@ -1,6 +1,6 @@
 # Реестр источников
 
-Всего 211, первичных 32.
+Всего 217, первичных 34.
 
 | Код | Источник | Дата | Место |
 |---|---|---|---|
@@ -30,6 +30,8 @@
 | GDIM | [Global Database on Intergenerational Mobility](https://datacatalog1.worldbank.org/search/dataset/0050771/Global-Database-on-Intergenerational-Mobility) — World Bank | 2018 | образование, когорты 1940–1989 |
 | FMU | [РСФМСШИ им. О. Жаутыкова: главная страница](https://fizmat.ucoz.kz/) — сайт школы (ucoz) | 2006 | год установлен по тексту: «за 34 года» |
 | FMZ | [История школы](https://almaty.fizmat.kz/ru/o-shkole/istoriya/) — РФМШ | неизвестна | постановление от 16.10.1972 |
+| SEC8K20 | [Freedom Holding, отчёт 8-K о покупке Bank Kassa Nova](https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm) — SEC | 2020-12-31 | не указано |
+| SEC8K26O | [Freedom Holding, отчёт 8-K об облигациях и гарантиях](https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm) — SEC | 2026-10-29 | Freedom Bank Kazakhstan назван банком группы |
 | SECK16 | [Freedom Holding / BMB Munai, годовой отчёт 10-K за год до 31.03.2016](https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm) — SEC, сайт эмитента | 2016 | Item 1, Business; Item 1A |
 | SEC8K17 | [Freedom Holding, отчёт 8-K о покупке Freedom RU](https://www.sec.gov/Archives/edgar/data/924805/000165495417008340/bmbm_8k.htm) — SEC | 2017-06-29 | не указано |
 | SEC10K23 | [Freedom Holding, 10-K за год до 31.03.2023](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) — SEC | 2023 | раздел Our Corporate History |
@@ -185,6 +187,10 @@
 | FV26 | [Кто впервые вошёл в рейтинг самых влиятельных](https://forbes.kz/articles/kto-vpervye-voshel-v-reyting-samyh-vliyatelnyh-biznesmenov-forbes-kazakhstan-7472cc) — Forbes Kazakhstan | 2026-10 | не указано |
 | WABA | [Askar Baitassov](https://en.wikipedia.org/wiki/Askar_Baitassov) — Wikipedia | неизвестна | не указано |
 | WRAH | [Aidyn Rakhimbaev](https://en.wikipedia.org/wiki/Aidyn_Rakhimbaev) — Wikipedia | неизвестна | не указано |
+| KURKN | [Разрешение регулятора на покупку Kassa Nova](https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/) — Курсив | 2020-12-21 | не указано |
+| FTTK | [Тимур Турлов получил контроль над «Транстелекомом»](https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890) — Forbes Kazakhstan | 2026-08 | не указано |
+| KURTK | [Телеком-рынок РК за 9 месяцев 2026 года: рост и сделки](https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/) — Курсив | 2026-12-15 | не указано |
+| INFTK | [Турлов купил бывшую компанию Нурали Алиева: что сказали в министерстве](https://informburo.kz/novosti/timur-turlov-kupil-byvsuiu-kompaniiu-nurali-alieva-o-sdelke-vyskazalis-v-mincifry) — Informburo.kz | 2026-08 | не указано |
 | ZKFH | [Тимур Турлов: «Мы прошли путь от локального брокера…»](https://www.zakon.kz/sobytiia/6527827-timur-turlov-my-proshli-put-ot-lokalnogo-brokera-do-mezhdunarodnoy-fintekhgruppy.html) — Zakon.kz | 2026-08-12 | не указано |
 | KHAB | [Тимур Турлов пятый год подряд входит в топ-10](https://khabar.kz/ru/news/obshchestvo/191899-timur-turlov-pyatyj-god-podryad-vkhodit-v-top-10-samykh-vliyatelnykh-biznesmenov-kazakhstana) — Хабар | 2026-10 | не указано |
 | WTUR | [Турлов, Тимур Русланович](https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%BB%D0%BE%D0%B2,_%D0%A2%D0%B8%D0%BC%D1%83%D1%80_%D0%A0%D1%83%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87) — Википедия | 2026-12 | не указано |

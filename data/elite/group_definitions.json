@@ -214,10 +214,11 @@
   "definition": "накопленное совладение",
   "start": 2013,
   "end": 2021,
-  "people_kept": 41,
-  "capital_kept": 0.8942,
+  "people_kept": 42,
+  "capital_kept": 0.9473,
   "added": [
    "Ломтадзе",
+   "Турлов",
    "Абулгазины",
    "Огай",
    "Татишев",
@@ -275,10 +276,11 @@
   "definition": "преемственность актива",
   "start": 2013,
   "end": 2021,
-  "people_kept": 38,
-  "capital_kept": 0.8766,
+  "people_kept": 39,
+  "capital_kept": 0.9297,
   "added": [
    "Ломтадзе",
+   "Турлов",
    "Абулгазины",
    "Огай",
    "Джуманбаев",
@@ -453,38 +455,43 @@
   "definition": "родство и совладение: документ",
   "start": 2020,
   "end": 2021,
-  "people_kept": 46,
-  "capital_kept": 0.8285,
-  "added": []
+  "people_kept": 47,
+  "capital_kept": 0.8816,
+  "added": [
+   "Турлов"
+  ]
  },
  {
   "definition": "родство и совладение: интерполяция",
   "start": 2020,
   "end": 2021,
-  "people_kept": 47,
-  "capital_kept": 0.9321,
+  "people_kept": 48,
+  "capital_kept": 0.9852,
   "added": [
-   "Ломтадзе"
+   "Ломтадзе",
+   "Турлов"
   ]
  },
  {
   "definition": "родство и совладение: верхняя граница",
   "start": 2020,
   "end": 2021,
-  "people_kept": 47,
-  "capital_kept": 0.9321,
+  "people_kept": 48,
+  "capital_kept": 0.9852,
   "added": [
-   "Ломтадзе"
+   "Ломтадзе",
+   "Турлов"
   ]
  },
  {
   "definition": "накопленное совладение",
   "start": 2020,
   "end": 2021,
-  "people_kept": 47,
-  "capital_kept": 0.9321,
+  "people_kept": 48,
+  "capital_kept": 0.9852,
   "added": [
-   "Ломтадзе"
+   "Ломтадзе",
+   "Турлов"
   ]
  },
  {
@@ -517,10 +524,11 @@
   "definition": "преемственность актива",
   "start": 2020,
   "end": 2021,
-  "people_kept": 47,
-  "capital_kept": 0.9321,
+  "people_kept": 48,
+  "capital_kept": 0.9852,
   "added": [
-   "Ломтадзе"
+   "Ломтадзе",
+   "Турлов"
   ]
  },
  {
@@ -546,9 +554,10 @@
   "definition": "родство и совладение: документ",
   "start": 2020,
   "end": 2026,
-  "people_kept": 38,
-  "capital_kept": 0.8324,
+  "people_kept": 39,
+  "capital_kept": 0.9233,
   "added": [
+   "Турлов",
    "Д. Назарбаева",
    "Артыкбаев",
    "Муталип",
@@ -559,9 +568,10 @@
   "definition": "родство и совладение: интерполяция",
   "start": 2020,
   "end": 2026,
-  "people_kept": 39,
-  "capital_kept": 0.8478,
+  "people_kept": 40,
+  "capital_kept": 0.9386,
   "added": [
+   "Турлов",
    "Лаврентьев",
    "Д. Назарбаева",
    "Артыкбаев",
@@ -631,9 +641,10 @@
   "definition": "преемственность актива",
   "start": 2020,
   "end": 2026,
-  "people_kept": 38,
-  "capital_kept": 0.8324,
+  "people_kept": 39,
+  "capital_kept": 0.9233,
   "added": [
+   "Турлов",
    "Д. Назарбаева",
    "Артыкбаев",
    "Муталип",

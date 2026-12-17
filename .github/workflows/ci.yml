@@ -1,0 +1,50 @@
+name: CI
+on:
+  push:
+    branches: [main, "research/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - name: Секреты и личные данные
+        run: python code/tools/check_public.py
+      - name: Тесты опубликованных данных
+        run: python -m pytest -q code
+      - name: Полная пересборка основной модели
+        run: |
+          python code/elite/src/layout.py
+          python code/elite/src/build.py
+          python code/elite/src/page.py
+          python code/elite/src/docs.py
+      - name: Пересборка ветки о Турлове, если она есть
+        run: |
+          if [ -d code/turlov ]; then
+            python code/turlov/src/build.py
+            python code/turlov/src/page.py
+            python code/turlov/src/docs.py
+          fi
+      - name: Пересобранные данные совпадают с опубликованными
+        run: python code/tools/check_rebuild.py
+      - name: Тесты после пересборки
+        run: python -m pytest -q code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-data-and-pages
+          path: |
+            data
+            docs
+            reports

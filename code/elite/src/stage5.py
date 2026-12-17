@@ -85,6 +85,8 @@ ENTRY = {"Томский":2024,"Жуман":2024,"Лаврентьев":2025,"А
 ORIG_B = {"Турлов":("другая страна","Брокерский бизнес начат в России в 2008 году, в Казахстане — с 2012–2013 годов","LNT26 SECK16"),"Томский":("другая страна","Якутск, 2012–2013 годы","KRST25 FTOM25")}
 KZ_B = {"Лаврентьев":"FLAV","Огай":"HK11","Артыкбаев":"FN25","Муталип":"FN26","Абулгазины":"F20","Татишев":"F20","Гарбер":"TIM18 F20","Карибжанов":"TNKAR","Исабаев":"FBI","Омаров":"FBI","Копбаев":"F20","Нуржанов":"F20","А. Утемуратов":"KATF07","А. Есім":"FESI","Я. Цхай":"CZC","Ю. Цхай":"KCSB04 SPT","Аблазимов":"F13 F15","В. Ли":"F26","Каныбековы":"F20","Жуман":"FN24","Денисов":"F26","Сытник":"F26 FN26","А. Байтасов":"WABA","Дериглазов":"F26","Итемгенов":"F26","Джуманбаев":"F20","Сейсембаевы":"F26"}
 OLD13 = {can(n) for n in PANEL[2013]}|{"Н. Каппаров"}
+# связь с участником прежнего списка возникла до входа в рейтинг, но позже даты, на которую крупный капитал уже подтверждён документом
+CAPITAL_BEFORE_TIE = {"Турлов":(2019,"В декабре 2019 года пакет Турлова в Freedom Holding стоил около $610 млн по биржевой цене (расчёт ветки research/turlov), до сделки с Утемуратовым","SEC8K20")}
 def tie_years(n):
     """Самая ранняя связь с участником списка 2013 года: (год, вид, с кем, дата известна?). Совпадения и учёба не считаются."""
     T=[]
@@ -115,6 +117,7 @@ def newcomer_features():
             business_origin=b[0],business_origin_note=b[1],capital_origin=c[0] if c else "не установлено",capital_level=c[1] if c else "нет сведений",
             tie_before=("да" if before else "время неизвестно" if same else "не найдена"),tie_before_detail="; ".join(f"{t[1]}, {t[2]}"+(f", {t[0]}" if t[0] else "") for t in before[:3]) or "; ".join(f"{t[1]}, {t[2]}, впервые видна в {t[0]}" for t in same[:2]),
             tie_at_capital_formation="не найдена" if n in ("Турлов","Томский") else "не проверяется: первоначальный капитал неизвестен" if not c else "родство" if kin else "не проверена",
+            capital_before_tie=CAPITAL_BEFORE_TIE[n][1] if n in CAPITAL_BEFORE_TIE and before and min(t[0] for t in before)>CAPITAL_BEFORE_TIE[n][0] else "",
             tie_after="да" if after else "не найдена",tie_after_detail="; ".join(f"{t[1]}, {t[2]}, {t[0]}" for t in after[:3]),
             kin_in_list_2013="да" if kin else "не найдено",inherited="не найдено",relocated="да" if n=="Томский" else "частично: бизнес начат в России, основной рынок стал казахстанским" if n=="Турлов" else "не найдено",
             state_post_before="да" if off else "не найдено",state_kin="да" if kinst else "не найдено",manager_before="да" if man else "не найдено",manager_detail="; ".join(f'{e["target"]}, {e["start"]}' for e in man),source_ids=sorted(set(x["source_ids"])|set(b[2].split())|set(c[4].split() if c else []))))
@@ -129,9 +132,14 @@ def renewal(F_, k=50):
     f = {x["name"]:x for x in F_}; B = top(2026,k); T = sum(v for _,v in B); R = {}
     for n,v in B:
         x = f.get(n)
-        c = "1. был в списке 2013 года" if not x else "2. новый, связь с прежним списком до входа" if x["tie_before"]=="да" else "3. новый, время связи неизвестно" if x["tie_before"]=="время неизвестно" else "4. новый, связь появилась после входа" if x["tie_after"]=="да" else "5. новый, связь не найдена, капитал описан" if x["capital_level"]!="нет сведений" else "6. новый, связь не найдена, капитал не описан"
+        c = "1. был в списке 2013 года" if not x else "3. новый, связь до входа, но уже при крупном капитале" if x["capital_before_tie"] else "2. новый, связь с прежним списком до входа" if x["tie_before"]=="да" else "4. новый, время связи неизвестно" if x["tie_before"]=="время неизвестно" else "5. новый, связь появилась после входа" if x["tie_after"]=="да" else "6. новый, связь не найдена, капитал описан" if x["capital_level"]!="нет сведений" else "7. новый, связь не найдена, капитал не описан"
         R.setdefault(c,[]).append((n,v))
     return [dict(depth=k,status=c,people=len(q),capital_share=round(sum(v for _,v in q)/T,4),names=[n for n,_ in q]) for c,q in sorted(R.items())]
+def independence_bounds(F_):
+    """Границы вместо прежней категории v4 «новый предприниматель». Независимость не доказана ни в одной строке: это капитал, для которого связи не найдены."""
+    no = [x for x in F_ if x["tie_before"]=="не найдена"]; kn = [x for x in no if x["capital_level"]!="нет сведений"]; late = [x for x in F_ if x["capital_before_tie"]]
+    r = lambda nm,q,t: dict(bound=nm,people=len(q),usd_m=round(sum(x["usd_m"] for x in q)),names=[x["name"] for x in q],note=t)
+    return [r("нижняя",kn,"Связь до входа не найдена, происхождение капитала описано источником"),r("верхняя",no,"Связь до входа не найдена; у большинства происхождение капитала неизвестно, поэтому независимость не установлена"),r("верхняя и случаи, где связь появилась уже при крупном капитале",no+late,"Добавлен Турлов")]
 # ---------- 4. школы
 def school_pairs():
     """Общий актив засчитывается как совместный только при пересечении сроков. Уровень берётся из ownership_relations."""

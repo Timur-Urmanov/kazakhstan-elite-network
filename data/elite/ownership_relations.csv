@@ -79,6 +79,8 @@ Kcell (KC Holding),Вяч. Ким,Есенов,transfer,2025,2025,2025-10
 Казфосфат,А. Есім,Есенов,simultaneous_direct,2021,2021,
 Казфосфат,Вл. Ким,Есенов,transfer,2021,2021,2021-05-25
 Unit Telecom,Есенов,Н. Алиев,transfer,2025,2025,2025-08
+Unit Telecom,Есенов,Турлов,transfer,2026,2026,2026-08-03
+Unit Telecom,Н. Алиев,Турлов,successive,2025,2026,
 ASTEL,Абдрахманов,Турлов,transfer,2025,2025,2025-04-30
 Chocofamily,Абдрахманов,Рахимбаев,undetermined,2022,2026,
 Lancaster Group,Досаева,Е. Досаев,undetermined,2023,2026,
@@ -135,3 +137,4 @@ Orbis Kazakhstan,С. Махмудов,Ф. Махмудов,simultaneous_direct,2
 Quantum STEM,Каниев,Рахимбаев,simultaneous_direct,2025,2025,
 ЦАИК,Жусупова,Субханбердин,simultaneous_direct,2007,2015,
 Circle Maritime,С. Кан,Я. Клебанов,simultaneous_direct,2020,2020,
+Bank Kassa Nova,Б. Утемуратов,Турлов,transfer,2020,2020,2020-12-28

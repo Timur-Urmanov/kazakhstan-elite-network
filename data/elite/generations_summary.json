@@ -90,9 +90,9 @@
  {
   "grouping": "первая датированная роль",
   "generation": "после 2019",
-  "people": 3,
-  "capital_share": 0.0176,
-  "median_usd_m": 482,
+  "people": 4,
+  "capital_share": 0.1017,
+  "median_usd_m": 508,
   "direct_power": 0,
   "indirect_power": 0,
   "held_office": 0,
@@ -101,8 +101,8 @@
  {
   "grouping": "первая датированная роль",
   "generation": "не установлено",
-  "people": 71,
-  "capital_share": 0.5788,
+  "people": 70,
+  "capital_share": 0.4947,
   "median_usd_m": 197,
   "direct_power": 5,
   "indirect_power": 7,

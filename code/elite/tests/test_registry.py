@@ -28,7 +28,7 @@ def test_layers_only_add():
 def test_unverified_stay_out():
     assert all(SRC[s][3]!="unverified" for e in EDGES for s in e["sources"]); assert not any("частного лица" in str(e) for e in EDGES)
 def test_2026_headline():
-    f = lambda m: metrics(2026,m,"econ"); assert [round(100*f(m)["share1"]) for m in ("interpolated","possible","cumulative")]==[20,34,83] and f("cumulative")["richest_n"]==45
+    f = lambda m: metrics(2026,m,"econ"); assert [round(100*f(m)["share1"]) for m in ("interpolated","possible","cumulative")]==[20,35,83] and f("cumulative")["richest_n"]==45
 def test_old_links_survive():
     G = graph(USABLE)
     for a,b in [(x[0],x[1]) for x in F.SIB+F.O+F.W]: assert nx.shortest_path_length(G,a,b)<=2, (a,b)

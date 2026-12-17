@@ -42,7 +42,7 @@ def test_unknown_wealth_stays_empty():
     assert L("resource_overlap")["all_four"]==[] and L("resource_overlap")["three"]==["Б. Утемуратов","Д. Кулибаева","Д. Назарбаева","Рахимбаев","Т. Кулибаев"]
 def test_min_cuts_really_cut():
     G = graph(select(2026,"cumulative",SCEN["econ"][1])); c = [x for x in L("min_cuts") if x["mode"]=="cumulative"]; assert len(c)==66
-    assert sum(x["size"]==1 for x in c)==10 and sum(x["size"]==2 for x in c)==35 and {n for x in c if x["size"]==1 for n in x["cut"]}=={"АТФ Банк"}
+    assert sum(x["size"]==1 for x in c)==0 and sum(x["size"]==2 for x in c)==40
     for x in c:
         if x["size"]: H = G.copy(); H.remove_nodes_from(x["cut"]); assert not nx.has_path(H,x["a"],x["b"])
 def test_person_removal_same_states():
@@ -54,7 +54,7 @@ def test_removal_of_isolated_person_costs_nothing():
     pr = [("Вл. Ким","X"),("X","Вяч. Ким")]; assert removal(pr,"Турлов")["connectivity_loss"]==0 and removal(pr,"Турлов")["pairs_before"]==2
 def test_missing_scenarios():
     for x in L("missing_links"): assert x["base"]-1e-9<=x["lo"]<=x["hi"]<=x["if_all_true"]+1e-9 and x["base"]-1e-9<=x["mean"]<=x["if_all_true"]+1e-9
-    f = lambda e:next(round(100*x["mean"]) for x in L("missing_links") if x["year"]==2026 and x["mode"]=="documented" and x["scenario"]=="деловое сообщество" and x["endpoints"]==e and x["added"]==20); assert (f("все пары"),f("оба в рейтинге 2026"),f("через человека вне рейтинга"))==(41,61,37)
+    f = lambda e:next(round(100*x["mean"]) for x in L("missing_links") if x["year"]==2026 and x["mode"]=="documented" and x["scenario"]=="деловое сообщество" and x["endpoints"]==e and x["added"]==20); assert (f("все пары"),f("оба в рейтинге 2026"),f("через человека вне рейтинга"))==(46,68,40)
 def test_missing_pools_share_one_universe():
     p = missing_pools(2026); assert all(p[k]<=p["без условия"] for k in p) and len(p["без условия"])==len(universe(2026))*(len(universe(2026))-1)//2; assert not {n for q in p["без условия"] for n in q}&{n for n in PERSON_DEATH if PERSON_DEATH[n]<2026}
 def test_same_degree_models_show_no_excess():

@@ -1113,8 +1113,9 @@
   "a": "Вяч. Ким",
   "b": "Б. Утемуратов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
+   "Bank Kassa Nova",
    "АТФ Банк"
   ],
   "connected": true
@@ -1123,10 +1124,12 @@
   "a": "Вяч. Ким",
   "b": "Турлов",
   "mode": "cumulative",
-  "size": 2,
+  "size": 4,
   "cut": [
    "ASTEL",
-   "Citix"
+   "Bank Kassa Nova",
+   "Citix",
+   "Unit Telecom"
   ],
   "connected": true
  },
@@ -1224,8 +1227,9 @@
   "a": "Вл. Ким",
   "b": "Б. Утемуратов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
+   "Bank Kassa Nova",
    "АТФ Банк"
   ],
   "connected": true
@@ -1234,10 +1238,12 @@
   "a": "Вл. Ким",
   "b": "Турлов",
   "mode": "cumulative",
-  "size": 2,
+  "size": 4,
   "cut": [
    "ASTEL",
-   "Citix"
+   "Bank Kassa Nova",
+   "Citix",
+   "Unit Telecom"
   ],
   "connected": true
  },
@@ -1319,8 +1325,9 @@
   "a": "Т. Кулибаев",
   "b": "Б. Утемуратов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
+   "Bank Kassa Nova",
    "АТФ Банк"
   ],
   "connected": true
@@ -1329,10 +1336,12 @@
   "a": "Т. Кулибаев",
   "b": "Турлов",
   "mode": "cumulative",
-  "size": 2,
+  "size": 4,
   "cut": [
    "ASTEL",
-   "Citix"
+   "Bank Kassa Nova",
+   "Citix",
+   "Unit Telecom"
   ],
   "connected": true
  },
@@ -1404,8 +1413,9 @@
   "a": "Д. Кулибаева",
   "b": "Б. Утемуратов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
+   "Bank Kassa Nova",
    "АТФ Банк"
   ],
   "connected": true
@@ -1414,10 +1424,12 @@
   "a": "Д. Кулибаева",
   "b": "Турлов",
   "mode": "cumulative",
-  "size": 2,
+  "size": 4,
   "cut": [
    "ASTEL",
-   "Citix"
+   "Bank Kassa Nova",
+   "Citix",
+   "Unit Telecom"
   ],
   "connected": true
  },
@@ -1489,8 +1501,9 @@
   "a": "Б. Утемуратов",
   "b": "Турлов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
+   "Bank Kassa Nova",
    "АТФ Банк"
   ],
   "connected": true
@@ -1499,9 +1512,10 @@
   "a": "Б. Утемуратов",
   "b": "Ибрагимовы",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
-   "АТФ Банк"
+   "ERG / ENRC",
+   "Shubarkol Premium"
   ],
   "connected": true
  },
@@ -1509,9 +1523,10 @@
   "a": "Б. Утемуратов",
   "b": "Смагулов",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
-   "АТФ Банк"
+   "АТФ Банк",
+   "Астана-Холдинг"
   ],
   "connected": true
  },
@@ -1519,9 +1534,10 @@
   "a": "Б. Утемуратов",
   "b": "Рахимбаев",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
-   "АТФ Банк"
+   "Chocofamily",
+   "Quantum STEM"
   ],
   "connected": true
  },
@@ -1529,9 +1545,10 @@
   "a": "Б. Утемуратов",
   "b": "Сарсеновы",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
-   "АТФ Банк"
+   "АТФ Банк",
+   "Турлов"
   ],
   "connected": true
  },
@@ -1539,9 +1556,10 @@
   "a": "Б. Утемуратов",
   "b": "Лаврентьев",
   "mode": "cumulative",
-  "size": 1,
+  "size": 2,
   "cut": [
-   "АТФ Банк"
+   "Allur",
+   "Business FM"
   ],
   "connected": true
  },
@@ -1590,9 +1608,10 @@
   "a": "Турлов",
   "b": "Сарсеновы",
   "mode": "cumulative",
-  "size": 2,
+  "size": 3,
   "cut": [
-   "Allur",
+   "Мангистаумунайгаз",
+   "Нурбанк",
    "ПНХЗ"
   ],
   "connected": true
@@ -1715,8 +1734,8 @@
   "mode": "cumulative",
   "size": 2,
   "cut": [
-   "Allur",
-   "ПНХЗ"
+   "ПНХЗ",
+   "Турлов"
   ],
   "connected": true
  },

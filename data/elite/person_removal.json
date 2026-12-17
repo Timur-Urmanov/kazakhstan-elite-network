@@ -1632,8 +1632,8 @@
     "share_before": 0.1965,
     "share_after": 0.1831,
     "connectivity_loss": 0.0134,
-    "pairs_before": 90,
-    "pairs_after": 70
+    "pairs_before": 98,
+    "pairs_after": 78
    },
    {
     "node": "Д. Назарбаева",
@@ -1643,8 +1643,8 @@
     "share_before": 0.1893,
     "share_after": 0.1847,
     "connectivity_loss": 0.0046,
-    "pairs_before": 78,
-    "pairs_after": 68
+    "pairs_before": 86,
+    "pairs_after": 76
    },
    {
     "node": "Т. Кулибаев",
@@ -1654,8 +1654,8 @@
     "share_before": 0.1472,
     "share_after": 0.1472,
     "connectivity_loss": 0.0,
-    "pairs_before": 78,
-    "pairs_after": 56
+    "pairs_before": 86,
+    "pairs_after": 64
    },
    {
     "node": "Д. Кулибаева",
@@ -1665,41 +1665,8 @@
     "share_before": 0.1472,
     "share_after": 0.1472,
     "connectivity_loss": 0.0,
-    "pairs_before": 78,
-    "pairs_after": 62
-   },
-   {
-    "node": "Вл. Ким",
-    "in_2026": true,
-    "excluded_usd_m": 5900,
-    "remaining_usd_m": 55933,
-    "share_before": 0.2173,
-    "share_after": 0.2173,
-    "connectivity_loss": 0.0,
     "pairs_before": 86,
-    "pairs_after": 84
-   },
-   {
-    "node": "Вяч. Ким",
-    "in_2026": true,
-    "excluded_usd_m": 7800,
-    "remaining_usd_m": 54033,
-    "share_before": 0.2249,
-    "share_after": 0.2249,
-    "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
-   },
-   {
-    "node": "Б. Утемуратов",
-    "in_2026": true,
-    "excluded_usd_m": 5400,
-    "remaining_usd_m": 56433,
-    "share_before": 0.2153,
-    "share_after": 0.2153,
-    "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
+    "pairs_after": 70
    },
    {
     "node": "Турлов",
@@ -1709,8 +1676,52 @@
     "share_before": 0.2146,
     "share_after": 0.2146,
     "connectivity_loss": 0.0,
-    "pairs_before": 88,
+    "pairs_before": 92,
     "pairs_after": 88
+   },
+   {
+    "node": "Есенов",
+    "in_2026": true,
+    "excluded_usd_m": 564,
+    "remaining_usd_m": 61269,
+    "share_before": 0.1983,
+    "share_after": 0.1983,
+    "connectivity_loss": 0.0,
+    "pairs_before": 92,
+    "pairs_after": 88
+   },
+   {
+    "node": "Вл. Ким",
+    "in_2026": true,
+    "excluded_usd_m": 5900,
+    "remaining_usd_m": 55933,
+    "share_before": 0.2173,
+    "share_after": 0.2173,
+    "connectivity_loss": 0.0,
+    "pairs_before": 94,
+    "pairs_after": 92
+   },
+   {
+    "node": "Вяч. Ким",
+    "in_2026": true,
+    "excluded_usd_m": 7800,
+    "remaining_usd_m": 54033,
+    "share_before": 0.2249,
+    "share_after": 0.2249,
+    "connectivity_loss": 0.0,
+    "pairs_before": 96,
+    "pairs_after": 96
+   },
+   {
+    "node": "Б. Утемуратов",
+    "in_2026": true,
+    "excluded_usd_m": 5400,
+    "remaining_usd_m": 56433,
+    "share_before": 0.2153,
+    "share_after": 0.2153,
+    "connectivity_loss": 0.0,
+    "pairs_before": 96,
+    "pairs_after": 96
    },
    {
     "node": "Ибрагимовы",
@@ -1720,8 +1731,8 @@
     "share_before": 0.202,
     "share_after": 0.202,
     "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
+    "pairs_before": 96,
+    "pairs_after": 96
    },
    {
     "node": "Рахимбаев",
@@ -1731,8 +1742,8 @@
     "share_before": 0.2001,
     "share_after": 0.2001,
     "connectivity_loss": 0.0,
-    "pairs_before": 86,
-    "pairs_after": 86
+    "pairs_before": 94,
+    "pairs_after": 94
    },
    {
     "node": "Сарсеновы",
@@ -1742,8 +1753,8 @@
     "share_before": 0.1997,
     "share_after": 0.1997,
     "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
+    "pairs_before": 96,
+    "pairs_after": 96
    },
    {
     "node": "Лаврентьев",
@@ -1753,8 +1764,8 @@
     "share_before": 0.1994,
     "share_after": 0.1994,
     "connectivity_loss": 0.0,
-    "pairs_before": 90,
-    "pairs_after": 90
+    "pairs_before": 98,
+    "pairs_after": 98
    },
    {
     "node": "Байсеитов",
@@ -1764,8 +1775,8 @@
     "share_before": 0.1993,
     "share_after": 0.1993,
     "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
+    "pairs_before": 96,
+    "pairs_after": 96
    },
    {
     "node": "Клебанов",
@@ -1775,19 +1786,8 @@
     "share_before": 0.1993,
     "share_after": 0.1993,
     "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
-   },
-   {
-    "node": "Огай",
-    "in_2026": true,
-    "excluded_usd_m": 650,
-    "remaining_usd_m": 61183,
-    "share_before": 0.1986,
-    "share_after": 0.1986,
-    "connectivity_loss": 0.0,
-    "pairs_before": 88,
-    "pairs_after": 88
+    "pairs_before": 96,
+    "pairs_after": 96
    }
   ],
   "sequence": [
@@ -1801,71 +1801,71 @@
    },
    {
     "removed": 2,
-    "node": "Н. Назарбаев",
-    "in_2026": false,
-    "excluded_total_usd_m": 5400,
-    "share_before": 0.1472,
-    "share_after": 0.1472
+    "node": "Турлов",
+    "in_2026": true,
+    "excluded_total_usd_m": 10600,
+    "share_before": 0.1622,
+    "share_after": 0.1622
    },
    {
     "removed": 3,
-    "node": "Ибрагимовы",
-    "in_2026": true,
-    "excluded_total_usd_m": 7077,
-    "share_before": 0.1517,
-    "share_after": 0.1517
+    "node": "Н. Назарбаев",
+    "in_2026": false,
+    "excluded_total_usd_m": 10600,
+    "share_before": 0.1622,
+    "share_after": 0.1622
    },
    {
     "removed": 4,
-    "node": "Вяч. Ким",
+    "node": "Ибрагимовы",
     "in_2026": true,
-    "excluded_total_usd_m": 14877,
-    "share_before": 0.1438,
-    "share_after": 0.1347
+    "excluded_total_usd_m": 12277,
+    "share_before": 0.1676,
+    "share_after": 0.1676
    },
    {
     "removed": 5,
-    "node": "Абулгазины",
+    "node": "Вяч. Ким",
     "in_2026": true,
-    "excluded_total_usd_m": 15269,
-    "share_before": 0.1366,
-    "share_after": 0.1358
+    "excluded_total_usd_m": 20077,
+    "share_before": 0.1617,
+    "share_after": 0.1515
    },
    {
     "removed": 6,
-    "node": "Вл. Ким",
+    "node": "Абулгазины",
     "in_2026": true,
-    "excluded_total_usd_m": 21169,
-    "share_before": 0.1564,
-    "share_after": 0.1374
+    "excluded_total_usd_m": 20469,
+    "share_before": 0.1538,
+    "share_after": 0.1529
    },
    {
     "removed": 7,
-    "node": "Сарсеновы",
+    "node": "Вл. Ким",
     "in_2026": true,
-    "excluded_total_usd_m": 22141,
-    "share_before": 0.1602,
-    "share_after": 0.1407
+    "excluded_total_usd_m": 26369,
+    "share_before": 0.1793,
+    "share_after": 0.1575
    },
    {
     "removed": 8,
-    "node": "Досаева",
+    "node": "Сарсеновы",
     "in_2026": true,
-    "excluded_total_usd_m": 22202,
-    "share_before": 0.1605,
-    "share_after": 0.141
+    "excluded_total_usd_m": 27341,
+    "share_before": 0.1844,
+    "share_after": 0.162
    },
    {
     "removed": 9,
-    "node": "Артыкбаев",
+    "node": "Досаева",
     "in_2026": true,
-    "excluded_total_usd_m": 22710,
-    "share_before": 0.1626,
-    "share_after": 0.1428
+    "excluded_total_usd_m": 27402,
+    "share_before": 0.1847,
+    "share_after": 0.1622
    },
    {
     "removed": 10,
-    "node": "Турлов",
+    "node": "Артыкбаев",
     "in_2026": true,
     "excluded_total_usd_m": 27910,
     "share_before": 0.1875,
@@ -1892,172 +1892,172 @@
  {
   "year": 2026,
   "mode": "possible",
-  "base": 0.3418,
+  "base": 0.3533,
   "single": [
    {
     "node": "Я. Цхай",
     "in_2026": true,
     "excluded_usd_m": 198,
     "remaining_usd_m": 61635,
-    "share_before": 0.3397,
+    "share_before": 0.3513,
     "share_after": 0.2371,
-    "connectivity_loss": 0.1027,
-    "pairs_before": 322,
-    "pairs_after": 226
+    "connectivity_loss": 0.1142,
+    "pairs_before": 386,
+    "pairs_after": 242
    },
    {
     "node": "Ю. Цхай",
     "in_2026": true,
     "excluded_usd_m": 100,
     "remaining_usd_m": 61733,
-    "share_before": 0.3408,
+    "share_before": 0.3523,
     "share_after": 0.2399,
-    "connectivity_loss": 0.1009,
-    "pairs_before": 322,
-    "pairs_after": 244
+    "connectivity_loss": 0.1124,
+    "pairs_before": 386,
+    "pairs_after": 256
    },
    {
     "node": "Лаврентьев",
     "in_2026": true,
     "excluded_usd_m": 877,
     "remaining_usd_m": 60956,
-    "share_before": 0.3324,
+    "share_before": 0.344,
     "share_after": 0.2446,
-    "connectivity_loss": 0.0878,
-    "pairs_before": 322,
-    "pairs_after": 266
+    "connectivity_loss": 0.0994,
+    "pairs_before": 386,
+    "pairs_after": 274
    },
    {
     "node": "Арм. Байтасов",
     "in_2026": true,
     "excluded_usd_m": 150,
     "remaining_usd_m": 61683,
-    "share_before": 0.3402,
+    "share_before": 0.3518,
     "share_after": 0.2559,
-    "connectivity_loss": 0.0843,
-    "pairs_before": 322,
-    "pairs_after": 292
+    "connectivity_loss": 0.0958,
+    "pairs_before": 386,
+    "pairs_after": 296
    },
    {
     "node": "Т. Кулибаев",
     "in_2026": true,
     "excluded_usd_m": 5400,
     "remaining_usd_m": 56433,
-    "share_before": 0.2789,
-    "share_after": 0.2317,
+    "share_before": 0.2915,
+    "share_after": 0.2443,
     "connectivity_loss": 0.0472,
-    "pairs_before": 322,
-    "pairs_after": 178
+    "pairs_before": 386,
+    "pairs_after": 218
    },
    {
     "node": "Д. Кулибаева",
     "in_2026": true,
     "excluded_usd_m": 5400,
     "remaining_usd_m": 56433,
-    "share_before": 0.2789,
-    "share_after": 0.2642,
+    "share_before": 0.2915,
+    "share_after": 0.2768,
     "connectivity_loss": 0.0147,
-    "pairs_before": 322,
-    "pairs_after": 266
+    "pairs_before": 386,
+    "pairs_after": 322
    },
    {
     "node": "Н. Назарбаев",
     "in_2026": false,
     "excluded_usd_m": 0,
     "remaining_usd_m": 61833,
-    "share_before": 0.3418,
-    "share_after": 0.3284,
+    "share_before": 0.3533,
+    "share_after": 0.3399,
     "connectivity_loss": 0.0134,
-    "pairs_before": 354,
-    "pairs_after": 294
+    "pairs_before": 422,
+    "pairs_after": 354
+   },
+   {
+    "node": "Турлов",
+    "in_2026": true,
+    "excluded_usd_m": 5200,
+    "remaining_usd_m": 56633,
+    "share_before": 0.294,
+    "share_after": 0.2814,
+    "connectivity_loss": 0.0126,
+    "pairs_before": 386,
+    "pairs_after": 322
    },
    {
     "node": "Джуманбаев",
     "in_2026": true,
     "excluded_usd_m": 615,
     "remaining_usd_m": 61218,
-    "share_before": 0.3352,
-    "share_after": 0.3246,
+    "share_before": 0.3468,
+    "share_after": 0.3362,
     "connectivity_loss": 0.0106,
-    "pairs_before": 322,
-    "pairs_after": 292
+    "pairs_before": 386,
+    "pairs_after": 352
    },
    {
     "node": "Д. Назарбаева",
     "in_2026": true,
     "excluded_usd_m": 550,
     "remaining_usd_m": 61283,
-    "share_before": 0.3359,
-    "share_after": 0.3314,
+    "share_before": 0.3475,
+    "share_after": 0.343,
     "connectivity_loss": 0.0046,
-    "pairs_before": 322,
-    "pairs_after": 292
+    "pairs_before": 386,
+    "pairs_after": 352
    },
    {
     "node": "Чукин",
     "in_2026": false,
     "excluded_usd_m": 0,
     "remaining_usd_m": 61833,
-    "share_before": 0.3418,
-    "share_after": 0.3376,
+    "share_before": 0.3533,
+    "share_after": 0.3491,
     "connectivity_loss": 0.0043,
-    "pairs_before": 354,
-    "pairs_after": 322
+    "pairs_before": 422,
+    "pairs_after": 386
+   },
+   {
+    "node": "Есенов",
+    "in_2026": true,
+    "excluded_usd_m": 564,
+    "remaining_usd_m": 61269,
+    "share_before": 0.3474,
+    "share_after": 0.345,
+    "connectivity_loss": 0.0024,
+    "pairs_before": 386,
+    "pairs_after": 352
    },
    {
     "node": "Татишев",
     "in_2026": true,
     "excluded_usd_m": 435,
     "remaining_usd_m": 61398,
-    "share_before": 0.3443,
-    "share_after": 0.3443,
+    "share_before": 0.3558,
+    "share_after": 0.3558,
     "connectivity_loss": 0.0,
-    "pairs_before": 344,
-    "pairs_after": 332
+    "pairs_before": 412,
+    "pairs_after": 400
    },
    {
     "node": "Каниев",
     "in_2026": false,
     "excluded_usd_m": 0,
     "remaining_usd_m": 61833,
-    "share_before": 0.3418,
-    "share_after": 0.3418,
+    "share_before": 0.3533,
+    "share_after": 0.3533,
     "connectivity_loss": 0.0,
-    "pairs_before": 354,
-    "pairs_after": 342
+    "pairs_before": 422,
+    "pairs_after": 410
    },
    {
     "node": "Рахимбаев",
     "in_2026": true,
     "excluded_usd_m": 1100,
     "remaining_usd_m": 60733,
-    "share_before": 0.348,
-    "share_after": 0.348,
+    "share_before": 0.3597,
+    "share_after": 0.3597,
     "connectivity_loss": 0.0,
-    "pairs_before": 346,
-    "pairs_after": 338
-   },
-   {
-    "node": "Вл. Ким",
-    "in_2026": true,
-    "excluded_usd_m": 5900,
-    "remaining_usd_m": 55933,
-    "share_before": 0.3779,
-    "share_after": 0.3779,
-    "connectivity_loss": 0.0,
-    "pairs_before": 350,
-    "pairs_after": 348
-   },
-   {
-    "node": "Сарсеновы",
-    "in_2026": true,
-    "excluded_usd_m": 972,
-    "remaining_usd_m": 60861,
-    "share_before": 0.3473,
-    "share_after": 0.3473,
-    "connectivity_loss": 0.0,
-    "pairs_before": 350,
-    "pairs_after": 348
+    "pairs_before": 414,
+    "pairs_after": 406
    }
   ],
   "sequence": [
@@ -2066,15 +2066,15 @@
     "node": "Т. Кулибаев",
     "in_2026": true,
     "excluded_total_usd_m": 5400,
-    "share_before": 0.2789,
-    "share_after": 0.2317
+    "share_before": 0.2915,
+    "share_after": 0.2443
    },
    {
     "removed": 2,
     "node": "Я. Цхай",
     "in_2026": true,
     "excluded_total_usd_m": 5598,
-    "share_before": 0.2763,
+    "share_before": 0.289,
     "share_after": 0.1477
    },
    {
@@ -2082,80 +2082,80 @@
     "node": "Д. Кулибаева",
     "in_2026": true,
     "excluded_total_usd_m": 10998,
-    "share_before": 0.1994,
+    "share_before": 0.2134,
     "share_after": 0.1634
    },
    {
     "removed": 4,
-    "node": "Рахимбаев",
+    "node": "Турлов",
     "in_2026": true,
-    "excluded_total_usd_m": 12098,
-    "share_before": 0.2039,
-    "share_after": 0.167
+    "excluded_total_usd_m": 16198,
+    "share_before": 0.1821,
+    "share_after": 0.1821
    },
    {
     "removed": 5,
-    "node": "Вяч. Ким",
+    "node": "Рахимбаев",
     "in_2026": true,
-    "excluded_total_usd_m": 19898,
-    "share_before": 0.2418,
-    "share_after": 0.1509
+    "excluded_total_usd_m": 17298,
+    "share_before": 0.1865,
+    "share_after": 0.1865
    },
    {
     "removed": 6,
-    "node": "Татишев",
+    "node": "Вяч. Ким",
     "in_2026": true,
-    "excluded_total_usd_m": 20333,
-    "share_before": 0.2443,
-    "share_after": 0.1525
+    "excluded_total_usd_m": 25098,
+    "share_before": 0.1722,
+    "share_after": 0.1722
    },
    {
     "removed": 7,
-    "node": "Чукин",
-    "in_2026": false,
-    "excluded_total_usd_m": 20333,
-    "share_before": 0.2443,
-    "share_after": 0.1525
+    "node": "Татишев",
+    "in_2026": true,
+    "excluded_total_usd_m": 25533,
+    "share_before": 0.1742,
+    "share_after": 0.1742
    },
    {
     "removed": 8,
-    "node": "Арм. Байтасов",
-    "in_2026": true,
-    "excluded_total_usd_m": 20483,
-    "share_before": 0.2416,
-    "share_after": 0.1529
+    "node": "Чукин",
+    "in_2026": false,
+    "excluded_total_usd_m": 25533,
+    "share_before": 0.1742,
+    "share_after": 0.1742
    },
    {
     "removed": 9,
     "node": "Вл. Ким",
     "in_2026": true,
-    "excluded_total_usd_m": 26383,
-    "share_before": 0.2818,
-    "share_after": 0.1576
+    "excluded_total_usd_m": 31433,
+    "share_before": 0.1859,
+    "share_after": 0.1837
    },
    {
     "removed": 10,
     "node": "Сагдиева",
     "in_2026": true,
-    "excluded_total_usd_m": 26440,
-    "share_before": 0.2806,
-    "share_after": 0.1578
+    "excluded_total_usd_m": 31490,
+    "share_before": 0.1843,
+    "share_after": 0.1841
    },
    {
     "removed": 11,
     "node": "Сарсеновы",
     "in_2026": true,
-    "excluded_total_usd_m": 27412,
-    "share_before": 0.2885,
-    "share_after": 0.1623
+    "excluded_total_usd_m": 32462,
+    "share_before": 0.1904,
+    "share_after": 0.1902
    },
    {
     "removed": 12,
-    "node": "Ибрагимовы",
+    "node": "Лаврентьев",
     "in_2026": true,
-    "excluded_total_usd_m": 29089,
-    "share_before": 0.3033,
-    "share_after": 0.1706
+    "excluded_total_usd_m": 33339,
+    "share_before": 0.196,
+    "share_after": 0.196
    }
   ]
  },
@@ -2333,99 +2333,99 @@
   "sequence": [
    {
     "removed": 1,
-    "node": "Сарсеновы",
+    "node": "Есенов",
     "in_2026": true,
-    "excluded_total_usd_m": 972,
-    "share_before": 0.8283,
-    "share_after": 0.8235
+    "excluded_total_usd_m": 564,
+    "share_before": 0.8295,
+    "share_after": 0.8271
    },
    {
     "removed": 2,
-    "node": "Лаврентьев",
+    "node": "Сарсеновы",
     "in_2026": true,
-    "excluded_total_usd_m": 1849,
-    "share_before": 0.8258,
-    "share_after": 0.7052
+    "excluded_total_usd_m": 1536,
+    "share_before": 0.8267,
+    "share_after": 0.8195
    },
    {
     "removed": 3,
-    "node": "Т. Кулибаев",
+    "node": "Турлов",
     "in_2026": true,
-    "excluded_total_usd_m": 7249,
-    "share_before": 0.8086,
-    "share_after": 0.676
+    "excluded_total_usd_m": 6736,
+    "share_before": 0.8104,
+    "share_after": 0.7735
    },
    {
     "removed": 4,
-    "node": "Есенов",
+    "node": "Т. Кулибаев",
     "in_2026": true,
-    "excluded_total_usd_m": 7813,
-    "share_before": 0.8066,
-    "share_after": 0.6699
+    "excluded_total_usd_m": 12136,
+    "share_before": 0.7898,
+    "share_after": 0.7488
    },
    {
     "removed": 5,
     "node": "Вл. Ким",
     "in_2026": true,
-    "excluded_total_usd_m": 13713,
-    "share_before": 0.7829,
-    "share_after": 0.605
+    "excluded_total_usd_m": 18036,
+    "share_before": 0.7614,
+    "share_after": 0.6882
    },
    {
     "removed": 6,
     "node": "Н. Назарбаев",
     "in_2026": false,
-    "excluded_total_usd_m": 13713,
-    "share_before": 0.7829,
-    "share_after": 0.5878
+    "excluded_total_usd_m": 18036,
+    "share_before": 0.7614,
+    "share_after": 0.6692
    },
    {
     "removed": 7,
     "node": "Павлов",
     "in_2026": false,
-    "excluded_total_usd_m": 13713,
-    "share_before": 0.7829,
-    "share_after": 0.5878
+    "excluded_total_usd_m": 18036,
+    "share_before": 0.7614,
+    "share_after": 0.6692
    },
    {
     "removed": 8,
     "node": "Ракишев",
     "in_2026": true,
-    "excluded_total_usd_m": 14115,
-    "share_before": 0.781,
-    "share_after": 0.5843
+    "excluded_total_usd_m": 18438,
+    "share_before": 0.7592,
+    "share_after": 0.6662
    },
    {
     "removed": 9,
     "node": "Артыкбаев",
     "in_2026": true,
-    "excluded_total_usd_m": 14623,
-    "share_before": 0.7787,
-    "share_after": 0.4991
+    "excluded_total_usd_m": 18946,
+    "share_before": 0.7564,
+    "share_after": 0.5733
    },
    {
     "removed": 10,
     "node": "Я. Цхай",
     "in_2026": true,
-    "excluded_total_usd_m": 14821,
-    "share_before": 0.7778,
-    "share_after": 0.497
+    "excluded_total_usd_m": 19144,
+    "share_before": 0.7553,
+    "share_after": 0.5713
    },
    {
     "removed": 11,
     "node": "Сатыбалды",
     "in_2026": false,
-    "excluded_total_usd_m": 14821,
-    "share_before": 0.7778,
-    "share_after": 0.497
+    "excluded_total_usd_m": 19144,
+    "share_before": 0.7553,
+    "share_after": 0.5713
    },
    {
     "removed": 12,
     "node": "Гарбер",
     "in_2026": true,
-    "excluded_total_usd_m": 15099,
-    "share_before": 0.7764,
-    "share_after": 0.3249
+    "excluded_total_usd_m": 19422,
+    "share_before": 0.7536,
+    "share_after": 0.358
    }
   ]
  }

@@ -12,8 +12,8 @@
   "office_orgs": 1,
   "primary_links": 0,
   "pairs_lost_documented": 111,
-  "pairs_lost_interpolated": 96,
-  "pairs_lost_possible": 90,
+  "pairs_lost_interpolated": 92,
+  "pairs_lost_possible": 62,
   "pairs_lost_accumulated": 0,
   "pairs_lost_documented_with_school": 93
  },
@@ -32,7 +32,7 @@
   "office_orgs": 1,
   "primary_links": 1,
   "pairs_lost_documented": 33,
-  "pairs_lost_interpolated": 49,
+  "pairs_lost_interpolated": 45,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
   "pairs_lost_documented_with_school": 31
@@ -56,6 +56,27 @@
   "pairs_lost_documented_with_school": 23
  },
  {
+  "node": "Ержан Татишев",
+  "note": "банкир, 1967–2004",
+  "links": 6,
+  "layers": [
+   "faculty",
+   "friend",
+   "kin",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1993,
+  "last_documented": 2004,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_documented": 9,
+  "pairs_lost_interpolated": 9,
+  "pairs_lost_possible": 14,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_documented_with_school": 9
+ },
+ {
   "node": "Масимов",
   "note": "экс-премьер",
   "links": 6,
@@ -76,25 +97,24 @@
   "pairs_lost_documented_with_school": 9
  },
  {
-  "node": "Ержан Татишев",
-  "note": "банкир, 1967–2004",
-  "links": 6,
+  "node": "Абдрахманов",
+  "note": "основатель ASTEL",
+  "links": 5,
   "layers": [
-   "faculty",
-   "friend",
-   "kin",
-   "mgmt",
-   "own"
+   "alumni",
+   "own",
+   "school",
+   "univ"
   ],
   "first_year": 1993,
-  "last_documented": 2004,
+  "last_documented": 2025,
   "office_orgs": 0,
   "primary_links": 0,
-  "pairs_lost_documented": 9,
-  "pairs_lost_interpolated": 9,
-  "pairs_lost_possible": 4,
+  "pairs_lost_documented": 8,
+  "pairs_lost_interpolated": 12,
+  "pairs_lost_possible": 160,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_documented_with_school": 9
+  "pairs_lost_documented_with_school": 0
  },
  {
   "node": "Чукин",
@@ -109,7 +129,7 @@
   "primary_links": 1,
   "pairs_lost_documented": 7,
   "pairs_lost_interpolated": 7,
-  "pairs_lost_possible": 39,
+  "pairs_lost_possible": 40,
   "pairs_lost_accumulated": 0,
   "pairs_lost_documented_with_school": 8
  },
@@ -132,29 +152,9 @@
   "primary_links": 2,
   "pairs_lost_documented": 4,
   "pairs_lost_interpolated": 12,
-  "pairs_lost_possible": 48,
+  "pairs_lost_possible": 76,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_documented_with_school": 62
- },
- {
-  "node": "Абдрахманов",
-  "note": "основатель ASTEL",
-  "links": 5,
-  "layers": [
-   "alumni",
-   "own",
-   "school",
-   "univ"
-  ],
-  "first_year": 1993,
-  "last_documented": 2025,
-  "office_orgs": 0,
-  "primary_links": 0,
-  "pairs_lost_documented": 4,
-  "pairs_lost_interpolated": 6,
-  "pairs_lost_possible": 90,
-  "pairs_lost_accumulated": 0,
-  "pairs_lost_documented_with_school": 0
+  "pairs_lost_documented_with_school": 26
  },
  {
   "node": "Нуриева",
@@ -188,7 +188,7 @@
   "primary_links": 2,
   "pairs_lost_documented": 0,
   "pairs_lost_interpolated": 0,
-  "pairs_lost_possible": 2,
+  "pairs_lost_possible": 7,
   "pairs_lost_accumulated": 0,
   "pairs_lost_documented_with_school": 0
  },

@@ -180,6 +180,33 @@
   ]
  },
  {
+  "asset": "Bank Kassa Nova",
+  "date": "2020-12-28",
+  "seller": "ForteBank и лично Б. Утемуратов",
+  "buyer": "Freedom Holding",
+  "price": "$52,9 млн деньгами",
+  "level": "документ",
+  "note": "Регулятор разрешил покупку в декабре 2020 года",
+  "source_ids": [
+   "SEC8K20",
+   "KURKN"
+  ]
+ },
+ {
+  "asset": "Unit Telecom / «Транстелеком»",
+  "date": "2026-08-03",
+  "seller": "Jusan Mobile Есенова, 51%, и второй владелец, 49%",
+  "buyer": "Частная структура Турлова",
+  "price": "не раскрыта",
+  "level": "деловая пресса",
+  "note": "Unit Telecom принадлежит 75% минус одна акция «Транстелекома», остальное у КТЖ",
+  "source_ids": [
+   "FTTK",
+   "KURTK",
+   "INFTK"
+  ]
+ },
+ {
   "asset": "Freedom RU",
   "date": "2017-06-29",
   "seller": "Турлов",
@@ -552,6 +579,32 @@
   "note": "51%",
   "source_ids": [
    "F26"
+  ]
+ },
+ {
+  "asset": "Bank Kassa Nova",
+  "date": "2020-12-28",
+  "seller": "Б. Утемуратов",
+  "buyer": "Турлов",
+  "price": "",
+  "level": "документ",
+  "note": "100%, $52,9 млн деньгами",
+  "source_ids": [
+   "SEC8K20",
+   "KURKN"
+  ]
+ },
+ {
+  "asset": "Unit Telecom",
+  "date": "2026-08-03",
+  "seller": "Есенов",
+  "buyer": "Турлов",
+  "price": "",
+  "level": "деловая пресса",
+  "note": "51%, вместе со вторым владельцем, у которого было 49%; цена не раскрыта",
+  "source_ids": [
+   "FTTK",
+   "KURTK"
   ]
  },
  {

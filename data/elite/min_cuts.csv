@@ -134,8 +134,8 @@
 Вяч. Ким,Вл. Ким,cumulative,4,Bank RBK; Kazakhmys PLC; Казфосфат; Корпорация Казахмыс,True
 Вяч. Ким,Т. Кулибаев,cumulative,5,Allur; Magnum; Артыкбаев; Банк Каспийский / Kaspi; Есенов,True
 Вяч. Ким,Д. Кулибаева,cumulative,4,Halyk Bank; Mercury Properties; Н. Назарбаев; Т. Кулибаев,True
-Вяч. Ким,Б. Утемуратов,cumulative,1,АТФ Банк,True
-Вяч. Ким,Турлов,cumulative,2,ASTEL; Citix,True
+Вяч. Ким,Б. Утемуратов,cumulative,2,Bank Kassa Nova; АТФ Банк,True
+Вяч. Ким,Турлов,cumulative,4,ASTEL; Bank Kassa Nova; Citix; Unit Telecom,True
 Вяч. Ким,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
 Вяч. Ким,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Вяч. Ким,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
@@ -144,8 +144,8 @@
 Вяч. Ким,Томский,cumulative,,,False
 Вл. Ким,Т. Кулибаев,cumulative,4,Kazakhmys PLC; Есенов; КазАзот; Корпорация Казахмыс,True
 Вл. Ким,Д. Кулибаева,cumulative,4,Halyk Bank; Mercury Properties; Н. Назарбаев; Т. Кулибаев,True
-Вл. Ким,Б. Утемуратов,cumulative,1,АТФ Банк,True
-Вл. Ким,Турлов,cumulative,2,ASTEL; Citix,True
+Вл. Ким,Б. Утемуратов,cumulative,2,Bank Kassa Nova; АТФ Банк,True
+Вл. Ким,Турлов,cumulative,4,ASTEL; Bank Kassa Nova; Citix; Unit Telecom,True
 Вл. Ким,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
 Вл. Ким,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Вл. Ким,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
@@ -153,33 +153,33 @@
 Вл. Ким,Лаврентьев,cumulative,2,Allur; Business FM,True
 Вл. Ким,Томский,cumulative,,,False
 Т. Кулибаев,Д. Кулибаева,cumulative,,прямая связь,True
-Т. Кулибаев,Б. Утемуратов,cumulative,1,АТФ Банк,True
-Т. Кулибаев,Турлов,cumulative,2,ASTEL; Citix,True
+Т. Кулибаев,Б. Утемуратов,cumulative,2,Bank Kassa Nova; АТФ Банк,True
+Т. Кулибаев,Турлов,cumulative,4,ASTEL; Bank Kassa Nova; Citix; Unit Telecom,True
 Т. Кулибаев,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
 Т. Кулибаев,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Т. Кулибаев,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
 Т. Кулибаев,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
 Т. Кулибаев,Лаврентьев,cumulative,2,Allur; Business FM,True
 Т. Кулибаев,Томский,cumulative,,,False
-Д. Кулибаева,Б. Утемуратов,cumulative,1,АТФ Банк,True
-Д. Кулибаева,Турлов,cumulative,2,ASTEL; Citix,True
+Д. Кулибаева,Б. Утемуратов,cumulative,2,Bank Kassa Nova; АТФ Банк,True
+Д. Кулибаева,Турлов,cumulative,4,ASTEL; Bank Kassa Nova; Citix; Unit Telecom,True
 Д. Кулибаева,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
 Д. Кулибаева,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Д. Кулибаева,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
 Д. Кулибаева,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
 Д. Кулибаева,Лаврентьев,cumulative,2,Allur; Business FM,True
 Д. Кулибаева,Томский,cumulative,,,False
-Б. Утемуратов,Турлов,cumulative,1,АТФ Банк,True
-Б. Утемуратов,Ибрагимовы,cumulative,1,АТФ Банк,True
-Б. Утемуратов,Смагулов,cumulative,1,АТФ Банк,True
-Б. Утемуратов,Рахимбаев,cumulative,1,АТФ Банк,True
-Б. Утемуратов,Сарсеновы,cumulative,1,АТФ Банк,True
-Б. Утемуратов,Лаврентьев,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Турлов,cumulative,2,Bank Kassa Nova; АТФ Банк,True
+Б. Утемуратов,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Б. Утемуратов,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Б. Утемуратов,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Б. Утемуратов,Сарсеновы,cumulative,2,АТФ Банк; Турлов,True
+Б. Утемуратов,Лаврентьев,cumulative,2,Allur; Business FM,True
 Б. Утемуратов,Томский,cumulative,,,False
 Турлов,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
 Турлов,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Турлов,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
-Турлов,Сарсеновы,cumulative,2,Allur; ПНХЗ,True
+Турлов,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
 Турлов,Лаврентьев,cumulative,2,Allur; Business FM,True
 Турлов,Томский,cumulative,,,False
 Ибрагимовы,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
@@ -191,7 +191,7 @@
 Смагулов,Сарсеновы,cumulative,2,АТФ Банк; Астана-Холдинг,True
 Смагулов,Лаврентьев,cumulative,2,Allur; Business FM,True
 Смагулов,Томский,cumulative,,,False
-Рахимбаев,Сарсеновы,cumulative,2,Allur; ПНХЗ,True
+Рахимбаев,Сарсеновы,cumulative,2,ПНХЗ; Турлов,True
 Рахимбаев,Лаврентьев,cumulative,2,Allur; Business FM,True
 Рахимбаев,Томский,cumulative,,,False
 Сарсеновы,Лаврентьев,cumulative,2,Allur; Business FM,True

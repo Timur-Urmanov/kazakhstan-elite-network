@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Если вы используете эти данные или код, укажите источник. / If you use this dataset or code, please cite it."
+title: "Kazakhstan Elite Network, 1991–2026"
+type: dataset
+authors:
+  - family-names: Urmanov
+    given-names: Timur
+version: 6.0.0-beta.1
+date-released: 2026-12-17
+repository-code: "https://github.com/Timur-Urmanov/kazakhstan-elite-network"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  Structured registry of sourced ties among members of the Forbes Kazakhstan
+  rankings, companies and state bodies, with reproducible network calculations.
+  Pre-release, open for independent review.
+keywords:
+  - Kazakhstan
+  - elites
+  - network analysis
+  - social mobility
+  - open data

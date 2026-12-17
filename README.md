@@ -1,44 +1,42 @@
 # Сеть элиты Казахстана, 1991–2026
 
-    python3 src/build.py      # таблицы в data/ (JSON и CSV)
-    python3 src/layout.py     # координаты карты
-    python3 src/page.py       # site/index.html
-    python3 -m pytest tests   # нужны networkx, numpy, pytest, node, gcc
+[![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [English](README.en.md) · [Интерактивная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Отчёт](reports/elite/REPORT.md)
 
-`src/registry.py` — единственное место, где вводятся факты. `data/metrics_by_year` — 36 лет × 6 режимов × 8 наборов слоёв.
+> **Предварительная версия 6.0.0-beta.1.** Независимой проверки ещё не было. Ошибки возможны, исправления с источником приветствуются: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Правила
-- Активность в году: связь существовала хотя бы один день года. В год сделки видны и продавец, и покупатель.
-- Режимы: `events`, `documented`, `interpolated`, `window`, `possible`, `cumulative`. Определения — в `REPORT.md`, раздел 2, и в `src/model.py`.
-- `start_basis = first_evidence`: год первого подтверждения, а не начала связи.
-- Смерть участника или исчезновение организации закрывает связь. Родство и учёба остаются фактами, но после смерти путь через человека не проходит.
-- Состояния — оценка 2026 года, одна и та же для всех лет. Отдельный `wealth_history` есть только для трёх участников рейтинга.
-- У посредников, компаний и государства состояние пустое.
-- Надёжность: A — первичный документ, B — деловая пресса или справка, C — один слабый источник. Вероятности 0,97 / 0,85 / 0,5 — условное допущение.
-- `publishers` — число разных издателей, а не доказательство независимости: издания могли повторять друг друга.
-- Часть страниц прочитана через поиск или краткий пересказ, а не целиком. Перед публикацией ключевые связи стоит сверить с оригиналом.
-- `site/index.html` загружает шрифт из Google Fonts, без сети используется системный.
+Открытый реестр связей между участниками рейтингов Forbes Kazakhstan, компаниями и государственными органами. 478 связей, 291 узел, у каждой связи есть источник. Все расчёты можно запустить заново.
 
-## Этап 2
-- `src/temporal.py` — даты, пути во времени, владение, нулевые модели; `src/fast.c` — быстрые циклы. Сборка занимает около 1,5 минуты.
-- Даты связи: `event_start` (событие), `observed_years` (годы со свидетельством), `published` (годы публикации), `start_earliest`/`start_latest`, `end_earliest`/`end_latest`. Пустое значение — неизвестно.
-- `continuity`: `kinship`, `fact`, `coincidence`, `past`, `term`, `bounded`, `bracketed` (непрерывность предполагается), `point`.
-- Путь во времени: годы звеньев не убывают, внутри одного года порядок свободный. Через умершего путь не проходит.
+## Что получилось
+Вопрос: обновляется ли элита или воспроизводятся прежние сети?
 
-## Этап 3
-- `src/stage3.py` — поколения, ресурсы, разрезы, сценарии пропусков, мобильность; `src/forbes_panel.py` — списки Forbes 2013, 2020, 2021, 2026.
-- Порядок дат связи: `origin_date` (возникла), `observed_years` (наблюдалась), `termination_date` (прекратилась), `published` (опубликовано).
-- `status` у связи: подтверждённый факт, слабое свидетельство или «модель: совпадение».
-- `versions/v1`, `versions/v2` — прежние данные и страницы. Номера связей E001–E296 не менялись.
-- Сборка занимает около 2,5 минуты.
+- **Капитал в основном остался у прежних участников.** 73% капитала первых 50 строк 2026 года — у тех, кто был в списке 2013 года. Ещё 6,5% — у новых со связью до входа. В зависимости от определения группы доля прежних составляет от 73% до 91%.
+- **Имена меняются быстрее.** Из 50 участников 2013 года осталось 23.
+- **Единой группы данные не показывают.** В 2026 году крупнейшая связная часть сети держит 20% капитала, если считать только документированные сроки.
+- **Насколько новые участники независимы, неизвестно.** Без найденных связей до входа — от $0,9 до $8,3 млрд. Отсутствие найденной связи не доказывает, что её нет.
 
-## Этап 4
-- `src/stage4.py` — группы, новички, происхождение капитала, должности, школьные когорты, страты, словарь, журнал.
-- `DATA_DICTIONARY.md`, `SOURCES.md`, `CHANGELOG.md` и их машинные версии: `data/data_dictionary`, `data/sources`, `data/changes_v3_v4`.
-- `versions/v1`, `v2`, `v3` — прежние данные и страницы. Имена режимов в них старые.
-- Режимы v3 и v4: `attested` → `events` и `documented`, `confirmed` → `interpolated`.
+## Чего отсюда не следует
+Связь, родство, сделка или общая школа не доказывают коррупцию, сговор, общий контроль или зависимость. Forbes — не выборка населения. Подробнее: [LIMITATIONS.md](LIMITATIONS.md).
 
-## Этап 5
-- `src/stage5.py` — определения групп, признаки новичков, школы, карьеры, чувствительность; `src/sources5.py` — источники, должности, капитал, реестр утверждений.
-- Новые таблицы: `group_definitions`, `group_contested`, `group_years`, `group_events`, `newcomer_features`, `renewal`, `school_pairs`, `careers`, `initial_capital`, `asset_history`, `cases`, `claims`, `admin_renewal`, `political_sensitivity`, `broker_sensitivity`.
-- Граф v4 не изменён.
+## Три части
+| Папка | Что внутри | Лицензия |
+|---|---|---|
+| [`code/`](code) | расчёты на Python, C и JavaScript, тесты | MIT |
+| [`data/`](data/elite) | реестр и результаты в JSON и CSV, [словарь](reports/elite/DATA_DICTIONARY.md) | CC BY 4.0 |
+| [`reports/`](reports/elite), [`docs/`](docs) | отчёт, источники, интерактивная страница | CC BY 4.0 |
+
+Таблицы связей прежних версий лежат в [`history/`](history), полные версии — в тегах `v1.0.0`–`v5.0.0`. Что и почему менялось: [CHANGELOG.md](CHANGELOG.md).
+
+## Отдельное исследование: Тимур Турлов
+Ветка [`research/turlov`](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/turlov). Там же [иск SEC и позиция Freedom Holding](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/turlov/reports/turlov/SEC_LAWSUIT.md). Утверждения иска судом не установлены.
+
+## Запуск
+```bash
+pip install -r requirements.txt
+python3 code/elite/src/layout.py && python3 code/elite/src/build.py
+python3 code/elite/src/page.py && python3 code/elite/src/docs.py
+python3 -m pytest code/elite/tests
+```
+Подробно: [REPRODUCE.md](REPRODUCE.md).
+
+## Документы
+[Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Что проверить](KNOWN_ISSUES.md) · [Происхождение версий](PROVENANCE.md) · [Сторонние материалы](THIRD_PARTY.md) · [Как цитировать](CITATION.cff)

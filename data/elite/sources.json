@@ -3032,6 +3032,92 @@
   "edges": []
  },
  {
+  "id": "SEC8K20",
+  "title": "Freedom Holding, отчёт 8-K о покупке Bank Kassa Nova",
+  "publisher": "SEC",
+  "date": "2020-12-31",
+  "type": "primary",
+  "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+  "page": "",
+  "page_url": "https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm",
+  "locator": "веб-страница целиком",
+  "edges": [
+   "E476",
+   "E477"
+  ]
+ },
+ {
+  "id": "SEC8K26O",
+  "title": "Freedom Holding, отчёт 8-K об облигациях и гарантиях",
+  "publisher": "SEC",
+  "date": "2026-10-29",
+  "type": "primary",
+  "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm",
+  "page": "Freedom Bank Kazakhstan назван банком группы",
+  "page_url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm",
+  "locator": "страница документа",
+  "edges": [
+   "E477"
+  ]
+ },
+ {
+  "id": "KURKN",
+  "title": "Разрешение регулятора на покупку Kassa Nova",
+  "publisher": "Курсив",
+  "date": "2020-12-21",
+  "type": "secondary",
+  "url": "https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",
+  "page": "",
+  "page_url": "https://kz.kursiv.media/2020-12-21/fridom-finans-poluchila-razreshenie-na-pokupku-banka-kassa-nova/",
+  "locator": "веб-страница целиком",
+  "edges": [
+   "E477"
+  ]
+ },
+ {
+  "id": "FTTK",
+  "title": "Тимур Турлов получил контроль над «Транстелекомом»",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2026-08",
+  "type": "secondary",
+  "url": "https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890",
+  "page": "",
+  "page_url": "https://forbes.kz/articles/timur-turlov-poluchil-kontrol-nad-transtelekomom-659890",
+  "locator": "веб-страница целиком",
+  "edges": [
+   "E099",
+   "E478"
+  ]
+ },
+ {
+  "id": "KURTK",
+  "title": "Телеком-рынок РК за 9 месяцев 2026 года: рост и сделки",
+  "publisher": "Курсив",
+  "date": "2026-12-15",
+  "type": "secondary",
+  "url": "https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/",
+  "page": "",
+  "page_url": "https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/",
+  "locator": "веб-страница целиком",
+  "edges": [
+   "E478"
+  ]
+ },
+ {
+  "id": "INFTK",
+  "title": "Турлов купил бывшую компанию Нурали Алиева: что сказали в министерстве",
+  "publisher": "Informburo.kz",
+  "date": "2026-08",
+  "type": "secondary",
+  "url": "https://informburo.kz/novosti/timur-turlov-kupil-byvsuiu-kompaniiu-nurali-alieva-o-sdelke-vyskazalis-v-mincifry",
+  "page": "",
+  "page_url": "https://informburo.kz/novosti/timur-turlov-kupil-byvsuiu-kompaniiu-nurali-alieva-o-sdelke-vyskazalis-v-mincifry",
+  "locator": "веб-страница целиком",
+  "edges": [
+   "E478"
+  ]
+ },
+ {
   "id": "SECK16",
   "title": "Freedom Holding / BMB Munai, годовой отчёт 10-K за год до 31.03.2016",
   "publisher": "SEC, сайт эмитента",

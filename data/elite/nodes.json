@@ -2898,5 +2898,15 @@
   "wealth_year": null,
   "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
   "note": "аким Алматы с 2025"
+ },
+ {
+  "id": "N291",
+  "label": "Bank Kassa Nova",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "с 2020 года в группе Freedom, теперь Freedom Bank Kazakhstan"
  }
 ]

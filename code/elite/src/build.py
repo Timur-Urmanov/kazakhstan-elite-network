@@ -148,7 +148,7 @@ CL = changelog(); save("changes_v5_v6", CL)
 # ================= ЭТАП 5 =================
 from stage5 import *
 save("group_definitions", group_definitions()); save("group_contested", contested_range()); save("group_years", group_years()); save("group_events", group_events()); save("managers_to_owners", managers_to_owners())
-FT = newcomer_features(); save("newcomer_features", FT); save("newcomer_matrix", newcomer_matrix(FT)); save("renewal", renewal(FT,50)+renewal(FT,75))
+FT = newcomer_features(); save("newcomer_features", FT); save("independence_bounds", independence_bounds(FT)); save("newcomer_matrix", newcomer_matrix(FT)); save("renewal", renewal(FT,50)+renewal(FT,75))
 SP = school_pairs(); save("school_pairs", SP); save("school_summary", school_summary(SP)); KR = careers(); save("careers", KR); save("career_summary", career_summary(KR))
 OF = officials5(); save("officials", OF); save("officials_coverage", [dict(offices=a,period=b,status=c,source_ids=d.split()) for a,b,c,d in COVERAGE5]); save("admin_renewal", admin_renewal(OF))
 CR,CS = capital_coverage(); save("initial_capital", CR); save("initial_capital_summary", CS); save("asset_history", [dict(asset=a,date=b,seller=c,buyer=d,price=e,level=f,note=g,source_ids=h.split()) for a,b,c,d,e,f,g,h in ASSETS]+[dict(asset=a,date=d,seller=b or "не назван",buyer=c,price="",level="документ" if any(SRC[s][3]=="primary" for s in q.split()) else "деловая пресса",note=x,source_ids=q.split()) for a,b,c,d,x,q in TRANSFERS])
