@@ -1086,9 +1086,9 @@
   "year": 2026,
   "forbes_row": "Сафин",
   "in_list_that_year": false,
-  "ever_in_list": false,
-  "unsure": true,
-  "basis": "возможно совпадение, не доказано",
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "Forbes прямо называет владельца «Бузачи нефти» и крупного участника страховой компании участником рейтинга 2013 года",
   "source_ids": [
    "ARI"
   ]
@@ -1102,11 +1102,11 @@
   "kind": "страховая",
   "foreign": false,
   "year": 2026,
-  "forbes_row": null,
+  "forbes_row": "Сафин",
   "in_list_that_year": false,
-  "ever_in_list": false,
+  "ever_in_list": true,
   "unsure": false,
-  "basis": "строки в рейтинге не найдено",
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
   "source_ids": [
    "ARI"
   ]

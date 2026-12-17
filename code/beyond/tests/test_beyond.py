@@ -4,12 +4,13 @@ R = pathlib.Path(__file__).resolve().parents[3]; sys.path.insert(0, str(R/"code/
 import build, report
 from sources import *
 L = lambda n: json.loads((R/f"data/beyond/{n}.json").read_text(encoding="utf-8"))
+OUT_ = {"companies75_summary", "control_group", "control_summary"}
 ALL = [p.stem for p in sorted((R/"data/beyond").glob("*.json"))]
 
 def test_tables_match_code(tmp_path, monkeypatch):
     monkeypatch.setattr(build, "D", tmp_path); build.main()
-    assert {p.stem for p in tmp_path.glob("*.json")} == set(ALL)-{"companies75_summary"}
-    for n in sorted(set(ALL)-{"companies75_summary"}): assert json.loads((tmp_path/f"{n}.json").read_text(encoding="utf-8")) == L(n), n
+    assert {p.stem for p in tmp_path.glob("*.json")} == set(ALL)-OUT_
+    for n in sorted(set(ALL)-OUT_): assert json.loads((tmp_path/f"{n}.json").read_text(encoding="utf-8")) == L(n), n
 def test_report_matches_code(): assert (R/"reports/v8/BEYOND_FORBES.md").read_text(encoding="utf-8") == report.text()
 def test_sources_defined_and_present():
     ids = {s["id"] for s in L("sources")}
@@ -70,3 +71,16 @@ def test_companies75_is_aggregate_only():
     assert not (R/"data/beyond/companies75.json").exists() and "private/" in (R/".gitignore").read_text()
     if (R/"private/companies75_2026.csv").exists():
         import companies75; assert json.loads(json.dumps(companies75.main())) == F
+
+def test_control_matches_code():
+    import control; Q = control.rows(); S = control.summary(Q)
+    assert L("control_group") == Q and L("control_summary") == json.loads(json.dumps(S)); assert (R/"reports/v8/CONTROL_GROUP.md").read_text(encoding="utf-8") == control.text(Q, S)
+def test_control_pairs_and_sources():
+    Q = L("control_group"); assert len(Q) == 20 and all({r["side"] for r in Q if r["pair"] == p} == {"рейтинг", "контроль"} for p in range(1, 11))
+    for r in Q:
+        yes = [k for k in ("state_asset", "office", "kin", "state_orders", "bio") if r[k] == "да"]; assert len(r["facts"]) == len(yes) and bool(r["sources"]) == bool(yes)
+        assert all(r[k] in ("да", "нет сведений") for k in ("state_asset", "office", "kin", "state_orders", "bio")) and not any("rank" in k or "revenue" in k for k in r)
+def test_control_pairs_follow_rule():
+    if not (R/"private/companies75_2026.csv").exists(): pytest.skip("закрытый список")
+    import control, control_design
+    assert {(x[2], y[2]) for x, y, _ in control_design.pairs()} == {tuple(next(r["key"] for r in control.rows() if r["pair"] == p and r["side"] == s) for s in ("рейтинг", "контроль")) for p in range(1, 11)}

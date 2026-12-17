@@ -322,28 +322,6 @@
   ]
  },
  {
-  "person": "Сафин Мурат",
-  "frame": "регулятор, 2026",
-  "companies": [
-   "Tauran Insurance"
-  ],
-  "unsure": true,
-  "source_ids": [
-   "ARI"
-  ]
- },
- {
-  "person": "Сафина М.М.",
-  "frame": "регулятор, 2026",
-  "companies": [
-   "Tauran Insurance"
-  ],
-  "unsure": false,
-  "source_ids": [
-   "ARI"
-  ]
- },
- {
   "person": "Сембеков А.К.",
   "frame": "регулятор, 2026",
   "companies": [

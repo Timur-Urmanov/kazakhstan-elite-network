@@ -1,0 +1,442 @@
+[
+ {
+  "pair": 1,
+  "side": "рейтинг",
+  "key": "esen",
+  "company": "Алель Агро",
+  "owners": [
+   "Галимжан Есенов",
+   "семья Сейсембаевых"
+  ],
+  "searched": "Галимжан Есенов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: учёба и даты работы"
+  ],
+  "sources": [
+   "https://alataucitybank.kz/ru/bank-management/galimzhan-esenov"
+  ]
+ },
+ {
+  "pair": 1,
+  "side": "контроль",
+  "key": "c75",
+  "company": "Павлодарский речной порт",
+  "owners": [
+   "Долорес Пшембаева",
+   "Анетта Сагынбек"
+  ],
+  "searched": "Долорес Пшембаева",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "да",
+  "state_orders": "да",
+  "bio": "нет сведений",
+  "facts": [
+   "близкий родственник — депутат или чиновник: отец — бывший депутат мажилиса Мейрам Пшембаев",
+   "названы госзаказы: один из крупнейших поставщиков госзакупок"
+  ],
+  "sources": [
+   "https://bes.media/news/sayran-prostili-sud-dal-pshembaevim-i-ih-rechnomu-portu-zelyoniy-svet-na-novie-tenderi/",
+   "https://kapital.kz/business/155383/dolores-pshembaeva-voshla-v-sostav-investorov-futbolnogo-kluba-irtysh.html"
+  ]
+ },
+ {
+  "pair": 2,
+  "side": "рейтинг",
+  "key": "msars",
+  "company": "Исткомтранс",
+  "owners": [
+   "Марат Сарсенов",
+   "Steinhardt Holding N.V."
+  ],
+  "searched": "Марат Сарсенов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: учёба"
+  ],
+  "sources": [
+   "https://ca.marketscreener.com/insider/MARAT-SARSENOV-A1M4BQ"
+  ]
+ },
+ {
+  "pair": 2,
+  "side": "контроль",
+  "key": "c61",
+  "company": "Эврика",
+  "owners": [
+   "Рустам Мусаев",
+   "Мехралы Мусаев",
+   "Ханалы Эйбов"
+  ],
+  "searched": "Рустам Мусаев",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "нет сведений",
+  "facts": [],
+  "sources": []
+ },
+ {
+  "pair": 3,
+  "side": "рейтинг",
+  "key": "ogai",
+  "company": "Каражыра",
+  "owners": [
+   "Эдуард Огай с семьёй",
+   "Владимир Джуманбаев"
+  ],
+  "searched": "Эдуард Огай",
+  "state_asset": "нет сведений",
+  "office": "да",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "владелец работал в госоргане, маслихате или госкомпании: заместитель акима Восточно-Казахстанской области, 2005–2006",
+   "найдены возраст, учёба или прежняя работа: учёба и даты работы"
+  ],
+  "sources": [
+   "https://kapital.kz/dossier/ogaj-eduard/"
+  ]
+ },
+ {
+  "pair": 3,
+  "side": "контроль",
+  "key": "c56",
+  "company": "Эйкос",
+  "owners": [
+   "Александр Соловьев",
+   "Виктор Гудин"
+  ],
+  "searched": "Александр Соловьев",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: возраст и начало бизнеса"
+  ],
+  "sources": [
+   "https://forbes.kz/articles/krutyaschiy_moment_1"
+  ]
+ },
+ {
+  "pair": 4,
+  "side": "рейтинг",
+  "key": "osp",
+  "company": "Зерновой консорциум Казахстана",
+  "owners": [
+   "Бахтияр Оспанов"
+  ],
+  "searched": "Бахтияр Оспанов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: учёба и прежняя работа"
+  ],
+  "sources": [
+   "https://kapital.kz/naznacheniya/156451/bahtiyar-ospanov-vozglavil-altynalmas.html"
+  ]
+ },
+ {
+  "pair": 4,
+  "side": "контроль",
+  "key": "c63",
+  "company": "Aqniet Group",
+  "owners": [
+   "Сырымбек Тау",
+   "Жандос Мылтыкбаев",
+   "Сержан Мадиев"
+  ],
+  "searched": "Сырымбек Тау",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "нет сведений",
+  "facts": [],
+  "sources": []
+ },
+ {
+  "pair": 5,
+  "side": "рейтинг",
+  "key": "sey",
+  "company": "Саутс-Ойл",
+  "owners": [
+   "семьи Сейтжановых и Каныбековых"
+  ],
+  "searched": "Серикжан Сейтжанов",
+  "state_asset": "нет сведений",
+  "office": "да",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "владелец работал в госоргане, маслихате или госкомпании: депутат Южно-Казахстанского маслихата с 1994 года",
+   "найдены возраст, учёба или прежняя работа: возраст и место рождения"
+  ],
+  "sources": [
+   "https://forbes.kz/articles/forbes_kazakhstan_nazval_biznesmena_goda_1"
+  ]
+ },
+ {
+  "pair": 5,
+  "side": "контроль",
+  "key": "c65",
+  "company": "Бузачи нефть",
+  "owners": [
+   "Мурат Сафин"
+  ],
+  "searched": "Мурат Сафин",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "да",
+  "state_orders": "нет сведений",
+  "bio": "нет сведений",
+  "facts": [
+   "близкий родственник — депутат или чиновник: брат — бывший сенатор"
+  ],
+  "sources": [
+   "https://kz.kursiv.media/2024-08-19/zhnb-buzachikaraturunoil/"
+  ]
+ },
+ {
+  "pair": 6,
+  "side": "рейтинг",
+  "key": "alaguz",
+  "company": "Galanz Bottlers",
+  "owners": [
+   "Турсенгали Алагузов",
+   "Ихтияр Заурбеков"
+  ],
+  "searched": "Турсенгали Алагузов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: начало бизнеса до компании"
+  ],
+  "sources": [
+   "https://digitalbusiness.kz/2025-08-17/kak-tursengali-alaguzov-zarabotal-millioni-dollarov-na-holodnom-chae/"
+  ]
+ },
+ {
+  "pair": 6,
+  "side": "контроль",
+  "key": "c41",
+  "company": "Олжа Агро",
+  "owners": [
+   "Алишер Ходжаназаров",
+   "Динмухамед Шахасанов"
+  ],
+  "searched": "Алишер Ходжаназаров",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "да",
+  "state_orders": "нет сведений",
+  "bio": "нет сведений",
+  "facts": [
+   "близкий родственник — депутат или чиновник: брат — депутат мажилиса Айдарбек Ходжаназаров, прежде заместитель главы «КазАгро»"
+  ],
+  "sources": [
+   "https://dairynews.today/kz/news/kholding-olzha-agro-vozglavil-mladshiy-brat-aydarb.html"
+  ]
+ },
+ {
+  "pair": 7,
+  "side": "рейтинг",
+  "key": "zhgres",
+  "company": "Жамбылская ГРЭС",
+  "owners": [
+   "Владимир Сидельковский",
+   "Ривнер Давлетбаев",
+   "Эршат Салимов"
+  ],
+  "searched": "Владимир Сидельковский",
+  "state_asset": "да",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "нет сведений",
+  "facts": [
+   "предприятие из госсобственности или советское: станция 1964 года, продана «Самрук-Энерго» в 2015 году"
+  ],
+  "sources": [
+   "https://forbes.kz/ranking/object/917"
+  ]
+ },
+ {
+  "pair": 7,
+  "side": "контроль",
+  "key": "c35",
+  "company": "KazPetroDrilling",
+  "owners": [
+   "Гайдар Адамсопиев",
+   "Балжановы"
+  ],
+  "searched": "Гайдар Адамсопиев",
+  "state_asset": "да",
+  "office": "да",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "предприятие из госсобственности или советское: год основания — 1965; советское происхождение — наш вывод из даты",
+   "владелец работал в госоргане, маслихате или госкомпании: раньше работал в «КазМунайГазе»",
+   "найдены возраст, учёба или прежняя работа: учёба и прежняя работа"
+  ],
+  "sources": [
+   "https://ca.marketscreener.com/insider/GAIDAR-NURTASOVICH-ADAMSOPIYEV-A1O26F/relations",
+   "https://uk.marketscreener.com/insider/GAIDAR-NURTASOVICH-ADAMSOPIYEV-A1O26F/"
+  ]
+ },
+ {
+  "pair": 8,
+  "side": "рейтинг",
+  "key": "tat",
+  "company": "Kazpetrol Group",
+  "owners": [
+   "Еркин Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "searched": "Еркин Татишев",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: прежняя работа"
+  ],
+  "sources": [
+   "https://cavac.at/cavacopedia/Yerkin%20Tatishev"
+  ]
+ },
+ {
+  "pair": 8,
+  "side": "контроль",
+  "key": "c36",
+  "company": "Texol",
+  "owners": [
+   "Шота Абхазава"
+  ],
+  "searched": "Шота Абхазава",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: возраст и учёба"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shota_Abkhazava"
+  ]
+ },
+ {
+  "pair": 9,
+  "side": "рейтинг",
+  "key": "olimp",
+  "company": "КДЛ «Олимп»",
+  "owners": [
+   "Ерлан Сулейменов"
+  ],
+  "searched": "Ерлан Сулейменов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: учёба и начало бизнеса"
+  ],
+  "sources": [
+   "https://digitalbusiness.kz/2025-12-27/kazahstanets-hotel-stat-kardiologom-a-teper-vladeet-odnoy-iz-krupneyshih-setey-laboratoriy-v-strane/"
+  ]
+ },
+ {
+  "pair": 9,
+  "side": "контроль",
+  "key": "c38",
+  "company": "Алматыинжстрой",
+  "owners": [
+   "Бронислав Шин"
+  ],
+  "searched": "Бронислав Шин",
+  "state_asset": "да",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "да",
+  "bio": "да",
+  "facts": [
+   "предприятие из госсобственности или советское: создано в 1995 году на базе советского треста",
+   "названы госзаказы: четвёртое место среди получателей госзаказа, 2018",
+   "найдены возраст, учёба или прежняя работа: в компании с 1967 года"
+  ],
+  "sources": [
+   "https://forbes.kz/articles/bronya_krepka_1526036314",
+   "https://forbes.kz/ranking/object/912",
+   "https://www.nur.kz/society/2384436-ao-almatyinzhstroy-65-let-stroitelstva-kotoroe-menyaet-zhizn-millionov-kazahstancev"
+  ]
+ },
+ {
+  "pair": 10,
+  "side": "рейтинг",
+  "key": "turl",
+  "company": "Транстелеком",
+  "owners": [
+   "Тимур Турлов"
+  ],
+  "searched": "Тимур Турлов",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: возраст и учёба"
+  ],
+  "sources": [
+   "https://www.rbc.ru/person/6ab5934a9a7947108f5c40b4"
+  ]
+ },
+ {
+  "pair": 10,
+  "side": "контроль",
+  "key": "c54",
+  "company": "AlemAgro",
+  "owners": [
+   "Канат Темирбеков",
+   "Амангельды Абдыкадыров"
+  ],
+  "searched": "Канат Темирбеков",
+  "state_asset": "нет сведений",
+  "office": "нет сведений",
+  "kin": "нет сведений",
+  "state_orders": "нет сведений",
+  "bio": "да",
+  "facts": [
+   "найдены возраст, учёба или прежняя работа: учёба и прежняя работа"
+  ],
+  "sources": [
+   "https://forbes.kz/articles/umnye-fermery-kak-stroili-odin-iz-krupneyshih-agroholdingov-kazahstana"
+  ]
+ }
+]

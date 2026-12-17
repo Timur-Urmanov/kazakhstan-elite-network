@@ -1,0 +1,68 @@
+{
+ "web_queries": 20,
+ "table": [
+  {
+   "sign": "предприятие из госсобственности или советское",
+   "pairs": 10,
+   "listed": 1,
+   "control": 2,
+   "only_listed": 0,
+   "only_control": 1,
+   "p": 1.0
+  },
+  {
+   "sign": "владелец работал в госоргане, маслихате или госкомпании",
+   "pairs": 10,
+   "listed": 2,
+   "control": 1,
+   "only_listed": 2,
+   "only_control": 1,
+   "p": 1.0
+  },
+  {
+   "sign": "близкий родственник — депутат или чиновник",
+   "pairs": 10,
+   "listed": 0,
+   "control": 3,
+   "only_listed": 0,
+   "only_control": 3,
+   "p": 0.25
+  },
+  {
+   "sign": "названы госзаказы",
+   "pairs": 10,
+   "listed": 0,
+   "control": 2,
+   "only_listed": 0,
+   "only_control": 2,
+   "p": 0.5
+  },
+  {
+   "sign": "найдены возраст, учёба или прежняя работа",
+   "pairs": 10,
+   "listed": 9,
+   "control": 5,
+   "only_listed": 5,
+   "only_control": 1,
+   "p": 0.2188
+  },
+  {
+   "sign": "хотя бы одна связь с государством",
+   "pairs": 10,
+   "listed": 3,
+   "control": 5,
+   "only_listed": 1,
+   "only_control": 3,
+   "p": 0.625
+  }
+ ],
+ "without_pair_5": {
+  "sign": "хотя бы одна связь с государством",
+  "pairs": 9,
+  "listed": 2,
+  "control": 4,
+  "only_listed": 1,
+  "only_control": 3,
+  "p": 0.625
+ }
+}
