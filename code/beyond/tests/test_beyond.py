@@ -37,3 +37,7 @@ def test_private_owners_named_and_unknown_kept():
 def test_queue_owner_not_invented(): assert all(r["owner"] == "не установлен" for r in L("queue"))
 def test_no_wealth_assigned():
     for n in ("owners", "missed_by_ranking"): assert not any("usd" in k or "kzt" in k for r in L(n) for k in r)
+def test_procurement_unnamed_supplier_stays_unnamed():
+    Q = L("procurement"); u = Q[0]; assert u["supplier"] == "Не указано" and u["owner"] is None and u["owner_kind"] == "не установлен" and not u["ownership_checked"]
+    x = [r["sum_kzt_bn"] for r in Q]; assert x == sorted(x, reverse=True)
+    assert round(sum(r["sum_kzt_bn"] for r in Q if r["owner"] == "Рахимбаев А."), 2) == 1185.53

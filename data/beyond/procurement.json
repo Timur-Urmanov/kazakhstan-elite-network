@@ -1,0 +1,74 @@
+[
+ {
+  "rank": 1,
+  "supplier": "Не указано",
+  "contracts": 137,
+  "sum_kzt_bn": 1333.01,
+  "avg_kzt_bn": 9.73,
+  "owner_kind": "не установлен",
+  "owner": null,
+  "owner_ever_listed": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 2,
+  "supplier": "Фонд развития промышленности",
+  "contracts": 550,
+  "sum_kzt_bn": 954.88,
+  "avg_kzt_bn": 1.736,
+  "owner_kind": "государство",
+  "owner": null,
+  "owner_ever_listed": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 3,
+  "supplier": "Казахдорстрой",
+  "contracts": 34,
+  "sum_kzt_bn": 628.16,
+  "avg_kzt_bn": 18.475,
+  "owner_kind": "частный казахстанский",
+  "owner": "Рахимбаев А.",
+  "owner_ever_listed": true,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "BIG1"
+  ]
+ },
+ {
+  "rank": 4,
+  "supplier": "Alem Qurylys AQ",
+  "contracts": 39,
+  "sum_kzt_bn": 557.37,
+  "avg_kzt_bn": 14.292,
+  "owner_kind": "частный казахстанский",
+  "owner": "Рахимбаев А.",
+  "owner_ever_listed": true,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "BIG2"
+  ]
+ },
+ {
+  "rank": 5,
+  "supplier": "НИТ",
+  "contracts": 27574,
+  "sum_kzt_bn": 459.52,
+  "avg_kzt_bn": 0.017,
+  "owner_kind": "государство",
+  "owner": null,
+  "owner_ever_listed": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ }
+]

@@ -1,42 +1,42 @@
 [
  {
-  "company": "Alem Qurylys AQ",
-  "contracts": "467 млрд ₸",
-  "owner": "не установлен",
-  "source_ids": [
-   "GZ"
-  ]
- },
- {
   "company": "КАЖсервис",
   "contracts": "364 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "GZ"
+   "ZAI"
   ]
  },
  {
-  "company": "Казахдорстрой",
-  "contracts": "310 млрд ₸",
+  "company": "Мелиоратор",
+  "contracts": "198 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "GZ"
+   "ZAI"
   ]
  },
  {
-  "company": "Almaty Renovation",
-  "contracts": "239 млрд ₸",
+  "company": "Алем Транс Жол",
+  "contracts": "175 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "GZ"
+   "ZAI"
   ]
  },
  {
-  "company": "Ақ жол құрылыс",
-  "contracts": "170 млрд ₸",
+  "company": "Прогресс KZ",
+  "contracts": "154 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "GZ"
+   "ZAI"
+  ]
+ },
+ {
+  "company": "Сине Мидас Строй",
+  "contracts": "115 млрд ₸",
+  "owner": "не установлен",
+  "source_ids": [
+   "ZAI"
   ]
  }
 ]
