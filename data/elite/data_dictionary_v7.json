@@ -639,5 +639,456 @@
    "url",
    "year"
   ]
+ },
+ {
+  "table": "origin_registry",
+  "meaning": "Происхождение капитала каждого из 127 имён: что известно о начале, чего нет",
+  "rows": 127,
+  "fields": [
+   "before_business",
+   "degree",
+   "first_business",
+   "first_listed",
+   "first_major_asset",
+   "first_money",
+   "inheritance",
+   "kind",
+   "last_listed",
+   "loan",
+   "missing",
+   "name",
+   "new_this_iteration",
+   "peak_usd_m",
+   "primary_document",
+   "source_ids",
+   "source_level",
+   "start_year",
+   "state_resource"
+  ]
+ },
+ {
+  "table": "origin_summary",
+  "meaning": "Полнота сведений о начале капитала",
+  "rows": 12,
+  "fields": [
+   "by_degree",
+   "capital_2026_nothing",
+   "capital_2026_with_first_money",
+   "kinds",
+   "largest_without_start",
+   "median_peak_described",
+   "median_peak_other",
+   "names",
+   "note",
+   "primary_documents",
+   "size_difference_p",
+   "with_state_resource"
+  ]
+ },
+ {
+  "table": "asset_deals",
+  "meaning": "Все найденные сделки с активами участников, одна строка — одна сделка",
+  "rows": 101,
+  "fields": [
+   "any_seller_left",
+   "asset",
+   "buyer_listed_before",
+   "buyers",
+   "buyers_listed",
+   "date",
+   "id",
+   "in_forbes_reviews",
+   "move",
+   "note",
+   "price",
+   "recipient",
+   "route",
+   "seller_group_left",
+   "sellers",
+   "sellers_listed",
+   "source_ids",
+   "stake",
+   "year"
+  ]
+ },
+ {
+  "table": "recipient_shares",
+  "meaning": "Кому достались активы: доли, интервалы и границы при неизвестных получателях",
+  "rows": 7,
+  "fields": [
+   "bound_high",
+   "bound_low",
+   "buyer_already_listed",
+   "buyer_entered_later",
+   "by_recipient",
+   "cluster_hi",
+   "cluster_lo",
+   "deals",
+   "hi",
+   "known",
+   "lo",
+   "sample",
+   "sellers",
+   "share",
+   "share_per_seller",
+   "to_listed",
+   "unknown"
+  ]
+ },
+ {
+  "table": "recipient_detection",
+  "meaning": "Как меняется доля, если сделки внутри рейтинга замечают чаще",
+  "rows": 21,
+  "fields": [
+   "assumption",
+   "corrected_share",
+   "other",
+   "ratio",
+   "sample",
+   "to_listed"
+  ]
+ },
+ {
+  "table": "recipient_replication",
+  "meaning": "Проверка первого вывода «7 из 10»",
+  "rows": 6,
+  "fields": [
+   "buyer_itself_left_later",
+   "expanded",
+   "first_claim",
+   "independent_after_cleaning",
+   "inside_family",
+   "same_bank_counted_twice"
+  ]
+ },
+ {
+  "table": "ownership_periods",
+  "meaning": "Виды перехода собственности по периодам",
+  "rows": 5,
+  "fields": [
+   "deals",
+   "listed_to_state",
+   "moves",
+   "per_year",
+   "period",
+   "state_to_listed",
+   "years"
+  ]
+ },
+ {
+  "table": "ownership_tests",
+  "meaning": "Переходы к государству до и после 2022 года, доля семьи первого президента, выходы по периодам",
+  "rows": 6,
+  "fields": [
+   "exit_by_period",
+   "family_share",
+   "fisher_p",
+   "note",
+   "to_state_after_2022",
+   "to_state_before_2022"
+  ]
+ },
+ {
+  "table": "deals_not_closed",
+  "meaning": "Объявленные, но не завершённые сделки",
+  "rows": 2,
+  "fields": [
+   "asset",
+   "buyer",
+   "date",
+   "seller",
+   "source_ids",
+   "stake"
+  ]
+ },
+ {
+  "table": "privatisation",
+  "meaning": "Приватизированные объекты: первый получатель, цена, следующие владельцы",
+  "rows": 20,
+  "fields": [
+   "disagreement",
+   "first_kind",
+   "first_recipient",
+   "first_year",
+   "later_owners",
+   "listed_in_chain",
+   "method",
+   "object",
+   "owner_now",
+   "owner_now_kind",
+   "price",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "privatisation_summary",
+  "meaning": "Итоги по приватизации",
+  "rows": 9,
+  "fields": [
+   "first_foreign_now_listed",
+   "first_recipient",
+   "first_recipient_was_listed_later",
+   "note",
+   "objects",
+   "of_1990s",
+   "owner_now",
+   "price_known",
+   "returned_to_state"
+  ]
+ },
+ {
+  "table": "office_verification",
+  "meaning": "Чем подтверждена каждая запись о должности",
+  "rows": 284,
+  "fields": [
+   "confirmed_part",
+   "document",
+   "end",
+   "office",
+   "organisation",
+   "person",
+   "source_ids",
+   "start",
+   "status"
+  ]
+ },
+ {
+  "table": "office_documents",
+  "meaning": "Указы и официальные сообщения, найденные для сверки",
+  "rows": 12,
+  "fields": [
+   "basis",
+   "date",
+   "event",
+   "office",
+   "person",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "office_verification_summary",
+  "meaning": "Итоги сверки должностей",
+  "rows": 5,
+  "fields": [
+   "by_status",
+   "conflicts",
+   "documents_read",
+   "note",
+   "records"
+  ]
+ },
+ {
+  "table": "work_ties",
+  "meaning": "Пары, работавшие в одной организации",
+  "rows": 24,
+  "fields": [
+   "a",
+   "a_role",
+   "a_when",
+   "b",
+   "b_role",
+   "b_when",
+   "kin",
+   "later_joint_business",
+   "organisation",
+   "overlap",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "education_additions_3",
+  "meaning": "Учёба: добавлено в третьей итерации",
+  "rows": 1,
+  "fields": [
+   "institution",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date",
+  "meaning": "Экономические группы по связям, доказанным к апрелю каждого года",
+  "rows": 101,
+  "fields": [
+   "bonds",
+   "key",
+   "members",
+   "share",
+   "size",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date_events",
+  "meaning": "Появление, слияние и распад групп",
+  "rows": 37,
+  "fields": [
+   "kind",
+   "members",
+   "was",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date_comparison",
+  "meaning": "Сколько групп 2013 года осталось при разных определениях",
+  "rows": 4,
+  "fields": [
+   "capital_2026",
+   "definition",
+   "groups_2013",
+   "note",
+   "remained",
+   "share"
+  ]
+ },
+ {
+  "table": "groups_by_date_pairs",
+  "meaning": "Расхождение групп по датам и групп, собранных вручную",
+  "rows": 14,
+  "fields": [
+   "common",
+   "only_by_date",
+   "only_manual",
+   "pairs_by_date",
+   "pairs_manual",
+   "year"
+  ]
+ },
+ {
+  "table": "causal_models",
+  "meaning": "Семь причинных моделей",
+  "rows": 7,
+  "fields": [
+   "arrows",
+   "id",
+   "meaning",
+   "name",
+   "prediction"
+  ]
+ },
+ {
+  "table": "causal_testability",
+  "meaning": "Что можно и что нельзя проверить",
+  "rows": 10,
+  "fields": [
+   "answer",
+   "data",
+   "needed",
+   "question",
+   "status"
+  ]
+ },
+ {
+  "table": "causal_mediation",
+  "meaning": "Размер как посредник: полный, прямой и косвенный эффект",
+  "rows": 7,
+  "fields": [
+   "estimate",
+   "hi",
+   "lo",
+   "quantity"
+  ]
+ },
+ {
+  "table": "causal_mediation_no_interaction",
+  "meaning": "То же без взаимодействия связи и размера",
+  "rows": 7,
+  "fields": [
+   "estimate",
+   "hi",
+   "lo",
+   "quantity"
+  ]
+ },
+ {
+  "table": "causal_lagged",
+  "meaning": "Что идёт раньше: связь или размер",
+  "rows": 3,
+  "fields": [
+   "clusters",
+   "events",
+   "model",
+   "n",
+   "terms"
+  ]
+ },
+ {
+  "table": "causal_link_changes",
+  "meaning": "Десять случаев появления связи в панели",
+  "rows": 10,
+  "fields": [
+   "after",
+   "after_3",
+   "before",
+   "before_2",
+   "kind",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "causal_placebo",
+  "meaning": "Проверка будущей связью",
+  "rows": 5,
+  "fields": [
+   "fisher_p",
+   "future_linked",
+   "never_linked",
+   "note",
+   "people_future"
+  ]
+ },
+ {
+  "table": "causal_confounding",
+  "meaning": "Какой силы нужна скрытая причина",
+  "rows": 2,
+  "fields": [
+   "ci_high",
+   "e_value",
+   "e_value_ci",
+   "model",
+   "note",
+   "odds_ratio"
+  ]
+ },
+ {
+  "table": "causal_selection_simulation",
+  "meaning": "Учебная имитация отбора в список",
+  "rows": 3,
+  "fields": [
+   "ability_gap_inside_list",
+   "link_effect_on_entry",
+   "median_risk_ratio_exit",
+   "simulated"
+  ]
+ },
+ {
+  "table": "sources_v7_3",
+  "meaning": "Источники третьей итерации",
+  "rows": 30,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "not_read",
+  "meaning": "Что найти не удалось",
+  "rows": 5,
+  "fields": [
+   "source",
+   "why"
+  ]
  }
 ]

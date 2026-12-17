@@ -1,0 +1,3150 @@
+[
+ {
+  "date": "1997-05",
+  "year": 1997,
+  "asset": "Мангистаумунайгаз",
+  "stake": "",
+  "sellers": [],
+  "buyers": [
+   "Central Asia Petroleum"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "OILR"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T001",
+  "move": "прочее"
+ },
+ {
+  "date": "1997-11",
+  "year": 1997,
+  "asset": "Кентауский трансформаторный завод",
+  "stake": "контрольный пакет",
+  "sellers": [
+   "менеджмент завода"
+  ],
+  "buyers": [
+   "Кожабаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Кожабаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "FKTZ",
+   "FKT2"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T002",
+  "move": "другой → участник"
+ },
+ {
+  "date": "1998-03",
+  "year": 1998,
+  "asset": "БТА Банк",
+  "stake": "",
+  "sellers": [
+   "Минфин"
+  ],
+  "buyers": [
+   "Астана-Холдинг"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KBTA01"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T003",
+  "move": "государство → другой"
+ },
+ {
+  "date": "2001-11-20",
+  "year": 2001,
+  "asset": "Halyk Bank",
+  "stake": "",
+  "sellers": [
+   "Минфин"
+  ],
+  "buyers": [
+   "Мангистаумунайгаз"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KH01"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T004",
+  "move": "государство → другой"
+ },
+ {
+  "date": "2006-12",
+  "year": 2006,
+  "asset": "Банк Каспийский / Kaspi",
+  "stake": "",
+  "sellers": [
+   "Ю. Цхай"
+  ],
+  "buyers": [
+   "Baring Vostok"
+  ],
+  "sellers_listed": [
+   "Ю. Цхай"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KCSB11",
+   "SPT"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T005",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2007",
+  "year": 2007,
+  "asset": "Eurasia Gold",
+  "stake": "79%",
+  "sellers": [
+   "Мукашевы"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Мукашевы"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$270 млн за пакет",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вл. Ким"
+  ],
+  "route": "статья о сделке",
+  "source_ids": [
+   "F14T"
+  ],
+  "note": "Покупатель — «Казахмыс»",
+  "in_forbes_reviews": false,
+  "id": "T006",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2007",
+  "year": 2007,
+  "asset": "АТФ Банк",
+  "stake": "",
+  "sellers": [
+   "Б. Утемуратов",
+   "А. Утемуратов"
+  ],
+  "buyers": [
+   "UniCredit"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов",
+   "А. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FATF",
+   "KATF07"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T007",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2009",
+  "year": 2009,
+  "asset": "Мангистаумунайгаз",
+  "stake": "",
+  "sellers": [
+   "Сарсеновы"
+  ],
+  "buyers": [
+   "КазМунайГаз"
+  ],
+  "sellers_listed": [
+   "Сарсеновы"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FSAR"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T008",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2010-05-14",
+  "year": 2010,
+  "asset": "Нурбанк",
+  "stake": "",
+  "sellers": [
+   "Д. Назарбаева",
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "Софья Сарсенова"
+  ],
+  "sellers_listed": [
+   "Д. Назарбаева",
+   "Н. Алиев"
+  ],
+  "buyers_listed": [
+   "Софья Сарсенова"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Софья Сарсенова"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KNB"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T009",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2012",
+  "year": 2012,
+  "asset": "KazPetroDrilling",
+  "stake": "",
+  "sellers": [
+   "Я. Цхай"
+  ],
+  "buyers": [
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Я. Цхай"
+  ],
+  "buyers_listed": [
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Ракишев"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FRAK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T010",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2013",
+  "year": 2013,
+  "asset": "АТФ Банк",
+  "stake": "",
+  "sellers": [
+   "UniCredit"
+  ],
+  "buyers": [
+   "Есенов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Есенов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Есенов"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "F13",
+   "FATF"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T011",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2013-11",
+  "year": 2013,
+  "asset": "ERG / ENRC",
+  "stake": "",
+  "sellers": [
+   "Вл. Ким"
+  ],
+  "buyers": [
+   "Ибрагимовы"
+  ],
+  "sellers_listed": [
+   "Вл. Ким"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Ибрагимовы"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KKZ13"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T012",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2014-07-04",
+  "year": 2014,
+  "asset": "БТА Банк",
+  "stake": "",
+  "sellers": [
+   "Самрук-Қазына"
+  ],
+  "buyers": [
+   "Субханбердин",
+   "Ракишев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Субханбердин",
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Субханбердин",
+   "Ракишев"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FSUB"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T013",
+  "move": "государство → участник"
+ },
+ {
+  "date": "2015",
+  "year": 2015,
+  "asset": "Казкоммерцбанк",
+  "stake": "",
+  "sellers": [
+   "Субханбердин",
+   "Нуриева"
+  ],
+  "buyers": [
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Субханбердин",
+   "Нуриева"
+  ],
+  "buyers_listed": [
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Ракишев"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FKKB",
+   "FNUP"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T014",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2016-04",
+  "year": 2016,
+  "asset": "Нурбанк",
+  "stake": "",
+  "sellers": [
+   "Софья Сарсенова"
+  ],
+  "buyers": [
+   "Сарсеновы"
+  ],
+  "sellers_listed": [
+   "Софья Сарсенова"
+  ],
+  "buyers_listed": [
+   "Сарсеновы"
+  ],
+  "recipient": "внутри семьи",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Сарсеновы"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FSAR"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T015",
+  "move": "внутри семьи"
+ },
+ {
+  "date": "2016-07",
+  "year": 2016,
+  "asset": "24,5% «Казахтелекома»",
+  "stake": "продажа",
+  "sellers": [
+   "Нуриева"
+  ],
+  "buyers": [
+   "Клебанов"
+  ],
+  "sellers_listed": [
+   "Нуриева"
+  ],
+  "buyers_listed": [
+   "Клебанов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Клебанов"
+  ],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F17G",
+   "BNTK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T016",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2016–2017",
+  "year": 2016,
+  "asset": "«Алиби», Казинвестбанк",
+  "stake": "пресса пишет, что холдинг идёт к банкротству; итог не прочитан",
+  "sellers": [
+   "Тлеубаев"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Тлеубаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "EXGR",
+   "F17C"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T017",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2017-01",
+  "year": 2017,
+  "asset": "«Азия Авто»",
+  "stake": "9,99% получила «Цесна»",
+  "sellers": [
+   "Балушкин"
+  ],
+  "buyers": [
+   "Джаксыбековы"
+  ],
+  "sellers_listed": [
+   "Балушкин"
+  ],
+  "buyers_listed": [
+   "Джаксыбековы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Джаксыбековы"
+  ],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F17C"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T018",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2017-05",
+  "year": 2017,
+  "asset": "Magnum",
+  "stake": "",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вяч. Ким"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FVK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T019",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2017-07",
+  "year": 2017,
+  "asset": "Казкоммерцбанк",
+  "stake": "",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "AIRK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T020",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2017-11",
+  "year": 2017,
+  "asset": "Bank RBK",
+  "stake": "",
+  "sellers": [
+   "Идрисов",
+   "Аблазимов"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Идрисов",
+   "Аблазимов"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вл. Ким"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FRBK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T021",
+  "move": "участник → участник"
+ },
+ {
+  "date": "к 2017",
+  "year": 2017,
+  "asset": "«Казэкспортастык»",
+  "stake": "пресса пишет, что холдинг идёт к банкротству; итог не прочитан",
+  "sellers": [
+   "Молдабеков"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Молдабеков"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "EXGR",
+   "F17C"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T022",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "после 2017",
+  "year": 2017,
+  "asset": "85,53% Midas Telecom и 18% «Мобайл Телеком-Сервис»",
+  "stake": "дальнейшее не найдено",
+  "sellers": [
+   "Нуриева"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Нуриева"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F17G"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T023",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2018",
+  "year": 2018,
+  "asset": "41,38% Банка ЦентрКредит",
+  "stake": "куплено в 2017 году, продано через год",
+  "sellers": [
+   "Джаксыбековы"
+  ],
+  "buyers": [
+   "Байсеитов",
+   "В. Ли"
+  ],
+  "sellers_listed": [
+   "Джаксыбековы"
+  ],
+  "buyers_listed": [
+   "Байсеитов",
+   "В. Ли"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Байсеитов"
+  ],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F17C",
+   "CZTS"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T024",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2018",
+  "year": 2018,
+  "asset": "«Иволга-Холдинг»",
+  "stake": "банкротство",
+  "sellers": [
+   "Розинов"
+  ],
+  "buyers": [
+   "«Олжа Агро» и другие компании"
+  ],
+  "sellers_listed": [
+   "Розинов"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "IVWK"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T025",
+  "move": "участник → другой частный"
+ },
+ {
+  "date": "2018",
+  "year": 2018,
+  "asset": "Казахтелеком",
+  "stake": "",
+  "sellers": [
+   "Клебанов"
+  ],
+  "buyers": [
+   "Сатыбалды"
+  ],
+  "sellers_listed": [
+   "Клебанов"
+  ],
+  "buyers_listed": [
+   "Сатыбалды"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Сатыбалды"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "AZSAT"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T026",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2018-08",
+  "year": 2018,
+  "asset": "ЦАТЭК",
+  "stake": "",
+  "sellers": [
+   "Амирханов"
+  ],
+  "buyers": [
+   "Клебанов",
+   "С. Кан"
+  ],
+  "sellers_listed": [
+   "Амирханов"
+  ],
+  "buyers_listed": [
+   "Клебанов",
+   "С. Кан"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Клебанов",
+   "С. Кан"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "CAP18"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T027",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2018–2019",
+  "year": 2018,
+  "asset": "Цеснабанк",
+  "stake": "государство купило проблемные кредиты на 450 млрд ₸, затем банк перешёл новому владельцу и вошёл в Jusan",
+  "sellers": [
+   "Джаксыбековы"
+  ],
+  "buyers": [
+   "будущий Jusan Bank"
+  ],
+  "sellers_listed": [
+   "Джаксыбековы"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "CZTS"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T028",
+  "move": "участник → другой частный"
+ },
+ {
+  "date": "2019-05",
+  "year": 2019,
+  "asset": "Улытау Нан",
+  "stake": "не названа",
+  "sellers": [
+   "Е. Нигматулин и другой совладелец"
+  ],
+  "buyers": [
+   "Огай"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Огай"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T029",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2020-12",
+  "year": 2020,
+  "asset": "Участки Карабау и Балкудук",
+  "stake": "право недропользования",
+  "sellers": [
+   "государство"
+  ],
+  "buyers": [
+   "Сейтжановы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сейтжановы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "548,9 млн ₸ за два",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Сейтжановы"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T030",
+  "move": "государство → участник"
+ },
+ {
+  "date": "2020-12-28",
+  "year": 2020,
+  "asset": "Bank Kassa Nova",
+  "stake": "",
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KURKN",
+   "SEC8K20"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T031",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2021-02",
+  "year": 2021,
+  "asset": "Алтыналмас",
+  "stake": "8%",
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Д. Канашев и И. Ветиул"
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T032",
+  "move": "участник → другой частный"
+ },
+ {
+  "date": "2021-05-25",
+  "year": 2021,
+  "asset": "Казфосфат",
+  "stake": "",
+  "sellers": [
+   "Есенов",
+   "А. Есім"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов",
+   "А. Есім"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вл. Ким"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FESI"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T033",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2021-06",
+  "year": 2021,
+  "asset": "ГК «Бенкала»",
+  "stake": "43,27%",
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Amros Group B.V."
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": "$14,97 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "Конечный владелец покупателя не назван",
+  "in_forbes_reviews": true,
+  "id": "T034",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2021-07",
+  "year": 2021,
+  "asset": "Вираж Караганда Сервис",
+  "stake": "100%",
+  "sellers": [
+   "Е. Нигматулин"
+  ],
+  "buyers": [
+   "Огай"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Огай"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Огай"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T035",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2021-10",
+  "year": 2021,
+  "asset": "SapaInvestment",
+  "stake": "доля",
+  "sellers": [
+   "С. Омаров"
+  ],
+  "buyers": [
+   "Сейтжановы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сейтжановы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Сейтжановы"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T036",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2021-10",
+  "year": 2021,
+  "asset": "ГК «Бенкала»",
+  "stake": "26,73%",
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Amros Group B.V."
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": "$9,46 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "Та же компания",
+  "in_forbes_reviews": true,
+  "id": "T037",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2021-12-10",
+  "year": 2021,
+  "asset": "КазАзот",
+  "stake": "85% простых акций",
+  "sellers": [
+   "Т. Кулибаев",
+   "Идрисов",
+   "Достыбаев"
+  ],
+  "buyers": [
+   "ТОО Kazakhstan Petrochemicals"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Идрисов",
+   "Достыбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "RBKZ"
+  ],
+  "note": "Конечный владелец покупателя не назван",
+  "in_forbes_reviews": false,
+  "id": "T038",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2022",
+  "year": 2022,
+  "asset": "15% «РТС Деко»",
+  "stake": "продажа",
+  "sellers": [
+   "Каппарова"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Каппарова"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F24A"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T039",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2022",
+  "year": 2022,
+  "asset": "28% «Казахтелекома»",
+  "stake": "безвозмездно передано государству",
+  "sellers": [
+   "Сатыбалды"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Сатыбалды"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F22A"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T040",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2022",
+  "year": 2022,
+  "asset": "PayBox Technologies",
+  "stake": "100%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$11,5 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T041",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2022",
+  "year": 2022,
+  "asset": "Ticketon Events",
+  "stake": "100%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$3 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T042",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2022",
+  "year": 2022,
+  "asset": "Лондон-Алматы",
+  "stake": "100%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$16,3 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T043",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2022-01",
+  "year": 2022,
+  "asset": "Порт Витино",
+  "stake": "90%",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Владимир Голубев, холдинг «Адамант»"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D22"
+  ],
+  "note": "Актив был у БТА Банка",
+  "in_forbes_reviews": true,
+  "id": "T044",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2022-03",
+  "year": 2022,
+  "asset": "Галаз и Компания",
+  "stake": "99,9%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "20,5 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T045",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2022-04",
+  "year": 2022,
+  "asset": "СП «Жетымшокы»",
+  "stake": "60%",
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "2,3 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вл. Ким"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "Покупатель — «Корпорация Казахмыс», отчёт Kazakhmys Copper",
+  "in_forbes_reviews": true,
+  "id": "T046",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2022-06",
+  "year": 2022,
+  "asset": "Petrosun",
+  "stake": "49%",
+  "sellers": [
+   "Т. Кулибаев"
+  ],
+  "buyers": [
+   "КазМунайГаз"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "1 ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXNG"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T047",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2022-06",
+  "year": 2022,
+  "asset": "Люкс Сервис KZ",
+  "stake": "50%",
+  "sellers": [
+   "EBF Investment, структура «Елбасы фонда»"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "1,3 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вл. Ким"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T048",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2022-11–2023-04",
+  "year": 2022,
+  "asset": "Инвестиционный дом Fincraft",
+  "stake": "50%",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "7 физических лиц"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "Список акционеров KASE на 19.04.2023",
+  "in_forbes_reviews": true,
+  "id": "T049",
+  "move": "участник → другой частный"
+ },
+ {
+  "date": "после 2022",
+  "year": 2022,
+  "asset": "ПХСНГ",
+  "stake": "50%",
+  "sellers": [
+   "Т. Кулибаев"
+  ],
+  "buyers": [
+   "Атырауский НПЗ"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "по суду",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXNG"
+  ],
+  "note": "Дата решения не названа; источник автора проверить нельзя",
+  "in_forbes_reviews": false,
+  "id": "T050",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2023",
+  "year": 2023,
+  "asset": "Allur",
+  "stake": "",
+  "sellers": [
+   "Ю. Цхай"
+  ],
+  "buyers": [
+   "Лаврентьев"
+  ],
+  "sellers_listed": [
+   "Ю. Цхай"
+  ],
+  "buyers_listed": [
+   "Лаврентьев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FLAV"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T051",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2023",
+  "year": 2023,
+  "asset": "Qarmet, бывший ArcelorMittal Temirtau",
+  "stake": "100%",
+  "sellers": [
+   "ArcelorMittal, через государственную компанию"
+  ],
+  "buyers": [
+   "Лаврентьев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Лаврентьев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "EXP2",
+   "P25",
+   "FQAR"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T052",
+  "move": "государство → участник"
+ },
+ {
+  "date": "2023",
+  "year": 2023,
+  "asset": "Российская часть Freedom Holding",
+  "stake": "100%",
+  "sellers": [
+   "Турлов"
+  ],
+  "buyers": [
+   "покупатель в тексте не назван"
+  ],
+  "sellers_listed": [
+   "Турлов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": "$33 млн и обязательства",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T053",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2023",
+  "year": 2023,
+  "asset": "Текелийский горно-перерабатывающий комплекс",
+  "stake": "100%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Сарсеновы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сарсеновы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Сарсеновы"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "FAM26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T054",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2023-04",
+  "year": 2023,
+  "asset": "Aviata и Chocotravel",
+  "stake": "100%",
+  "sellers": [
+   "Chocofamily"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$32,3 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "D23"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T055",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "Phystech II",
+  "stake": "100%",
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "Минфин"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "соглашение со следствием",
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXNG"
+  ],
+  "note": "По оценке — 35,4 млрд ₸",
+  "in_forbes_reviews": false,
+  "id": "T056",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "Азия Газ Чунджа",
+  "stake": "не названа",
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "Минфин"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "соглашение со следствием",
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXNG"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T057",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "КазТурбоРемонт",
+  "stake": "не названа",
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "возврат государству оспаривается в самой статье"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": "соглашение со следствием",
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXNG"
+  ],
+  "note": "Автор пишет о возврате, эксперт там же — что завод остался частным",
+  "in_forbes_reviews": false,
+  "id": "T058",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2023-12",
+  "year": 2023,
+  "asset": "Казахский институт нефти и газа",
+  "stake": "50%",
+  "sellers": [
+   "К. Кан"
+  ],
+  "buyers": [
+   "С. Кан"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "С. Кан"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "С. Кан"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T059",
+  "move": "другой → участник"
+ },
+ {
+  "date": "к 2023",
+  "year": 2023,
+  "asset": "доля в KAZ Minerals",
+  "stake": "постепенная продажа",
+  "sellers": [
+   "Владислав Ким"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Владислав Ким"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "F23A"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T060",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2024",
+  "year": 2024,
+  "asset": "AltynEx",
+  "stake": "100 → 28,6%",
+  "sellers": [
+   "Сарсеновы"
+  ],
+  "buyers": [
+   "несколько акционеров, среди них Идрисов"
+  ],
+  "sellers_listed": [
+   "Сарсеновы"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "FAM26",
+   "P25"
+  ],
+  "note": "Кому досталась какая доля, не сказано",
+  "in_forbes_reviews": true,
+  "id": "T061",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2024",
+  "year": 2024,
+  "asset": "TNS+",
+  "stake": "49%",
+  "sellers": [
+   "Veon"
+  ],
+  "buyers": [
+   "А. Утемуратов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "А. Утемуратов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "$137,5 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T062",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2024",
+  "year": 2024,
+  "asset": "Отель «Думан»",
+  "stake": "100%",
+  "sellers": [
+   "Д. Назарбаева"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Д. Назарбаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "возврат приватизированного",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "FDN",
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T063",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2024-01",
+  "year": 2024,
+  "asset": "Kaspi.kz",
+  "stake": "часть пакета",
+  "sellers": [
+   "Вяч. Ким"
+  ],
+  "buyers": [
+   "размещение на NASDAQ"
+  ],
+  "sellers_listed": [
+   "Вяч. Ким"
+  ],
+  "buyers_listed": [],
+  "recipient": "публичный рынок",
+  "price": "$334,4 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T064",
+  "move": "участник → публичный рынок"
+ },
+ {
+  "date": "2024-01",
+  "year": 2024,
+  "asset": "Отдел стройматериалов Alina",
+  "stake": "75%",
+  "sellers": [
+   "Балфанбаев"
+  ],
+  "buyers": [
+   "Nippon Paint"
+  ],
+  "sellers_listed": [
+   "Балфанбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25",
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T065",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2024-04",
+  "year": 2024,
+  "asset": "Halyk Bank Кыргызстан",
+  "stake": "100%",
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "Карибжанов"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [
+   "Карибжанов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "15,66 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Карибжанов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "Продавец — Народный банк, аудированный отчёт за 2024 год",
+  "in_forbes_reviews": true,
+  "id": "T066",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2024-05",
+  "year": 2024,
+  "asset": "Оператор аэропорта Сары-Арка",
+  "stake": "60%",
+  "sellers": [
+   "Ерлан Оспанов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T067",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2024-09-17",
+  "year": 2024,
+  "asset": "Шубарколь Премиум",
+  "stake": "100%",
+  "sellers": [
+   "Т. Кулибаев",
+   "Раушан Сагдиева"
+  ],
+  "buyers": [
+   "Ибрагимовы",
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Раушан Сагдиева"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы",
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": true,
+  "buyer_listed_before": [
+   "Ибрагимовы",
+   "Ракишев"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "SHPR",
+   "P25"
+  ],
+  "note": "Доли куплены пополам; среди продавцов есть и лицо вне рейтингов",
+  "in_forbes_reviews": true,
+  "id": "T068",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2024-12",
+  "year": 2024,
+  "asset": "Актюбинский завод нефтяного оборудования",
+  "stake": "58,3%",
+  "sellers": [
+   "Идрисов"
+  ],
+  "buyers": [
+   "Kazmetalinvest"
+  ],
+  "sellers_listed": [
+   "Идрисов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "Владелец покупателя не назван",
+  "in_forbes_reviews": true,
+  "id": "T069",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2024-12",
+  "year": 2024,
+  "asset": "Казахтелеком",
+  "stake": "",
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KURKT"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T070",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "5% abr+",
+  "stake": "5%",
+  "sellers": [
+   "А. Байтасов"
+  ],
+  "buyers": [
+   "Bank RBK"
+  ],
+  "sellers_listed": [
+   "А. Байтасов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "Кто владел банком в 2025 году, здесь не проверялось",
+  "in_forbes_reviews": true,
+  "id": "T071",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "IL-TOV",
+  "stake": "100%",
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Толукпаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Толукпаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "2,1 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Толукпаев"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T072",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "RG Gold",
+  "stake": "доля группы",
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Zijin Gold"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": "$1,2 млрд, предварительно",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T073",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "Railverse",
+  "stake": "100%",
+  "sellers": [
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "покупатель не назван"
+  ],
+  "sellers_listed": [
+   "Н. Алиев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T074",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "«Рядом»",
+  "stake": "100%",
+  "sellers": [
+   "Choco"
+  ],
+  "buyers": [
+   "Томский"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Томский"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Томский"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T075",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2025",
+  "year": 2025,
+  "asset": "Меломан-Марвин",
+  "stake": "",
+  "sellers": [
+   "Дериглазов"
+  ],
+  "buyers": [
+   "Итемгенов"
+  ],
+  "sellers_listed": [
+   "Дериглазов"
+  ],
+  "buyers_listed": [
+   "Итемгенов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Итемгенов"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "F26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T076",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "Aitas KZ",
+  "stake": "14,34%",
+  "sellers": [
+   "Baiterek Venture Fund и AOM Rail"
+  ],
+  "buyers": [
+   "Толукпаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Толукпаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "18,9 млрд ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Толукпаев"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T077",
+  "move": "государство → участник"
+ },
+ {
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "JFood Kazakhstan, бывший «Цеста-Астык»",
+  "stake": "100%",
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Алагузов"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Алагузов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Алагузов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "Раньше актив корпорации «Цесна» Джаксыбековых",
+  "in_forbes_reviews": true,
+  "id": "T078",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "КБТУ",
+  "stake": "100%",
+  "sellers": [
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": "национализация",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25",
+   "FDK"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T079",
+  "move": "участник → государство"
+ },
+ {
+  "date": "2025-03",
+  "year": 2025,
+  "asset": "Burger King Казахстан",
+  "stake": "франшиза",
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Султангазин"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [
+   "Султангазин"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Султангазин"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "Покупатель — компания, связанная с Султангазиным. Второй продавец — Ануар Утемуратов, в рейтингах его нет",
+  "in_forbes_reviews": true,
+  "id": "T080",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-04",
+  "year": 2025,
+  "asset": "ARK Petroleum",
+  "stake": "50%",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "С. Кожахметов и Р. Асамбаев через компании"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25",
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T081",
+  "move": "участник → другой частный"
+ },
+ {
+  "date": "2025-04",
+  "year": 2025,
+  "asset": "Майнкаинзолото",
+  "stake": "100%",
+  "sellers": [
+   "Rense Enterprises, Кипр"
+  ],
+  "buyers": [
+   "Джуманбаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Джуманбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Джуманбаев"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T082",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2025-04-30",
+  "year": 2025,
+  "asset": "ASTEL",
+  "stake": "",
+  "sellers": [
+   "Абдрахманов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FAST"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T083",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2025-07",
+  "year": 2025,
+  "asset": "Jusan / Alatau City Bank",
+  "stake": "",
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вяч. Ким"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KAPAC"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T084",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-08",
+  "year": 2025,
+  "asset": "Sky Mobile",
+  "stake": "доля группы",
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Eldik Bank, Кыргызстан"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T085",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2025-08",
+  "year": 2025,
+  "asset": "Unit Telecom",
+  "stake": "",
+  "sellers": [
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "Есенов"
+  ],
+  "sellers_listed": [
+   "Н. Алиев"
+  ],
+  "buyers_listed": [
+   "Есенов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Есенов"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "F26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T086",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-10",
+  "year": 2025,
+  "asset": "Kcell (KC Holding)",
+  "stake": "",
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Вяч. Ким"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "F26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T087",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-10",
+  "year": 2025,
+  "asset": "Tenge Bank, Узбекистан",
+  "stake": "49%",
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "акционеры Click"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": "$60,76 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "BNK25"
+  ],
+  "note": "Продавец — Народный банк",
+  "in_forbes_reviews": true,
+  "id": "T088",
+  "move": "участник → иностранная компания"
+ },
+ {
+  "date": "2025-11",
+  "year": 2025,
+  "asset": "Halyk Bank",
+  "stake": "7,5%",
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "вторичное размещение"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "публичный рынок",
+  "price": "$475,4 млн",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "BNK25",
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T089",
+  "move": "участник → публичный рынок"
+ },
+ {
+  "date": "2025-11",
+  "year": 2025,
+  "asset": "Шубарколь Премиум",
+  "stake": "50%",
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Ибрагимовы"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Ибрагимовы"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26",
+   "FAM26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T090",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2025-12",
+  "year": 2025,
+  "asset": "Home Credit Bank",
+  "stake": "100%",
+  "sellers": [
+   "PPF и И. Шмейц"
+  ],
+  "buyers": [
+   "Б. Утемуратов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Б. Утемуратов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Б. Утемуратов"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "BNK25"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T091",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2025-12-05",
+  "year": 2025,
+  "asset": "Корпорация Казахмыс",
+  "stake": "",
+  "sellers": [
+   "Вл. Ким",
+   "Огай"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Вл. Ким",
+   "Огай"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Артыкбаев"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "KAPKC"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T092",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2026",
+  "year": 2026,
+  "asset": "ФК «Актобе»",
+  "stake": "100%",
+  "sellers": [
+   "государство"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": "364 млн ₸",
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Артыкбаев"
+  ],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T093",
+  "move": "государство → участник"
+ },
+ {
+  "date": "2026-04",
+  "year": 2026,
+  "asset": "Kcell (KC Holding)",
+  "stake": "",
+  "sellers": [
+   "Вяч. Ким"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Вяч. Ким"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Артыкбаев"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "F26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T094",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2026-04",
+  "year": 2026,
+  "asset": "ТРЦ ADK River",
+  "stake": "100%",
+  "sellers": [
+   "Чукреев"
+  ],
+  "buyers": [
+   "покупатель не назван"
+  ],
+  "sellers_listed": [
+   "Чукреев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "обзоры Forbes",
+  "source_ids": [
+   "P26"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T095",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "2026-05-23",
+  "year": 2026,
+  "asset": "ERG",
+  "stake": "39,3%",
+  "sellers": [
+   "П. Шодиев и наследники А. Машкевича"
+  ],
+  "buyers": [
+   "Муталип"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Муталип"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Муталип"
+  ],
+  "route": "статья о сделке",
+  "source_ids": [
+   "EXP2"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T096",
+  "move": "другой → участник"
+ },
+ {
+  "date": "2026-08-03",
+  "year": 2026,
+  "asset": "Unit Telecom",
+  "stake": "",
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [
+   "Турлов"
+  ],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "FTTK",
+   "KURTK"
+  ],
+  "note": "",
+  "in_forbes_reviews": true,
+  "id": "T097",
+  "move": "участник → участник"
+ },
+ {
+  "date": "2026-09",
+  "year": 2026,
+  "asset": "Казахтелеком",
+  "stake": "",
+  "sellers": [
+   "Артыкбаев"
+  ],
+  "buyers": [
+   "Самрук-Қазына"
+  ],
+  "sellers_listed": [
+   "Артыкбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "price": null,
+  "seller_group_left": false,
+  "any_seller_left": false,
+  "buyer_listed_before": [],
+  "route": "реестр прежних версий",
+  "source_ids": [
+   "NBKT"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T098",
+  "move": "участник → государство"
+ },
+ {
+  "date": "",
+  "year": null,
+  "asset": "Meridian Capital",
+  "stake": "назван совладельцем на 2006 год; дальнейшее не найдено",
+  "sellers": [
+   "Субханбердин"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Субханбердин"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "OCMC"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T099",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "",
+  "year": null,
+  "asset": "Meridian Capital",
+  "stake": "назван совладельцем на 2006 год; после 2014 года в списке нет, стоимость не раскрыта",
+  "sellers": [
+   "Алшинбаев"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Алшинбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "OCMC"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T100",
+  "move": "участник → получатель не установлен"
+ },
+ {
+  "date": "",
+  "year": null,
+  "asset": "Meridian Capital",
+  "stake": "назван совладельцем на 2006 год; после 2015 года в списке нет, стоимость не раскрыта",
+  "sellers": [
+   "Фельд"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Фельд"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "price": null,
+  "seller_group_left": true,
+  "any_seller_left": true,
+  "buyer_listed_before": [],
+  "route": "поиск по бывшим участникам",
+  "source_ids": [
+   "OCMC"
+  ],
+  "note": "",
+  "in_forbes_reviews": false,
+  "id": "T101",
+  "move": "участник → получатель не установлен"
+ }
+]

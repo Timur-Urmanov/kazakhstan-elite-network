@@ -1,0 +1,3717 @@
+[
+ {
+  "person": "Сагат Тугельбаев",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "1992-02-07",
+  "end": "1994-10-14",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Равиль Чердабаев",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "1994-10-16",
+  "end": "1999-02-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Имангали Тасмагамбетов",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "1999-02-18",
+  "end": "2000-12-16",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Серикбек Даукеев",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2000-12-18",
+  "end": "2002-04-03",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Аслан Мусин",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2002-04-03",
+  "end": "2006-10-04",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Бергей Рыскалиев",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2006-10-04",
+  "end": "2012-08-15",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Бактыкожа Измухамбетов",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2012-08-15",
+  "end": "2016-03-24",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "переназначение",
+  "document": "пересказ указа; дата не видна, 2014–2015",
+  "source_ids": [
+   "WAAT",
+   "KP15"
+  ]
+ },
+ {
+  "person": "Нурлан Ногаев",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2016-03-26",
+  "end": "2019-12-18",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "в должности",
+  "document": "приложение к указу, 2019-06",
+  "source_ids": [
+   "WAAT",
+   "KP19"
+  ]
+ },
+ {
+  "person": "Махамбет Досмухамбетов",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2019-12-18",
+  "end": "2022-04-07",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "назначение",
+  "document": "цитата указа, 2019-12",
+  "source_ids": [
+   "WAAT",
+   "PMDO"
+  ]
+ },
+ {
+  "person": "Серик Шапкенов",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2022-04-07",
+  "end": "2026-07-17",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAT"
+  ]
+ },
+ {
+  "person": "Болат Акчулаков",
+  "office": "аким",
+  "organisation": "Атырауская область",
+  "start": "2026-07-17",
+  "end": null,
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "назначение",
+  "document": "указ № 1369, 2026-07-17",
+  "source_ids": [
+   "WAAT",
+   "KP1369"
+  ]
+ },
+ {
+  "person": "Фёдор Новиков",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "1992-02-12",
+  "end": "1993-11-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Ляззат Киинов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "1993-11-18",
+  "end": "1995-09-29",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Вячеслав Левитин",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "1995-09-29",
+  "end": "1997-12-04",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Николай Баев",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "1997-12-04",
+  "end": "1999-02-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Ляззат Киинов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "1999-02-18",
+  "end": "2002-02-20",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Болат Палымбетов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2002-02-20",
+  "end": "2006-01-24",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Крымбек Кушербаев",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2006-01-24",
+  "end": "2011-12-22",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Бауржан Мухамеджанов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2011-12-22",
+  "end": "2013-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Алик Айдарбаев",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2013-01-18",
+  "end": "2017-03-14",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Ералы Тугжанов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2017-03-14",
+  "end": "2019-06-13",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Серикбай Трумов",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2019-06-13",
+  "end": "2021-09-07",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Нурлан Ногаев",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2021-09-07",
+  "end": "2024-05-16",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Нурдаулет Килыбай",
+  "office": "аким",
+  "organisation": "Мангистауская область",
+  "start": "2024-05-17",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAMA"
+  ]
+ },
+ {
+  "person": "Асыгат Жабагин",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "1992-02-10",
+  "end": "1993-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Даниал Ахметов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "1993-01-19",
+  "end": "1997-12-19",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Галымжан Жакиянов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "1997-12-19",
+  "end": "2001-11-21",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Даниал Ахметов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2001-11-21",
+  "end": "2003-06-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Кайрат Нурпеисов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2003-06-14",
+  "end": "2008-09-30",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Бакытжан Сагинтаев",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2008-09-30",
+  "end": "2012-01-20",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Ерлан Арын",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2012-01-20",
+  "end": "2013-12-20",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Канат Бозумбаев",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2013-12-20",
+  "end": "2016-03-25",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "освобождение",
+  "document": "официальное сообщение, 2016-03",
+  "source_ids": [
+   "WAPA",
+   "KPBZ"
+  ]
+ },
+ {
+  "person": "Булат Бакауов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2016-03-25",
+  "end": "2020-01-21",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Абылкаир Скаков",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2020-01-21",
+  "end": "2022-12-01",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Асаин Байханов",
+  "office": "аким",
+  "organisation": "Павлодарская область",
+  "start": "2022-12-07",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAPA"
+  ]
+ },
+ {
+  "person": "Шалбай Кулмаханов",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "1992-02-11",
+  "end": "1993-11-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Савелий Пачин",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "1993-11-18",
+  "end": "1995-09-29",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Аслан Мусин",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "1995-09-29",
+  "end": "2002-04-03",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Ермек Имантаев",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2002-04-03",
+  "end": "2004-07-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Елеусин Сагындыков",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2004-07-10",
+  "end": "2011-07-22",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Архимед Мухамбетов",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2011-07-22",
+  "end": "2015-09-11",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "переназначение",
+  "document": "пересказ указа; дата не видна, 2014–2015",
+  "source_ids": [
+   "WAAK",
+   "KP15"
+  ]
+ },
+ {
+  "person": "Бердибек Сапарбаев",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2015-09-11",
+  "end": "2019-02-25",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "Ондасын Уразалин",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2019-02-25",
+  "end": "2022-08-31",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "в должности",
+  "document": "приложение к указу, 2019-06",
+  "source_ids": [
+   "WAAK",
+   "KP19"
+  ]
+ },
+ {
+  "person": "Ералы Тугжанов",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2022-08-31",
+  "end": "2023-09-05",
+  "status": "подтверждено указом или официальным сообщением",
+  "confirmed_part": "освобождение",
+  "document": "указ, 2023-09",
+  "source_ids": [
+   "WAAK",
+   "KPYX"
+  ]
+ },
+ {
+  "person": "Асхат Шахаров",
+  "office": "аким",
+  "organisation": "Актюбинская область",
+  "start": "2023-09",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAAK"
+  ]
+ },
+ {
+  "person": "А. Есимов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2008-04-04",
+  "end": "2015-08-09",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAKA"
+  ]
+ },
+ {
+  "person": "А. Есимов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2017-12",
+  "end": "2021-03",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK",
+   "ULSK",
+   "FESI"
+  ]
+ },
+ {
+  "person": "Абаев Даурен",
+  "office": "Министр",
+  "organisation": "Министерство информации и коммуникаций",
+  "start": "2016-05",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Абдикадиров",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1991",
+  "end": "1992-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Абдрахимов Габидулла",
+  "office": "Аким",
+  "organisation": "Шымкент",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Абдрахманов Кайрат",
+  "office": "Министр",
+  "organisation": "МИД",
+  "start": null,
+  "end": "2018-12-26",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Абдуллаев Калык",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08-31",
+  "end": "1992-07",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Абдыгалиулы Берик",
+  "office": "Аким",
+  "organisation": "Улытау",
+  "start": "2022-06-11",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Абильсиитов Галым",
+  "office": "Министр науки и новых технологий",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1994-08",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Абильсиитов Галым",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-10-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Абишев Сыздык",
+  "office": "Министр внешнеэкономических связей",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-12",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Абишев Сыздык",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-22",
+  "end": "1994-06-13",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Аблязов",
+  "office": "Министр энергетики, индустрии и торговли",
+  "organisation": "Минэнерго",
+  "start": "1998",
+  "end": "1999",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "BNEWS"
+  ]
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Данияр Абулгазин: вице-министр, глава Комитета госимущества и приватизации в 1999–2000",
+  "organisation": "Минфин",
+  "start": "1995",
+  "end": "2000",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INABU"
+  ]
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Управляющий директор",
+  "organisation": "КазМунайГаз",
+  "start": "2004-01",
+  "end": "2007",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INABU"
+  ]
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Управляющий директор",
+  "organisation": "Самрук-Қазына",
+  "start": "2010",
+  "end": "2012",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "IBABU"
+  ]
+ },
+ {
+  "person": "Абылкасымова Мадина",
+  "office": "Министр",
+  "organisation": "Министерство труда и социальной защиты",
+  "start": "2018-02",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Аймагамбетов Асхат",
+  "office": "Министр образования и науки",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Айтенов Мурат",
+  "office": "Аким",
+  "organisation": "Шымкент",
+  "start": "2020-01",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Айтимова Бырганым",
+  "office": "Министр по делам молодёжи",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-12-17",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Акишев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2015",
+  "end": "2019",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Аксакалов Кумар",
+  "office": "Аким",
+  "organisation": "Костанайская область",
+  "start": "2022-12-01",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Аксакалов Кумар",
+  "office": "Аким",
+  "organisation": "Северо-Казахстанская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Аманбаев Аксултан",
+  "office": "Министр здравоохранения",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990",
+  "end": "1992-04-28",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Атамкулов Бейбут",
+  "office": "Министр",
+  "organisation": "Министерство оборонной и аэрокосмической промышленности",
+  "start": "2016-10",
+  "end": "2018-12-26",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Атамкулов Бейбут",
+  "office": "Министр",
+  "organisation": "МИД",
+  "start": "2018-12-26",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Атамкулов Бейбут",
+  "office": "Министр индустрии",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Атамкулов Ерлан",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "2002",
+  "end": "2007",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "SPIK"
+  ]
+ },
+ {
+  "person": "Ашляев Серик",
+  "office": "Министр культуры",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-10-26",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Б. Утемуратов",
+  "office": "Помощник президента, секретарь Совбеза, управляющий делами",
+  "organisation": "Администрация президента",
+  "start": "1999",
+  "end": "2008",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPUT"
+  ]
+ },
+ {
+  "person": "Байбек",
+  "office": "Аким",
+  "organisation": "Алматы",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Байкенов Кадыр",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Байкенов Кадыр",
+  "office": "Министр энергетики и топливных ресурсов",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Байназаров",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1992",
+  "end": "1993",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Байханов Асаин",
+  "office": "Аким",
+  "organisation": "Павлодарская область",
+  "start": "2022-12-07",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Бакауов Булат",
+  "office": "Аким",
+  "organisation": "Павлодарская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Балаева Аида",
+  "office": "Министр информации",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Балгимбаев",
+  "office": "Первый президент компании",
+  "organisation": "Казахойл",
+  "start": "1997",
+  "end": "1997",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKMG"
+  ]
+ },
+ {
+  "person": "Балгимбаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1997-10-10",
+  "end": "1999-10-01",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Баталов Амандык",
+  "office": "Аким",
+  "organisation": "Алматинская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Бейсенов Саят",
+  "office": "Министр труда",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-03-14",
+  "end": "1993-11-24",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Бекбулатов Шамиль",
+  "office": "Министр автодорог",
+  "organisation": "Правительство 1991–1994",
+  "start": "1981-01",
+  "end": "1992-02-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Бекетаев Марат",
+  "office": "Министр",
+  "organisation": "Министерство юстиции",
+  "start": "2016-09-13",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Бекетаев Марат",
+  "office": "Министр юстиции",
+  "organisation": "Правительство, январь 2021",
+  "start": "2016-09-13",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Бектенов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2024-02-06",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Берсенев Михаил",
+  "office": "Министр внутренних дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-04",
+  "end": "1992-04-17",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Биртанов Елжан",
+  "office": "Министр",
+  "organisation": "Министерство здравоохранения",
+  "start": "2017-01-25",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Бишимбаев Куандык",
+  "office": "Министр",
+  "organisation": "Министерство национальной экономики",
+  "start": null,
+  "end": "2016-12-28",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Бозумбаев Канат",
+  "office": "Министр",
+  "organisation": "Минэнерго",
+  "start": "2016-03-25",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Булекпаев Ермаганбет",
+  "office": "Аким",
+  "organisation": "Карагандинская область",
+  "start": "2022-12",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "В. Школьник",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "2009",
+  "end": "2014",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Власов Иван",
+  "office": "Министр промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-02-25",
+  "end": "1992-02-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Д. Ахметов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2003-06-11",
+  "end": "2007-01-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Д. Ахметов",
+  "office": "Аким",
+  "organisation": "Восточно-Казахстанская область",
+  "start": "2014-11",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Д. Ахметов",
+  "office": "Аким",
+  "organisation": "Восточно-Казахстанская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Д. Назарбаева",
+  "office": "Вице-премьер",
+  "organisation": "Аппарат премьера",
+  "start": "2015",
+  "end": "2016",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDN"
+  ]
+ },
+ {
+  "person": "Д. Назарбаева",
+  "office": "Сенатор, с 2019 года спикер",
+  "organisation": "Сенат",
+  "start": "2016",
+  "end": "2020",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDN"
+  ]
+ },
+ {
+  "person": "Д. Сатыбалды",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2025-05-24",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "AIRA"
+  ]
+ },
+ {
+  "person": "Дамитов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1998",
+  "end": "1999",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Двуреченский Валентин",
+  "office": "Министр сельского хозяйства",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-12",
+  "end": "1992-02-07",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Девятко Василий",
+  "office": "Министр здравоохранения",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-04-28",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Дербисов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1992-11",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Джакишев",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "1998",
+  "end": "2001",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Джакишев",
+  "office": "Руководитель, второй период",
+  "organisation": "Казатомпром",
+  "start": "2002",
+  "end": "2009",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Джаксыбековы",
+  "office": "Адильбек Джаксыбеков — руководитель администрации",
+  "organisation": "Администрация президента",
+  "start": "2017",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "P17B"
+  ]
+ },
+ {
+  "person": "Дуйсенова Тамара",
+  "office": "Министр",
+  "organisation": "Министерство труда и социальной защиты",
+  "start": null,
+  "end": "2018-02",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Дунаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2004-04",
+  "end": "2006-01",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Советник премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1998-03",
+  "end": "1998",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INDO"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2003",
+  "end": "2004-04",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDO",
+   "WMF"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Заместитель премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "2017-08-29",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2019",
+  "end": "2022",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2022",
+  "end": "2025",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Заместитель руководителя",
+  "organisation": "Администрация президента",
+  "start": "2025",
+  "end": "2026",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "person": "Ежиков-Бабаханов Евгений",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1992-02-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Ержанов Галихан",
+  "office": "Министр юстиции",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-05",
+  "end": "1993-06-16",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Ермекбаев Нурлан",
+  "office": "Министр",
+  "organisation": "Министерство обороны",
+  "start": "2018-08",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Ермекбаев Нурлан",
+  "office": "Министр обороны",
+  "organisation": "Правительство, январь 2021",
+  "start": "2018-08",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Есенбаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1999",
+  "end": "2002-01",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Есенгарин Нигматжан",
+  "office": "Министр транспорта",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-02",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Жабагин Асыгат",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-09-01",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Жакупов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2023-04",
+  "end": "2026",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ]
+ },
+ {
+  "person": "Жамаубаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2020-05-18",
+  "end": "2024",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WJAM"
+  ]
+ },
+ {
+  "person": "Жамаубаев",
+  "office": "Министр финансов",
+  "organisation": "Правительство, январь 2021",
+  "start": "2020-05-18",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Жамаубаев",
+  "office": "Первый заместитель председателя",
+  "organisation": "Нацбанк",
+  "start": "2025-02-17",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WJAM"
+  ]
+ },
+ {
+  "person": "Жамишев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2007-11",
+  "end": "2013-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Жанасова Асель",
+  "office": "Председатель правления",
+  "organisation": "Казахстан темир жолы",
+  "start": null,
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSAUR"
+  ]
+ },
+ {
+  "person": "Жандосов",
+  "office": "Председатель, сменил Сембаева",
+  "organisation": "Нацбанк",
+  "start": "1996-01",
+  "end": "1998",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSEM",
+   "WNB"
+  ]
+ },
+ {
+  "person": "Жандосов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1999-01",
+  "end": "1999-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Жасузаков Сакен",
+  "office": "Министр",
+  "organisation": "Министерство обороны",
+  "start": null,
+  "end": "2018-08",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Желтиков Октябрь",
+  "office": "Министр торговли",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-06-05",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Жолдасбеков Мырзатай",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Жукеев Толеген",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-03-18",
+  "end": "1994-10-14",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Жумагалиев Аскар",
+  "office": "Министр",
+  "organisation": "Министерство оборонной и аэрокосмической промышленности",
+  "start": "2018-12-26",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Жумагалиев Аскар",
+  "office": "Заместитель премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": null,
+  "end": "2018-12-26",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Изтелеуов Бейсенбай",
+  "office": "Министр экономики",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01",
+  "end": "1994-02",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Ильин Юрий",
+  "office": "Министр по ЧС",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Иргалиев Асет",
+  "office": "Министр национальной экономики",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Исабаев Бейбит",
+  "office": "Аким",
+  "organisation": "Жетысу",
+  "start": "2022-06",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Исекешев Асет",
+  "office": "Аким",
+  "organisation": "Астана",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Кадырова Зауре",
+  "office": "Министр социальной защиты",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кажегельдин",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-12-18",
+  "end": "1994-10-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кажегельдин",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1994-10-12",
+  "end": "1997-10-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Калетаев Дархан",
+  "office": "Министр",
+  "organisation": "Министерство по делам религий и гражданского общества",
+  "start": "2018-04-04",
+  "end": "2018-07-03",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Карибжанов",
+  "office": "Управляющий директор",
+  "organisation": "КазМунайГаз",
+  "start": "2004",
+  "end": "2005",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TNKAR"
+  ]
+ },
+ {
+  "person": "Карибжанов Жанибек",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-06-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кармаков Владимир",
+  "office": "Министр энергетики и угольной промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Касабеков",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "2001",
+  "end": "2002",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Касымбек",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2026",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK"
+  ]
+ },
+ {
+  "person": "Касымбек Женис",
+  "office": "Министр",
+  "organisation": "Министерство по инвестициям и развитию",
+  "start": "2016-06",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Касымбек Женис",
+  "office": "Аким",
+  "organisation": "Астана",
+  "start": "2022-12",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Касымов Калмуханбет",
+  "office": "Министр",
+  "organisation": "МВД",
+  "start": null,
+  "end": "2019-02-12",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Келимбетов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2008",
+  "end": "2011",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK"
+  ]
+ },
+ {
+  "person": "Келимбетов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2013",
+  "end": "2015",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Койшыбаев Галымжан",
+  "office": "Руководитель канцелярии премьера",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-02",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Коржова",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2006-01",
+  "end": "2007-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Костюченко Вячеслав",
+  "office": "Министр промышленности и торговли",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кошанов Ерлан",
+  "office": "Аким",
+  "organisation": "Карагандинская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Кулагин Сергей",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-22",
+  "end": "1994-10-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кулекеев Жаксыбек",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "2007",
+  "end": "2008",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "SPIK"
+  ]
+ },
+ {
+  "person": "Кулибаев Аскар",
+  "office": "Министр строительства и жилья",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-09-20",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Кулмаханов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1994-06",
+  "end": "1997-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAKA"
+  ]
+ },
+ {
+  "person": "Кульгинов Алтай",
+  "office": "Аким",
+  "organisation": "Западно-Казахстанская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Кушербаев Крымбек",
+  "office": "Аким",
+  "organisation": "Кызылординская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Мамбетказиев Ережеп",
+  "office": "Министр образования",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-10-15",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Мамин",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "2008-04",
+  "end": "2016",
+  "status": "первичный документ",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "SPIK",
+   "KSAFF",
+   "INF21"
+  ]
+ },
+ {
+  "person": "Мамин",
+  "office": "Первый заместитель премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "2016-09-09",
+  "end": "2019-02-21",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Мамин",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2019-02-21",
+  "end": "2022-01-05",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Маржикпаев Ермек",
+  "office": "Аким",
+  "organisation": "Акмолинская область",
+  "start": "2019-03",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Марченко",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1999",
+  "end": "2004",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Марченко",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2009",
+  "end": "2013",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Масимов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2007-01-10",
+  "end": "2012-09-24",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM",
+   "AIRM"
+  ]
+ },
+ {
+  "person": "Масимов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2014-04-02",
+  "end": "2016-09-08",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM",
+   "AIRM"
+  ]
+ },
+ {
+  "person": "Медведев Святослав",
+  "office": "Министр экологии",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Мирзагалиев Магзум",
+  "office": "Министр экологии",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Мурзалин Малик",
+  "office": "Аким",
+  "organisation": "Акмолинская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Мусин Багдат",
+  "office": "Министр цифрового развития",
+  "organisation": "Правительство, январь 2021",
+  "start": "2020-09-02",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Мухамбетов Архимед",
+  "office": "Аким",
+  "organisation": "Костанайская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Мухамедиулы Арыстанбек",
+  "office": "Министр",
+  "organisation": "Министерство культуры и спорта",
+  "start": "2014-05",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Мырзахметов Аблай",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "1998",
+  "end": "2001",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "SPIK"
+  ]
+ },
+ {
+  "person": "Мырзахметов Аскар",
+  "office": "Аким",
+  "organisation": "Жамбылская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Президент компании",
+  "organisation": "КазТрансОйл",
+  "start": "1997-07",
+  "end": "1998",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Президент компании",
+  "organisation": "Казахойл",
+  "start": "1998-04",
+  "end": "1999",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Вице-министр",
+  "organisation": "Минэнерго",
+  "start": "1999",
+  "end": "2001",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Член совета директоров",
+  "organisation": "КазТрансОйл",
+  "start": "2000",
+  "end": "2001",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Председатель совета директоров",
+  "organisation": "Казатомпром",
+  "start": "2001",
+  "end": "2001",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Председатель правления",
+  "organisation": "Казатомпром",
+  "start": "2014",
+  "end": "2015",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Н. Назарбаев",
+  "office": "Президент",
+  "organisation": "Администрация президента",
+  "start": "1991",
+  "end": "2019",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNAZ"
+  ]
+ },
+ {
+  "person": "Налибаев Нурлыбек",
+  "office": "Аким",
+  "organisation": "Кызылординская область",
+  "start": "2022-04",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Ногаев Нурлан",
+  "office": "Министр энергетики",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-12-18",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Ногаев Нурлан",
+  "office": "Аким",
+  "organisation": "Мангистауская область",
+  "start": "2021-09",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Ногаев Нурлан",
+  "office": "Аким",
+  "organisation": "Атырауская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Нуржанов Булат",
+  "office": "Министр энергетики и электрификации",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-04",
+  "end": "1992-02-07",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Нуржигитов Нуржан",
+  "office": "Аким",
+  "organisation": "Жамбылская область",
+  "start": "2022-04",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Нуркадилов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1992",
+  "end": "1994",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAKA"
+  ]
+ },
+ {
+  "person": "Нурмагамбетов Сагадат",
+  "office": "Министр обороны",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-05-07",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Омаров Сапархан",
+  "office": "Министр сельского хозяйства",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-02-25",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Павлов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1994-10",
+  "end": "1998-02",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Павлов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2002-01",
+  "end": "2003-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Пирматов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2022",
+  "end": "2023",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Раимкулова Актоты",
+  "office": "Министр культуры и спорта",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-06-17",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Рахмадиев Еркегали",
+  "office": "Министр культуры",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-12",
+  "end": "1993-10-26",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "С. Ахметов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2012-09-24",
+  "end": "2014-04-02",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1998",
+  "end": "1999",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Министр нефти и газа",
+  "organisation": "Минэнерго",
+  "start": "2010-03-12",
+  "end": "2013-07-03",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMYN"
+  ]
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Председатель правления",
+  "organisation": "КазМунайГаз",
+  "start": "2013-07",
+  "end": "2018-11",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INMYN"
+  ]
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "2018-11-20",
+  "end": "2021-04-08",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INMYN",
+   "KAPSAU"
+  ]
+ },
+ {
+  "person": "Сагадиев Ерлан",
+  "office": "Министр",
+  "organisation": "Министерство образования и науки",
+  "start": "2016-02-10",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Сагинтаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2016-09-08",
+  "end": "2019-02-21",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Сайденов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2004",
+  "end": "2009",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Саламатин Альберт",
+  "office": "Министр промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-12-26",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сапаров Айдарбек",
+  "office": "Аким",
+  "organisation": "Северо-Казахстанская область",
+  "start": "2022-12-07",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Сапаров Бердыбек",
+  "office": "Аким",
+  "organisation": "Актюбинская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Сарсенбайулы Алтынбек",
+  "office": "Министр печати",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-20",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Саткалиев",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2021",
+  "end": "2023",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ]
+ },
+ {
+  "person": "Сатыбалды",
+  "office": "Вице-президент",
+  "organisation": "Казахойл",
+  "start": "2000",
+  "end": "2002",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKMG"
+  ]
+ },
+ {
+  "person": "Сатыбалды Дархан",
+  "office": "Аким",
+  "organisation": "Туркестанская область",
+  "start": "2022-08",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Саудабаев Канат",
+  "office": "Министр иностранных дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-04-18",
+  "end": "1994-10-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сауранбаев Нурлан",
+  "office": "Руководитель",
+  "organisation": "Казахстан темир жолы",
+  "start": "2021-04-08",
+  "end": "2025-06-30",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSAUR",
+   "KAPSAU"
+  ]
+ },
+ {
+  "person": "Сембаев",
+  "office": "Заместитель, затем первый заместитель премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1991",
+  "end": "1993",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSEM"
+  ]
+ },
+ {
+  "person": "Сембаев",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-10-16",
+  "end": "1992-02-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сембаев",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-06",
+  "end": "1993-12-17",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сембаев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1993-12-17",
+  "end": "1996-01-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSEM",
+   "WNB"
+  ]
+ },
+ {
+  "person": "Скляр Роман",
+  "office": "Вице-премьер",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-09-18",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Смагулов",
+  "office": "Советник премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1996",
+  "end": "2000",
+  "status": "слова участника",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "ASTGR"
+  ]
+ },
+ {
+  "person": "Смагулов",
+  "office": "Работа в государственной корпорации",
+  "organisation": "Продкорпорация",
+  "start": "1996",
+  "end": "2002",
+  "status": "слова участника",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "ASTGR"
+  ]
+ },
+ {
+  "person": "Смаилов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2018-09",
+  "end": "2020-05",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Смаилов",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-02",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Смаилов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2022-01-05",
+  "end": "2024-02-05",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Соболев Виктор",
+  "office": "Министр труда",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-11-24",
+  "end": "1994-10-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сосковец Олег",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-06",
+  "end": "1992-11-05",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Сулейменов Тимур",
+  "office": "Министр",
+  "organisation": "Министерство национальной экономики",
+  "start": "2016-12-28",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Сулейменов Тулеутай",
+  "office": "Министр иностранных дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-12",
+  "end": "1994-04",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Султангазиев Марат",
+  "office": "Аким",
+  "organisation": "Алматинская область",
+  "start": "2022-06",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Султанов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2013-11",
+  "end": "2018-09",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF",
+   "MATR"
+  ]
+ },
+ {
+  "person": "Султанов",
+  "office": "Министр торговли",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Султанов Куаныш",
+  "office": "Министр печати",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08",
+  "end": "1993-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Султанов Куаныш",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-03-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Вице-президент по экономике и финансам",
+  "organisation": "Казахойл",
+  "start": "1997-05",
+  "end": "1999-03",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKMG"
+  ]
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Президент компании",
+  "organisation": "КазТрансОйл",
+  "start": "1999-03",
+  "end": "2001",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKUL"
+  ]
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Первый вице-президент",
+  "organisation": "КазМунайГаз",
+  "start": "2002-02",
+  "end": "2005",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKUL"
+  ]
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Заместитель, затем глава фонда",
+  "organisation": "Самрук-Қазына",
+  "start": "2008-10",
+  "end": "2011",
+  "status": "слова участника",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "FATF"
+  ]
+ },
+ {
+  "person": "Т. Сулейменов",
+  "office": "Министр",
+  "organisation": "МИД",
+  "start": "1991",
+  "end": "1994",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Т.М. Сулейменов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2023",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WNB"
+  ]
+ },
+ {
+  "person": "Такиев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2024-02-06",
+  "end": null,
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WMF"
+  ]
+ },
+ {
+  "person": "Тасмагамбетов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2002-01-28",
+  "end": "2003-06-11",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Тасмагамбетов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2004",
+  "end": "2008",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAKA"
+  ]
+ },
+ {
+  "person": "Терещенко",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1991-10-16",
+  "end": "1994-10-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Тлеуберди Мухтар",
+  "office": "Вице-премьер, министр иностранных дел",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-09-18",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Токаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1999-10-01",
+  "end": "2002-01-28",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WPM"
+  ]
+ },
+ {
+  "person": "Трубников Лев",
+  "office": "Министр геологии",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1993-11-24",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Тугжанов Ералы",
+  "office": "Вице-премьер",
+  "organisation": "Правительство, январь 2021",
+  "start": "2020-02-11",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Тугжанов Ералы",
+  "office": "Аким",
+  "organisation": "Актюбинская область",
+  "start": "2022-08-31",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Тугжанов Ералы",
+  "office": "Аким",
+  "organisation": "Мангистауская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Туймебаев Жансеит",
+  "office": "Аким",
+  "organisation": "Туркестанская область",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NAK18"
+  ]
+ },
+ {
+  "person": "Турапов Канат",
+  "office": "Министр материальных ресурсов",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1992-12-12",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Тургумбаев Ерлан",
+  "office": "Министр внутренних дел",
+  "organisation": "Правительство, январь 2021",
+  "start": "2019-02",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Тургумбаев Ерлан",
+  "office": "Министр",
+  "organisation": "МВД",
+  "start": "2019-02-12",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Турегалиев Нариман",
+  "office": "Аким",
+  "organisation": "Западно-Казахстанская область",
+  "start": "2022-12",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Турсумбаев Балташ",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Турсумбаев Балташ",
+  "office": "Министр сельского хозяйства",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1993-11-18",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Турысов Каратай",
+  "office": "Министр туризма и спорта",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08",
+  "end": "1993-12-17",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Тутенов Байкарим",
+  "office": "Министр социальной защиты",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Ульянов Игорь",
+  "office": "Министр связи",
+  "organisation": "Правительство 1991–1994",
+  "start": "1987-03",
+  "end": "1994-06",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Уранхаев Нурлан",
+  "office": "Аким",
+  "organisation": "Абай",
+  "start": "2022-06",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Уркумбаев Марс",
+  "office": "Министр экономики",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-02",
+  "end": "1994-09",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Храпунов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1997-06-16",
+  "end": "2004-12-09",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WAKA"
+  ]
+ },
+ {
+  "person": "Цой Алексей",
+  "office": "Министр здравоохранения",
+  "organisation": "Правительство, январь 2021",
+  "start": "2020-06-25",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Чердабаев Равиль",
+  "office": "Министр нефтяной и газовой промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Шайкенов Нагашбай",
+  "office": "Министр юстиции",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-16",
+  "end": "1995-10",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Шапкенов Серик",
+  "office": "Аким",
+  "organisation": "Атырауская область",
+  "start": "2022-04",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "TAK22"
+  ]
+ },
+ {
+  "person": "Шапкенов Серик",
+  "office": "Министр труда и соцзащиты",
+  "organisation": "Правительство, январь 2021",
+  "start": null,
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "INF21"
+  ]
+ },
+ {
+  "person": "Шаяхметов",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "1996",
+  "end": "1998",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "person": "Шаяхметов Шайсултан",
+  "office": "Министр образования",
+  "organisation": "Правительство 1991–1994",
+  "start": "1988-06",
+  "end": "1993-10-15",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Школьник Владимир",
+  "office": "Министр",
+  "organisation": "Минэнерго",
+  "start": null,
+  "end": "2016-03-25",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Шукеев",
+  "office": "Вице-премьер, с 2009 года первый",
+  "organisation": "Аппарат премьера",
+  "start": "2007",
+  "end": "2011",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSHU"
+  ]
+ },
+ {
+  "person": "Шукеев",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2011",
+  "end": "2017",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ]
+ },
+ {
+  "person": "Шукеев",
+  "office": "Заместитель премьер-министра, министр сельского хозяйства",
+  "organisation": "Министерство сельского хозяйства",
+  "start": "2017-12-15",
+  "end": null,
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "NSAG"
+  ]
+ },
+ {
+  "person": "Шумов Владимир",
+  "office": "Министр внутренних дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-04-17",
+  "end": "1994-09",
+  "status": "только Википедия",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "WTER"
+  ]
+ },
+ {
+  "person": "Ю. Цхай",
+  "office": "Сенатор",
+  "organisation": "Сенат",
+  "start": "2007",
+  "end": "2013",
+  "status": "пресса или справка",
+  "confirmed_part": null,
+  "document": null,
+  "source_ids": [
+   "SPT"
+  ]
+ }
+]
