@@ -45,7 +45,7 @@ python3 code/tools/audit_release.py    # финальный аудит
 Подробно: [REPRODUCE.md](REPRODUCE.md).
 
 ## Отчёты версии 7
-[Краткий](reports/v7/SUMMARY.md) · [технический](reports/v7/TECHNICAL_REPORT.md) · [причинные модели](reports/v7/CAUSAL_MODELS.md) · [происхождение капитала](reports/v7/CAPITAL_ORIGINS.md) · [проверка цен](reports/v7/PRICE_AUDIT.md) · [Freedom, OpenAI и Bilim Group](reports/v7/CASE_FREEDOM_OPENAI.md) · [история ошибок](reports/v7/ERROR_HISTORY.md) · [финальный аудит](reports/v7/AUDIT.md) · итерации [2](reports/v7/ITERATION_2.md), [3](reports/v7/ITERATION_3.md), [4](reports/v7/ITERATION_4.md)
+[Краткий](reports/v7/SUMMARY.md) · [технический](reports/v7/TECHNICAL_REPORT.md) · [причинные модели](reports/v7/CAUSAL_MODELS.md) · [происхождение капитала](reports/v7/CAPITAL_ORIGINS.md) · [проверка цен](reports/v7/PRICE_AUDIT.md) · [Freedom, OpenAI и Bilim Group](reports/v7/CASE_FREEDOM_OPENAI.md) · [история ошибок](reports/v7/ERROR_HISTORY.md) · [финальный аудит](reports/v7/AUDIT.md) · [готовность](reports/v7/READINESS.md) · итерации [2](reports/v7/ITERATION_2.md), [3](reports/v7/ITERATION_3.md), [4](reports/v7/ITERATION_4.md)
 
 ## Документы
 [Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Что проверить](KNOWN_ISSUES.md) · [Происхождение версий](PROVENANCE.md) · [Сторонние материалы](THIRD_PARTY.md) · [Что нового](RELEASE_NOTES_V7.md) · [План версии 8](ROADMAP_V8.md) · [Как цитировать](CITATION.cff)
