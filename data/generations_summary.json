@@ -1,0 +1,112 @@
+[
+ {
+  "grouping": "возраст 25 лет",
+  "generation": "до 1991",
+  "people": 24,
+  "capital_share": 0.3967,
+  "median_usd_m": 363,
+  "direct_power": 5,
+  "indirect_power": 3,
+  "held_office": 5,
+  "with_kin": 5
+ },
+ {
+  "grouping": "возраст 25 лет",
+  "generation": "1992–1999",
+  "people": 23,
+  "capital_share": 0.3352,
+  "median_usd_m": 320,
+  "direct_power": 2,
+  "indirect_power": 2,
+  "held_office": 2,
+  "with_kin": 2
+ },
+ {
+  "grouping": "возраст 25 лет",
+  "generation": "2000–2009",
+  "people": 16,
+  "capital_share": 0.0799,
+  "median_usd_m": 275,
+  "direct_power": 4,
+  "indirect_power": 1,
+  "held_office": 0,
+  "with_kin": 7
+ },
+ {
+  "grouping": "возраст 25 лет",
+  "generation": "2010–2018",
+  "people": 3,
+  "capital_share": 0.0964,
+  "median_usd_m": 482,
+  "direct_power": 1,
+  "indirect_power": 0,
+  "held_office": 0,
+  "with_kin": 1
+ },
+ {
+  "grouping": "возраст 25 лет",
+  "generation": "возраст неизвестен",
+  "people": 27,
+  "capital_share": 0.0918,
+  "median_usd_m": 57,
+  "direct_power": 2,
+  "indirect_power": 6,
+  "held_office": 0,
+  "with_kin": 5
+ },
+ {
+  "grouping": "первая датированная роль",
+  "generation": "1992–1999",
+  "people": 10,
+  "capital_share": 0.3659,
+  "median_usd_m": 1300,
+  "direct_power": 4,
+  "indirect_power": 4,
+  "held_office": 5,
+  "with_kin": 4
+ },
+ {
+  "grouping": "первая датированная роль",
+  "generation": "2000–2009",
+  "people": 6,
+  "capital_share": 0.0275,
+  "median_usd_m": 280,
+  "direct_power": 4,
+  "indirect_power": 1,
+  "held_office": 2,
+  "with_kin": 4
+ },
+ {
+  "grouping": "первая датированная роль",
+  "generation": "2010–2018",
+  "people": 3,
+  "capital_share": 0.0103,
+  "median_usd_m": 198,
+  "direct_power": 1,
+  "indirect_power": 0,
+  "held_office": 0,
+  "with_kin": 2
+ },
+ {
+  "grouping": "первая датированная роль",
+  "generation": "после 2019",
+  "people": 3,
+  "capital_share": 0.0176,
+  "median_usd_m": 482,
+  "direct_power": 0,
+  "indirect_power": 0,
+  "held_office": 0,
+  "with_kin": 0
+ },
+ {
+  "grouping": "первая датированная роль",
+  "generation": "не установлено",
+  "people": 71,
+  "capital_share": 0.5788,
+  "median_usd_m": 197,
+  "direct_power": 5,
+  "indirect_power": 7,
+  "held_office": 0,
+  "with_kin": 10
+ }
+]

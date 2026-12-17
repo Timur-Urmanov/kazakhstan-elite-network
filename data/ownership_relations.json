@@ -28,6 +28,33 @@
  },
  {
   "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Д. Кулибаева",
+  "relation": "undetermined",
+  "from_year": 2013,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2004,
+  "to_year": 2004,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Я. Цхай",
+  "relation": "undetermined",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
   "a": "Д. Кулибаева",
   "b": "Т. Кулибаев",
   "relation": "simultaneous",
@@ -138,9 +165,9 @@
   "asset": "Казкоммерцбанк",
   "a": "Ракишев",
   "b": "Субханбердин",
-  "relation": "simultaneous",
+  "relation": "transfer",
   "from_year": 2015,
-  "to_year": 2016,
+  "to_year": 2015,
   "transfer_date": "2015"
  },
  {
@@ -172,6 +199,15 @@
  },
  {
   "asset": "Meridian Capital",
+  "a": "Алшинбаев",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
   "a": "Жусупова",
   "b": "С. Мынбаев",
   "relation": "simultaneous",
@@ -190,8 +226,35 @@
  },
  {
   "asset": "Meridian Capital",
+  "a": "Жусупова",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
   "a": "С. Мынбаев",
   "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "С. Мынбаев",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2011,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Субханбердин",
+  "b": "Фельд",
   "relation": "simultaneous",
   "from_year": 2002,
   "to_year": 2006,
@@ -461,10 +524,28 @@
  {
   "asset": "KAZ Minerals",
   "a": "Вл. Ким",
+  "b": "Владислав Ким",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "KAZ Minerals",
+  "a": "Вл. Ким",
   "b": "Новачук",
   "relation": "simultaneous",
   "from_year": 2014,
   "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "KAZ Minerals",
+  "a": "Владислав Ким",
+  "b": "Новачук",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
   "transfer_date": null
  },
  {
@@ -698,7 +779,7 @@
   "b": "Пак",
   "relation": "simultaneous",
   "from_year": 2023,
-  "to_year": 2026,
+  "to_year": 2024,
   "transfer_date": null
  },
  {
@@ -761,7 +842,7 @@
   "b": "Пак",
   "relation": "simultaneous",
   "from_year": 2003,
-  "to_year": 2026,
+  "to_year": 2024,
   "transfer_date": null
  },
  {
@@ -779,7 +860,7 @@
   "b": "Пак",
   "relation": "simultaneous",
   "from_year": 2015,
-  "to_year": 2026,
+  "to_year": 2024,
   "transfer_date": null
  },
  {
@@ -1131,6 +1212,15 @@
   "relation": "simultaneous",
   "from_year": 2007,
   "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Circle Maritime",
+  "a": "С. Кан",
+  "b": "Я. Клебанов",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
   "transfer_date": null
  }
 ]

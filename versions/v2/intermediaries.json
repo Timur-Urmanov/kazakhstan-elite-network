@@ -1,0 +1,512 @@
+[
+ {
+  "node": "Н. Назарбаев",
+  "note": "первый президент, 1991–2019",
+  "links": 5,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2019,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 102,
+  "pairs_lost_possible": 110,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 66
+ },
+ {
+  "node": "Сатыбалды",
+  "note": "племянник президента",
+  "links": 4,
+  "layers": [
+   "kin",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 2015,
+  "last_confirmed": 2022,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 49,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 34
+ },
+ {
+  "node": "Болат Назарбаев",
+  "note": "брат президента",
+  "links": 2,
+  "layers": [
+   "kin",
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_confirmed": 2008,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 18,
+  "pairs_lost_possible": 21,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 15
+ },
+ {
+  "node": "Каниев",
+  "note": "Lancaster Group",
+  "links": 11,
+  "layers": [
+   "alumni",
+   "classmate",
+   "edu",
+   "friend",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2026,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 12,
+  "pairs_lost_possible": 46,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 15
+ },
+ {
+  "node": "Ержан Татишев",
+  "note": "банкир, 1967–2004",
+  "links": 6,
+  "layers": [
+   "edu",
+   "friend",
+   "kin",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2004,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 9,
+  "pairs_lost_possible": 9,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 17
+ },
+ {
+  "node": "Абдрахманов",
+  "note": "основатель ASTEL",
+  "links": 4,
+  "layers": [
+   "alumni",
+   "edu",
+   "own"
+  ],
+  "first_year": 1993,
+  "last_confirmed": 2025,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 6,
+  "pairs_lost_possible": 85,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 2
+ },
+ {
+  "node": "Масимов",
+  "note": "экс-премьер",
+  "links": 6,
+  "layers": [
+   "alumni",
+   "edu",
+   "mgmt",
+   "office"
+  ],
+  "first_year": 1995,
+  "last_confirmed": 2016,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Нуриева",
+  "note": "бывший акционер",
+  "links": 2,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2012,
+  "last_confirmed": 2016,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Субханбердин",
+  "note": "сооснователь Казкома, №6 в 2013",
+  "links": 3,
+  "layers": [
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2016,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Алшинбаев",
+  "note": "сооснователь Казкома, №8 в 2013",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2006,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Жусупова",
+  "note": "сооснователь Казкома, №48 в 2013",
+  "links": 4,
+  "layers": [
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2015,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "С. Мынбаев",
+  "note": "экс-министр",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2002,
+  "last_confirmed": 2011,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Н. Каппаров",
+  "note": "предприниматель и министр, 1970–2015",
+  "links": 14,
+  "layers": [
+   "alumni",
+   "classmate",
+   "edu",
+   "friend",
+   "marriage",
+   "mgmt",
+   "office",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2015,
+  "office_orgs": 4,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 4
+ },
+ {
+  "node": "Е. Досаев",
+  "note": "предприниматель и госслужащий",
+  "links": 14,
+  "layers": [
+   "alumni",
+   "classmate",
+   "edu",
+   "friend",
+   "marriage",
+   "mgmt",
+   "office",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2026,
+  "office_orgs": 5,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Пак",
+  "note": "Lancaster Group",
+  "links": 5,
+  "layers": [
+   "friend",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 2026,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Амирханов",
+  "note": "бывший совладелец ЦАТЭК",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2007,
+  "last_confirmed": 2018,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Аблязов",
+  "note": "бывший глава совета БТА",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "office",
+   "own"
+  ],
+  "first_year": 1993,
+  "last_confirmed": 2009,
+  "office_orgs": 1,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "А. Есимов",
+  "note": "экс-министр и аким",
+  "links": 2,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 2021,
+  "last_confirmed": 2021,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Тасмагамбетов",
+  "note": "экс-премьер",
+  "links": 2,
+  "layers": [
+   "marriage",
+   "office"
+  ],
+  "first_year": 2002,
+  "last_confirmed": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Т. Сулейменов",
+  "note": "первый министр иностранных дел",
+  "links": 2,
+  "layers": [
+   "kin",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_confirmed": 1994,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Софья Сарсенова",
+  "note": "бывший владелец Нурбанка",
+  "links": 2,
+  "layers": [
+   "kin",
+   "own"
+  ],
+  "first_year": 2010,
+  "last_confirmed": 2016,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Ломтадзе",
+  "note": "глава Kaspi.kz",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2018,
+  "last_confirmed": 2021,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Машкевич",
+  "note": "сооснователь ERG, 1954–2025",
+  "links": 2,
+  "layers": [
+   "own"
+  ],
+  "first_year": 1994,
+  "last_confirmed": 2026,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Шодиев",
+  "note": "сооснователь ERG",
+  "links": 2,
+  "layers": [
+   "own"
+  ],
+  "first_year": 1994,
+  "last_confirmed": 2026,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Волож",
+  "note": "сооснователь Яндекса",
+  "links": 3,
+  "layers": [
+   "alumni",
+   "edu"
+  ],
+  "first_year": 1999,
+  "last_confirmed": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Жунусов",
+  "note": "выпускник РФМШ, роль неизвестна",
+  "links": 2,
+  "layers": [
+   "alumni",
+   "edu"
+  ],
+  "first_year": 1999,
+  "last_confirmed": 1999,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Еренчинов",
+  "note": "выпускник РФМШ",
+  "links": 2,
+  "layers": [
+   "alumni",
+   "edu"
+  ],
+  "first_year": 1999,
+  "last_confirmed": 1999,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Ахсамбиев",
+  "note": "выпускник РФМШ",
+  "links": 3,
+  "layers": [
+   "alumni",
+   "edu"
+  ],
+  "first_year": 1999,
+  "last_confirmed": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ },
+ {
+  "node": "Бисембаев",
+  "note": "вкладчик эндаумента РФМШ",
+  "links": 1,
+  "layers": [
+   "alumni"
+  ],
+  "first_year": 2017,
+  "last_confirmed": 2017,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_confirmed_with_school": 0
+ }
+]

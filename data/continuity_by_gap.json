@@ -393,7 +393,7 @@
   "gap_10": 0.1944,
   "interpolated": 0.1944,
   "without_boards_no_stake": 0.1944,
-  "possible_without_boards_no_stake": 0.3546
+  "possible_without_boards_no_stake": 0.3588
  },
  {
   "year": 2024,
@@ -405,7 +405,7 @@
   "gap_10": 0.1944,
   "interpolated": 0.1944,
   "without_boards_no_stake": 0.1944,
-  "possible_without_boards_no_stake": 0.3546
+  "possible_without_boards_no_stake": 0.3588
  },
  {
   "year": 2025,
@@ -417,7 +417,7 @@
   "gap_10": 0.3297,
   "interpolated": 0.3297,
   "without_boards_no_stake": 0.3297,
-  "possible_without_boards_no_stake": 0.4981
+  "possible_without_boards_no_stake": 0.5023
  },
  {
   "year": 2026,
@@ -429,6 +429,6 @@
   "gap_10": 0.1965,
   "interpolated": 0.1965,
   "without_boards_no_stake": 0.1965,
-  "possible_without_boards_no_stake": 0.3376
+  "possible_without_boards_no_stake": 0.3418
  }
 ]

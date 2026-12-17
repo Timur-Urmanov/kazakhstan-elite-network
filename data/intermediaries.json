@@ -8,13 +8,14 @@
    "office"
   ],
   "first_year": 1991,
-  "last_confirmed": 2019,
+  "last_attested": 2019,
   "office_orgs": 1,
   "primary_links": 0,
-  "pairs_lost_confirmed": 102,
-  "pairs_lost_possible": 110,
+  "pairs_lost_attested": 123,
+  "pairs_lost_confirmed": 105,
+  "pairs_lost_possible": 108,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 66
+  "pairs_lost_attested_with_school": 5
  },
  {
   "node": "Сатыбалды",
@@ -26,13 +27,14 @@
    "own"
   ],
   "first_year": 2015,
-  "last_confirmed": 2022,
+  "last_attested": 2022,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 33,
   "pairs_lost_confirmed": 49,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 34
+  "pairs_lost_attested_with_school": 12
  },
  {
   "node": "Болат Назарбаев",
@@ -43,13 +45,52 @@
    "mgmt"
   ],
   "first_year": 2004,
-  "last_confirmed": 2008,
+  "last_attested": 2008,
   "office_orgs": 0,
   "primary_links": 0,
-  "pairs_lost_confirmed": 18,
-  "pairs_lost_possible": 21,
+  "pairs_lost_attested": 25,
+  "pairs_lost_confirmed": 19,
+  "pairs_lost_possible": 14,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 15
+  "pairs_lost_attested_with_school": 3
+ },
+ {
+  "node": "Чукин",
+  "note": "финансист",
+  "links": 2,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_attested": 2023,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_attested": 11,
+  "pairs_lost_confirmed": 11,
+  "pairs_lost_possible": 39,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Ержан Татишев",
+  "note": "банкир, 1967–2004",
+  "links": 6,
+  "layers": [
+   "edu",
+   "friend",
+   "kin",
+   "mgmt",
+   "own"
+  ],
+  "first_year": 1991,
+  "last_attested": 2004,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 9,
+  "pairs_lost_confirmed": 9,
+  "pairs_lost_possible": 7,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 28
  },
  {
   "node": "Каниев",
@@ -64,51 +105,51 @@
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2026,
+  "last_attested": 2026,
   "office_orgs": 0,
-  "primary_links": 1,
+  "primary_links": 2,
+  "pairs_lost_attested": 4,
   "pairs_lost_confirmed": 12,
-  "pairs_lost_possible": 46,
+  "pairs_lost_possible": 48,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 15
- },
- {
-  "node": "Ержан Татишев",
-  "note": "банкир, 1967–2004",
-  "links": 6,
-  "layers": [
-   "edu",
-   "friend",
-   "kin",
-   "mgmt",
-   "own"
-  ],
-  "first_year": 1991,
-  "last_confirmed": 2004,
-  "office_orgs": 0,
-  "primary_links": 0,
-  "pairs_lost_confirmed": 9,
-  "pairs_lost_possible": 9,
-  "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 17
+  "pairs_lost_attested_with_school": 15
  },
  {
   "node": "Абдрахманов",
   "note": "основатель ASTEL",
-  "links": 4,
+  "links": 5,
   "layers": [
    "alumni",
    "edu",
    "own"
   ],
   "first_year": 1993,
-  "last_confirmed": 2025,
+  "last_attested": 2025,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 4,
   "pairs_lost_confirmed": 6,
-  "pairs_lost_possible": 85,
+  "pairs_lost_possible": 90,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 2
+  "pairs_lost_attested_with_school": 2
+ },
+ {
+  "node": "Нуриева",
+  "note": "бывший акционер",
+  "links": 3,
+  "layers": [
+   "edu",
+   "own"
+  ],
+  "first_year": 2012,
+  "last_attested": 2016,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 2,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Масимов",
@@ -121,62 +162,50 @@
    "office"
   ],
   "first_year": 1995,
-  "last_confirmed": 2016,
+  "last_attested": 2016,
   "office_orgs": 1,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
- },
- {
-  "node": "Нуриева",
-  "note": "бывший акционер",
-  "links": 2,
-  "layers": [
-   "own"
-  ],
-  "first_year": 2012,
-  "last_confirmed": 2016,
-  "office_orgs": 0,
-  "primary_links": 0,
-  "pairs_lost_confirmed": 0,
-  "pairs_lost_possible": 0,
-  "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Субханбердин",
   "note": "сооснователь Казкома, №6 в 2013",
-  "links": 3,
+  "links": 5,
   "layers": [
+   "edu",
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2016,
+  "last_attested": 2015,
   "office_orgs": 0,
   "primary_links": 2,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Алшинбаев",
   "note": "сооснователь Казкома, №8 в 2013",
-  "links": 3,
+  "links": 4,
   "layers": [
    "mgmt",
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2006,
+  "last_attested": 2013,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Жусупова",
@@ -187,13 +216,14 @@
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2015,
+  "last_attested": 2015,
   "office_orgs": 0,
   "primary_links": 2,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "С. Мынбаев",
@@ -203,18 +233,19 @@
    "own"
   ],
   "first_year": 2002,
-  "last_confirmed": 2011,
+  "last_attested": 2011,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Н. Каппаров",
   "note": "предприниматель и министр, 1970–2015",
-  "links": 14,
+  "links": 16,
   "layers": [
    "alumni",
    "classmate",
@@ -226,18 +257,19 @@
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2015,
+  "last_attested": 2015,
   "office_orgs": 4,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 4
+  "pairs_lost_attested_with_school": 14
  },
  {
   "node": "Е. Досаев",
   "note": "предприниматель и госслужащий",
-  "links": 14,
+  "links": 15,
   "layers": [
    "alumni",
    "classmate",
@@ -249,13 +281,14 @@
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2026,
+  "last_attested": 2026,
   "office_orgs": 5,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Пак",
@@ -267,13 +300,14 @@
    "own"
   ],
   "first_year": 1991,
-  "last_confirmed": 2026,
+  "last_attested": 2024,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Амирханов",
@@ -283,13 +317,14 @@
    "own"
   ],
   "first_year": 2007,
-  "last_confirmed": 2018,
+  "last_attested": 2018,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Аблязов",
@@ -301,13 +336,14 @@
    "own"
   ],
   "first_year": 1993,
-  "last_confirmed": 2009,
+  "last_attested": 2009,
   "office_orgs": 1,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "А. Есимов",
@@ -317,14 +353,15 @@
    "kin",
    "office"
   ],
-  "first_year": 2021,
-  "last_confirmed": 2021,
+  "first_year": 2017,
+  "last_attested": 2021,
   "office_orgs": 1,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Тасмагамбетов",
@@ -335,13 +372,14 @@
    "office"
   ],
   "first_year": 2002,
-  "last_confirmed": 2026,
+  "last_attested": 2026,
   "office_orgs": 1,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Т. Сулейменов",
@@ -352,13 +390,14 @@
    "office"
   ],
   "first_year": 1991,
-  "last_confirmed": 1994,
+  "last_attested": 1994,
   "office_orgs": 1,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Софья Сарсенова",
@@ -369,13 +408,14 @@
    "own"
   ],
   "first_year": 2010,
-  "last_confirmed": 2016,
+  "last_attested": 2016,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Ломтадзе",
@@ -385,13 +425,14 @@
    "own"
   ],
   "first_year": 2018,
-  "last_confirmed": 2021,
+  "last_attested": 2021,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Машкевич",
@@ -401,13 +442,14 @@
    "own"
   ],
   "first_year": 1994,
-  "last_confirmed": 2026,
+  "last_attested": 2026,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Шодиев",
@@ -417,13 +459,14 @@
    "own"
   ],
   "first_year": 1994,
-  "last_confirmed": 2026,
+  "last_attested": 2026,
   "office_orgs": 0,
   "primary_links": 1,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Волож",
@@ -434,13 +477,14 @@
    "edu"
   ],
   "first_year": 1999,
-  "last_confirmed": 2017,
+  "last_attested": 2017,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Жунусов",
@@ -451,13 +495,14 @@
    "edu"
   ],
   "first_year": 1999,
-  "last_confirmed": 1999,
+  "last_attested": 1999,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Еренчинов",
@@ -468,13 +513,14 @@
    "edu"
   ],
   "first_year": 1999,
-  "last_confirmed": 1999,
+  "last_attested": 1999,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Ахсамбиев",
@@ -485,13 +531,14 @@
    "edu"
   ],
   "first_year": 1999,
-  "last_confirmed": 2017,
+  "last_attested": 2017,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
  },
  {
   "node": "Бисембаев",
@@ -501,12 +548,688 @@
    "alumni"
   ],
   "first_year": 2017,
-  "last_confirmed": 2017,
+  "last_attested": 2017,
   "office_orgs": 0,
   "primary_links": 0,
+  "pairs_lost_attested": 0,
   "pairs_lost_confirmed": 0,
   "pairs_lost_possible": 0,
   "pairs_lost_accumulated": 0,
-  "pairs_lost_confirmed_with_school": 0
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Фельд",
+  "note": "совладелец Meridian Capital, №10 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2002,
+  "last_attested": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Розинов",
+  "note": "«Иволга-Холдинг», №12 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_attested": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Н. Бизаков",
+  "note": "№16 в 2013, №37 в 2020",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Тлеубаев",
+  "note": "зерновой бизнес, №20 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Молдабеков",
+  "note": "«Казэкспортастык», №22 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Бекшенов",
+  "note": "девелопмент, №25 в 2013",
+  "links": 1,
+  "layers": [
+   "edu"
+  ],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Жумашов",
+  "note": "Capital Partners, №29 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_attested": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Апсалямов",
+  "note": "металлы, №37 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Даутов",
+  "note": "финансы, №38 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_attested": 2013,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "И. Школьник",
+  "note": "Орский НПЗ, №44 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Сафин",
+  "note": "нефть, №49 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Балушкин",
+  "note": "«Азия Авто», №50 в 2013",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2013,
+  "last_attested": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Боранбаев",
+  "note": "№10 в 2020, №14 в 2021",
+  "links": 1,
+  "layers": [
+   "edu"
+  ],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Владислав Ким",
+  "note": "акционер KAZ Minerals, №23 в 2020",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2020,
+  "last_attested": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Я. Клебанов",
+  "note": "№41 в 2020",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2020,
+  "last_attested": 2020,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Павлов",
+  "note": "бывший министр финансов, банковский и горный менеджер",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 2003,
+  "last_attested": 2004,
+  "office_orgs": 1,
+  "primary_links": 3,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Сембаев",
+  "note": "глава Нацбанка 1993–1996, позже в совете Казкома",
+  "links": 3,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 1991,
+  "last_attested": 2005,
+  "office_orgs": 2,
+  "primary_links": 1,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Жандосов",
+  "note": "глава Нацбанка с 1996",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1996,
+  "last_attested": 1996,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Абуов",
+  "note": "президент «Фирмы АЛМЭКС»",
+  "links": 1,
+  "layers": [
+   "own"
+  ],
+  "first_year": 2004,
+  "last_attested": 2004,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Сыргабекова",
+  "note": "глава Народного банка в 2004",
+  "links": 2,
+  "layers": [
+   "mgmt",
+   "office"
+  ],
+  "first_year": 2002,
+  "last_attested": 2004,
+  "office_orgs": 1,
+  "primary_links": 2,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Святов",
+  "note": "банкир",
+  "links": 2,
+  "layers": [
+   "career",
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_attested": 2004,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Мухамбетов",
+  "note": "банкир",
+  "links": 2,
+  "layers": [
+   "career",
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_attested": 2004,
+  "office_orgs": 0,
+  "primary_links": 2,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Исатаев",
+  "note": "глава АТФ Банка",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2003,
+  "last_attested": 2007,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Игорь Ким",
+  "note": "глава Банка Каспийский в 2004",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 2004,
+  "last_attested": 2004,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Гинатулин",
+  "note": "менеджер Central Asia Petroleum и ПНХЗ",
+  "links": 1,
+  "layers": [
+   "mgmt"
+  ],
+  "first_year": 1999,
+  "last_attested": 1999,
+  "office_orgs": 0,
+  "primary_links": 1,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Келимбетов",
+  "note": "глава «Самрук-Казыны» 2008–2011",
+  "links": 2,
+  "layers": [
+   "edu",
+   "office"
+  ],
+  "first_year": 2008,
+  "last_attested": 2011,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Шукеев",
+  "note": "глава «Самрук-Казыны» 2011–2017",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2011,
+  "last_attested": 2017,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Саткалиев",
+  "note": "глава «Самрук-Казыны» 2021–2023",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2021,
+  "last_attested": 2023,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Жакупов",
+  "note": "глава «Самрук-Казыны» 2023–2026",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2023,
+  "last_attested": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Касымбек",
+  "note": "глава «Самрук-Казыны» с ноября 2026",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2026,
+  "last_attested": 2026,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Джакишев",
+  "note": "глава Казатомпрома",
+  "links": 2,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1998,
+  "last_attested": 2009,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "В. Школьник",
+  "note": "глава Казатомпрома 2009–2014",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2009,
+  "last_attested": 2014,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Шаяхметов",
+  "note": "глава Казатомпрома 1996–1998",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 1996,
+  "last_attested": 1998,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Касабеков",
+  "note": "глава Казатомпрома 2001–2002",
+  "links": 1,
+  "layers": [
+   "office"
+  ],
+  "first_year": 2001,
+  "last_attested": 2002,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Жамаубаев",
+  "note": "министр финансов 2020–2024",
+  "links": 3,
+  "layers": [
+   "edu",
+   "office"
+  ],
+  "first_year": 2020,
+  "last_attested": 2026,
+  "office_orgs": 2,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Султанов",
+  "note": "министр финансов",
+  "links": 2,
+  "layers": [
+   "edu",
+   "office"
+  ],
+  "first_year": 2014,
+  "last_attested": 2014,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Сагадиев",
+  "note": "экс-министр",
+  "links": 1,
+  "layers": [
+   "edu"
+  ],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Кожамжаров",
+  "note": "экс-глава антикоррупционной службы",
+  "links": 1,
+  "layers": [
+   "edu"
+  ],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Джаксыбековы",
+  "note": "семья, №19 в 2013",
+  "links": 2,
+  "layers": [
+   "office",
+   "own"
+  ],
+  "first_year": 2013,
+  "last_attested": 2017,
+  "office_orgs": 1,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
+ },
+ {
+  "node": "Куанышевы",
+  "note": "семья, №24 в 2013",
+  "links": 0,
+  "layers": [],
+  "first_year": null,
+  "last_attested": null,
+  "office_orgs": 0,
+  "primary_links": 0,
+  "pairs_lost_attested": 0,
+  "pairs_lost_confirmed": 0,
+  "pairs_lost_possible": 0,
+  "pairs_lost_accumulated": 0,
+  "pairs_lost_attested_with_school": 0
  }
 ]

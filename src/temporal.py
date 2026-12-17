@@ -28,7 +28,7 @@ def dating(e):
     elif e["last_confirmed"]==e["start"]: cls = "point"
     else: cls = "bracketed"
     return dict(event_start=None if not ev or left else (e["event_date"] or str(e["start"])), start_earliest=e["start"] if ev and not left else None, start_latest=e["start"],
-        observed_years=obs, end_event=e["end"], end_earliest=e["end"] or e["last_confirmed"], end_latest=e["end"] or Y1, published=pubs, first_published=pubs[0] if pubs else None,
+        observed_years=obs, end_event=e["end"], end_earliest=e["end"] or e["last_confirmed"], end_latest=e["end"] or Y1, origin_date=None if not ev or left else (e["event_date"] or str(e["start"])), origin_not_later=str(e["start"]), observation_date=e["event_date"] if not ev and e["event_date"] else None, termination_date=(e["end_date"] or str(e["end"])) if e["end"] else None, published=pubs, first_published=pubs[0] if pubs else None,
         continuity=cls, unobserved_years=max(0, (e["end"] or e["last_confirmed"])-e["start"]-1) if cls in ("bracketed","bounded") else 0)
 DT = [dating(e) for e in EDGES]
 def iv(i, mode):
@@ -41,15 +41,20 @@ def select2(y, mode, layers, gap=None):
     ids = select(y, mode, layers)
     return ids if gap is None else [i for i in ids if EDGES[i]["layer"] in PERM or min(abs(y-o) for o in DT[i]["observed_years"])<=gap]
 # --- пути во времени
+def LID(layers, mode): return [i for i in USABLE if EDGES[i]["layer"] in layers and (EDGES[i]["role"]!="past" or mode=="possible")]
+def spans(i, mode):
+    """Интервалы, когда по связи можно пройти. attested: отдельные годы со свидетельством, без интерполяции."""
+    if mode!="attested" or EDGES[i]["layer"] in PERMANENT: return [iv(i, "confirmed" if mode=="attested" else mode)]
+    top = iv(i,"confirmed")[1]; return [(y,y) for y in EDGES[i]["observed"] if y<=top] or [(EDGES[i]["start"],EDGES[i]["start"])]
 def arrays(ids, mode):
-    a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); S,E = zip(*[iv(i,mode) for i in ids]); return a,b,I(S),I(E)
+    R = [(IX[EDGES[i]["source"]],IX[EDGES[i]["target"]],s,t) for i in ids for s,t in spans(i,mode)]; return tuple(I(x) for x in zip(*R))
 def reach(ids, mode, hop=0):
     a,b,S,E = arrays(ids, mode); out = np.zeros((NN,NN), np.uint8)
-    C.reach_matrix(NN,len(ids),P(a),P(b),P(S),P(E),Y0,NY,hop,P(out)); return out.astype(bool)
+    C.reach_matrix(NN,len(a),P(a),P(b),P(S),P(E),Y0,NY,hop,P(out)); return out.astype(bool)
 def ever_together(ids, mode):
     M = np.zeros((NN,NN), bool)
     for y in range(Y0,Y1+1):
-        G = nx.Graph(); G.add_edges_from((EDGES[i]["source"],EDGES[i]["target"]) for i in ids if iv(i,mode)[0]<=y<=iv(i,mode)[1])
+        G = nx.Graph(); G.add_edges_from((EDGES[i]["source"],EDGES[i]["target"]) for i in ids if any(s<=y<=q for s,q in spans(i,mode)))
         for c in nx.connected_components(G): k = [IX[n] for n in c]; M[np.ix_(k,k)] = True
     return M
 def static(ids):
@@ -58,21 +63,20 @@ def static(ids):
     return M
 def decompose(mode, scen="econ"):
     """Пары участников рейтинга: одновременно, только последовательно, только в накопленном графе."""
-    ids = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; r = len(RANK); off = ~np.eye(r, dtype=bool)
-    A,Q,S,O,K = (m[:r,:r]&off for m in (ever_together(ids,mode), reach(ids,mode), static(ids), reach(ids,mode,1), reach(ids,mode,2)))
+    ids = LID(SCEN[scen][1], mode); r = len(RANK); off = ~np.eye(r, dtype=bool)
+    A,Q,S,O,K = (m[:r,:r]&off for m in (ever_together(ids,mode), reach(ids,mode), static([i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]), reach(ids,mode,1), reach(ids,mode,2)))
     n = int(S.sum()); w = WV[:r]; best = (Q|np.eye(r,dtype=bool)) @ w / TOTAL; k = int(best.argmax())
     return dict(mode=mode, scenario=scen, accumulated_ordered=n, simultaneous=int(A.sum()), successive_only=int((Q&~A).sum()), impossible=int((S&~Q).sum()), one_way_only=int((Q&~Q.T).sum()), one_link_per_year=int(O.sum()), carried_by_people=int(K.sum()), carried_successive=int((K&~A).sum()),
-        causal_fidelity=round(Q.sum()/n,4), widest_source=RANK[k], widest_source_share=round(float(best[k]),4), widest_simultaneous_share=round(max(metrics(y,mode,scen)["share1"] for y in YEARS),4), accumulated_share=round(top_share(pairs(ids)),4))
+        causal_fidelity=round(Q.sum()/n,4), widest_source=RANK[k], widest_source_share=round(float(best[k]),4), widest_simultaneous_share=round(max(metrics(y,mode,scen)["share1"] for y in YEARS),4), accumulated_share=round(metrics(Y1,"cumulative",scen)["share1"],4))
 def earliest(src, dst, mode, layers, t0=Y0):
     """Самый ранний путь: список (узел, год, связь). Годы не убывают."""
-    ids = [i for i in USABLE if EDGES[i]["layer"] in layers]; arr = {src:(t0,None,None)}
+    ids = LID(layers, mode); arr = {src:(t0,None,None)}
     for y in range(t0, Y1+1):
         ch = True
         while ch:
             ch = False
             for i in ids:
-                s,t = iv(i,mode)
-                if s<=y<=t:
+                if any(s<=y<=t for s,t in spans(i,mode)):
                     for u,v in ((EDGES[i]["source"],EDGES[i]["target"]),(EDGES[i]["target"],EDGES[i]["source"])):
                         if u in arr and v not in arr: arr[v]=(y,u,i); ch=True
         if dst in arr: break
@@ -160,8 +164,8 @@ def nulls2(y, mode, scen="econ", reps=100_000, seed=11):
         v = np.zeros(reps); C.seed(ctypes.c_uint64(seed+3+s)); C.null_wealth(NN,P(WV),TT,m,P(a),P(b),len(S),P(of),P(me),reps,P(v)); out[nm] = stat(v,obs)
     return dict(observed=round(obs,4), links=m, **out)
 def null_times(mode, scen="econ", reps=100_000, seed=21):
-    ids = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; ls = sorted({EDGES[i]["layer"] for i in ids}); ids.sort(key=lambda i:ls.index(EDGES[i]["layer"])); a,b,S,E = arrays(ids,mode)
-    g = I([ls.index(EDGES[i]["layer"]) for i in ids]); v = np.zeros(reps); C.seed(ctypes.c_uint64(seed)); C.null_times(NN,P(WV),len(ids),P(a),P(b),P(S),P(E),P(g),P(LO),Y0,NY,reps,P(v))
+    ids = LID(SCEN[scen][1], mode); ls = sorted({EDGES[i]["layer"] for i in ids}); ids.sort(key=lambda i:ls.index(EDGES[i]["layer"])); a,b,S,E = arrays(ids,mode)
+    g = I([ls.index(EDGES[i]["layer"]) for i in ids for _ in spans(i,mode)]); v = np.zeros(reps); C.seed(ctypes.c_uint64(seed)); C.null_times(NN,P(WV),len(a),P(a),P(b),P(S),P(E),P(g),P(LO),Y0,NY,reps,P(v))
     r = len(RANK); Q = reach(ids,mode)[:r,:r]; obs = (Q.sum()-r)/(r*(r-1)); return dict(observed=round(float(obs),4), **stat(v,obs))
 def null_school(y, mode, reps=100_000, seed=31):
     """Случайная группа людей того же размера вместо выпускников РФМШ. Узнаёт, особенна ли школа."""
@@ -176,7 +180,7 @@ def hidden_links(y, mode, reps=100_000):
     for h in (0,5,10,15,20,30,40): v = np.zeros(reps); C.seed(ctypes.c_uint64(41+h)); C.add_random(NN,P(WV),TT,len(a),P(a),P(b),h,len(po),P(po),reps,P(v)); R.append(dict(added=h, mean=round(float(v.mean()),4), lo=round(float(np.quantile(v,.025)),4), hi=round(float(np.quantile(v,.975)),4), above_half=round(float((v>.5).mean()),4)))
     return R
 def dates_mc(reps=100_000, scen="econ"):
-    ids = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); sl,sh,el,eh = [],[],[],[]
+    ids = LID(SCEN[scen][1], "confirmed"); a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); sl,sh,el,eh = [],[],[],[]
     for i in ids:
         e,d = EDGES[i],DT[i]; lo = max([1991]+[int(LO[IX[e[k]]]) for k in ("source","target")]); one = e["layer"] in EVENTS
         s = e["start"]; sl.append(s if e["start_basis"]=="event" or one else min(lo,s)); sh.append(s); el.append(e["last_confirmed"]); eh.append(e["last_confirmed"] if one else d["end_latest"])
@@ -204,16 +208,16 @@ def hub_attack(y, mode, scen="state", k=10, reps=2000):
         rows.append(dict(removed=j,node=h,type=EXTRA[h][0],degree=d,share=round(top_share(cur),4),random_mean=round(sum(v)/len(v),4)))
     return rows
 def intermediaries():
-    """Люди вне Forbes: даты, связи и сколько пар участников рейтинга теряют путь без них."""
-    r = len(RANK); out = []; res = {}
+    """Люди вне рейтинга 2026: сколько направленных пар участников рейтинга теряют путь без них."""
+    r = len(RANK); out = []; res = {}; MS = ("attested","confirmed","possible")
     for scen in ("econ","school"):
-        ids = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; base = {m: int(reach(ids,m)[:r,:r].sum()) for m in ("confirmed","possible")}; bs = int(static(ids)[:r,:r].sum())
+        base = {m: int(reach(LID(SCEN[scen][1],m),m)[:r,:r].sum()) for m in MS}; al = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; bs = int(static(al)[:r,:r].sum())
         for n in EXTRA:
             if EXTRA[n][0]!="person": continue
-            k = [i for i in ids if n not in (EDGES[i]["source"],EDGES[i]["target"])]
-            res.setdefault(n,{})[scen] = (base["confirmed"]-int(reach(k,"confirmed")[:r,:r].sum()), base["possible"]-int(reach(k,"possible")[:r,:r].sum()), bs-int(static(k)[:r,:r].sum()))
+            f = lambda ids: [i for i in ids if n not in (EDGES[i]["source"],EDGES[i]["target"])]
+            res.setdefault(n,{})[scen] = [base[m]-int(reach(f(LID(SCEN[scen][1],m)),m)[:r,:r].sum()) for m in MS]+[bs-int(static(f(al))[:r,:r].sum())]
     for n,v in res.items():
-        E = [e for e in EDGES if n in (e["source"],e["target"]) and e["role"]!="excluded"]
-        out.append(dict(node=n, note=EXTRA[n][1], links=len(E), layers=sorted({e["layer"] for e in E}), first_year=min([e["start"] for e in E if e["layer"] not in ("kin","edu")] or [None], key=lambda x:x or 0), last_confirmed=max([e["last_confirmed"] for e in E if e["layer"] not in ("kin","edu")] or [None], key=lambda x:x or 0),
-            office_orgs=len({e["target"] for e in E if e["layer"]=="office"}), primary_links=sum(any(SRC[s][3]=="primary" for s in e["sources"]) for e in E), pairs_lost_confirmed=v["econ"][0], pairs_lost_possible=v["econ"][1], pairs_lost_accumulated=v["econ"][2], pairs_lost_confirmed_with_school=v["school"][0]))
-    return sorted(out, key=lambda x:(-x["pairs_lost_confirmed"],-x["pairs_lost_accumulated"]))
+        E = [e for e in EDGES if n in (e["source"],e["target"]) and e["role"]!="excluded" and not e["derived"]]; D = [e for e in E if e["layer"] not in ("kin","edu")]
+        out.append(dict(node=n, note=EXTRA[n][1], links=len(E), layers=sorted({e["layer"] for e in E}), first_year=min((e["start"] for e in D), default=None), last_attested=max((e["last_confirmed"] for e in D), default=None), office_orgs=len({e["target"] for e in E if e["layer"]=="office"}), primary_links=sum(any(SRC[s][3]=="primary" for s in e["sources"]) for e in E),
+            pairs_lost_attested=v["econ"][0], pairs_lost_confirmed=v["econ"][1], pairs_lost_possible=v["econ"][2], pairs_lost_accumulated=v["econ"][3], pairs_lost_attested_with_school=v["school"][0]))
+    return sorted(out, key=lambda x:(-x["pairs_lost_attested"],-x["pairs_lost_confirmed"],-x["pairs_lost_possible"]))

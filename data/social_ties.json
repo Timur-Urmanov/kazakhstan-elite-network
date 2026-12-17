@@ -1,0 +1,2493 @@
+[
+ {
+  "id": "E223",
+  "a": "Т. Кулибаев",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпуск 1983 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016
+  ],
+  "source_ids": [
+   "OLKUL",
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E224",
+  "a": "Вяч. Ким",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпуск 1986 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016,
+   2026
+  ],
+  "source_ids": [
+   "DBVK",
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E225",
+  "a": "Абулгазины",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Данияр Абулгазин: выпуск 1986 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2013,
+   2014,
+   2016
+  ],
+  "source_ids": [
+   "INF13",
+   "FSCH",
+   "APG"
+  ]
+ },
+ {
+  "id": "E226",
+  "a": "Масимов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпускник, год не подтверждён",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2014,
+   2016
+  ],
+  "source_ids": [
+   "FSCH",
+   "APG"
+  ]
+ },
+ {
+  "id": "E227",
+  "a": "Н. Каппаров",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпуск 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016,
+   2022
+  ],
+  "source_ids": [
+   "FSCH",
+   "VLDO"
+  ]
+ },
+ {
+  "id": "E228",
+  "a": "Е. Досаев",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпуск 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2015,
+   2016,
+   2025
+  ],
+  "source_ids": [
+   "LANS",
+   "RATK",
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E229",
+  "a": "Каниев",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Выпуск 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2015,
+   2016,
+   2025
+  ],
+  "source_ids": [
+   "LANS",
+   "RATK",
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E230",
+  "a": "Абдрахманов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Поступил в 1978 году",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2014,
+   2022,
+   2025
+  ],
+  "source_ids": [
+   "DBABD",
+   "PODAB",
+   "APG"
+  ]
+ },
+ {
+  "id": "E231",
+  "a": "Н. Каппаров",
+  "b": "Е. Досаев",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы одноклассниками",
+  "origin_date": null,
+  "observed_years": [
+   2015
+  ],
+  "termination_date": "2015",
+  "published": [
+   2022
+  ],
+  "source_ids": [
+   "VLDO",
+   "INDO"
+  ]
+ },
+ {
+  "id": "E232",
+  "a": "Н. Каппаров",
+  "b": "Каниев",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы одноклассниками",
+  "origin_date": null,
+  "observed_years": [
+   2015
+  ],
+  "termination_date": "2015",
+  "published": [
+   2022
+  ],
+  "source_ids": [
+   "VLDO",
+   "INDO"
+  ]
+ },
+ {
+  "id": "E233",
+  "a": "Е. Досаев",
+  "b": "Каниев",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы одноклассниками",
+  "origin_date": null,
+  "observed_years": [
+   2022
+  ],
+  "termination_date": null,
+  "published": [
+   2022
+  ],
+  "source_ids": [
+   "VLDO",
+   "INDO"
+  ]
+ },
+ {
+  "id": "E234",
+  "a": "Н. Каппаров",
+  "b": "Пак",
+  "type": "дружба, названа источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы школьными друзьями",
+  "origin_date": null,
+  "observed_years": [
+   2015
+  ],
+  "termination_date": "2015",
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "INDO",
+   "KURTO"
+  ]
+ },
+ {
+  "id": "E235",
+  "a": "Е. Досаев",
+  "b": "Пак",
+  "type": "дружба, названа источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы школьными друзьями",
+  "origin_date": null,
+  "observed_years": [
+   2024
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "INDO",
+   "KURTO"
+  ]
+ },
+ {
+  "id": "E236",
+  "a": "Каниев",
+  "b": "Пак",
+  "type": "дружба, названа источником",
+  "status": "подтверждённый факт",
+  "fact": "Названы школьными друзьями",
+  "origin_date": null,
+  "observed_years": [
+   2024
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "INDO",
+   "KURTO"
+  ]
+ },
+ {
+  "id": "E237",
+  "a": "Рахимбаев",
+  "b": "Исабаев",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Одна специальность, подружились на первом курсе",
+  "origin_date": null,
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E238",
+  "a": "Рахимбаев",
+  "b": "Омаров",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Одна специальность, подружились на первом курсе",
+  "origin_date": null,
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E239",
+  "a": "Исабаев",
+  "b": "Омаров",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Одна специальность, подружились на первом курсе",
+  "origin_date": null,
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E240",
+  "a": "Рахимбаев",
+  "b": "ЦИСИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Студент, специальность «инженер-механик»",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E241",
+  "a": "Исабаев",
+  "b": "ЦИСИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Студент, специальность «инженер-механик»",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E242",
+  "a": "Омаров",
+  "b": "ЦИСИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Студент, специальность «инженер-механик»",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "FBI"
+  ]
+ },
+ {
+  "id": "E243",
+  "a": "Смагулов",
+  "b": "Биофак КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Первые шаги в бизнесе на факультете",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "KNUSM"
+  ]
+ },
+ {
+  "id": "E244",
+  "a": "Ержан Татишев",
+  "b": "Биофак КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Первые шаги в бизнесе на факультете",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "KNUSM"
+  ]
+ },
+ {
+  "id": "E245",
+  "a": "Смагулов",
+  "b": "Ержан Татишев",
+  "type": "дружба, названа источником",
+  "status": "подтверждённый факт",
+  "fact": "Совместное начало бизнеса на биофаке",
+  "origin_date": null,
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "KNUSM"
+  ]
+ },
+ {
+  "id": "E246",
+  "a": "Н. Каппаров",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Создатель фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": "2015",
+  "published": [
+   2022,
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN",
+   "BIL"
+  ]
+ },
+ {
+  "id": "E247",
+  "a": "Каниев",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Создатель фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999,
+   2025
+  ],
+  "termination_date": null,
+  "published": [
+   2022,
+   2025,
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN",
+   "BIL",
+   "CZL"
+  ]
+ },
+ {
+  "id": "E248",
+  "a": "Е. Досаев",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Приглашён создателями фонда; в других источниках назван сооснователем",
+  "origin_date": "1999",
+  "observed_years": [
+   1999,
+   2025
+  ],
+  "termination_date": null,
+  "published": [
+   2022,
+   2025,
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BIL",
+   "CZL"
+  ]
+ },
+ {
+  "id": "E249",
+  "a": "Масимов",
+  "b": "Попечительский совет РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Председатель",
+  "origin_date": "2014",
+  "observed_years": [
+   2014,
+   2016
+  ],
+  "termination_date": null,
+  "published": [
+   2016
+  ],
+  "source_ids": [
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E250",
+  "a": "Т. Кулибаев",
+  "b": "Попечительский совет РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Член совета",
+  "origin_date": "2014",
+  "observed_years": [
+   2014
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "OLKUL"
+  ]
+ },
+ {
+  "id": "E251",
+  "a": "Абулгазины",
+  "b": "Попечительский совет РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Данияр Абулгазин — член совета",
+  "origin_date": null,
+  "observed_years": [
+   2016,
+   2021
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "IBABU"
+  ]
+ },
+ {
+  "id": "E252",
+  "a": "Вяч. Ким",
+  "b": "Попечительский совет РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Помощь школе, член совета",
+  "origin_date": null,
+  "observed_years": [
+   2016,
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016,
+   2026
+  ],
+  "source_ids": [
+   "FSCH",
+   "PERVK"
+  ]
+ },
+ {
+  "id": "E253",
+  "a": "Каниев",
+  "b": "Попечительский совет РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Участник, затем глава совета директоров школы",
+  "origin_date": null,
+  "observed_years": [
+   2016,
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016,
+   2026
+  ],
+  "source_ids": [
+   "FSCH",
+   "BBK"
+  ]
+ },
+ {
+  "id": "E254",
+  "a": "Рахимбаев",
+  "b": "IQanat",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Сооснователь образовательного проекта",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FRAH"
+  ]
+ },
+ {
+  "id": "E255",
+  "a": "Арм. Байтасов",
+  "b": "IQanat",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Сооснователь образовательного проекта",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FRAH"
+  ]
+ },
+ {
+  "id": "E256",
+  "a": "Лаврентьев",
+  "b": "IQanat",
+  "type": "объединение или фонд",
+  "status": "слабое свидетельство",
+  "fact": "Участник проекта",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FLAV"
+  ]
+ },
+ {
+  "id": "E257",
+  "a": "Каппарова",
+  "b": "IQanat",
+  "type": "объединение или фонд",
+  "status": "слабое свидетельство",
+  "fact": "Участник проекта",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FW"
+  ]
+ },
+ {
+  "id": "E258",
+  "a": "Вяч. Ким",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E259",
+  "a": "Абулгазины",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E260",
+  "a": "Абдрахманов",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E261",
+  "a": "Волож",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E262",
+  "a": "Жунусов",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E263",
+  "a": "Еренчинов",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E264",
+  "a": "Ахсамбиев",
+  "b": "Фонд выпускников РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E265",
+  "a": "Каниев",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E266",
+  "a": "Т. Кулибаев",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E267",
+  "a": "Абулгазины",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E268",
+  "a": "Вяч. Ким",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E269",
+  "a": "Волож",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E270",
+  "a": "Е. Досаев",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E271",
+  "a": "Ахсамбиев",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E272",
+  "a": "Бисембаев",
+  "b": "Эндаумент РФМШ",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Вкладчик целевого капитала",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ]
+ },
+ {
+  "id": "E273",
+  "a": "Волож",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN"
+  ]
+ },
+ {
+  "id": "E274",
+  "a": "Жунусов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN"
+  ]
+ },
+ {
+  "id": "E275",
+  "a": "Еренчинов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN"
+  ]
+ },
+ {
+  "id": "E276",
+  "a": "Ахсамбиев",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN"
+  ]
+ },
+ {
+  "id": "E277",
+  "a": "Каниев",
+  "b": "Рахимбаев",
+  "type": "группа или класс, названы источником",
+  "status": "подтверждённый факт",
+  "fact": "Учились на программе OPM в Гарварде, там возникла идея Quantum",
+  "origin_date": "2019",
+  "observed_years": [
+   2019
+  ],
+  "termination_date": null,
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "FKAN"
+  ]
+ },
+ {
+  "id": "E321",
+  "a": "Святов",
+  "b": "АТФ Банк",
+  "type": "прежнее место работы",
+  "status": "подтверждённый факт",
+  "fact": "Работал в банке до перехода в Народный банк",
+  "origin_date": null,
+  "observed_years": [
+   2003
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E323",
+  "a": "Мухамбетов",
+  "b": "АТФ Банк",
+  "type": "прежнее место работы",
+  "status": "подтверждённый факт",
+  "fact": "Работал в банке до перехода в Народный банк",
+  "origin_date": null,
+  "observed_years": [
+   2003
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E343",
+  "a": "Келимбетов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016
+  ],
+  "source_ids": [
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E344",
+  "a": "Султанов",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2014,
+   2016
+  ],
+  "source_ids": [
+   "FSCH",
+   "MATR"
+  ]
+ },
+ {
+  "id": "E345",
+  "a": "Сагадиев",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2016
+  ],
+  "source_ids": [
+   "FSCH"
+  ]
+ },
+ {
+  "id": "E346",
+  "a": "Кожамжаров",
+  "b": "РФМШ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Назван выпускником, год не указан",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2014,
+   2016
+  ],
+  "source_ids": [
+   "FSCH",
+   "MATR"
+  ]
+ },
+ {
+  "id": "E347",
+  "a": "Субханбердин",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E348",
+  "a": "Д. Назарбаева",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E349",
+  "a": "Бекшенов",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E350",
+  "a": "Смагулов",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "KNUSM"
+  ]
+ },
+ {
+  "id": "E351",
+  "a": "Новачук",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "ULKM"
+  ]
+ },
+ {
+  "id": "E352",
+  "a": "Боранбаев",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "EXBO"
+  ]
+ },
+ {
+  "id": "E353",
+  "a": "Н. Каппаров",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E354",
+  "a": "Сарсеновы",
+  "b": "КазГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Аспирантура",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E355",
+  "a": "Б. Утемуратов",
+  "b": "Нархоз",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E356",
+  "a": "Ракишев",
+  "b": "Нархоз",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E357",
+  "a": "Нуриева",
+  "b": "Нархоз",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E358",
+  "a": "Жамаубаев",
+  "b": "Нархоз",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "WJAM"
+  ]
+ },
+ {
+  "id": "E359",
+  "a": "Т. Кулибаев",
+  "b": "МГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E360",
+  "a": "Субханбердин",
+  "b": "МГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E361",
+  "a": "Д. Назарбаева",
+  "b": "МГУ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Аспирантура",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E362",
+  "a": "Сарсеновы",
+  "b": "КазПТИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E363",
+  "a": "Абдрахманов",
+  "b": "КазПТИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2022
+  ],
+  "source_ids": [
+   "PODAB"
+  ]
+ },
+ {
+  "id": "E364",
+  "a": "Вл. Ким",
+  "b": "ААСИ",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2024
+  ],
+  "source_ids": [
+   "NURV",
+   "ULKM"
+  ]
+ },
+ {
+  "id": "E365",
+  "a": "Е. Досаев",
+  "b": "Энергоинститут",
+  "type": "учебное заведение",
+  "status": "подтверждённый факт",
+  "fact": "Учёба, годы не указаны",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "INDO",
+   "NURV"
+  ]
+ },
+ {
+  "id": "E366",
+  "a": "Т. Кулибаев",
+  "b": "KAZENERGY",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Глава ассоциации",
+  "origin_date": null,
+  "observed_years": [
+   2013
+  ],
+  "termination_date": null,
+  "published": [],
+  "source_ids": [
+   "NURV"
+  ]
+ },
+ {
+  "id": "E367",
+  "a": "Абулгазины",
+  "b": "Федерация бокса",
+  "type": "объединение или фонд",
+  "status": "подтверждённый факт",
+  "fact": "Данияр Абулгазин — исполнительный директор, вице-президент",
+  "origin_date": "2009",
+  "observed_years": [
+   2009,
+   2013
+  ],
+  "termination_date": null,
+  "published": [
+   2013
+  ],
+  "source_ids": [
+   "INF13"
+  ]
+ },
+ {
+  "id": "E368",
+  "a": "Вяч. Ким",
+  "b": "Абулгазины",
+  "type": "год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "fact": "РФМШ: оба выпускники 1986 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2013,
+   2014,
+   2016,
+   2026
+  ],
+  "source_ids": [
+   "APG",
+   "DBVK",
+   "FSCH",
+   "INF13"
+  ]
+ },
+ {
+  "id": "E369",
+  "a": "Н. Каппаров",
+  "b": "Е. Досаев",
+  "type": "год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "fact": "РФМШ: оба выпускники 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2015,
+   2016,
+   2022,
+   2025
+  ],
+  "source_ids": [
+   "FSCH",
+   "LANS",
+   "RATK",
+   "VLDO"
+  ]
+ },
+ {
+  "id": "E370",
+  "a": "Н. Каппаров",
+  "b": "Каниев",
+  "type": "год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "fact": "РФМШ: оба выпускники 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2015,
+   2016,
+   2022,
+   2025
+  ],
+  "source_ids": [
+   "FSCH",
+   "LANS",
+   "RATK",
+   "VLDO"
+  ]
+ },
+ {
+  "id": "E371",
+  "a": "Е. Досаев",
+  "b": "Каниев",
+  "type": "год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "fact": "РФМШ: оба выпускники 1987 года",
+  "origin_date": null,
+  "observed_years": [
+   2026
+  ],
+  "termination_date": null,
+  "published": [
+   2015,
+   2016,
+   2025
+  ],
+  "source_ids": [
+   "FSCH",
+   "LANS",
+   "RATK"
+  ]
+ },
+ {
+  "id": "E372",
+  "a": "Т. Кулибаев",
+  "b": "Масимов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "АТФ Банк: сроки пересекаются",
+  "origin_date": "1995",
+  "observed_years": [
+   1995
+  ],
+  "termination_date": "1995",
+  "published": [
+   2013,
+   2026
+  ],
+  "source_ids": [
+   "AIRM",
+   "FATF"
+  ]
+ },
+ {
+  "id": "E373",
+  "a": "Сагдиева",
+  "b": "Павлов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E374",
+  "a": "Сагдиева",
+  "b": "Сыргабекова",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E375",
+  "a": "Сагдиева",
+  "b": "Чукин",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2023
+  ],
+  "source_ids": [
+   "FCHU",
+   "KH04"
+  ]
+ },
+ {
+  "id": "E376",
+  "a": "Сагдиева",
+  "b": "Святов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E377",
+  "a": "Сагдиева",
+  "b": "Мухамбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E378",
+  "a": "Ержан Татишев",
+  "b": "Карибжанов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Казкоммерцбанк: сроки пересекаются",
+  "origin_date": "1996",
+  "observed_years": [
+   1996,
+   1997
+  ],
+  "termination_date": "1997",
+  "published": [],
+  "source_ids": [
+   "TNKAR",
+   "WTAT"
+  ]
+ },
+ {
+  "id": "E379",
+  "a": "Аблязов",
+  "b": "Татишев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "БТА Банк: сроки пересекаются",
+  "origin_date": "2008",
+  "observed_years": [
+   2008
+  ],
+  "termination_date": "2008",
+  "published": [
+   2008,
+   2010
+  ],
+  "source_ids": [
+   "KBTA07",
+   "VED10"
+  ]
+ },
+ {
+  "id": "E380",
+  "a": "Сарсеновы",
+  "b": "Гинатулин",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Мангистаумунайгаз: сроки пересекаются",
+  "origin_date": "1999",
+  "observed_years": [
+   1999
+  ],
+  "termination_date": "1999",
+  "published": [
+   1999,
+   2011,
+   2013,
+   2026
+  ],
+  "source_ids": [
+   "FGEL",
+   "FHEL",
+   "FSAR",
+   "KMMG99",
+   "WSAR"
+  ]
+ },
+ {
+  "id": "E381",
+  "a": "Вл. Ким",
+  "b": "Болат Назарбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Kazakhmys PLC: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004,
+   2008
+  ],
+  "termination_date": "2008",
+  "published": [
+   2005,
+   2010
+  ],
+  "source_ids": [
+   "EXKZ",
+   "KIPO",
+   "KKZ06",
+   "KZMH",
+   "WKAZ"
+  ]
+ },
+ {
+  "id": "E382",
+  "a": "Н. Каппаров",
+  "b": "Е. Досаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Акцепт: сроки пересекаются",
+  "origin_date": "1994",
+  "observed_years": [
+   1994,
+   1997
+  ],
+  "termination_date": "1997",
+  "published": [
+   2015,
+   2022
+  ],
+  "source_ids": [
+   "RATK",
+   "VLDO"
+  ]
+ },
+ {
+  "id": "E383",
+  "a": "Каниев",
+  "b": "Пак",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Акцепт: сроки пересекаются",
+  "origin_date": "1997",
+  "observed_years": [
+   1997
+  ],
+  "termination_date": "1997",
+  "published": [],
+  "source_ids": [
+   "INDO"
+  ]
+ },
+ {
+  "id": "E384",
+  "a": "Сатыбалды",
+  "b": "Вяч. Ким",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Allur: сроки пересекаются",
+  "origin_date": "2016",
+  "observed_years": [
+   2016,
+   2019
+  ],
+  "termination_date": "2019",
+  "published": [
+   2016,
+   2025
+  ],
+  "source_ids": [
+   "FALS",
+   "FVK",
+   "KAPAL"
+  ]
+ },
+ {
+  "id": "E385",
+  "a": "Н. Назарбаев",
+  "b": "Б. Утемуратов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Администрация президента: сроки пересекаются",
+  "origin_date": "1999",
+  "observed_years": [
+   1999,
+   2008
+  ],
+  "termination_date": "2008",
+  "published": [],
+  "source_ids": [
+   "KAPUT",
+   "WNAZ"
+  ]
+ },
+ {
+  "id": "E386",
+  "a": "Н. Назарбаев",
+  "b": "Джаксыбековы",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Администрация президента: сроки пересекаются",
+  "origin_date": "2017",
+  "observed_years": [
+   2017
+  ],
+  "termination_date": "2017",
+  "published": [
+   2017
+  ],
+  "source_ids": [
+   "P17B",
+   "WNAZ"
+  ]
+ },
+ {
+  "id": "E387",
+  "a": "Т. Кулибаев",
+  "b": "Н. Каппаров",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "КазТрансОйл: сроки пересекаются",
+  "origin_date": "2000",
+  "observed_years": [
+   2000,
+   2001
+  ],
+  "termination_date": "2001",
+  "published": [
+   2015
+  ],
+  "source_ids": [
+   "RATK",
+   "WKUL"
+  ]
+ },
+ {
+  "id": "E388",
+  "a": "Т. Кулибаев",
+  "b": "Абулгазины",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "КазМунайГаз: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004,
+   2005
+  ],
+  "termination_date": "2005",
+  "published": [],
+  "source_ids": [
+   "INABU",
+   "WKUL"
+  ]
+ },
+ {
+  "id": "E389",
+  "a": "Т. Кулибаев",
+  "b": "Карибжанов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "КазМунайГаз: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004,
+   2005
+  ],
+  "termination_date": "2005",
+  "published": [],
+  "source_ids": [
+   "TNKAR",
+   "WKUL"
+  ]
+ },
+ {
+  "id": "E390",
+  "a": "Т. Кулибаев",
+  "b": "Абулгазины",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Самрук-Қазына: сроки пересекаются",
+  "origin_date": "2010",
+  "observed_years": [
+   2010,
+   2011
+  ],
+  "termination_date": "2011",
+  "published": [
+   2013
+  ],
+  "source_ids": [
+   "FATF",
+   "IBABU"
+  ]
+ },
+ {
+  "id": "E391",
+  "a": "Т. Кулибаев",
+  "b": "Келимбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Самрук-Қазына: сроки пересекаются",
+  "origin_date": "2008",
+  "observed_years": [
+   2008,
+   2011
+  ],
+  "termination_date": "2011",
+  "published": [
+   2013,
+   2026
+  ],
+  "source_ids": [
+   "FATF",
+   "WSK"
+  ]
+ },
+ {
+  "id": "E392",
+  "a": "Абулгазины",
+  "b": "Карибжанов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "КазМунайГаз: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004,
+   2005
+  ],
+  "termination_date": "2005",
+  "published": [],
+  "source_ids": [
+   "INABU",
+   "TNKAR"
+  ]
+ },
+ {
+  "id": "E393",
+  "a": "Абулгазины",
+  "b": "Келимбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Самрук-Қазына: сроки пересекаются",
+  "origin_date": "2010",
+  "observed_years": [
+   2010,
+   2011
+  ],
+  "termination_date": "2011",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "IBABU",
+   "WSK"
+  ]
+ },
+ {
+  "id": "E394",
+  "a": "Абулгазины",
+  "b": "Шукеев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Самрук-Қазына: сроки пересекаются",
+  "origin_date": "2011",
+  "observed_years": [
+   2011,
+   2012
+  ],
+  "termination_date": "2012",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "IBABU",
+   "ULSK",
+   "WSK"
+  ]
+ },
+ {
+  "id": "E395",
+  "a": "Е. Досаев",
+  "b": "Смагулов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "origin_date": "1998",
+  "observed_years": [
+   1998
+  ],
+  "termination_date": "1998",
+  "published": [],
+  "source_ids": [
+   "ASTGR",
+   "INDO"
+  ]
+ },
+ {
+  "id": "E396",
+  "a": "Масимов",
+  "b": "Д. Назарбаева",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "origin_date": "2015",
+  "observed_years": [
+   2015,
+   2016
+  ],
+  "termination_date": "2016",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "AIRM",
+   "KAPDN"
+  ]
+ },
+ {
+  "id": "E397",
+  "a": "Смагулов",
+  "b": "Исатаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "АТФ Банк: сроки пересекаются",
+  "origin_date": "2006",
+  "observed_years": [
+   2006,
+   2007
+  ],
+  "termination_date": "2007",
+  "published": [
+   2007
+  ],
+  "source_ids": [
+   "KATF07"
+  ]
+ },
+ {
+  "id": "E398",
+  "a": "Жусупова",
+  "b": "Алшинбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Казкоммерцбанк: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2006,
+   2011,
+   2015
+  ],
+  "source_ids": [
+   "IFRAK",
+   "KCAIC11",
+   "KKKB06"
+  ]
+ },
+ {
+  "id": "E399",
+  "a": "Жусупова",
+  "b": "Сембаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Казкоммерцбанк: сроки пересекаются",
+  "origin_date": "2005",
+  "observed_years": [
+   2005
+  ],
+  "termination_date": "2005",
+  "published": [
+   2006,
+   2011,
+   2015
+  ],
+  "source_ids": [
+   "IFRAK",
+   "KCAIC11",
+   "KKKB06"
+  ]
+ },
+ {
+  "id": "E400",
+  "a": "Ю. Цхай",
+  "b": "Игорь Ким",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Банк Каспийский / Kaspi: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2024
+  ],
+  "source_ids": [
+   "KCSB04",
+   "SPT"
+  ]
+ },
+ {
+  "id": "E401",
+  "a": "Павлов",
+  "b": "Сыргабекова",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E402",
+  "a": "Павлов",
+  "b": "Чукин",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2023
+  ],
+  "source_ids": [
+   "FCHU",
+   "KH04"
+  ]
+ },
+ {
+  "id": "E403",
+  "a": "Павлов",
+  "b": "Святов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E404",
+  "a": "Павлов",
+  "b": "Мухамбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E405",
+  "a": "Сыргабекова",
+  "b": "Чукин",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2023
+  ],
+  "source_ids": [
+   "FCHU",
+   "KH04"
+  ]
+ },
+ {
+  "id": "E406",
+  "a": "Сыргабекова",
+  "b": "Святов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E407",
+  "a": "Сыргабекова",
+  "b": "Мухамбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ },
+ {
+  "id": "E408",
+  "a": "Чукин",
+  "b": "Святов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2023
+  ],
+  "source_ids": [
+   "FCHU",
+   "KH04"
+  ]
+ },
+ {
+  "id": "E409",
+  "a": "Чукин",
+  "b": "Мухамбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004,
+   2023
+  ],
+  "source_ids": [
+   "FCHU",
+   "KH04"
+  ]
+ },
+ {
+  "id": "E410",
+  "a": "Святов",
+  "b": "Мухамбетов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "fact": "Halyk Bank: сроки пересекаются",
+  "origin_date": "2004",
+  "observed_years": [
+   2004
+  ],
+  "termination_date": "2004",
+  "published": [
+   2004
+  ],
+  "source_ids": [
+   "KH04"
+  ]
+ }
+]

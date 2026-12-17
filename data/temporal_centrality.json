@@ -1,0 +1,1082 @@
+[
+ {
+  "node": "Н. Назарбаев",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 23.08,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 123
+ },
+ {
+  "node": "Д. Кулибаева",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 13.54,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 40
+ },
+ {
+  "node": "Д. Назарбаева",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 9.44,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 54
+ },
+ {
+  "node": "Т. Кулибаев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 7.71,
+  "articulation_years": 7,
+  "active_years": 36,
+  "paths_lost": 132
+ },
+ {
+  "node": "Сатыбалды",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 2.69,
+  "articulation_years": 5,
+  "active_years": 36,
+  "paths_lost": 33
+ },
+ {
+  "node": "Сарсеновы",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 1.92,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 53
+ },
+ {
+  "node": "Ракишев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 1.36,
+  "articulation_years": 5,
+  "active_years": 14,
+  "paths_lost": 16
+ },
+ {
+  "node": "Н. Алиев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 1.33,
+  "articulation_years": 2,
+  "active_years": 36,
+  "paths_lost": 18
+ },
+ {
+  "node": "Есенов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 1.07,
+  "articulation_years": 6,
+  "active_years": 19,
+  "paths_lost": 45
+ },
+ {
+  "node": "Абулгазины",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.92,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Я. Цхай",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.75,
+  "articulation_years": 2,
+  "active_years": 36,
+  "paths_lost": 6
+ },
+ {
+  "node": "Болат Назарбаев",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 0.75,
+  "articulation_years": 2,
+  "active_years": 36,
+  "paths_lost": 25
+ },
+ {
+  "node": "А. Есім",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.61,
+  "articulation_years": 15,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Вяч. Ким",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.49,
+  "articulation_years": 2,
+  "active_years": 13,
+  "paths_lost": 0
+ },
+ {
+  "node": "Софья Сарсенова",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 0.44,
+  "articulation_years": 1,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Ержан Татишев",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 0.33,
+  "articulation_years": 5,
+  "active_years": 36,
+  "paths_lost": 9
+ },
+ {
+  "node": "Б. Утемуратов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.31,
+  "articulation_years": 2,
+  "active_years": 36,
+  "paths_lost": 15
+ },
+ {
+  "node": "Вл. Ким",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.25,
+  "articulation_years": 2,
+  "active_years": 9,
+  "paths_lost": 69
+ },
+ {
+  "node": "Ибрагимовы",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.25,
+  "articulation_years": 1,
+  "active_years": 5,
+  "paths_lost": 9
+ },
+ {
+  "node": "Артыкбаев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.25,
+  "articulation_years": 1,
+  "active_years": 3,
+  "paths_lost": 46
+ },
+ {
+  "node": "Ю. Цхай",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.22,
+  "articulation_years": 5,
+  "active_years": 36,
+  "paths_lost": 3
+ },
+ {
+  "node": "Татишев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.22,
+  "articulation_years": 3,
+  "active_years": 36,
+  "paths_lost": 6
+ },
+ {
+  "node": "Джуманбаев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.14,
+  "articulation_years": 2,
+  "active_years": 2,
+  "paths_lost": 0
+ },
+ {
+  "node": "Жусупова",
+  "in_2026": false,
+  "mode": "attested",
+  "mean_betweenness": 0.14,
+  "articulation_years": 1,
+  "active_years": 6,
+  "paths_lost": 0
+ },
+ {
+  "node": "Досаева",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.11,
+  "articulation_years": 2,
+  "active_years": 4,
+  "paths_lost": 0
+ },
+ {
+  "node": "Клебанов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.08,
+  "articulation_years": 1,
+  "active_years": 4,
+  "paths_lost": 38
+ },
+ {
+  "node": "Огай",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.08,
+  "articulation_years": 1,
+  "active_years": 5,
+  "paths_lost": 21
+ },
+ {
+  "node": "Турлов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.06,
+  "articulation_years": 1,
+  "active_years": 2,
+  "paths_lost": 2
+ },
+ {
+  "node": "Карибжанов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.03,
+  "articulation_years": 1,
+  "active_years": 3,
+  "paths_lost": 0
+ },
+ {
+  "node": "Новачук",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.03,
+  "articulation_years": 0,
+  "active_years": 4,
+  "paths_lost": 0
+ },
+ {
+  "node": "Смагулов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 3,
+  "paths_lost": 3
+ },
+ {
+  "node": "Рахимбаев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 4,
+  "paths_lost": 4
+ },
+ {
+  "node": "Лаврентьев",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 4,
+  "paths_lost": 0
+ },
+ {
+  "node": "Байсеитов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 2,
+  "paths_lost": 0
+ },
+ {
+  "node": "Идрисов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 5,
+  "paths_lost": 0
+ },
+ {
+  "node": "Муталип",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 1,
+  "paths_lost": 0
+ },
+ {
+  "node": "С. Кан",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 6,
+  "paths_lost": 0
+ },
+ {
+  "node": "Сейтжановы",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 2,
+  "paths_lost": 0
+ },
+ {
+  "node": "Итемгенов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 1,
+  "paths_lost": 0
+ },
+ {
+  "node": "Аблазимов",
+  "in_2026": true,
+  "mode": "attested",
+  "mean_betweenness": 0.0,
+  "articulation_years": 0,
+  "active_years": 5,
+  "paths_lost": 0
+ },
+ {
+  "node": "Н. Назарбаев",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 52.41,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 105
+ },
+ {
+  "node": "Д. Кулибаева",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 35.08,
+  "articulation_years": 35,
+  "active_years": 36,
+  "paths_lost": 34
+ },
+ {
+  "node": "Д. Назарбаева",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 25.0,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 66
+ },
+ {
+  "node": "Т. Кулибаев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 19.51,
+  "articulation_years": 20,
+  "active_years": 36,
+  "paths_lost": 148
+ },
+ {
+  "node": "Сатыбалды",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 18.49,
+  "articulation_years": 8,
+  "active_years": 36,
+  "paths_lost": 49
+ },
+ {
+  "node": "Вл. Ким",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 6.53,
+  "articulation_years": 13,
+  "active_years": 32,
+  "paths_lost": 95
+ },
+ {
+  "node": "Вяч. Ким",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 6.43,
+  "articulation_years": 8,
+  "active_years": 25,
+  "paths_lost": 2
+ },
+ {
+  "node": "Абулгазины",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 4.69,
+  "articulation_years": 13,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Н. Алиев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 4.39,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 30
+ },
+ {
+  "node": "Ю. Цхай",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 4.36,
+  "articulation_years": 15,
+  "active_years": 36,
+  "paths_lost": 10
+ },
+ {
+  "node": "Болат Назарбаев",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 4.22,
+  "articulation_years": 5,
+  "active_years": 36,
+  "paths_lost": 19
+ },
+ {
+  "node": "Огай",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 3.58,
+  "articulation_years": 6,
+  "active_years": 11,
+  "paths_lost": 32
+ },
+ {
+  "node": "Сарсеновы",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 3.31,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 55
+ },
+ {
+  "node": "Есенов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 3.18,
+  "articulation_years": 18,
+  "active_years": 19,
+  "paths_lost": 61
+ },
+ {
+  "node": "Клебанов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 2.89,
+  "articulation_years": 1,
+  "active_years": 20,
+  "paths_lost": 46
+ },
+ {
+  "node": "Ракишев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 2.76,
+  "articulation_years": 12,
+  "active_years": 14,
+  "paths_lost": 16
+ },
+ {
+  "node": "Ибрагимовы",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 2.26,
+  "articulation_years": 13,
+  "active_years": 33,
+  "paths_lost": 10
+ },
+ {
+  "node": "Я. Цхай",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 1.73,
+  "articulation_years": 2,
+  "active_years": 36,
+  "paths_lost": 12
+ },
+ {
+  "node": "Джуманбаев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 1.58,
+  "articulation_years": 7,
+  "active_years": 7,
+  "paths_lost": 0
+ },
+ {
+  "node": "С. Кан",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 1.39,
+  "articulation_years": 8,
+  "active_years": 20,
+  "paths_lost": 0
+ },
+ {
+  "node": "Ержан Татишев",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 1.36,
+  "articulation_years": 12,
+  "active_years": 36,
+  "paths_lost": 9
+ },
+ {
+  "node": "А. Есім",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 1.33,
+  "articulation_years": 15,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Н. Каппаров",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 1.08,
+  "articulation_years": 10,
+  "active_years": 22,
+  "paths_lost": 0
+ },
+ {
+  "node": "Софья Сарсенова",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.78,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Б. Утемуратов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.72,
+  "articulation_years": 12,
+  "active_years": 36,
+  "paths_lost": 17
+ },
+ {
+  "node": "Татишев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.64,
+  "articulation_years": 8,
+  "active_years": 36,
+  "paths_lost": 6
+ },
+ {
+  "node": "Рахимбаев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.58,
+  "articulation_years": 2,
+  "active_years": 32,
+  "paths_lost": 12
+ },
+ {
+  "node": "Каниев",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.56,
+  "articulation_years": 1,
+  "active_years": 25,
+  "paths_lost": 12
+ },
+ {
+  "node": "Досаева",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.53,
+  "articulation_years": 4,
+  "active_years": 4,
+  "paths_lost": 0
+ },
+ {
+  "node": "Артыкбаев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.53,
+  "articulation_years": 2,
+  "active_years": 3,
+  "paths_lost": 45
+ },
+ {
+  "node": "Лаврентьев",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.5,
+  "articulation_years": 3,
+  "active_years": 14,
+  "paths_lost": 54
+ },
+ {
+  "node": "Нуриева",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.47,
+  "articulation_years": 3,
+  "active_years": 5,
+  "paths_lost": 0
+ },
+ {
+  "node": "Субханбердин",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.42,
+  "articulation_years": 0,
+  "active_years": 25,
+  "paths_lost": 0
+ },
+ {
+  "node": "Жусупова",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.42,
+  "articulation_years": 0,
+  "active_years": 15,
+  "paths_lost": 0
+ },
+ {
+  "node": "Турлов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.06,
+  "articulation_years": 1,
+  "active_years": 2,
+  "paths_lost": 3
+ },
+ {
+  "node": "Карибжанов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.06,
+  "articulation_years": 1,
+  "active_years": 32,
+  "paths_lost": 0
+ },
+ {
+  "node": "Абдрахманов",
+  "in_2026": false,
+  "mode": "confirmed",
+  "mean_betweenness": 0.03,
+  "articulation_years": 1,
+  "active_years": 33,
+  "paths_lost": 6
+ },
+ {
+  "node": "Идрисов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.03,
+  "articulation_years": 0,
+  "active_years": 6,
+  "paths_lost": 0
+ },
+ {
+  "node": "Новачук",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.03,
+  "articulation_years": 0,
+  "active_years": 22,
+  "paths_lost": 0
+ },
+ {
+  "node": "Аблазимов",
+  "in_2026": true,
+  "mode": "confirmed",
+  "mean_betweenness": 0.03,
+  "articulation_years": 0,
+  "active_years": 6,
+  "paths_lost": 0
+ },
+ {
+  "node": "Т. Кулибаев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 334.13,
+  "articulation_years": 32,
+  "active_years": 36,
+  "paths_lost": 207
+ },
+ {
+  "node": "Н. Назарбаев",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 221.52,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 108
+ },
+ {
+  "node": "Д. Кулибаева",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 217.51,
+  "articulation_years": 34,
+  "active_years": 36,
+  "paths_lost": 28
+ },
+ {
+  "node": "Смагулов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 119.16,
+  "articulation_years": 12,
+  "active_years": 34,
+  "paths_lost": 52
+ },
+ {
+  "node": "Д. Назарбаева",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 86.14,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 62
+ },
+ {
+  "node": "Джуманбаев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 79.75,
+  "articulation_years": 7,
+  "active_years": 7,
+  "paths_lost": 16
+ },
+ {
+  "node": "Огай",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 65.92,
+  "articulation_years": 6,
+  "active_years": 11,
+  "paths_lost": 9
+ },
+ {
+  "node": "Вл. Ким",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 55.97,
+  "articulation_years": 13,
+  "active_years": 32,
+  "paths_lost": 73
+ },
+ {
+  "node": "Сатыбалды",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 53.72,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Болат Назарбаев",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 47.89,
+  "articulation_years": 11,
+  "active_years": 36,
+  "paths_lost": 14
+ },
+ {
+  "node": "Я. Цхай",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 46.02,
+  "articulation_years": 8,
+  "active_years": 36,
+  "paths_lost": 132
+ },
+ {
+  "node": "Ю. Цхай",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 43.19,
+  "articulation_years": 18,
+  "active_years": 36,
+  "paths_lost": 131
+ },
+ {
+  "node": "Есенов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 42.88,
+  "articulation_years": 18,
+  "active_years": 19,
+  "paths_lost": 36
+ },
+ {
+  "node": "Татишев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 33.17,
+  "articulation_years": 19,
+  "active_years": 36,
+  "paths_lost": 122
+ },
+ {
+  "node": "Вяч. Ким",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 21.81,
+  "articulation_years": 8,
+  "active_years": 25,
+  "paths_lost": 0
+ },
+ {
+  "node": "Н. Алиев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 19.08,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Лаврентьев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 18.97,
+  "articulation_years": 6,
+  "active_years": 14,
+  "paths_lost": 182
+ },
+ {
+  "node": "Ракишев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 17.56,
+  "articulation_years": 12,
+  "active_years": 14,
+  "paths_lost": 26
+ },
+ {
+  "node": "Абулгазины",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 15.42,
+  "articulation_years": 14,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Гарбер",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 14.99,
+  "articulation_years": 1,
+  "active_years": 28,
+  "paths_lost": 0
+ },
+ {
+  "node": "А. Есім",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 13.33,
+  "articulation_years": 15,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Чукин",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 10.22,
+  "articulation_years": 4,
+  "active_years": 23,
+  "paths_lost": 39
+ },
+ {
+  "node": "Субханбердин",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 8.42,
+  "articulation_years": 0,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Жусупова",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 8.42,
+  "articulation_years": 0,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Алшинбаев",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 7.47,
+  "articulation_years": 0,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Клебанов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 6.56,
+  "articulation_years": 1,
+  "active_years": 20,
+  "paths_lost": 58
+ },
+ {
+  "node": "Идрисов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 5.01,
+  "articulation_years": 0,
+  "active_years": 14,
+  "paths_lost": 0
+ },
+ {
+  "node": "Аблазимов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 5.01,
+  "articulation_years": 0,
+  "active_years": 14,
+  "paths_lost": 0
+ },
+ {
+  "node": "Сарсеновы",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 4.78,
+  "articulation_years": 36,
+  "active_years": 36,
+  "paths_lost": 69
+ },
+ {
+  "node": "Ибрагимовы",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 4.29,
+  "articulation_years": 5,
+  "active_years": 33,
+  "paths_lost": 14
+ },
+ {
+  "node": "Б. Утемуратов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 4.0,
+  "articulation_years": 12,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Рахимбаев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 3.75,
+  "articulation_years": 7,
+  "active_years": 32,
+  "paths_lost": 80
+ },
+ {
+  "node": "Арм. Байтасов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 3.25,
+  "articulation_years": 1,
+  "active_years": 6,
+  "paths_lost": 125
+ },
+ {
+  "node": "С. Кан",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 2.97,
+  "articulation_years": 14,
+  "active_years": 20,
+  "paths_lost": 0
+ },
+ {
+  "node": "Ержан Татишев",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 2.72,
+  "articulation_years": 12,
+  "active_years": 36,
+  "paths_lost": 7
+ },
+ {
+  "node": "Каниев",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 2.25,
+  "articulation_years": 2,
+  "active_years": 30,
+  "paths_lost": 48
+ },
+ {
+  "node": "Софья Сарсенова",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 2.11,
+  "articulation_years": 6,
+  "active_years": 36,
+  "paths_lost": 0
+ },
+ {
+  "node": "Артыкбаев",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 1.94,
+  "articulation_years": 2,
+  "active_years": 3,
+  "paths_lost": 0
+ },
+ {
+  "node": "Турлов",
+  "in_2026": true,
+  "mode": "possible",
+  "mean_betweenness": 1.14,
+  "articulation_years": 1,
+  "active_years": 2,
+  "paths_lost": 80
+ },
+ {
+  "node": "Н. Каппаров",
+  "in_2026": false,
+  "mode": "possible",
+  "mean_betweenness": 1.08,
+  "articulation_years": 10,
+  "active_years": 22,
+  "paths_lost": 0
+ }
+]

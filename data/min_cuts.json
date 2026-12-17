@@ -1,0 +1,1769 @@
+[
+ {
+  "a": "Вяч. Ким",
+  "b": "Вл. Ким",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Турлов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Турлов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Д. Кулибаева",
+  "mode": "attested",
+  "size": null,
+  "cut": [
+   "прямая связь"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Б. Утемуратов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Турлов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Б. Утемуратов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Турлов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Турлов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Ибрагимовы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Смагулов",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Рахимбаев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Сарсеновы",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Лаврентьев",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Лаврентьев",
+  "b": "Томский",
+  "mode": "attested",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Вл. Ким",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Турлов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Турлов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Д. Кулибаева",
+  "mode": "possible",
+  "size": null,
+  "cut": [
+   "прямая связь"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Б. Утемуратов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Турлов",
+  "mode": "possible",
+  "size": 1,
+  "cut": [
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": 1,
+  "cut": [
+   "Allur"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Б. Утемуратов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Турлов",
+  "mode": "possible",
+  "size": 1,
+  "cut": [
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": 1,
+  "cut": [
+   "Allur"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Турлов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Ибрагимовы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": 1,
+  "cut": [
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Смагулов",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Рахимбаев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Сарсеновы",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Лаврентьев",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Лаврентьев",
+  "b": "Томский",
+  "mode": "possible",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Вл. Ким",
+  "mode": "cumulative",
+  "size": 4,
+  "cut": [
+   "Bank RBK",
+   "Kazakhmys PLC",
+   "Казфосфат",
+   "Корпорация Казахмыс"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "cumulative",
+  "size": 5,
+  "cut": [
+   "Allur",
+   "Magnum",
+   "Артыкбаев",
+   "Банк Каспийский / Kaspi",
+   "Есенов"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "cumulative",
+  "size": 4,
+  "cut": [
+   "Halyk Bank",
+   "Mercury Properties",
+   "Н. Назарбаев",
+   "Т. Кулибаев"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Турлов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ASTEL",
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ERG / ENRC",
+   "Shubarkol Premium"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 3,
+  "cut": [
+   "Мангистаумунайгаз",
+   "Нурбанк",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вяч. Ким",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Т. Кулибаев",
+  "mode": "cumulative",
+  "size": 4,
+  "cut": [
+   "Kazakhmys PLC",
+   "Есенов",
+   "КазАзот",
+   "Корпорация Казахмыс"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Д. Кулибаева",
+  "mode": "cumulative",
+  "size": 4,
+  "cut": [
+   "Halyk Bank",
+   "Mercury Properties",
+   "Н. Назарбаев",
+   "Т. Кулибаев"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Б. Утемуратов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Турлов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ASTEL",
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ERG / ENRC",
+   "Shubarkol Premium"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 3,
+  "cut": [
+   "Мангистаумунайгаз",
+   "Нурбанк",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Вл. Ким",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Д. Кулибаева",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [
+   "прямая связь"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Б. Утемуратов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Турлов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ASTEL",
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ERG / ENRC",
+   "Shubarkol Premium"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 3,
+  "cut": [
+   "Мангистаумунайгаз",
+   "Нурбанк",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Т. Кулибаев",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Б. Утемуратов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Турлов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ASTEL",
+   "Citix"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ERG / ENRC",
+   "Shubarkol Premium"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 3,
+  "cut": [
+   "Мангистаумунайгаз",
+   "Нурбанк",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Д. Кулибаева",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Турлов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 1,
+  "cut": [
+   "АТФ Банк"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Б. Утемуратов",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Турлов",
+  "b": "Ибрагимовы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "ERG / ENRC",
+   "Shubarkol Premium"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Турлов",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Смагулов",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Kazakhmys PLC",
+   "Ракишев"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Ибрагимовы",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Смагулов",
+  "b": "Рахимбаев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Chocofamily",
+   "Quantum STEM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Смагулов",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "АТФ Банк",
+   "Астана-Холдинг"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Смагулов",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Смагулов",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Сарсеновы",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "ПНХЗ"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Рахимбаев",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Лаврентьев",
+  "mode": "cumulative",
+  "size": 2,
+  "cut": [
+   "Allur",
+   "Business FM"
+  ],
+  "connected": true
+ },
+ {
+  "a": "Сарсеновы",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ },
+ {
+  "a": "Лаврентьев",
+  "b": "Томский",
+  "mode": "cumulative",
+  "size": null,
+  "cut": [],
+  "connected": false
+ }
+]

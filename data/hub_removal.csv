@@ -1,100 +1,133 @@
 ﻿year,mode,removed,node,type,degree,share,random_mean
-2007,confirmed,0,,,,0.5417,0.5417
-2007,confirmed,1,РФМШ,school,12,0.4082,0.5255
-2007,confirmed,2,Lancaster Group,company,4,0.4082,0.5099
-2007,confirmed,3,ЦИСИ,school,3,0.4082,0.496
-2007,confirmed,4,ЦАТЭК,company,3,0.4082,0.4823
-2007,confirmed,5,ЦАИК,company,3,0.4082,0.4645
-2007,confirmed,6,АТФ Банк,company,3,0.3801,0.45
-2007,confirmed,7,Kazakhmys PLC,company,3,0.2784,0.4359
-2007,confirmed,8,ERG / ENRC,company,3,0.2784,0.4239
-2007,confirmed,9,BI Group,company,3,0.2784,0.4056
-2007,confirmed,10,Фонд выпускников РФМШ,association,2,0.2784,0.3928
-2007,possible,0,,,,0.5471,0.5471
-2007,possible,1,РФМШ,school,12,0.5471,0.5412
-2007,possible,2,Фонд выпускников РФМШ,association,10,0.4199,0.5349
-2007,possible,3,Казкоммерцбанк,company,5,0.4199,0.5269
-2007,possible,4,Астана-Холдинг,company,4,0.4154,0.5175
-2007,possible,5,АТФ Банк,company,4,0.3874,0.5059
-2007,possible,6,Meridian Capital,company,4,0.3874,0.4964
-2007,possible,7,Lancaster Group,company,4,0.3874,0.4854
-2007,possible,8,ЦИСИ,school,3,0.3874,0.4715
-2007,possible,9,ЦАТЭК,company,3,0.3874,0.4606
-2007,possible,10,Kazakhmys PLC,company,3,0.2857,0.4485
-2007,cumulative,0,,,,0.5726,0.5726
-2007,cumulative,1,РФМШ,school,12,0.5726,0.5688
-2007,cumulative,2,Фонд выпускников РФМШ,association,10,0.4416,0.5636
-2007,cumulative,3,Казкоммерцбанк,company,7,0.4416,0.5597
-2007,cumulative,4,Астана-Холдинг,company,5,0.4371,0.5551
-2007,cumulative,5,АТФ Банк,company,5,0.4371,0.5503
-2007,cumulative,6,Halyk Bank,company,5,0.4198,0.5434
-2007,cumulative,7,Аппарат премьера,state,4,0.4198,0.5381
-2007,cumulative,8,Акцепт,company,4,0.4198,0.5294
-2007,cumulative,9,Meridian Capital,company,4,0.4198,0.5251
-2007,cumulative,10,Lancaster Group,company,4,0.4198,0.5166
-2018,confirmed,0,,,,0.3661,0.3661
-2018,confirmed,1,РФМШ,school,12,0.3661,0.3646
-2018,confirmed,2,Allur,company,5,0.3471,0.3626
-2018,confirmed,3,Lancaster Group,company,4,0.3461,0.3616
-2018,confirmed,4,ЦИСИ,school,3,0.3461,0.3596
-2018,confirmed,5,ЦАТЭК,company,3,0.3388,0.3583
-2018,confirmed,6,Попечительский совет РФМШ,association,3,0.3388,0.3568
-2018,confirmed,7,Банк Каспийский / Kaspi,company,3,0.2082,0.3548
-2018,confirmed,8,Halyk Bank,company,3,0.2082,0.353
-2018,confirmed,9,ERG / ENRC,company,3,0.2082,0.3511
-2018,confirmed,10,BI Group,company,3,0.2082,0.3491
-2018,possible,0,,,,0.4141,0.4141
-2018,possible,1,РФМШ,school,12,0.4141,0.4122
-2018,possible,2,Фонд выпускников РФМШ,association,9,0.4141,0.4108
-2018,possible,3,Эндаумент РФМШ,association,8,0.4141,0.4089
-2018,possible,4,Казкоммерцбанк,company,7,0.4141,0.407
-2018,possible,5,Попечительский совет РФМШ,association,5,0.413,0.4054
-2018,possible,6,Allur,company,5,0.394,0.4033
-2018,possible,7,Астана-Холдинг,company,4,0.394,0.4017
-2018,possible,8,Meridian Capital,company,4,0.394,0.3993
-2018,possible,9,Lancaster Group,company,4,0.394,0.3976
-2018,possible,10,Halyk Bank,company,4,0.3931,0.3954
+2007,attested,0,,,,0.4692,0.4692
+2007,attested,1,РФМШ,school,16,0.3367,0.4498
+2007,attested,2,КазГУ,school,8,0.1881,0.4311
+2007,attested,3,Нархоз,school,4,0.1881,0.4135
+2007,attested,4,АТФ Банк,company,4,0.1881,0.3919
+2007,attested,5,ЦИСИ,school,3,0.1881,0.3757
+2007,attested,6,ЦАТЭК,company,3,0.1881,0.3611
+2007,attested,7,ЦАИК,company,3,0.1881,0.344
+2007,attested,8,МГУ,school,3,0.1881,0.3265
+2007,attested,9,Нурбанк,company,2,0.1881,0.3112
+2007,attested,10,КазПТИ,school,2,0.1881,0.2937
+2007,confirmed,0,,,,0.5646,0.5646
+2007,confirmed,1,РФМШ,school,16,0.4321,0.5595
+2007,confirmed,2,КазГУ,school,8,0.4147,0.5553
+2007,confirmed,3,Нархоз,school,4,0.4082,0.5517
+2007,confirmed,4,АТФ Банк,company,4,0.3801,0.5451
+2007,confirmed,5,Lancaster Group,company,4,0.3801,0.5421
+2007,confirmed,6,ЦИСИ,school,3,0.3801,0.5352
+2007,confirmed,7,ЦАТЭК,company,3,0.3801,0.5292
+2007,confirmed,8,ЦАИК,company,3,0.3801,0.5254
+2007,confirmed,9,МГУ,school,3,0.3801,0.5209
+2007,confirmed,10,Kazakhmys PLC,company,3,0.3738,0.5163
+2007,possible,0,,,,0.57,0.57
+2007,possible,1,РФМШ,school,16,0.57,0.5695
+2007,possible,2,Фонд выпускников РФМШ,association,10,0.57,0.5688
+2007,possible,3,Halyk Bank,company,9,0.4366,0.5684
+2007,possible,4,КазГУ,school,8,0.4192,0.5672
+2007,possible,5,Казкоммерцбанк,company,6,0.4192,0.5653
+2007,possible,6,АТФ Банк,company,5,0.3866,0.5637
+2007,possible,7,Meridian Capital,company,5,0.3866,0.5625
+2007,possible,8,Нархоз,school,4,0.3801,0.56
+2007,possible,9,Астана-Холдинг,company,4,0.3801,0.5564
+2007,possible,10,Lancaster Group,company,4,0.3801,0.5528
+2007,cumulative,0,,,,0.5791,0.5791
+2007,cumulative,1,РФМШ,school,16,0.5791,0.5787
+2007,cumulative,2,Halyk Bank,company,11,0.5791,0.5783
+2007,cumulative,3,Фонд выпускников РФМШ,association,10,0.5791,0.578
+2007,cumulative,4,Казкоммерцбанк,company,8,0.5791,0.5776
+2007,cumulative,5,КазГУ,school,8,0.5627,0.5774
+2007,cumulative,6,АТФ Банк,company,8,0.5627,0.5767
+2007,cumulative,7,Астана-Холдинг,company,5,0.5582,0.5763
+2007,cumulative,8,Аппарат премьера,state,5,0.5582,0.5757
+2007,cumulative,9,Meridian Capital,company,5,0.5582,0.5753
+2007,cumulative,10,Нархоз,school,4,0.5517,0.5752
+2018,attested,0,,,,0.3713,0.3713
+2018,attested,1,РФМШ,school,16,0.3713,0.3691
+2018,attested,2,КазГУ,school,8,0.3206,0.3671
+2018,attested,3,Нархоз,school,4,0.3206,0.3647
+2018,attested,4,ЦИСИ,school,3,0.3206,0.3613
+2018,attested,5,ЦАТЭК,company,3,0.3206,0.3585
+2018,attested,6,МГУ,school,3,0.3206,0.3546
+2018,attested,7,Банк Каспийский / Kaspi,company,3,0.3206,0.3509
+2018,attested,8,КазПТИ,school,2,0.3206,0.3461
+2018,attested,9,КБТУ,company,2,0.3206,0.3384
+2018,attested,10,Биофак КазГУ,school,2,0.3206,0.3316
+2018,confirmed,0,,,,0.5129,0.5129
+2018,confirmed,1,РФМШ,school,16,0.5129,0.5065
+2018,confirmed,2,КазГУ,school,8,0.3661,0.4986
+2018,confirmed,3,Allur,company,5,0.3471,0.4932
+2018,confirmed,4,Нархоз,school,4,0.3471,0.486
+2018,confirmed,5,Lancaster Group,company,4,0.3461,0.4824
+2018,confirmed,6,ЦИСИ,school,3,0.3461,0.4755
+2018,confirmed,7,ЦАТЭК,company,3,0.3388,0.4694
+2018,confirmed,8,Попечительский совет РФМШ,association,3,0.3388,0.4621
+2018,confirmed,9,МГУ,school,3,0.3388,0.4578
+2018,confirmed,10,Банк Каспийский / Kaspi,company,3,0.3388,0.4538
+2018,possible,0,,,,0.6231,0.6231
+2018,possible,1,РФМШ,school,16,0.6231,0.6179
+2018,possible,2,Halyk Bank,company,11,0.6222,0.6121
+2018,possible,3,Фонд выпускников РФМШ,association,9,0.6222,0.6061
+2018,possible,4,Эндаумент РФМШ,association,8,0.6222,0.5977
+2018,possible,5,Казкоммерцбанк,company,8,0.6222,0.5929
+2018,possible,6,КазГУ,school,8,0.5035,0.5904
+2018,possible,7,Попечительский совет РФМШ,association,5,0.5025,0.5814
+2018,possible,8,Meridian Capital,company,5,0.5025,0.5748
+2018,possible,9,Allur,company,5,0.4835,0.5706
+2018,possible,10,Нархоз,school,4,0.3931,0.5623
 2018,cumulative,0,,,,0.7177,0.7177
-2018,cumulative,1,РФМШ,school,12,0.7177,0.7158
-2018,cumulative,2,Казкоммерцбанк,company,12,0.7177,0.7133
-2018,cumulative,3,Фонд выпускников РФМШ,association,10,0.7177,0.7109
-2018,cumulative,4,Эндаумент РФМШ,association,8,0.7177,0.7073
-2018,cumulative,5,АТФ Банк,company,7,0.7053,0.7047
-2018,cumulative,6,Halyk Bank,company,7,0.7043,0.7012
-2018,cumulative,7,БТА Банк,company,6,0.7043,0.6967
-2018,cumulative,8,Попечительский совет РФМШ,association,5,0.7043,0.6932
-2018,cumulative,9,КазМунайГаз,state,5,0.7001,0.6884
-2018,cumulative,10,Аппарат премьера,state,5,0.7001,0.6843
-2026,confirmed,0,,,,0.4574,0.4574
-2026,confirmed,1,РФМШ,school,12,0.2609,0.4452
-2026,confirmed,2,Lancaster Group,company,4,0.1965,0.4303
-2026,confirmed,3,IQanat,association,4,0.1965,0.417
-2026,confirmed,4,ERG / ENRC,company,4,0.1965,0.409
-2026,confirmed,5,ЦИСИ,school,3,0.1965,0.3993
-2026,confirmed,6,Viled,company,3,0.1953,0.385
-2026,confirmed,7,Kusto Group,company,3,0.1953,0.3729
-2026,confirmed,8,BI Group,company,3,0.1953,0.3628
-2026,confirmed,9,Энергоинвест,company,2,0.1953,0.3556
-2026,confirmed,10,ЦАТЭК,company,2,0.1953,0.3471
-2026,possible,0,,,,0.4978,0.4978
-2026,possible,1,РФМШ,school,12,0.4978,0.4952
-2026,possible,2,Фонд выпускников РФМШ,association,9,0.4978,0.4933
-2026,possible,3,Эндаумент РФМШ,association,8,0.4978,0.4907
-2026,possible,4,Попечительский совет РФМШ,association,5,0.3634,0.4869
-2026,possible,5,Lancaster Group,company,5,0.3634,0.4842
-2026,possible,6,Halyk Bank,company,5,0.3634,0.4815
-2026,possible,7,Астана-Холдинг,company,4,0.3634,0.4785
-2026,possible,8,Meridian Capital,company,4,0.3634,0.4752
-2026,possible,9,IQanat,association,4,0.3376,0.4732
-2026,possible,10,ERG / ENRC,company,4,0.3376,0.4692
+2018,cumulative,1,РФМШ,school,16,0.7177,0.7162
+2018,cumulative,2,Halyk Bank,company,14,0.7177,0.7147
+2018,cumulative,3,Казкоммерцбанк,company,12,0.7177,0.7133
+2018,cumulative,4,Фонд выпускников РФМШ,association,10,0.7177,0.7112
+2018,cumulative,5,АТФ Банк,company,10,0.7177,0.7097
+2018,cumulative,6,Эндаумент РФМШ,association,8,0.7177,0.7083
+2018,cumulative,7,КазГУ,school,8,0.7177,0.7072
+2018,cumulative,8,Самрук-Қазына,state,7,0.6815,0.7048
+2018,cumulative,9,Аппарат премьера,state,6,0.6815,0.7044
+2018,cumulative,10,Kazakhmys PLC,company,6,0.671,0.7011
+2026,attested,0,,,,0.6143,0.6143
+2026,attested,1,РФМШ,school,16,0.6143,0.6024
+2026,attested,2,КазГУ,school,8,0.4574,0.5891
+2026,attested,3,Нархоз,school,4,0.4574,0.5794
+2026,attested,4,IQanat,association,4,0.3329,0.5692
+2026,attested,5,ERG / ENRC,company,4,0.3329,0.5566
+2026,attested,6,ЦИСИ,school,3,0.3329,0.5467
+2026,attested,7,МГУ,school,3,0.3329,0.5371
+2026,attested,8,Viled,company,3,0.3317,0.5243
+2026,attested,9,Lancaster Group,company,3,0.3307,0.5177
+2026,attested,10,Kusto Group,company,3,0.3307,0.5046
+2026,confirmed,0,,,,0.6143,0.6143
+2026,confirmed,1,РФМШ,school,16,0.6143,0.6024
+2026,confirmed,2,КазГУ,school,8,0.4574,0.5891
+2026,confirmed,3,Нархоз,school,4,0.4574,0.5794
+2026,confirmed,4,IQanat,association,4,0.3329,0.5692
+2026,confirmed,5,ERG / ENRC,company,4,0.3329,0.5566
+2026,confirmed,6,ЦИСИ,school,3,0.3329,0.5467
+2026,confirmed,7,МГУ,school,3,0.3329,0.5371
+2026,confirmed,8,Viled,company,3,0.3317,0.5243
+2026,confirmed,9,Lancaster Group,company,3,0.3307,0.5177
+2026,confirmed,10,Kusto Group,company,3,0.3307,0.5046
+2026,possible,0,,,,0.7602,0.7602
+2026,possible,1,РФМШ,school,16,0.7602,0.7515
+2026,possible,2,Halyk Bank,company,11,0.756,0.7439
+2026,possible,3,Фонд выпускников РФМШ,association,9,0.756,0.7344
+2026,possible,4,Эндаумент РФМШ,association,8,0.756,0.7221
+2026,possible,5,КазГУ,school,8,0.5182,0.7136
+2026,possible,6,Попечительский совет РФМШ,association,5,0.5182,0.7067
+2026,possible,7,Meridian Capital,company,5,0.5182,0.6995
+2026,possible,8,Lancaster Group,company,5,0.5182,0.6894
+2026,possible,9,Нархоз,school,4,0.5182,0.6801
+2026,possible,10,Астана-Холдинг,company,4,0.5182,0.6717
 2026,cumulative,0,,,,0.8578,0.8578
-2026,cumulative,1,РФМШ,school,12,0.8578,0.8569
-2026,cumulative,2,Казкоммерцбанк,company,12,0.8578,0.8558
-2026,cumulative,3,Фонд выпускников РФМШ,association,10,0.8578,0.8547
-2026,cumulative,4,Эндаумент РФМШ,association,8,0.8578,0.8534
-2026,cumulative,5,Halyk Bank,company,8,0.8578,0.8521
-2026,cumulative,6,АТФ Банк,company,7,0.8578,0.8508
-2026,cumulative,7,БТА Банк,company,6,0.8578,0.8496
-2026,cumulative,8,Lancaster Group,company,6,0.8578,0.8483
-2026,cumulative,9,Попечительский совет РФМШ,association,5,0.8578,0.8467
-2026,cumulative,10,Нурбанк,company,5,0.8578,0.8453
+2026,cumulative,1,РФМШ,school,16,0.8578,0.8571
+2026,cumulative,2,Halyk Bank,company,15,0.8578,0.8561
+2026,cumulative,3,Казкоммерцбанк,company,12,0.8578,0.8554
+2026,cumulative,4,Фонд выпускников РФМШ,association,10,0.8578,0.8541
+2026,cumulative,5,Самрук-Қазына,state,10,0.8578,0.8532
+2026,cumulative,6,АТФ Банк,company,10,0.8578,0.8524
+2026,cumulative,7,Эндаумент РФМШ,association,8,0.8578,0.8513
+2026,cumulative,8,Нацбанк,state,8,0.8407,0.8503
+2026,cumulative,9,КазГУ,school,8,0.8407,0.8496
+2026,cumulative,10,Аппарат премьера,state,6,0.8407,0.8485

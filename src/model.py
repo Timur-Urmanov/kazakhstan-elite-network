@@ -13,11 +13,12 @@ SCEN = {
  "control": ("Собственность", {"kin","marriage","own"}),
  "econ":    ("Собственность, управление, сделки", {"kin","marriage","own","mgmt","deal","priv"}),
  "social":  ("То же и личные связи", {"kin","marriage","own","mgmt","deal","priv","classmate","friend"}),
- "school":  ("То же, школы и объединения", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","edu","alumni"}),
- "state":   ("Все слои, включая государство", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","edu","alumni","office","aid","procure"}),
+ "ties":    ("То же, совпадения: год выпуска, служба, прежнее место", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career"}),
+ "school":  ("То же, школы и объединения", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career","edu","alumni"}),
+ "state":   ("Все слои, включая государство", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career","edu","alumni","office","aid","procure"}),
 }
-PERMANENT = {"kin","edu","marriage"}
-MODES = {"attested":"Только годы со свидетельством","confirmed":"Между первым и последним свидетельством","possible":"Если конец неизвестен, связь длится","window":f"Подтверждено плюс сделки за {WINDOW} года","cumulative":"Накопленная история"}
+PERMANENT = {"kin","edu","marriage","cohort"}
+MODES = {"attested":"Подтверждено источником на этот год","confirmed":"Интерполяция между свидетельствами","possible":"Верхняя граница: неизвестный конец считается продолжением","window":f"Интерполяция плюс сделки за {WINDOW} года","cumulative":"Накопленная история"}
 PROB = {"A":0.97,"B":0.85,"C":0.5}   # допущение для проверки чувствительности, не оценка
 USABLE = [i for i,e in enumerate(EDGES) if e["role"]!="excluded"]
 
@@ -29,6 +30,7 @@ def observed(e):
 for _e in EDGES: _e["observed"] = observed(_e)
 def active(e, y, mode):
     if e["start"] > y: return False
+    if e["role"]=="past" and mode!="cumulative": return mode=="possible" and y<=e["start"]   # известно лишь, что связь была раньше
     if mode == "attested": return y <= e["last_confirmed"] if e["layer"] in PERMANENT else y in e["observed"]
     if mode == "cumulative": return True
     if mode == "possible": return e["end"] is None or y <= e["end"]

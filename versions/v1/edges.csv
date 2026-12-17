@@ -1,0 +1,258 @@
+﻿id,source,target,source_label,target_label,layer,fact,start,start_basis,precision,event_date,end,end_status,last_confirmed,undated,first_confirmed,evidence_class,reliability,source_ids,publishers,used_in_model,role,note
+E001,N003,N004,Т. Кулибаев,Д. Кулибаева,marriage,Супруги,1991,first_evidence,год,,,unknown,2026,False,1991,secondary,B,F26; FDK,1,True,,Год брака до 1991 в источниках реестра не указан
+E002,N094,N004,Н. Назарбаев,Д. Кулибаева,kin,Отец и дочь,1991,event,год,,,unknown,2026,False,1991,secondary,B,BES; FATF,2,True,,
+E003,N094,N020,Н. Назарбаев,Д. Назарбаева,kin,Отец и дочь,1991,event,год,,,unknown,2026,False,1991,secondary,B,BES; KAPDN,2,True,,
+E004,N094,N095,Н. Назарбаев,Болат Назарбаев,kin,Братья,1991,event,год,,,unknown,2026,False,1991,secondary,B,KIPO; EXKZ,2,True,,
+E005,N094,N096,Н. Назарбаев,Сатыбалды,kin,Дядя и племянник,1991,event,год,,,unknown,2026,False,1991,secondary,B,CNSAT; AZSAT,2,True,,
+E006,N020,N041,Д. Назарбаева,Н. Алиев,kin,Мать и сын,1991,event,год,,,unknown,2026,False,1991,secondary,B,F26; F13,1,True,,
+E007,N005,N057,Б. Утемуратов,А. Утемуратов,kin,Отец и сын,1991,event,год,,,unknown,2026,False,1991,secondary,C,OBO,1,True,,Forbes родство не указывает
+E008,N072,N051,Ю. Цхай,Я. Цхай,kin,Братья,1991,event,год,,,unknown,2026,False,1991,secondary,C,CZC,1,True,,
+E009,N010,N084,Сарсеновы,Карина Сарсенова,kin,Отец и дочь,1991,event,год,,,unknown,2026,False,1991,secondary,B,FW; WSAR,2,True,,
+E010,N010,N076,Сарсеновы,Анжела Сарсенова,marriage,Супруги,2022,first_evidence,год,,,unknown,2026,False,2022,secondary,C,VSAR,1,True,,"Forbes описывает переход активов, но брак прямо не называет"
+E011,N010,N114,Сарсеновы,Софья Сарсенова,kin,Брат и сестра,1991,event,год,,,unknown,2026,False,1991,secondary,C,DNUR,1,True,,
+E012,N037,N038,Ф. Махмудов,С. Махмудов,kin,Братья,1991,event,год,,,unknown,2026,False,1991,secondary,B,F26,1,True,,
+E013,N024,N108,Татишев,Ержан Татишев,kin,Братья,1991,event,год,,,unknown,2026,False,1991,secondary,B,INTAT; WTAT,2,True,,
+E014,N019,N047,Есенов,А. Есім,marriage,"Брак, позже развод",2007,event,год,,2020,confirmed,2020,False,2007,secondary,B,FESI,1,True,,Год развода приблизительный
+E015,N047,N111,А. Есім,А. Есимов,kin,Дочь и отец,1991,event,год,,,unknown,2026,False,1991,secondary,B,FESI,1,True,,
+E016,N027,N112,Ракишев,Тасмагамбетов,marriage,Зять и тесть,2015,first_evidence,год,,,unknown,2026,False,2015,secondary,B,IFRAK,1,True,,
+E017,N029,N113,Абулгазины,Т. Сулейменов,kin,Отец Айдан Сулейменовой,1991,event,год,,,unknown,2026,False,1991,secondary,B,TENS,1,True,,Ребро относится к одному члену семьи
+E018,N078,N103,Каппарова,Н. Каппаров,marriage,Супруги до смерти Н. Каппарова в 2015 году,2005,first_evidence,год,,2015,confirmed,2015,False,2005,secondary,B,BESLG,1,True,,
+E019,N079,N104,Досаева,Е. Досаев,marriage,Супруги,2023,first_evidence,год,,,unknown,2026,False,2023,secondary,B,KURLG; BESLG,2,True,,
+E020,N005,N118,Б. Утемуратов,АТФ Банк,own,"Основатель; официально раскрыт как владелец в 2006-м, продал UniCredit в 2007-м",1995,event,год,,2007,confirmed,2007,False,1995,testimony,B,FATF,1,True,,Доля до 2006 года раскрыта только со слов участника
+E021,N003,N118,Т. Кулибаев,АТФ Банк,mgmt,Первый председатель совета директоров,1995,event,год,,2021,confirmed,1995,False,1995,testimony,B,FATF,1,True,,Дата ухода неизвестна. Не позже 2021: АТФ Банк — смерть или прекращение организации
+E022,N097,N118,Масимов,АТФ Банк,mgmt,Первый руководитель банка,1995,event,год,,1996,confirmed,1996,False,1995,secondary,B,FATF; AIRM,2,True,,
+E023,N019,N118,Есенов,АТФ Банк,own,Покупка банка у UniCredit,2013,event,год,,2020,confirmed,2020,False,2013,secondary,B,FATF; F13; F20,2,True,,
+E024,N097,N119,Масимов,Halyk Bank,mgmt,Председатель правления,1997,event,год,,2000,confirmed,2000,False,1997,secondary,B,AIRM,1,True,,
+E025,N080,N119,Сагдиева,Halyk Bank,mgmt,Заместитель председателя правления,2000,event,месяц,2000-05,,unknown,2004,False,2000,primary,A,KH04,1,True,,
+E026,N130,N119,Мангистаумунайгаз,Halyk Bank,priv,"Консорциум во главе с компанией купил госпакет 33,33% за $41 млн",2001,event,день,2001-11-20,2003,confirmed,2003,False,2001,secondary,A,KH01,1,True,,К апрелю 2004 года среди акционеров от 5% не значится. По czhr.kz пакет перепродан уже в декабре 2001-го
+E027,N003,N119,Т. Кулибаев,Halyk Bank,own,"Лицо, контролирующее 50% «Фирмы АЛМЭКС», владельца 32,77% банка",2004,first_evidence,день,2004-04-01,,unknown,2026,False,2004,primary,A,KH04; FDK,2,True,,"Вероятно, раньше: первое документальное подтверждение"
+E028,N004,N119,Д. Кулибаева,Halyk Bank,own,"Совладелица «АЛМЭКС», 68,2% банка",2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,F13; FDK,1,True,,
+E029,N051,N119,Я. Цхай,Halyk Bank,own,"2,79% банка",2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E030,N119,N120,Halyk Bank,Казкоммерцбанк,own,"Покупка 96,81%, затем присоединение",2017,event,месяц,2017-07,2018,confirmed,2018,False,2017,secondary,B,FHLK; AIRK,2,True,,
+E031,N138,N119,Каспийская ПФГ,Halyk Bank,own,Названа аффилированной с банком,2004,first_evidence,год,,,unknown,2004,False,2004,primary,A,KH04,1,True,,с. 11–12 меморандума
+E032,N029,N138,Абулгазины,Каспийская ПФГ,mgmt,"Данияр Абулгазин — заместитель, затем гендиректор",2002,event,месяц,2002-06,2008,confirmed,2008,False,2002,secondary,B,PRABU; INABU,2,True,,С перерывом в 2004–2007 годах
+E033,N099,N120,Субханбердин,Казкоммерцбанк,own,Сооснователь банка,1991,event,год,,2016,confirmed,2016,False,1991,secondary,B,FKKB,1,True,,
+E034,N101,N120,Жусупова,Казкоммерцбанк,own,Сооснователь банка,1991,event,год,,2018,confirmed,2013,False,1991,secondary,B,FKKB,1,True,,Не позже 2018: Казкоммерцбанк — смерть или прекращение организации
+E035,N100,N120,Алшинбаев,Казкоммерцбанк,own,Сооснователь через Central Asian Industrial,1991,event,год,,2018,confirmed,2013,False,1991,secondary,B,FKKB; F13,1,True,,Не позже 2018: Казкоммерцбанк — смерть или прекращение организации
+E036,N108,N120,Ержан Татишев,Казкоммерцбанк,mgmt,Первый заместитель председателя правления,1996,event,месяц,1996-03,1997,confirmed,1997,False,1996,secondary,C,WTAT,1,True,,
+E037,N045,N120,Карибжанов,Казкоммерцбанк,mgmt,Руководитель инвестиционных структур банка,1995,event,год,,2001,confirmed,2001,False,1995,secondary,B,TNKAR,1,True,,
+E038,N098,N120,Нуриева,Казкоммерцбанк,own,"28,76% через Alnair Capital Holding",2013,first_evidence,год,,2018,confirmed,2015,False,2013,secondary,B,F13; FBNK; FNUR,1,True,,Не позже 2018: Казкоммерцбанк — смерть или прекращение организации
+E039,N027,N120,Ракишев,Казкоммерцбанк,own,"28,67%, затем контроль",2015,event,год,,2017,confirmed,2017,False,2015,secondary,B,FBNK; AIRK,2,True,,
+E040,N120,N135,Казкоммерцбанк,Казахтелеком,own,Аффилированная с банком структура купила 946 649 акций у Daewoo,1998,event,день,1998-01-26,2018,confirmed,1998,False,1998,primary,A,KKT,1,True,,Не позже 2018: Казкоммерцбанк — смерть или прекращение организации
+E041,N099,N121,Субханбердин,Meridian Capital,own,Акционер по документам Appleby,2002,event,год,,,unknown,2006,False,2002,secondary,B,OCC; CZM,2,True,,
+E042,N100,N121,Алшинбаев,Meridian Capital,own,Акционер по документам Appleby,2002,event,год,,,unknown,2006,False,2002,secondary,B,OCC; CZM,2,True,,
+E043,N101,N121,Жусупова,Meridian Capital,own,Акционер по документам Appleby,2002,event,год,,,unknown,2006,False,2002,secondary,B,OCC; CZM,2,True,,
+E044,N102,N121,С. Мынбаев,Meridian Capital,own,Акционер по документам Appleby,2002,event,год,,,unknown,2011,False,2002,secondary,B,OCC; CZM,2,True,,"Мынбаев в 2017 году заявил, что вышел; компания отрицала его участие"
+E045,N072,N122,Ю. Цхай,Банк Каспийский / Kaspi,own,Председатель совета; долю выкупил Baring Vostok,2002,event,месяц,2002-12,2006,confirmed,2006,False,2002,secondary,C,SPT,1,True,,
+E046,N001,N122,Вяч. Ким,Банк Каспийский / Kaspi,own,"6,2% напрямую; позже крупнейший частный акционер",2002,first_evidence,год,,,unknown,2026,False,2002,secondary,B,FVK,1,True,,
+E047,N096,N122,Сатыбалды,Банк Каспийский / Kaspi,own,"8,94% косвенно на конец 2015-го, затем до 30%",2015,event,день,2018-10-01,2018,confirmed,2018,False,2015,primary,A,KSPI19; FVK,2,True,,Дата относится к выходу из капитала
+E048,N115,N122,Ломтадзе,Банк Каспийский / Kaspi,own,"7,88% на 01.10.2018",2018,first_evidence,год,,,unknown,2021,False,2018,primary,A,KSPI18,1,True,,
+E049,N108,N124,Ержан Татишев,Астана-Холдинг,own,Сооснователь,1993,event,год,,2004,confirmed,1999,False,1993,secondary,B,VED10; BNEWS; TIM18,3,True,,Источники расходятся: 1991–1993. Не позже 2004: Ержан Татишев — смерть или прекращение организации
+E050,N109,N124,Аблязов,Астана-Холдинг,own,Сооснователь; по одной версии 52%,1993,event,год,,,unknown,1999,False,1993,secondary,B,VED10; BNEWS; TIM18,3,True,,
+E051,N008,N124,Смагулов,Астана-Холдинг,own,Сооснователь; по одной версии 24%,1993,event,год,,,unknown,1993,False,1993,secondary,B,VED10; BNEWS; TIM18,3,True,,"Смагулов позже подчёркивал, что его нынешние активы принадлежат только ему"
+E052,N043,N124,Гарбер,Астана-Холдинг,mgmt,"Назван среди топ-менеджеров, получивших предприятия холдинга",1999,first_evidence,год,,,unknown,1999,False,1999,secondary,C,TIM18,1,True,,
+E053,N124,N123,Астана-Холдинг,БТА Банк,priv,Структура холдинга выиграла тендер на госбанк за $72 млн,1998,event,месяц,1998-03,,unknown,1999,False,1998,secondary,B,VED10; TIM18; BNEWS,3,True,,
+E054,N108,N123,Ержан Татишев,БТА Банк,mgmt,Председатель правления,1997,event,год,,2004,confirmed,2004,False,1997,secondary,B,WTAT; BNEWS,2,True,,
+E055,N109,N123,Аблязов,БТА Банк,mgmt,Председатель совета директоров,2005,event,год,,2009,confirmed,2009,False,2005,testimony,B,VED10,1,True,,
+E056,N027,N123,Ракишев,БТА Банк,own,"46,5% у «Самрук-Қазыны», позже контроль",2014,event,день,2014-07-04,,unknown,2026,False,2014,secondary,B,FSUB; F26,1,True,,
+E057,N120,N123,Казкоммерцбанк,БТА Банк,own,"46,5% у «Самрук-Қазыны», в 2015-м 94,83%",2014,event,день,2014-07-04,2018,confirmed,2015,False,2014,secondary,B,FSUB; FBNK,1,True,,Не позже 2018: Казкоммерцбанк — смерть или прекращение организации
+E058,N020,N125,Д. Назарбаева,Нурбанк,own,Крупный участник банка,2007,event,день,2010-05-14,2010,confirmed,2010,False,2007,primary,A,KNB,1,True,,Дата относится к выходу
+E059,N041,N125,Н. Алиев,Нурбанк,own,Крупный участник банка,2007,event,день,2010-05-14,2010,confirmed,2010,False,2007,primary,A,KNB,1,True,,Дата относится к выходу
+E060,N114,N125,Софья Сарсенова,Нурбанк,own,"69,3% после покупки у Назарбаевой и Алиева",2010,event,день,2010-05-14,2016,confirmed,2016,False,2010,primary,A,KNB,1,True,,
+E061,N010,N125,Сарсеновы,Нурбанк,own,"84,45%, конечный бенефициар",2016,event,месяц,2016-04,,unknown,2026,False,2016,secondary,B,FSAR; F26,1,True,,
+E062,N017,N126,Идрисов,Bank RBK,own,"Акционер с 9,9%",2014,event,год,,2017,confirmed,2017,False,2014,secondary,B,F15,1,True,,В ноябре 2017-го единственным участником стал Владимир Ким
+E063,N035,N126,Аблазимов,Bank RBK,own,Акционер,2014,event,год,,2017,confirmed,2017,False,2014,secondary,B,F15,1,True,,В ноябре 2017-го единственным участником стал Владимир Ким
+E064,N002,N126,Вл. Ким,Bank RBK,own,Стал владельцем через «КСС Финанс»,2017,event,месяц,2017-11,,unknown,2026,False,2017,secondary,B,FRBK; FW,1,True,,
+E065,N086,N126,Акентьева,Bank RBK,mgmt,"Глава правления, 6,49%",2018,event,год,,,unknown,2026,False,2018,secondary,B,FW,1,True,,
+E066,N013,N127,Байсеитов,Банк ЦентрКредит,own,Крупнейший акционер,2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,F13; F26,1,True,,
+E067,N052,N127,В. Ли,Банк ЦентрКредит,own,"11,92% голосующих акций",2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E068,N007,N128,Ибрагимовы,Евразийский банк,own,Треть финансовой компании — владельца банка,2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,F13; FIBR,1,True,,
+E069,N019,N129,Есенов,Jusan / Alatau City Bank,own,Почти 100% после мирового соглашения,2023,event,месяц,2023-08,2025,confirmed,2025,False,2023,secondary,B,FVK; KAPAC,2,True,,
+E070,N001,N129,Вяч. Ким,Jusan / Alatau City Bank,own,Покупка 100% у Есенова,2025,event,месяц,2025-07,,unknown,2026,False,2025,secondary,B,KAPAC; F26,2,True,,
+E071,N010,N130,Сарсеновы,Мангистаумунайгаз,mgmt,Председатель наблюдательного совета; компания-покупатель Central Asia Petroleum,1998,event,месяц,1998-05,2009,confirmed,2009,False,1998,secondary,B,WSAR; FHEL; FSAR,2,True,,Госпакет Central Asia Petroleum получила в мае 1997 года
+E072,N002,N131,Вл. Ким,Kazakhmys PLC,mgmt,"Управляющий директор «Жезказганцветмета», затем председатель",1995,event,год,,2014,confirmed,2014,False,1995,primary,A,KZMH; KKZ06,2,True,,
+E073,N002,N131,Вл. Ким,Kazakhmys PLC,own,"Крупнейший акционер при размещении; в 2011-м 27,9%",2005,first_evidence,год,,2014,confirmed,2014,False,2005,primary,A,KKZ06; HK11; KKZ13,2,True,,
+E074,N030,N131,Новачук,Kazakhmys PLC,own,"Акционер и финансовый директор; в 2011-м 6,52%",2005,first_evidence,год,,2014,confirmed,2014,False,2005,primary,A,KKZ06; HK11,2,True,,
+E075,N015,N131,Огай,Kazakhmys PLC,own,"0,72%, директор",2011,first_evidence,год,,2014,confirmed,2014,False,2011,primary,A,HK11; KKZ13,2,True,,
+E076,N095,N131,Болат Назарбаев,Kazakhmys PLC,mgmt,Вошёл в совет директоров,2004,event,год,,2014,confirmed,2008,False,2004,secondary,B,KIPO; EXKZ,2,True,,Дата ухода неизвестна. Не позже 2023: Болат Назарбаев — смерть или прекращение организации. Не позже 2014: Kazakhmys PLC — смерть или прекращение организации
+E077,N002,N132,Вл. Ким,Корпорация Казахмыс,own,"Контроль после разделения группы, 70%",2014,event,месяц,2014-10,2025,confirmed,2025,False,2014,secondary,B,WKAZ; KAPKZ,2,True,,
+E078,N015,N132,Огай,Корпорация Казахмыс,own,30%,2020,first_evidence,год,,2025,confirmed,2025,False,2020,secondary,B,F20; KAPKZ,2,True,,
+E079,N021,N132,Артыкбаев,Корпорация Казахмыс,own,"Покупка 99,9% у структуры Кима и Огая",2025,event,день,2025-12-05,,unknown,2026,False,2025,secondary,B,KAPKC; F26,2,True,,
+E080,N002,N133,Вл. Ким,KAZ Minerals,own,Совладелец; полный выкуп в 2021-м,2014,event,месяц,2014-10,,unknown,2026,False,2014,primary,B,WKAZ; FNOV; KZMH,3,True,,
+E081,N030,N133,Новачук,KAZ Minerals,own,Совладелец; полный выкуп в 2021-м,2014,event,месяц,2014-10,,unknown,2026,False,2014,primary,B,WKAZ; FNOV; KZMH,3,True,,
+E082,N007,N134,Ибрагимовы,ERG / ENRC,own,"Основатель группы Алиджан Ибрагимов, затем наследники",1994,event,год,,,unknown,2026,False,1994,secondary,B,WENRC; FIBR,2,True,,
+E083,N116,N134,Машкевич,ERG / ENRC,own,Сооснователь,1994,event,год,,2026,confirmed,2026,False,1994,secondary,B,WENRC,1,True,,
+E084,N117,N134,Шодиев,ERG / ENRC,own,Сооснователь,1994,event,год,,2026,confirmed,2026,False,1994,secondary,B,WENRC; KAPERG,2,True,,
+E085,N131,N134,Kazakhmys PLC,ERG / ENRC,own,"Пакет акций ENRC, продан в ноябре 2013-го",2008,first_evidence,год,,2013,confirmed,2013,False,2008,primary,B,EXKZ; WKAZ; KKZ13,3,True,,
+E086,N022,N134,Муталип,ERG / ENRC,own,"39,3%",2026,event,месяц,2026-05,,unknown,2026,False,2026,secondary,B,KAPERG,1,True,,
+E087,N098,N135,Нуриева,Казахтелеком,own,Около 25–28% через Bodam,2012,first_evidence,год,,2016,confirmed,2016,False,2012,secondary,B,FNUR; F13,1,True,,Владелица Bodam с 2005 года; пакет в реестре подтверждён с 2012–2013
+E088,N096,N135,Сатыбалды,Казахтелеком,own,"3,4%, позже до 28,8%",2016,event,месяц,2016-11,2022,confirmed,2022,False,2016,secondary,B,CNSAT; AZSAT; FERSAT,3,True,,
+E089,N014,N135,Клебанов,Казахтелеком,deal,Компания Клебанова передала бумаги люксембургской структуре Сатыбалды,2018,event,год,,2018,confirmed,2018,False,2018,secondary,B,AZSAT,1,True,,
+E090,N019,N135,Есенов,Казахтелеком,own,"9,19% через Jusan",2023,event,год,,2024,confirmed,2024,False,2023,secondary,B,KURKT,1,True,,
+E091,N021,N135,Артыкбаев,Казахтелеком,own,"Купил 9,19% у банка Есенова за 42,77 млрд ₸",2024,event,месяц,2024-12,2026,confirmed,2026,False,2024,secondary,B,KURKT; NBKT,2,True,,
+E092,N019,N136,Есенов,Kcell (KC Holding),own,"14,87% Kcell",2023,first_evidence,год,,2025,confirmed,2025,False,2023,secondary,B,F26,1,True,,
+E093,N001,N136,Вяч. Ким,Kcell (KC Holding),own,Покупка KC Holding у Есенова,2025,event,месяц,2025-10,2026,confirmed,2026,False,2025,secondary,B,F26,1,True,,
+E094,N021,N136,Артыкбаев,Kcell (KC Holding),own,Покупка KC Holding,2026,event,месяц,2026-04,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E095,N019,N137,Есенов,Казфосфат,own,"Входил в группу инвесторов, позже основной владелец",2007,event,год,,2021,confirmed,2021,False,2007,secondary,B,FESI,1,True,,
+E096,N047,N137,А. Есім,Казфосфат,own,50% Kazphosphate Limited,2017,first_evidence,год,,2021,confirmed,2021,False,2017,secondary,B,FESI,1,True,,
+E097,N002,N137,Вл. Ким,Казфосфат,own,"Покупка за $611,2 млн",2021,event,день,2021-05-25,,unknown,2021,False,2021,secondary,B,FESI,1,True,,Forbes сообщал о последующей перепродаже; дату реестр не подтверждает
+E098,N041,N143,Н. Алиев,Unit Telecom,own,Контроль «Транстелекома»,2020,first_evidence,год,,2025,confirmed,2025,False,2020,secondary,B,F20; F26,1,True,,
+E099,N019,N143,Есенов,Unit Telecom,own,51% через Jusan Mobile,2025,event,месяц,2025-08,,unknown,2026,False,2025,secondary,B,F26,1,True,,
+E100,N110,N144,Абдрахманов,ASTEL,own,Основатель,1993,event,год,,2025,confirmed,2025,False,1993,secondary,B,BESAST; FABD,2,True,,
+E101,N006,N144,Турлов,ASTEL,own,"Freedom Telecom купил 100% за 11,46 млрд ₸",2025,event,день,2025-04-30,,unknown,2026,False,2025,secondary,B,FAST; BESAST,2,True,,
+E102,N110,N145,Абдрахманов,Chocofamily,own,"Инвестор, член совета директоров",2022,first_evidence,год,,,unknown,2022,False,2022,secondary,B,FABD; PODAB,2,True,,
+E103,N009,N145,Рахимбаев,Chocofamily,own,10%,2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E104,N103,N139,Н. Каппаров,Акцепт,mgmt,Президент,1991,event,год,,1997,confirmed,1997,False,1991,secondary,B,RATK; VLDO,2,True,,
+E105,N104,N139,Е. Досаев,Акцепт,mgmt,"Заместитель директора, затем гендиректор",1994,event,год,,1997,confirmed,1997,False,1994,secondary,B,RATK; VLDO,2,True,,
+E106,N105,N139,Каниев,Акцепт,mgmt,Назван среди создателей корпорации,1997,first_evidence,год,,2003,confirmed,1997,False,1997,secondary,B,INDO,1,True,,Роль и даты не раскрыты. Не позже 2003: Акцепт — смерть или прекращение организации
+E107,N106,N139,Пак,Акцепт,mgmt,Назван среди создателей корпорации,1997,first_evidence,год,,2003,confirmed,1997,False,1997,secondary,B,INDO,1,True,,Не позже 2003: Акцепт — смерть или прекращение организации
+E108,N103,N140,Н. Каппаров,Lancaster Group,own,Сооснователь,2003,event,год,,2015,confirmed,2015,False,2003,secondary,B,INDO; KURTO; F13,3,True,,
+E109,N105,N140,Каниев,Lancaster Group,own,Сооснователь,2003,event,год,,,unknown,2026,False,2003,secondary,B,INDO; KURTO; F13,3,True,,
+E110,N106,N140,Пак,Lancaster Group,own,Сооснователь,2003,event,год,,,unknown,2026,False,2003,secondary,B,INDO; KURTO; F13,3,True,,
+E111,N104,N140,Е. Досаев,Lancaster Group,own,"Равный партнёр, 25%",2006,event,год,,,unknown,2021,False,2006,secondary,B,FDOS; F13,1,True,,Сайт группы говорит о четырёх основателях с 2003 года; на время госслужбы доля в управлении
+E112,N078,N140,Каппарова,Lancaster Group,own,Доля семьи Каппаровых,2015,first_evidence,год,,,unknown,2026,False,2015,secondary,B,KURLG; KURTO; FW,2,True,,
+E113,N079,N140,Досаева,Lancaster Group,own,Совладелица,2023,first_evidence,год,,,unknown,2026,False,2023,secondary,B,KURLG; KURTO; FW,2,True,,
+E114,N011,N141,Лаврентьев,Allur,own,"15%, затем рост до контроля",2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,FLAV; FALL,1,True,,Википедия называет его сооснователем с 2003 года
+E115,N072,N141,Ю. Цхай,Allur,own,"52,22%; в 2023-м продал 16,52%",2014,first_evidence,год,,,unknown,2023,False,2014,secondary,B,FALL; FLAV,1,True,,"Сохранил 25% Space Leader, акционера Allur"
+E116,N096,N141,Сатыбалды,Allur,mgmt,Независимый директор,2016,event,день,2016-05-27,2019,confirmed,2019,False,2016,secondary,B,FALS; KAPAL; FVK,3,True,independent,
+E117,N001,N141,Вяч. Ким,Allur,mgmt,Независимый директор,2016,event,день,2016-05-27,2019,confirmed,2019,False,2016,secondary,B,FALS; KAPAL; FVK,3,True,independent,
+E118,N027,N142,Ракишев,Magnum,own,Продал 30% Вячеславу Киму,2017,first_evidence,месяц,2017-05,2017,confirmed,2017,False,2017,secondary,B,FVK,1,True,,
+E119,N001,N142,Вяч. Ким,Magnum,own,35%,2017,event,месяц,2017-05,2019,confirmed,2019,False,2017,secondary,B,FVK,1,True,,
+E120,N001,N142,Вяч. Ким,Magnum,mgmt,"Председатель наблюдательного совета, опцион на выкуп",2019,event,год,,,unknown,2023,False,2019,secondary,B,FVK,1,True,,
+E121,N043,N142,Гарбер,Magnum,own,"Основатель сети, вышел в начале 2020-го",2017,first_evidence,год,,2020,confirmed,2020,False,2017,secondary,B,F20; FVK,1,True,,
+E122,N009,N146,Рахимбаев,BI Group,own,Основатель и партнёр,1995,event,год,,,unknown,2026,False,1995,secondary,B,FBI; F26,1,True,,
+E123,N046,N146,Исабаев,BI Group,own,Основатель и партнёр,1995,event,год,,,unknown,2026,False,1995,secondary,B,FBI; F26,1,True,,
+E124,N060,N146,Омаров,BI Group,own,Приглашён партнёром в 2003 году,2003,event,год,,,unknown,2026,False,2003,secondary,B,FBI; F26,1,True,,
+E125,N014,N147,Клебанов,ЦАТЭК,own,"33,33%, затем 50%",2007,first_evidence,год,,,unknown,2026,False,2007,primary,A,KPAV; CAP18; F26,3,True,,Компания создана в 1997 году
+E126,N023,N147,С. Кан,ЦАТЭК,own,"33,33%, затем 50%",2007,first_evidence,год,,,unknown,2026,False,2007,primary,A,KPAV; CAP18; F26,3,True,,Компания создана в 1997 году
+E127,N107,N147,Амирханов,ЦАТЭК,own,"33,33%",2007,first_evidence,год,,2018,confirmed,2018,False,2007,primary,A,KPAV; CAP18,2,True,,
+E128,N024,N148,Татишев,Kusto Group,own,Партнёр,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E129,N055,N148,Копбаев,Kusto Group,own,Партнёр,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E130,N056,N148,Нуржанов,Kusto Group,own,Партнёр,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E131,N003,N149,Т. Кулибаев,КазАзот,own,Партнёры по активу,2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E132,N017,N149,Идрисов,КазАзот,own,Партнёры по активу,2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E133,N035,N149,Аблазимов,КазАзот,own,Партнёры по активу,2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E134,N017,N150,Идрисов,Матен Петролеум,own,60%,2013,first_evidence,год,,,unknown,2015,False,2013,secondary,B,F13; F15,1,True,,
+E135,N035,N150,Аблазимов,Матен Петролеум,own,30%,2013,first_evidence,год,,,unknown,2015,False,2013,secondary,B,F13; F15,1,True,,
+E136,N003,N151,Т. Кулибаев,Алтыналмас,own,Владение активом,2013,first_evidence,год,,,unknown,2013,False,2013,secondary,B,F13,1,True,,
+E137,N016,N151,Джуманбаев,Алтыналмас,own,"30%, затем 22,63%",2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E138,N003,N152,Т. Кулибаев,Mercury Properties,own,Контроль,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; FW,1,True,,
+E139,N004,N152,Д. Кулибаева,Mercury Properties,own,Контроль,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; FW,1,True,,
+E140,N051,N152,Я. Цхай,Mercury Properties,own,5%,2020,first_evidence,год,,,unknown,2020,False,2020,secondary,B,F20,1,True,,
+E141,N003,N153,Т. Кулибаев,ADD Invest,own,Совместное владение торговыми центрами,2018,first_evidence,год,,,unknown,2026,False,2018,secondary,B,F26; F20; TENS,2,True,,
+E142,N029,N153,Абулгазины,ADD Invest,own,Совместное владение торговыми центрами,2018,first_evidence,год,,,unknown,2026,False,2018,secondary,B,F26; F20; TENS,2,True,,
+E143,N003,N154,Т. Кулибаев,Viled,own,Совместное владение,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,FW,1,True,,Начало неизвестно
+E144,N029,N154,Абулгазины,Viled,own,Совместное владение,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,FW,1,True,,Начало неизвестно
+E145,N077,N154,Алена Сулейменова,Viled,own,Совместное владение,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,FW,1,True,,Начало неизвестно
+E146,N003,N155,Т. Кулибаев,Car City,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,FW,1,True,,Начало неизвестно
+E147,N080,N155,Сагдиева,Car City,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,FW,1,True,,Начало неизвестно
+E148,N015,N156,Огай,Каражыра,own,Совладелец,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E149,N016,N156,Джуманбаев,Каражыра,own,Совладелец,2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; F26,1,True,,
+E150,N007,N157,Ибрагимовы,Shubarkol Premium,own,50%,2024,event,год,,,unknown,2026,False,2024,secondary,B,F26,1,True,,
+E151,N027,N157,Ракишев,Shubarkol Premium,own,50%,2024,event,год,,2025,confirmed,2025,False,2024,secondary,B,F26,1,True,,
+E152,N027,N158,Ракишев,KazPetroDrilling,deal,Продажа контроля компании Цхая,2012,event,год,,2012,confirmed,2012,False,2012,secondary,B,FRAK,1,True,,
+E153,N051,N158,Я. Цхай,KazPetroDrilling,deal,Продажа контроля компании Цхая,2012,event,год,,2012,confirmed,2012,False,2012,secondary,B,FRAK,1,True,,
+E154,N006,N159,Турлов,Citix,own,Совладельцы,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,Начало неизвестно
+E155,N061,N159,Арм. Байтасов,Citix,own,Совладельцы,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,Начало неизвестно
+E156,N011,N160,Лаврентьев,Business FM,own,Сооснователи,2021,first_evidence,год,,,unknown,2023,False,2021,secondary,B,FLAV,1,True,,
+E157,N061,N160,Арм. Байтасов,Business FM,own,Сооснователи,2021,first_evidence,год,,,unknown,2023,False,2021,secondary,B,FLAV,1,True,,
+E158,N028,N161,Сейтжановы,Саутс-Ойл,own,"57,16%",2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; FFAM,1,True,,
+E159,N074,N161,Каныбековы,Саутс-Ойл,own,"39,17%",2020,first_evidence,год,,,unknown,2026,False,2020,secondary,B,F20; FFAM,1,True,,
+E160,N050,N162,Денисов,SCAT,own,57%,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E161,N063,N162,Сытник,SCAT,own,43%,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E162,N065,N163,Сидельковский,Энергоинвест,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E163,N071,N163,Салимов,Энергоинвест,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E164,N019,N164,Есенов,Алель Агро,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26; FW,1,True,,
+E165,N062,N164,Сейсембаевы,Алель Агро,own,Партнёры,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26; FW,1,True,,
+E166,N037,N165,Ф. Махмудов,Orbis Kazakhstan,own,Совладелец,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E167,N038,N165,С. Махмудов,Orbis Kazakhstan,own,Совладелец,2026,first_evidence,год,,,unknown,2026,False,2026,secondary,B,F26,1,True,,
+E168,N020,N166,Д. Назарбаева,Европа плюс Казахстан,own,Совладельцы,2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,F13; F26,1,True,,
+E169,N041,N166,Н. Алиев,Европа плюс Казахстан,own,Совладельцы,2013,first_evidence,год,,,unknown,2026,False,2013,secondary,B,F13; F26,1,True,,
+E170,N031,N167,Итемгенов,Меломан-Марвин,deal,Покупка компании у братьев Дериглазовых,2025,event,год,,2025,confirmed,2025,False,2025,secondary,B,F26,1,True,,
+E171,N073,N167,Дериглазов,Меломан-Марвин,deal,Покупка компании у братьев Дериглазовых,2025,event,год,,2025,confirmed,2025,False,2025,secondary,B,F26,1,True,,
+E172,N009,N170,Рахимбаев,Quantum STEM,own,Партнёр образовательного проекта,2025,first_evidence,год,,,unknown,2025,True,2025,secondary,B,FBI2,1,True,,
+E173,N105,N170,Каниев,Quantum STEM,own,Партнёр образовательного проекта,2025,first_evidence,год,,,unknown,2025,True,2025,secondary,B,FBI2; KURLG,2,True,,
+E174,N103,N171,Н. Каппаров,ПНХЗ,mgmt,Председатель совета директоров завода,2000,event,год,,2001,confirmed,2001,False,2000,secondary,B,RATK,1,True,,
+E175,N010,N171,Сарсеновы,ПНХЗ,own,Продажа завода «КазМунайГазу»,2009,first_evidence,год,,2009,confirmed,2009,True,2009,secondary,B,FSAR,1,True,,Начало владения источником не датировано
+E176,N151,N022,Алтыналмас,Муталип,deal,Покупка пакета объявлена,2026,first_evidence,год,,,unknown,2026,True,2026,secondary,B,F26,1,False,excluded,"На дату рейтинга сделка не закрыта, в расчёт не входит"
+E177,N020,N168,Д. Назарбаева,Отель Думан,priv,Приватизация; вернулся государству в 2024-м,2014,event,год,,2024,confirmed,2024,False,2014,secondary,B,FDN,1,True,,
+E178,N004,N169,Д. Кулибаева,КБТУ,priv,Покупка у «КазМунайГаза» фондом NNEF; передан государству в 2025-м,2018,event,год,,2025,confirmed,2025,False,2018,secondary,B,FDK; TENK,2,True,,
+E179,N174,N169,КазМунайГаз,КБТУ,priv,Продавец,2018,event,год,,2018,confirmed,2018,False,2018,secondary,B,FDK,1,True,,
+E180,N094,N180,Н. Назарбаев,Администрация президента,office,Президент,1991,event,год,,2019,confirmed,2019,False,1991,secondary,B,WNAZ,1,True,,
+E181,N003,N172,Т. Кулибаев,КазТрансОйл,office,Президент компании,1999,event,год,1999-03,2001,confirmed,2001,False,1999,secondary,B,WKUL,1,True,,
+E182,N003,N174,Т. Кулибаев,КазМунайГаз,office,Первый вице-президент,2002,event,год,2002-02,2005,confirmed,2005,False,2002,secondary,B,WKUL,1,True,,
+E183,N003,N175,Т. Кулибаев,Самрук-Қазына,office,"Заместитель, затем глава фонда",2008,event,год,2008-10,2011,confirmed,2011,False,2008,testimony,B,FATF,1,True,,
+E184,N103,N172,Н. Каппаров,КазТрансОйл,office,Президент компании,1997,event,год,1997-07,1998,confirmed,1998,False,1997,secondary,B,RATK,1,True,,
+E185,N103,N172,Н. Каппаров,КазТрансОйл,office,Член совета директоров,2000,event,год,,2001,confirmed,2001,False,2000,secondary,B,RATK,1,True,,
+E186,N103,N173,Н. Каппаров,Казахойл,office,Президент компании,1998,event,год,1998-04,1999,confirmed,1999,False,1998,secondary,B,RATK,1,True,,
+E187,N103,N177,Н. Каппаров,Минэнерго,office,Вице-министр,1999,event,год,,2001,confirmed,2001,False,1999,secondary,B,RATK,1,True,,
+E188,N103,N178,Н. Каппаров,Казатомпром,office,Председатель совета директоров,2001,event,год,,2001,confirmed,2001,False,2001,secondary,B,RATK,1,True,,
+E189,N029,N176,Абулгазины,Минфин,office,"Данияр Абулгазин: вице-министр, глава Комитета госимущества и приватизации в 1999–2000",1995,event,год,,2000,confirmed,2000,False,1995,secondary,B,INABU,1,True,,
+E190,N029,N174,Абулгазины,КазМунайГаз,office,Управляющий директор,2004,event,год,2004-01,2007,confirmed,2007,False,2004,secondary,B,INABU,1,True,,
+E191,N029,N175,Абулгазины,Самрук-Қазына,office,Управляющий директор,2010,event,год,,2012,confirmed,2012,False,2010,secondary,B,IBABU,1,True,,
+E192,N104,N179,Е. Досаев,Аппарат премьера,office,Советник премьер-министра,1998,event,год,1998-03,1998,confirmed,1998,False,1998,secondary,B,INDO,1,True,,
+E193,N104,N176,Е. Досаев,Минфин,office,Министр,2003,event,год,,2004,confirmed,2004,False,2003,secondary,B,KAPDO,1,True,,
+E194,N104,N182,Е. Досаев,Нацбанк,office,Председатель,2019,event,год,,2022,confirmed,2022,False,2019,secondary,B,KAPDO,1,True,,
+E195,N104,N183,Е. Досаев,Акимат Алматы,office,Аким,2022,event,год,,2025,confirmed,2025,False,2022,secondary,B,KAPDO,1,True,,
+E196,N104,N180,Е. Досаев,Администрация президента,office,Заместитель руководителя,2025,event,год,,2026,confirmed,2026,False,2025,secondary,B,KAPDO,1,True,,
+E197,N045,N174,Карибжанов,КазМунайГаз,office,Управляющий директор,2004,event,год,,2005,confirmed,2005,False,2004,secondary,B,TNKAR,1,True,,
+E198,N008,N179,Смагулов,Аппарат премьера,office,Советник премьер-министра,1996,event,год,,2000,confirmed,2000,False,1996,testimony,B,ASTGR,1,True,,
+E199,N008,N185,Смагулов,Продкорпорация,office,Работа в государственной корпорации,1996,event,год,,2002,confirmed,2002,False,1996,testimony,B,ASTGR,1,True,,
+E200,N005,N180,Б. Утемуратов,Администрация президента,office,"Помощник президента, секретарь Совбеза, управляющий делами",1999,event,год,,2008,confirmed,2008,False,1999,secondary,B,KAPUT,1,True,,
+E201,N097,N179,Масимов,Аппарат премьера,office,Премьер-министр,2007,event,год,,2012,confirmed,2012,False,2007,secondary,B,AIRM,1,True,,
+E202,N097,N179,Масимов,Аппарат премьера,office,Премьер-министр,2014,event,год,,2016,confirmed,2016,False,2014,secondary,B,AIRM,1,True,,
+E203,N020,N179,Д. Назарбаева,Аппарат премьера,office,Вице-премьер,2015,event,год,,2016,confirmed,2016,False,2015,secondary,B,KAPDN,1,True,,
+E204,N020,N181,Д. Назарбаева,Сенат,office,"Сенатор, с 2019 года спикер",2016,event,год,,2020,confirmed,2020,False,2016,secondary,B,KAPDN,1,True,,
+E205,N072,N181,Ю. Цхай,Сенат,office,Сенатор,2007,event,год,,2013,confirmed,2013,False,2007,secondary,B,SPT,1,True,,
+E206,N113,N184,Т. Сулейменов,МИД,office,Министр,1991,event,год,,1994,confirmed,1994,False,1991,secondary,B,WTER,1,True,,
+E207,N112,N179,Тасмагамбетов,Аппарат премьера,office,Премьер-министр,2002,event,год,,2003,confirmed,2003,False,2002,secondary,B,WNAZ,1,True,,
+E208,N109,N177,Аблязов,Минэнерго,office,"Министр энергетики, индустрии и торговли",1998,event,год,,1999,confirmed,1999,False,1998,secondary,B,BNEWS,1,True,,
+E209,N111,N175,А. Есимов,Самрук-Қазына,office,"Бывший глава фонда, аким и министр",2021,first_evidence,год,,,unknown,2021,True,2021,secondary,B,FESI,1,True,,Годы в источнике не указаны
+E210,N119,N175,Halyk Bank,Самрук-Қазына,aid,Капитал: 27 млрд ₸ в простые и 33 млрд ₸ в привилегированные акции,2009,event,год,,2009,confirmed,2009,False,2009,secondary,B,PRG09,1,True,,
+E211,N123,N175,БТА Банк,Самрук-Қазына,aid,"212,1 млрд ₸ за 75,1%",2009,event,год,,2009,confirmed,2009,False,2009,secondary,B,PRG09,1,True,,
+E212,N120,N175,Казкоммерцбанк,Самрук-Қазына,aid,"36–44 млрд ₸, источники расходятся",2009,event,год,,2009,confirmed,2009,False,2009,secondary,B,PRG09; AIRK,2,True,,
+E213,N128,N182,Евразийский банк,Нацбанк,aid,Программа финансовой устойчивости: 150 млрд ₸,2017,event,год,,2017,confirmed,2017,False,2017,secondary,B,KURGB; NTGB,2,True,,
+E214,N118,N182,АТФ Банк,Нацбанк,aid,"Программа финансовой устойчивости: 100 или 150 млрд ₸, источники расходятся",2017,event,год,,2017,confirmed,2017,False,2017,secondary,B,KURGB; NTGB,2,True,,
+E215,N127,N182,Банк ЦентрКредит,Нацбанк,aid,Программа финансовой устойчивости: 60 млрд ₸,2017,event,год,,2017,confirmed,2017,False,2017,secondary,B,KURGB; NTGB,2,True,,
+E216,N126,N182,Bank RBK,Нацбанк,aid,"Программа финансовой устойчивости: 243,7 млрд ₸",2017,event,год,,2017,confirmed,2017,False,2017,secondary,B,KURGB; NTGB,2,True,,
+E217,N125,N182,Нурбанк,Нацбанк,aid,"46,8 млрд ₸ до 2035 года",2020,event,год,,2020,confirmed,2020,False,2020,secondary,B,NTGB,1,True,,
+E218,N141,N186,Allur,БРК и Baiterek,aid,Госинституты — акционеры,2016,first_evidence,год,,,unknown,2018,False,2016,secondary,B,KAPAL; FLAV,2,True,,
+E219,N011,N190,Лаврентьев,QIC,aid,Qarmet получен через государственную компанию с отсрочкой платежей $450 млн,2023,event,год,,2023,confirmed,2023,False,2023,secondary,B,FQAR,1,True,,
+E220,N009,N188,Рахимбаев,КазАвтоЖол,procure,BI Group получила 20% заказов,2015,event,год,,2015,confirmed,2015,False,2015,secondary,B,FBI2,1,True,,
+E221,N009,N189,Рахимбаев,СЭЗ Атырау,procure,"Контракт на 84,3 млрд ₸",2026,event,год,2026-06-13,2026,confirmed,2026,False,2026,secondary,B,KZT,1,True,,
+E222,N022,N187,Муталип,КТЖ,procure,"Integra: госконтракты на 2,8 трлн ₸ за 2024–2025 годы",2024,event,год,,2025,confirmed,2025,False,2024,secondary,B,ULYI,1,True,,"Сумма по данным СМИ, выгрузка реестра не проверялась"
+E223,N003,N191,Т. Кулибаев,РФМШ,edu,Выпуск 1983 года,1991,event,год,,,unknown,2026,False,1991,primary,A,OLKUL; FSCH,2,True,cohort:1983,
+E224,N001,N191,Вяч. Ким,РФМШ,edu,Выпуск 1986 года,1991,event,год,,,unknown,2026,False,1991,secondary,B,DBVK; FSCH,2,True,cohort:1986,
+E225,N029,N191,Абулгазины,РФМШ,edu,"Данияр Абулгазин: выпускник, год не подтверждён",1991,event,год,,,unknown,2026,False,1991,secondary,B,FSCH; APG,2,True,cohort:?,1986 год из присланной гипотезы подтвердить не удалось
+E226,N097,N191,Масимов,РФМШ,edu,"Выпускник, год не подтверждён",1991,event,год,,,unknown,2026,False,1991,secondary,B,FSCH; APG,2,True,cohort:?,
+E227,N103,N191,Н. Каппаров,РФМШ,edu,Выпуск 1987 года,1991,event,год,,,unknown,2026,False,1991,secondary,B,FSCH; VLDO,2,True,cohort:1987,
+E228,N104,N191,Е. Досаев,РФМШ,edu,Выпуск 1987 года,1991,event,год,,,unknown,2026,False,1991,primary,B,LANS; RATK; FSCH,3,True,cohort:1987,
+E229,N105,N191,Каниев,РФМШ,edu,Выпуск 1987 года,1991,event,год,,,unknown,2026,False,1991,primary,B,LANS; RATK; FSCH,3,True,cohort:1987,
+E230,N110,N191,Абдрахманов,РФМШ,edu,Поступил в 1978 году,1991,event,год,,,unknown,2026,False,1991,secondary,B,DBABD; PODAB; APG,3,True,cohort:до 1982,
+E231,N103,N104,Н. Каппаров,Е. Досаев,classmate,Названы одноклассниками,1991,event,год,,2015,confirmed,2015,False,1991,secondary,B,VLDO; INDO,2,True,,Списки классов не найдены; утверждение вторичных источников. Не позже 2015: Н. Каппаров — смерть или прекращение организации
+E232,N103,N105,Н. Каппаров,Каниев,classmate,Названы одноклассниками,1991,event,год,,2015,confirmed,2015,False,1991,secondary,B,VLDO; INDO,2,True,,Списки классов не найдены; утверждение вторичных источников. Не позже 2015: Н. Каппаров — смерть или прекращение организации
+E233,N104,N105,Е. Досаев,Каниев,classmate,Названы одноклассниками,1991,event,год,,,unknown,2022,False,1991,secondary,B,VLDO; INDO,2,True,,Списки классов не найдены; утверждение вторичных источников
+E234,N103,N106,Н. Каппаров,Пак,friend,Названы школьными друзьями,1991,event,год,,2015,confirmed,2015,False,1991,secondary,B,INDO; KURTO,2,True,,Не позже 2015: Н. Каппаров — смерть или прекращение организации
+E235,N104,N106,Е. Досаев,Пак,friend,Названы школьными друзьями,1991,event,год,,,unknown,2024,False,1991,secondary,B,INDO; KURTO,2,True,,
+E236,N105,N106,Каниев,Пак,friend,Названы школьными друзьями,1991,event,год,,,unknown,2024,False,1991,secondary,B,INDO; KURTO,2,True,,
+E237,N009,N046,Рахимбаев,Исабаев,classmate,"Одна специальность, подружились на первом курсе",1991,event,год,,,unknown,2017,False,1991,testimony,B,FBI,1,True,,Со слов участника; поступление в 1990 году
+E238,N009,N060,Рахимбаев,Омаров,classmate,"Одна специальность, подружились на первом курсе",1991,event,год,,,unknown,2017,False,1991,testimony,B,FBI,1,True,,Со слов участника; поступление в 1990 году
+E239,N046,N060,Исабаев,Омаров,classmate,"Одна специальность, подружились на первом курсе",1991,event,год,,,unknown,2017,False,1991,testimony,B,FBI,1,True,,Со слов участника; поступление в 1990 году
+E240,N009,N192,Рахимбаев,ЦИСИ,edu,"Студент, специальность «инженер-механик»",1991,event,год,,,unknown,2026,False,1991,testimony,B,FBI,1,True,,
+E241,N046,N192,Исабаев,ЦИСИ,edu,"Студент, специальность «инженер-механик»",1991,event,год,,,unknown,2026,False,1991,testimony,B,FBI,1,True,,
+E242,N060,N192,Омаров,ЦИСИ,edu,"Студент, специальность «инженер-механик»",1991,event,год,,,unknown,2026,False,1991,testimony,B,FBI,1,True,,
+E243,N008,N193,Смагулов,Биофак КазГУ,edu,Первые шаги в бизнесе на факультете,1991,event,год,,,unknown,2026,False,1991,secondary,B,KNUSM,1,True,,
+E244,N108,N193,Ержан Татишев,Биофак КазГУ,edu,Первые шаги в бизнесе на факультете,1991,event,год,,,unknown,2026,False,1991,secondary,B,KNUSM,1,True,,
+E245,N008,N108,Смагулов,Ержан Татишев,friend,Совместное начало бизнеса на биофаке,1991,event,год,,2004,confirmed,2004,False,1991,secondary,B,KNUSM,1,True,,
+E246,N103,N194,Н. Каппаров,Фонд выпускников РФМШ,alumni,Создатель фонда,1999,event,год,,2015,confirmed,2015,False,1999,secondary,B,BIL; BBK; CZL,3,True,,
+E247,N105,N194,Каниев,Фонд выпускников РФМШ,alumni,Создатель фонда,1999,event,год,,,unknown,2025,False,1999,secondary,B,BIL; BBK; CZL,3,True,,
+E248,N104,N194,Е. Досаев,Фонд выпускников РФМШ,alumni,Создатель фонда,1999,event,год,,,unknown,2025,False,1999,secondary,B,BIL; BBK; CZL,3,True,,
+E249,N097,N195,Масимов,Попечительский совет РФМШ,alumni,Председатель,2014,event,год,,,unknown,2016,False,2014,secondary,B,FSCH,1,True,,
+E250,N003,N195,Т. Кулибаев,Попечительский совет РФМШ,alumni,Член совета,2014,event,год,,,unknown,2014,False,2014,primary,A,OLKUL,1,True,,
+E251,N029,N195,Абулгазины,Попечительский совет РФМШ,alumni,Данияр Абулгазин — член совета,2016,first_evidence,год,,,unknown,2021,False,2016,secondary,B,IBABU,1,True,,
+E252,N001,N195,Вяч. Ким,Попечительский совет РФМШ,alumni,"Помощь школе, член совета",2016,first_evidence,год,,,unknown,2026,False,2016,secondary,B,FSCH; PERVK,2,True,,
+E253,N105,N195,Каниев,Попечительский совет РФМШ,alumni,"Участник, затем глава совета директоров школы",2016,first_evidence,год,,,unknown,2026,False,2016,secondary,B,FSCH; BBK,2,True,,
+E254,N009,N196,Рахимбаев,IQanat,alumni,Сооснователь образовательного проекта,2026,first_evidence,год,,,unknown,2026,True,2026,secondary,B,FRAH,1,True,,
+E255,N061,N196,Арм. Байтасов,IQanat,alumni,Сооснователь образовательного проекта,2026,first_evidence,год,,,unknown,2026,True,2026,secondary,B,FRAH,1,True,,
+E256,N011,N196,Лаврентьев,IQanat,alumni,Участник проекта,2026,first_evidence,год,,,unknown,2026,True,2026,secondary,C,FLAV,1,True,,
+E257,N078,N196,Каппарова,IQanat,alumni,Участник проекта,2026,first_evidence,год,,,unknown,2026,True,2026,secondary,C,FW,1,True,,

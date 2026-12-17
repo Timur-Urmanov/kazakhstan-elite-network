@@ -2038,5 +2038,565 @@
   "wealth_year": null,
   "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
   "note": ""
+ },
+ {
+  "id": "N205",
+  "label": "Фельд",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "совладелец Meridian Capital, №10 в 2013"
+ },
+ {
+  "id": "N206",
+  "label": "Розинов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "«Иволга-Холдинг», №12 в 2013"
+ },
+ {
+  "id": "N207",
+  "label": "Н. Бизаков",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "№16 в 2013, №37 в 2020"
+ },
+ {
+  "id": "N208",
+  "label": "Тлеубаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "зерновой бизнес, №20 в 2013"
+ },
+ {
+  "id": "N209",
+  "label": "Молдабеков",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "«Казэкспортастык», №22 в 2013"
+ },
+ {
+  "id": "N210",
+  "label": "Бекшенов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "девелопмент, №25 в 2013"
+ },
+ {
+  "id": "N211",
+  "label": "Жумашов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "Capital Partners, №29 в 2013"
+ },
+ {
+  "id": "N212",
+  "label": "Апсалямов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "металлы, №37 в 2013"
+ },
+ {
+  "id": "N213",
+  "label": "Даутов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "финансы, №38 в 2013"
+ },
+ {
+  "id": "N214",
+  "label": "И. Школьник",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "Орский НПЗ, №44 в 2013"
+ },
+ {
+  "id": "N215",
+  "label": "Сафин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "нефть, №49 в 2013"
+ },
+ {
+  "id": "N216",
+  "label": "Балушкин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "«Азия Авто», №50 в 2013"
+ },
+ {
+  "id": "N217",
+  "label": "Боранбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "№10 в 2020, №14 в 2021"
+ },
+ {
+  "id": "N218",
+  "label": "Владислав Ким",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "акционер KAZ Minerals, №23 в 2020"
+ },
+ {
+  "id": "N219",
+  "label": "Я. Клебанов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "№41 в 2020"
+ },
+ {
+  "id": "N220",
+  "label": "Павлов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший министр финансов, банковский и горный менеджер"
+ },
+ {
+  "id": "N221",
+  "label": "Сембаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 1993–1996, позже в совете Казкома"
+ },
+ {
+  "id": "N222",
+  "label": "Жандосов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка с 1996"
+ },
+ {
+  "id": "N223",
+  "label": "Абуов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "президент «Фирмы АЛМЭКС»"
+ },
+ {
+  "id": "N224",
+  "label": "Сыргабекова",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Народного банка в 2004"
+ },
+ {
+  "id": "N225",
+  "label": "Чукин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "финансист"
+ },
+ {
+  "id": "N226",
+  "label": "Святов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "банкир"
+ },
+ {
+  "id": "N227",
+  "label": "Мухамбетов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "банкир"
+ },
+ {
+  "id": "N228",
+  "label": "Исатаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава АТФ Банка"
+ },
+ {
+  "id": "N229",
+  "label": "Игорь Ким",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Банка Каспийский в 2004"
+ },
+ {
+  "id": "N230",
+  "label": "Гинатулин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "менеджер Central Asia Petroleum и ПНХЗ"
+ },
+ {
+  "id": "N231",
+  "label": "Келимбетов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Самрук-Казыны» 2008–2011"
+ },
+ {
+  "id": "N232",
+  "label": "Шукеев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Самрук-Казыны» 2011–2017"
+ },
+ {
+  "id": "N233",
+  "label": "Саткалиев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Самрук-Казыны» 2021–2023"
+ },
+ {
+  "id": "N234",
+  "label": "Жакупов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Самрук-Казыны» 2023–2026"
+ },
+ {
+  "id": "N235",
+  "label": "Касымбек",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Самрук-Казыны» с ноября 2026"
+ },
+ {
+  "id": "N236",
+  "label": "Джакишев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Казатомпрома"
+ },
+ {
+  "id": "N237",
+  "label": "В. Школьник",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Казатомпрома 2009–2014"
+ },
+ {
+  "id": "N238",
+  "label": "Шаяхметов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Казатомпрома 1996–1998"
+ },
+ {
+  "id": "N239",
+  "label": "Касабеков",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Казатомпрома 2001–2002"
+ },
+ {
+  "id": "N240",
+  "label": "Жамаубаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 2020–2024"
+ },
+ {
+  "id": "N241",
+  "label": "Султанов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов"
+ },
+ {
+  "id": "N242",
+  "label": "Сагадиев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-министр"
+ },
+ {
+  "id": "N243",
+  "label": "Кожамжаров",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-глава антикоррупционной службы"
+ },
+ {
+  "id": "N244",
+  "label": "Джаксыбековы",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "семья, №19 в 2013"
+ },
+ {
+  "id": "N245",
+  "label": "Куанышевы",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "семья, №24 в 2013"
+ },
+ {
+  "id": "N246",
+  "label": "Visor",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N247",
+  "label": "Цеснабанк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N248",
+  "label": "Circle Maritime",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N249",
+  "label": "Capital Partners",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N250",
+  "label": "Азия Авто",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N251",
+  "label": "Иволга-Холдинг",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N252",
+  "label": "Homebroker",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N253",
+  "label": "КазГУ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N254",
+  "label": "Нархоз",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N255",
+  "label": "МГУ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N256",
+  "label": "КазПТИ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N257",
+  "label": "ААСИ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N258",
+  "label": "Энергоинститут",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N259",
+  "label": "KAZENERGY",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N260",
+  "label": "Федерация бокса",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
  }
 ]

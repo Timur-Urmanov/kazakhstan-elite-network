@@ -1,0 +1,198 @@
+[
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2012,
+  "usd_m": 1258,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2013,
+  "usd_m": 1300,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2014,
+  "usd_m": 1800,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2015,
+  "usd_m": 2100,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2016,
+  "usd_m": 2100,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2017,
+  "usd_m": 2200,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2018,
+  "usd_m": 3100,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2019,
+  "usd_m": 3100,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2020,
+  "usd_m": 2900,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2021,
+  "usd_m": 2900,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2022,
+  "usd_m": 3900,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2023,
+  "usd_m": 4300,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2024,
+  "usd_m": 5000,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2025,
+  "usd_m": 5300,
+  "source": "FDK"
+ },
+ {
+  "node": "N004",
+  "label": "Д. Кулибаева",
+  "year": 2026,
+  "usd_m": 5400,
+  "source": "FDK"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2021,
+  "usd_m": 980,
+  "source": "FIBR"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2022,
+  "usd_m": 1290,
+  "source": "FIBR"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2023,
+  "usd_m": 1320,
+  "source": "FIBR"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2024,
+  "usd_m": 1500,
+  "source": "FIBR"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2025,
+  "usd_m": 2060,
+  "source": "FIBR"
+ },
+ {
+  "node": "N007",
+  "label": "Ибрагимовы",
+  "year": 2026,
+  "usd_m": 1677,
+  "source": "FIBR"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2012,
+  "usd_m": 593,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2013,
+  "usd_m": 595,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2022,
+  "usd_m": 584,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2023,
+  "usd_m": 590,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2024,
+  "usd_m": 590,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2025,
+  "usd_m": 571,
+  "source": "FDN"
+ },
+ {
+  "node": "N020",
+  "label": "Д. Назарбаева",
+  "year": 2026,
+  "usd_m": 550,
+  "source": "FDN"
+ }
+]

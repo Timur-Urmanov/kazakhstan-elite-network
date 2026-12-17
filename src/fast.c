@@ -73,3 +73,7 @@ void null_times(int n,const double*w,int m,const int*a,const int*b,const int*st0
   #define OK(i,S) (lo[a[i]]<=(S)&&lo[b[i]]<=(S))
   for(int r=0;r<reps;r++){for(int k=0;k<3*m;k++){int i=ri(m),g=blk[i],j=bs[g]+ri(be[g]-bs[g]);if(OK(i,st[j])&&OK(j,st[i])){int t=st[i];st[i]=st[j];st[j]=t;t=en[i];en[i]=en[j];en[j]=t;}}
     reach(n,m,a,b,st,en,y0,Y,0);out[r]=frac(n,mask,nr,w);}free(st);free(en);free(bs);free(be);}
+// h различных пар из списка возможных (сценарий пропущенных связей)
+void add_pairs(int n,const double*w,double T,int m,const int*a,const int*b,int h,int np,const int*pu,const int*pv,int reps,double*out){
+  if(h>np)h=np;int*x=malloc((m+h+1)*4),*y=malloc((m+h+1)*4),*q=malloc((np+1)*4);memcpy(x,a,m*4);memcpy(y,b,m*4);for(int i=0;i<np;i++)q[i]=i;
+  for(int r=0;r<reps;r++){for(int i=0;i<h;i++){int j=i+ri(np-i),t=q[i];q[i]=q[j];q[j]=t;x[m+i]=pu[q[i]];y[m+i]=pv[q[i]];}out[r]=share(n,w,T,m+h,x,y);}free(x);free(y);free(q);}

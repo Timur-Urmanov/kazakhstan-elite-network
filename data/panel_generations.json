@@ -1,0 +1,162 @@
+[
+ {
+  "year": 2013,
+  "generation": "до 1991",
+  "people": 20,
+  "with_age": 43,
+  "share_people": 0.465,
+  "share_capital": 0.687
+ },
+ {
+  "year": 2013,
+  "generation": "1992–1999",
+  "people": 19,
+  "with_age": 43,
+  "share_people": 0.442,
+  "share_capital": 0.255
+ },
+ {
+  "year": 2013,
+  "generation": "2000–2009",
+  "people": 3,
+  "with_age": 43,
+  "share_people": 0.07,
+  "share_capital": 0.048
+ },
+ {
+  "year": 2013,
+  "generation": "2010–2018",
+  "people": 1,
+  "with_age": 43,
+  "share_people": 0.023,
+  "share_capital": 0.01
+ },
+ {
+  "year": 2013,
+  "generation": "после 2019",
+  "people": 0,
+  "with_age": 43,
+  "share_people": 0.0,
+  "share_capital": 0.0
+ },
+ {
+  "year": 2020,
+  "generation": "до 1991",
+  "people": 16,
+  "with_age": 43,
+  "share_people": 0.372,
+  "share_capital": 0.578
+ },
+ {
+  "year": 2020,
+  "generation": "1992–1999",
+  "people": 20,
+  "with_age": 43,
+  "share_people": 0.465,
+  "share_capital": 0.316
+ },
+ {
+  "year": 2020,
+  "generation": "2000–2009",
+  "people": 6,
+  "with_age": 43,
+  "share_people": 0.14,
+  "share_capital": 0.095
+ },
+ {
+  "year": 2020,
+  "generation": "2010–2018",
+  "people": 1,
+  "with_age": 43,
+  "share_people": 0.023,
+  "share_capital": 0.012
+ },
+ {
+  "year": 2020,
+  "generation": "после 2019",
+  "people": 0,
+  "with_age": 43,
+  "share_people": 0.0,
+  "share_capital": 0.0
+ },
+ {
+  "year": 2021,
+  "generation": "до 1991",
+  "people": 15,
+  "with_age": 42,
+  "share_people": 0.357,
+  "share_capital": 0.427
+ },
+ {
+  "year": 2021,
+  "generation": "1992–1999",
+  "people": 19,
+  "with_age": 42,
+  "share_people": 0.452,
+  "share_capital": 0.335
+ },
+ {
+  "year": 2021,
+  "generation": "2000–2009",
+  "people": 6,
+  "with_age": 42,
+  "share_people": 0.143,
+  "share_capital": 0.174
+ },
+ {
+  "year": 2021,
+  "generation": "2010–2018",
+  "people": 2,
+  "with_age": 42,
+  "share_people": 0.048,
+  "share_capital": 0.064
+ },
+ {
+  "year": 2021,
+  "generation": "после 2019",
+  "people": 0,
+  "with_age": 42,
+  "share_people": 0.0,
+  "share_capital": 0.0
+ },
+ {
+  "year": 2026,
+  "generation": "до 1991",
+  "people": 15,
+  "with_age": 44,
+  "share_people": 0.341,
+  "share_capital": 0.438
+ },
+ {
+  "year": 2026,
+  "generation": "1992–1999",
+  "people": 16,
+  "with_age": 44,
+  "share_people": 0.364,
+  "share_capital": 0.372
+ },
+ {
+  "year": 2026,
+  "generation": "2000–2009",
+  "people": 10,
+  "with_age": 44,
+  "share_people": 0.227,
+  "share_capital": 0.077
+ },
+ {
+  "year": 2026,
+  "generation": "2010–2018",
+  "people": 3,
+  "with_age": 44,
+  "share_people": 0.068,
+  "share_capital": 0.113
+ },
+ {
+  "year": 2026,
+  "generation": "после 2019",
+  "people": 0,
+  "with_age": 44,
+  "share_people": 0.0,
+  "share_capital": 0.0
+ }
+]

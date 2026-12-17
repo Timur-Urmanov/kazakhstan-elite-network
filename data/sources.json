@@ -11,6 +11,7 @@
    "E001",
    "E006",
    "E012",
+   "E046",
    "E056",
    "E061",
    "E066",
@@ -51,7 +52,8 @@
    "E169",
    "E170",
    "E171",
-   "E176"
+   "E176",
+   "E320"
   ]
  },
  {
@@ -105,7 +107,15 @@
    "E135",
    "E136",
    "E168",
-   "E169"
+   "E169",
+   "E297",
+   "E298",
+   "E301",
+   "E302",
+   "E304",
+   "E305",
+   "E306",
+   "E307"
   ]
  },
  {
@@ -153,7 +163,13 @@
    "E148",
    "E149",
    "E158",
-   "E159"
+   "E159",
+   "E299",
+   "E300",
+   "E301",
+   "E304",
+   "E305",
+   "E320"
   ]
  },
  {
@@ -164,7 +180,11 @@
   "type": "secondary",
   "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_-_2021",
   "page": "",
-  "edges": []
+  "edges": [
+   "E048",
+   "E109",
+   "E110"
+  ]
  },
  {
   "id": "FFAM",
@@ -196,7 +216,8 @@
    "E118",
    "E119",
    "E120",
-   "E121"
+   "E121",
+   "E384"
   ]
  },
  {
@@ -236,9 +257,11 @@
   "url": "https://forbes.kz/ranking/object/53",
   "page": "",
   "edges": [
+   "E060",
    "E061",
    "E071",
-   "E175"
+   "E175",
+   "E380"
   ]
  },
  {
@@ -440,6 +463,8 @@
   "url": "https://forbes.kz/articles/lideryi_rosta_kulibaevyi_1526820904",
   "page": "",
   "edges": [
+   "E062",
+   "E063",
    "E064"
   ]
  },
@@ -457,7 +482,10 @@
    "E021",
    "E022",
    "E023",
-   "E183"
+   "E183",
+   "E372",
+   "E390",
+   "E391"
   ]
  },
  {
@@ -478,7 +506,15 @@
    "E229",
    "E249",
    "E252",
-   "E253"
+   "E253",
+   "E343",
+   "E344",
+   "E345",
+   "E346",
+   "E368",
+   "E369",
+   "E370",
+   "E371"
   ]
  },
  {
@@ -524,7 +560,8 @@
   "url": "https://forbes.kz/process/probing/povelitel_benzina",
   "page": "",
   "edges": [
-   "E071"
+   "E071",
+   "E380"
   ]
  },
  {
@@ -537,7 +574,8 @@
   "page": "",
   "edges": [
    "E116",
-   "E117"
+   "E117",
+   "E384"
   ]
  },
  {
@@ -550,8 +588,35 @@
   "page": "с. 11–21",
   "edges": [
    "E025",
+   "E026",
    "E027",
-   "E031"
+   "E031",
+   "E308",
+   "E309",
+   "E310",
+   "E315",
+   "E316",
+   "E317",
+   "E318",
+   "E321",
+   "E322",
+   "E323",
+   "E324",
+   "E373",
+   "E374",
+   "E375",
+   "E376",
+   "E377",
+   "E401",
+   "E402",
+   "E403",
+   "E404",
+   "E405",
+   "E406",
+   "E407",
+   "E408",
+   "E409",
+   "E410"
   ]
  },
  {
@@ -603,7 +668,8 @@
   "edges": [
    "E072",
    "E073",
-   "E074"
+   "E074",
+   "E381"
   ]
  },
  {
@@ -644,7 +710,8 @@
   "page": "",
   "edges": [
    "E004",
-   "E076"
+   "E076",
+   "E381"
   ]
  },
  {
@@ -710,7 +777,8 @@
   "edges": [
    "E072",
    "E080",
-   "E081"
+   "E081",
+   "E381"
   ]
  },
  {
@@ -772,7 +840,8 @@
   "edges": [
    "E116",
    "E117",
-   "E218"
+   "E218",
+   "E384"
   ]
  },
  {
@@ -797,7 +866,8 @@
   "url": "https://kapital.kz/dossier/utemuratov-bulat",
   "page": "",
   "edges": [
-   "E200"
+   "E200",
+   "E385"
   ]
  },
  {
@@ -811,7 +881,8 @@
   "edges": [
    "E003",
    "E203",
-   "E204"
+   "E204",
+   "E396"
   ]
  },
  {
@@ -839,6 +910,7 @@
   "page": "",
   "edges": [
    "E019",
+   "E109",
    "E112",
    "E113",
    "E173"
@@ -1025,7 +1097,8 @@
   "page": "",
   "edges": [
    "E009",
-   "E071"
+   "E071",
+   "E380"
   ]
  },
  {
@@ -1075,7 +1148,8 @@
    "E050",
    "E051",
    "E053",
-   "E055"
+   "E055",
+   "E379"
   ]
  },
  {
@@ -1122,7 +1196,8 @@
   "edges": [
    "E013",
    "E036",
-   "E054"
+   "E054",
+   "E378"
   ]
  },
  {
@@ -1148,7 +1223,8 @@
   "edges": [
    "E243",
    "E244",
-   "E245"
+   "E245",
+   "E350"
   ]
  },
  {
@@ -1161,7 +1237,8 @@
   "page": "",
   "edges": [
    "E198",
-   "E199"
+   "E199",
+   "E395"
   ]
  },
  {
@@ -1176,7 +1253,9 @@
    "E022",
    "E024",
    "E201",
-   "E202"
+   "E202",
+   "E372",
+   "E396"
   ]
  },
  {
@@ -1205,7 +1284,8 @@
    "E041",
    "E042",
    "E043",
-   "E044"
+   "E044",
+   "E297"
   ]
  },
  {
@@ -1246,10 +1326,15 @@
   "url": "https://en.wikipedia.org/wiki/KAZ_Minerals",
   "page": "",
   "edges": [
+   "E072",
+   "E073",
+   "E074",
+   "E075",
    "E077",
    "E080",
    "E081",
-   "E085"
+   "E085",
+   "E381"
   ]
  },
  {
@@ -1263,7 +1348,8 @@
   "edges": [
    "E004",
    "E076",
-   "E085"
+   "E085",
+   "E381"
   ]
  },
  {
@@ -1280,7 +1366,10 @@
    "E227",
    "E231",
    "E232",
-   "E233"
+   "E233",
+   "E369",
+   "E370",
+   "E382"
   ]
  },
  {
@@ -1303,7 +1392,10 @@
    "E233",
    "E234",
    "E235",
-   "E236"
+   "E236",
+   "E365",
+   "E383",
+   "E395"
   ]
  },
  {
@@ -1315,8 +1407,12 @@
   "url": "https://lancasterholding.com/en/news/otkrytie-kampusa-rfmsh-posetili-uchrediteli-lancaster-group",
   "page": "",
   "edges": [
+   "E109",
    "E228",
-   "E229"
+   "E229",
+   "E369",
+   "E370",
+   "E371"
   ]
  },
  {
@@ -1337,7 +1433,12 @@
    "E187",
    "E188",
    "E228",
-   "E229"
+   "E229",
+   "E369",
+   "E370",
+   "E371",
+   "E382",
+   "E387"
   ]
  },
  {
@@ -1352,7 +1453,9 @@
    "E032",
    "E189",
    "E190",
-   "E290"
+   "E290",
+   "E388",
+   "E392"
   ]
  },
  {
@@ -1378,7 +1481,10 @@
   "page": "",
   "edges": [
    "E191",
-   "E251"
+   "E251",
+   "E390",
+   "E393",
+   "E394"
   ]
  },
  {
@@ -1391,7 +1497,10 @@
   "page": "",
   "edges": [
    "E181",
-   "E182"
+   "E182",
+   "E387",
+   "E388",
+   "E389"
   ]
  },
  {
@@ -1417,7 +1526,11 @@
   "page": "",
   "edges": [
    "E037",
-   "E197"
+   "E197",
+   "E320",
+   "E378",
+   "E389",
+   "E392"
   ]
  },
  {
@@ -1429,7 +1542,8 @@
   "url": "https://digitalbusiness.kz/2026-09-05/kak-vyacheslav-kim-stal-bogateyshim-biznesmenom-kazahstana/amp/",
   "page": "",
   "edges": [
-   "E224"
+   "E224",
+   "E368"
   ]
  },
  {
@@ -1454,7 +1568,8 @@
   "page": "",
   "edges": [
    "E102",
-   "E230"
+   "E230",
+   "E363"
   ]
  },
  {
@@ -1468,7 +1583,8 @@
   "edges": [
    "E225",
    "E226",
-   "E230"
+   "E230",
+   "E368"
   ]
  },
  {
@@ -1520,7 +1636,8 @@
   "edges": [
    "E045",
    "E205",
-   "E287"
+   "E287",
+   "E400"
   ]
  },
  {
@@ -1559,7 +1676,9 @@
   "page": "",
   "edges": [
    "E180",
-   "E207"
+   "E207",
+   "E385",
+   "E386"
   ]
  },
  {
@@ -1571,7 +1690,14 @@
   "url": "https://informburo.kz/stati/kazkommercbank-perehodit-v-ruki-zyatya-ministra-oborony-rk-kenesa-rakisheva-10084.html",
   "page": "",
   "edges": [
-   "E016"
+   "E016",
+   "E033",
+   "E280",
+   "E282",
+   "E283",
+   "E284",
+   "E398",
+   "E399"
   ]
  },
  {
@@ -1736,7 +1862,9 @@
   "url": "https://www.inform.kz/amp/13-oktyabrya-kalendar-kazinforma-daty-sobytiya-imena_a2596986",
   "page": "запись «Абулгазин Данияр Рустэмович»",
   "edges": [
-   "E225"
+   "E225",
+   "E367",
+   "E368"
   ]
  },
  {
@@ -1821,7 +1949,8 @@
   "page": "с. 3, 6",
   "edges": [
    "E055",
-   "E286"
+   "E286",
+   "E379"
   ]
  },
  {
@@ -1847,7 +1976,9 @@
   "edges": [
    "E020",
    "E278",
-   "E279"
+   "E279",
+   "E325",
+   "E397"
   ]
  },
  {
@@ -1862,7 +1993,10 @@
    "E033",
    "E280",
    "E281",
-   "E282"
+   "E282",
+   "E313",
+   "E398",
+   "E399"
   ]
  },
  {
@@ -1887,9 +2021,12 @@
   "url": "https://kase.kz/files/emitters/KKGB/kkgb_reliz_070211.pdf",
   "page": "",
   "edges": [
+   "E280",
    "E282",
    "E283",
-   "E284"
+   "E284",
+   "E398",
+   "E399"
   ]
  },
  {
@@ -1902,7 +2039,9 @@
   "page": "с. 2–3",
   "edges": [
    "E046",
-   "E287"
+   "E287",
+   "E326",
+   "E400"
   ]
  },
  {
@@ -1940,7 +2079,9 @@
   "url": "https://kase.kz/ru/news/show/84496/",
   "page": "",
   "edges": [
-   "E071"
+   "E071",
+   "E327",
+   "E380"
   ]
  },
  {
@@ -1959,5 +2100,276 @@
    "E295",
    "E296"
   ]
+ },
+ {
+  "id": "W90",
+  "title": "Досье: вспомнить всех — Марченко, Келимбетов и Субханбердин",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2025-02",
+  "type": "secondary",
+  "url": "https://forbes.kz/articles/vspomnit-vseh-gde-seychas-marchenko-kelimbetov-i-subhanberdin",
+  "page": "",
+  "edges": []
+ },
+ {
+  "id": "WSEM",
+  "title": "Daulet Sembaev",
+  "publisher": "Wikipedia",
+  "date": "",
+  "type": "secondary",
+  "url": "https://en.wikipedia.org/wiki/Daulet_Sembaev",
+  "page": "карточка с датами должностей",
+  "edges": [
+   "E311",
+   "E312",
+   "E314"
+  ]
+ },
+ {
+  "id": "WSK",
+  "title": "Самрук-Казына: председатели правления",
+  "publisher": "Википедия",
+  "date": "2026-12",
+  "type": "secondary",
+  "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%80%D1%83%D0%BA-%D0%9A%D0%B0%D0%B7%D1%8B%D0%BD%D0%B0",
+  "page": "",
+  "edges": [
+   "E209",
+   "E329",
+   "E330",
+   "E331",
+   "E332",
+   "E333",
+   "E391",
+   "E393",
+   "E394"
+  ]
+ },
+ {
+  "id": "ULSK",
+  "title": "Руководство «Самрук-Қазына»",
+  "publisher": "Ulysmedia",
+  "date": "2026-11",
+  "type": "secondary",
+  "url": "https://ulysmedia.kz/analitika/84745-kto-upravliaet-natsionalnym-bogatstvom-kazakhstana-rukovodstvo-samruk-kazyna-ego-dokhody-i-effektivnost/",
+  "page": "",
+  "edges": [
+   "E209",
+   "E330",
+   "E331",
+   "E332",
+   "E394"
+  ]
+ },
+ {
+  "id": "WKAP",
+  "title": "Казатомпром: руководители",
+  "publisher": "Википедия",
+  "date": "2026-12",
+  "type": "secondary",
+  "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%B0%D1%82%D0%BE%D0%BC%D0%BF%D1%80%D0%BE%D0%BC",
+  "page": "",
+  "edges": [
+   "E334",
+   "E335",
+   "E336",
+   "E337",
+   "E338",
+   "E339"
+  ]
+ },
+ {
+  "id": "WJAM",
+  "title": "Erulan Jamaubaev",
+  "publisher": "Wikipedia",
+  "date": "",
+  "type": "secondary",
+  "url": "https://en.wikipedia.org/wiki/Erulan_Jamaubaev",
+  "page": "",
+  "edges": [
+   "E340",
+   "E341",
+   "E358"
+  ]
+ },
+ {
+  "id": "FCHU",
+  "title": "Ремонт во время пожара: Алмас Чукин",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2023-11",
+  "type": "testimony",
+  "url": "https://forbes.kz/articles/remont_vo_vremya_pojara",
+  "page": "",
+  "edges": [
+   "E318",
+   "E319",
+   "E375",
+   "E402",
+   "E405",
+   "E408",
+   "E409"
+  ]
+ },
+ {
+  "id": "FGEL",
+  "title": "Кому принадлежит ТОО «Гелиос»",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2013-07",
+  "type": "secondary",
+  "url": "https://forbes.kz/articles/komu_prinadlejit_too_gelios",
+  "page": "",
+  "edges": [
+   "E327",
+   "E328",
+   "E380"
+  ]
+ },
+ {
+  "id": "NURV",
+  "title": "Какие вузы окончили казахстанские олигархи",
+  "publisher": "NUR.KZ",
+  "date": "",
+  "type": "secondary",
+  "url": "https://www.nur.kz/society/266275-kakie-vuzy-okonchili-kazahstanskie-oligarhi/",
+  "page": "",
+  "edges": [
+   "E347",
+   "E348",
+   "E349",
+   "E353",
+   "E354",
+   "E355",
+   "E356",
+   "E357",
+   "E359",
+   "E360",
+   "E361",
+   "E362",
+   "E364",
+   "E365",
+   "E366"
+  ]
+ },
+ {
+  "id": "ULKM",
+  "title": "Кем были управленцы «Казахмыса»",
+  "publisher": "Ulysmedia",
+  "date": "2024-10",
+  "type": "secondary",
+  "url": "https://ulysmedia.kz/analitika/39979-tramplin-v-forbes-kem-byli-upravlentsy-kazakhmysa-do-popadaniia-v-spiski-samykh-vliiatelnykh-i-bogatykh/",
+  "page": "",
+  "edges": [
+   "E351",
+   "E364"
+  ]
+ },
+ {
+  "id": "EXBO",
+  "title": "Что скрывают о себе богатые люди в Казахстане",
+  "publisher": "Exclusive.kz",
+  "date": "",
+  "type": "secondary",
+  "url": "https://exclusive.kz/expertiza-obshhestvo-125351/",
+  "page": "",
+  "edges": [
+   "E352"
+  ]
+ },
+ {
+  "id": "MATR",
+  "title": "В каких школах учились казахстанские чиновники",
+  "publisher": "Матрица.kz / BNews",
+  "date": "2014",
+  "type": "secondary",
+  "url": "https://matritca.kz/old/news/13177-v-kakih-shkolah-uchilis-kazahstanskie-chinovniki-i-znamenitosti.html",
+  "page": "год публикации установлен по должностям в тексте",
+  "edges": [
+   "E342",
+   "E344",
+   "E346"
+  ]
+ },
+ {
+  "id": "P17",
+  "title": "Портрет элиты Казахстана: какие регионы рулят страной",
+  "publisher": "365info.kz",
+  "date": "2017-11-01",
+  "type": "secondary",
+  "url": "https://365info.kz/2017/11/portret-elity-kazahstana-kakie-regiony-rulyat-stranoj",
+  "page": "около 300 политических госслужащих",
+  "edges": []
+ },
+ {
+  "id": "P17B",
+  "title": "Где учиться, чтобы попасть в элиту?",
+  "publisher": "365info.kz",
+  "date": "2017-01",
+  "type": "secondary",
+  "url": "https://365info.kz/2017/01/gde-uchitsya-chtoby-popast-v-elitu-bolashak-ne-variant",
+  "page": "",
+  "edges": [
+   "E303",
+   "E386"
+  ]
+ },
+ {
+  "id": "E08",
+  "title": "Формула успеха: 312 биографий",
+  "publisher": "Exclusive.kz",
+  "date": "2008-03-31",
+  "type": "secondary",
+  "url": "https://exclusive.kz/expertiza-antresoli-11138/",
+  "page": "",
+  "edges": []
+ },
+ {
+  "id": "RH24",
+  "title": "Рассказываем историю РФМШ",
+  "publisher": "Digital Business",
+  "date": "2024-06-28",
+  "type": "secondary",
+  "url": "https://digitalbusiness.kz/2024-06-28/programmisti-iz-70-h-rasskazivaem-istoriyu-rfmsh/",
+  "page": "",
+  "edges": []
+ },
+ {
+  "id": "WB21",
+  "title": "Intergenerational Mobility around the World, WPS 9707",
+  "publisher": "World Bank",
+  "date": "2021",
+  "type": "secondary",
+  "url": "https://documents1.worldbank.org/curated/en/817351624329601595/pdf/Intergenerational-Mobility-around-the-World.pdf",
+  "page": "перечень опросов: Казахстан, LiTS 2016",
+  "edges": []
+ },
+ {
+  "id": "GDIM",
+  "title": "Global Database on Intergenerational Mobility",
+  "publisher": "World Bank",
+  "date": "2018",
+  "type": "primary",
+  "url": "https://datacatalog1.worldbank.org/search/dataset/0050771/Global-Database-on-Intergenerational-Mobility",
+  "page": "образование, когорты 1940–1989",
+  "edges": []
+ },
+ {
+  "id": "LITS3",
+  "title": "Policy Research Working Paper 11056",
+  "publisher": "World Bank",
+  "date": "2025",
+  "type": "secondary",
+  "url": "https://documents1.worldbank.org/curated/en/099349002052523248/pdf/IDU-d4df55c2-5960-478e-98d8-9aa354a55769.pdf",
+  "page": "раунды LiTS 2010, 2016, 2022–2023",
+  "edges": []
+ },
+ {
+  "id": "CUM",
+  "title": "The political elite in Kazakhstan since independence (1991–1998)",
+  "publisher": "S. Cummings, диссертация LSE",
+  "date": "1999",
+  "type": "secondary",
+  "url": "https://www.semanticscholar.org/paper/The-political-elite-in-Kazakhstan-since-(1991-1998)-Cummings/48a7febebedff96515bd8298b5b7535492731d77",
+  "page": "аннотация",
+  "edges": []
  }
 ]
