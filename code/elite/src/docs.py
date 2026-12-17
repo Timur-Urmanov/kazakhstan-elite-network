@@ -87,7 +87,7 @@ o='''# Итоговый отчёт, версия 6, предварительна
 - Административная элита обновляется быстрее экономической.
 
 ## 5. Как воспроизвести
-См. [REPRODUCE.md](../../REPRODUCE.md). Подробности сетевых моделей — в отчёте v4: `git show v4.0.0:REPORT.md`.
+См. [REPRODUCE.md](../../REPRODUCE.md). Подробности сетевых моделей — в отчёте v4: [REPORT.md ветки archive/v4](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/archive/v4/REPORT.md).
 '''
 open(f'{REPORTS}/REPORT.md','w').write(o)
 d=L('data_dictionary');o='# Словарь данных\n\nПустое значение всегда значит «неизвестно», а не «нет».\n';last=None

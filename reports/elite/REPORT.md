@@ -103,4 +103,4 @@
 - Административная элита обновляется быстрее экономической.
 
 ## 5. Как воспроизвести
-См. [REPRODUCE.md](../../REPRODUCE.md). Подробности сетевых моделей — в отчёте v4: `git show v4.0.0:REPORT.md`.
+См. [REPRODUCE.md](../../REPRODUCE.md). Подробности сетевых моделей — в отчёте v4: [REPORT.md ветки archive/v4](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/archive/v4/REPORT.md).

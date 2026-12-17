@@ -24,7 +24,7 @@
 | [`data/`](data/elite) | реестр и результаты в JSON и CSV, [словарь](reports/elite/DATA_DICTIONARY.md) | CC BY 4.0 |
 | [`reports/`](reports/elite), [`docs/`](docs) | отчёт, источники, интерактивная страница | CC BY 4.0 |
 
-Таблицы связей прежних версий лежат в [`history/`](history), полные версии — в тегах `v1.0.0`–`v5.0.0`. Что и почему менялось: [CHANGELOG.md](CHANGELOG.md).
+Таблицы связей прежних версий лежат в [`history/`](history), полные версии — в ветках `archive/v1`–`archive/v5`. Что и почему менялось: [CHANGELOG.md](CHANGELOG.md).
 
 ## Отдельное исследование: Тимур Турлов
 Ветка [`research/turlov`](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/turlov). Там же [иск SEC и позиция Freedom Holding](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/turlov/reports/turlov/SEC_LAWSUIT.md). Утверждения иска судом не установлены.

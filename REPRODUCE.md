@@ -20,7 +20,8 @@ python3 code/tools/check_rebuild.py   # сравнивает результат 
 Каждый тег запускается отдельно, в исходной раскладке файлов:
 
 ```bash
-git checkout v5.0.0
+git checkout archive/v5   # или тег v5.0.0
+pip install networkx==3.7 numpy scipy pytest
 python3 src/layout.py && python3 src/build.py && python3 src/page.py
 python3 -m pytest tests
 ```

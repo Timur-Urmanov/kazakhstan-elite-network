@@ -24,7 +24,7 @@ A tie, kinship, deal or shared school is not evidence of corruption, coordinatio
 | [`data/`](data/elite) | registry and results, JSON and CSV | CC BY 4.0 |
 | [`reports/`](reports/elite), [`docs/`](docs) | report, sources, interactive page | CC BY 4.0 |
 
-Earlier versions are kept as tags `v1.0.0`–`v5.0.0`. `v5.0.0` is the frozen control version. The [changelog](CHANGELOG.md) records the errors found and how they were fixed. Field values are in Russian.
+Earlier versions are kept in branches `archive/v1`–`archive/v5`; `archive/v5` is the frozen control version. The [changelog](CHANGELOG.md) records the errors found and how they were fixed. Field values are in Russian.
 
 ## Method in brief
 Each tie has a type, years, sources and a reliability grade: A primary document, B business press or reference, C a single weak source. Ties count in a given year under six rules, from direct evidence only to an upper bound. Null models use 100,000 random networks, with corrections for 137 tests. Wealth figures are Forbes estimates for 2026 used in every year; they are not a wealth history. An empty value means "unknown".
