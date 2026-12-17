@@ -81,7 +81,6 @@ def managers_to_owners():
     out.append(dict(name="Огай",company="Казахмыс",managed_from=None,owned_from=2011,owner_date_basis="первое упоминание, начало могло быть раньше",edge_ids=["E075"],source_ids=["HK11","ULKM"]))   # год назначения директором в прочитанном тексте не найден
     return out
 # ---------- 2. независимые признаки новых участников
-ENTRY = {"Томский":2024,"Жуман":2024,"Лаврентьев":2025,"Артыкбаев":2025}
 ORIG_B = {"Турлов":("другая страна","Брокерский бизнес начат в России в 2008 году, в Казахстане — с 2012–2013 годов","LNT26 SECK16"),"Томский":("другая страна","Якутск, 2012–2013 годы","KRST25 FTOM25")}
 KZ_B = {"Лаврентьев":"FLAV","Огай":"HK11","Артыкбаев":"FN25","Муталип":"FN26","Абулгазины":"F20","Татишев":"F20","Гарбер":"TIM18 F20","Карибжанов":"TNKAR","Исабаев":"FBI","Омаров":"FBI","Копбаев":"F20","Нуржанов":"F20","А. Утемуратов":"KATF07","А. Есім":"FESI","Я. Цхай":"CZC","Ю. Цхай":"KCSB04 SPT","Аблазимов":"F13 F15","В. Ли":"F26","Каныбековы":"F20","Жуман":"FN24","Денисов":"F26","Сытник":"F26 FN26","А. Байтасов":"WABA","Дериглазов":"F26","Итемгенов":"F26","Джуманбаев":"F20","Сейсембаевы":"F26"}
 OLD13 = {can(n) for n in PANEL[2013]}|{"Н. Каппаров"}
@@ -107,13 +106,13 @@ def tie_years(n):
 def newcomer_features():
     out=[]
     for x in newcomers():
-        n = x["name"]; Y = ENTRY.get(n,x["first_listed"]); T = tie_years(n); kin = [t for t in T if t[1]=="родство или брак"]
+        n = x["name"]; Y = x["first_listed"]; T = tie_years(n); kin = [t for t in T if t[1]=="родство или брак"]
         # до входа: дата известна и раньше, либо связь уже названа источником до года входа
         before = [t for t in T if t[0]<Y]; same = [t for t in T if t[0]>=Y and not t[3]]; after = [t for t in T if t[0]>=Y and t[3]]
         off = [e for e in E_ if e["source"]==n and e["layer"]=="office" and e["role"]!="past" and e["start"]<Y]; kinst = [o for e in E_ if e["layer"]=="kin" and n in (e["source"],e["target"]) for o in [e["target"] if e["source"]==n else e["source"]] if any(q["source"]==o and q["layer"]=="office" for q in E_)]
         man = [e for e in E_ if e["source"]==n and e["layer"]=="mgmt" and e["role"]!="past" and e["start"]<Y]
         b = ORIG_B.get(n) or (("Казахстан","По первому активу, названному источником",KZ_B[n]) if n in KZ_B else ("не установлено","","F26")); c = CAPITAL.get(n)
-        out.append(dict(name=n,first_listed=Y,usd_m=x["usd_m"],rank_2026=x["rank_2026"],in_top50_2026=x["in_top50_2026"],age_at_entry=(Y-BIRTH[n]) if n in BIRTH else None,
+        out.append(dict(name=n,first_listed=Y,first_listed_in_four_lists=x["first_listed_in_four_lists"],usd_m=x["usd_m"],rank_2026=x["rank_2026"],in_top50_2026=x["in_top50_2026"],age_at_entry=(Y-BIRTH[n]) if n in BIRTH else None,
             business_origin=b[0],business_origin_note=b[1],capital_origin=c[0] if c else "не установлено",capital_level=c[1] if c else "нет сведений",
             tie_before=("да" if before else "время неизвестно" if same else "не найдена"),tie_before_detail="; ".join(f"{t[1]}, {t[2]}"+(f", {t[0]}" if t[0] else "") for t in before[:3]) or "; ".join(f"{t[1]}, {t[2]}, впервые видна в {t[0]}" for t in same[:2]),
             tie_at_capital_formation="не найдена" if n in ("Турлов","Томский") else "не проверяется: первоначальный капитал неизвестен" if not c else "родство" if kin else "не проверена",
@@ -222,6 +221,7 @@ def broker_definitions(y=2026):
         out[m] = dict(top10=T,overlap=[dict(a=a,b=b,common=len(set(T[a])&set(T[b])),rank_correlation=round(spear([D[a][n] for n in P_],[D[b][n] for n in P_]),3)) for a,b in combinations(K,2)],in_all=sorted(set.intersection(*map(set,T.values()))),in_any=len(set.union(*map(set,T.values()))),cut_people=sorted(n for n in P_ if n in art))
     return out
 def political_definitions():
+    """Расчёт версии 6. Использует связи за весь период, поэтому для прогноза 2013 → 2026 непригоден: см. stage7.political_timing."""
     off = {e["source"] for e in E_ if e["layer"]=="office"}; SOE = {"Казатомпром","Самрук-Қазына","КазМунайГаз","Казахойл","КазТрансОйл","Продкорпорация"}; strict = {e["source"] for e in E_ if e["layer"]=="office" and e["target"] not in SOE}
     kin = lambda S:S|{o for e in E_ if e["layer"] in ("kin","marriage") for s,o in ((e["source"],e["target"]),(e["target"],e["source"])) if s in S}; co = lambda S:S|{e["source"] for e in E_ if e["layer"] in ("own","mgmt") for q in E_ if q["source"] in S and q["source"]!=e["source"] and q["target"]==e["target"] and q["layer"] in ("own","mgmt") and max(e["start"],q["start"])<=min(e["last_confirmed"],q["last_confirmed"])}
     st = {e["source"] for e in E_ if e["layer"] in ("priv","aid","procure")}|{n for n in RANK if resources_state(n)}

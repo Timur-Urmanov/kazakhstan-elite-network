@@ -1,6 +1,28 @@
 ﻿table,field,types,filled,rows,meaning
+admin_denominators,cohort,str,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,people,int,4,4,Число участников
+admin_denominators,business_before,int,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,business_before_names,list,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,business_after,int,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,business_after_names,list,3,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,bank_role_any_time,int,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,bank_names,list,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,ever_in_forbes,int,4,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,forbes_names,list,3,4,"Служебный или расчётный показатель, см. код и отчёт"
+admin_denominators,business_not_checked,int,4,4,"Служебный или расчётный показатель, см. код и отчёт"
 admin_renewal,snapshots,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 admin_renewal,akims_2018_2022,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+annual_list_sources,year,int,15,15,Год
+annual_list_sources,source_id,str,15,15,"Служебный или расчётный показатель, см. код и отчёт"
+annual_list_sources,status,str,15,15,"подтверждённый факт, слабое свидетельство или модель: совпадение"
+annual_list_sources,url,str,14,15,Ссылка
+annual_list_sources,rows,int,15,15,"Служебный или расчётный показатель, см. код и отчёт"
+annual_panel,year,int,775,775,Год
+annual_panel,position,int,775,775,"Служебный или расчётный показатель, см. код и отчёт"
+annual_panel,name,str,775,775,"Имя, как в реестре"
+annual_panel,printed_name,str,550,775,"Служебный или расчётный показатель, см. код и отчёт"
+annual_panel,usd_m,float,775,775,"Состояние, $ млн"
+annual_panel,source_id,str,775,775,"Служебный или расчётный показатель, см. код и отчёт"
 asset_history,asset,str,55,55,Актив
 asset_history,date,str,55,55,Дата
 asset_history,seller,str,55,55,Продавец
@@ -9,6 +31,18 @@ asset_history,price,str,17,55,"Служебный или расчётный по
 asset_history,level,str,55,55,"Служебный или расчётный показатель, см. код и отчёт"
 asset_history,note,str,55,55,Пояснение
 asset_history,source_ids,list,55,55,Номера источников из таблицы sources
+asset_moves,asset,str,38,38,Актив
+asset_moves,date,str,38,38,Дата
+asset_moves,period,str,38,38,Годы
+asset_moves,seller,str,37,38,Продавец
+asset_moves,buyer,str,38,38,Покупатель
+asset_moves,stake,str,38,38,Доля или сумма сделки
+asset_moves,price,str,3,38,"Служебный или расчётный показатель, см. код и отчёт"
+asset_moves,financing,str,1,38,"Служебный или расчётный показатель, см. код и отчёт"
+asset_moves,ultimate_beneficiary_confirmed,bool,38,38,"Служебный или расчётный показатель, см. код и отчёт"
+asset_moves,state_involved,bool,38,38,"Служебный или расчётный показатель, см. код и отчёт"
+asset_moves,move,str,38,38,"Служебный или расчётный показатель, см. код и отчёт"
+asset_moves,source_ids,list,38,38,Номера источников из таблицы sources
 broker_sensitivity,documented,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 broker_sensitivity,possible,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 broker_sensitivity,cumulative,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
@@ -92,6 +126,17 @@ date_uncertainty,hi,float,36,36,"Верхняя граница интервал�
 dedupe,step,str,7,7,"Служебный или расчётный показатель, см. код и отчёт"
 dedupe,usd_m,int,7,7,"Состояние, $ млн"
 dedupe,note,str,7,7,Пояснение
+distance_to_power,year,int,36,36,Год
+distance_to_power,mode,str,36,36,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
+distance_to_power,layers,str,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,officials,str,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,officials_in_registry,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,сам,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,1 шаг,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,2 шага,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,3–4 шага,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,5 и больше,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
+distance_to_power,нет пути,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 earliest_paths,source,str,180,180,Начальный узел или источник
 earliest_paths,target,str,180,180,Конечный узел
 earliest_paths,mode,str,180,180,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
@@ -155,6 +200,22 @@ education,ranking_nodes_with_known_education,int,1,1,"Служебный или 
 education,ranking_nodes,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 education,rate,,0,1,"Служебный или расчётный показатель, см. код и отчёт"
 education,rate_note,str,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,institution,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,a,str,5,5,Первый участник
+education_order,b,str,5,5,Второй участник
+education_order,cohort,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,graduated,list,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,first_joint_business,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,asset,str,5,5,Актив
+education_order,order,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_order,community,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+education_registry,kind,str,154,154,Вид записи
+education_registry,a,str,154,154,Первый участник
+education_registry,b,str,154,154,Второй участник
+education_registry,institution,str,92,154,"Служебный или расчётный показатель, см. код и отчёт"
+education_registry,basis,str,154,154,"Служебный или расчётный показатель, см. код и отчёт"
+education_registry,note,str,154,154,Пояснение
+education_registry,source_ids,list,154,154,Номера источников из таблицы sources
 elite_turnover,depth,int,24,24,"Глубина списка, одинаковая для обоих лет"
 elite_turnover,start,int,24,24,"Дата или год, как в источнике"
 elite_turnover,end,int,24,24,"Дата или год, как в источнике"
@@ -179,6 +240,14 @@ evidence_dating,lag_known,int,1,1,"Служебный или расчётный 
 evidence_dating,publishers_1,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 evidence_dating,publishers_2,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 evidence_dating,unobserved_link_years,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,factor,str,11,11,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,level,str,11,11,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,person_years,int,11,11,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,people,int,11,11,Число участников
+exit_hazard,exits,int,11,11,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,annual_exit,float,11,11,"Служебный или расчётный показатель, см. код и отчёт"
+exit_hazard,lo,float,11,11,"Нижняя граница интервала модели (2,5%, для дат 5%)"
+exit_hazard,hi,float,11,11,"Верхняя граница интервала модели (97,5%, для дат 95%)"
 exit_tests,factor,str,2,2,"Служебный или расчётный показатель, см. код и отчёт"
 exit_tests,n,int,2,2,"Служебный или расчётный показатель, см. код и отчёт"
 exit_tests,stayed,int,2,2,Сколько осталось
@@ -200,6 +269,29 @@ former_members,first_listed,int,29,29,"Служебный или расчётн�
 former_members,last_listed,int,29,29,"Служебный или расчётный показатель, см. код и отчёт"
 former_members,peak_usd_m,float,29,29,"Служебный или расчётный показатель, см. код и отчёт"
 former_members,links_in_registry,int,29,29,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,name,str,51,51,"Имя, как в реестре"
+former_participants,first_confirmed,int,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,last_confirmed,int,51,51,"Последний год, на который есть свидетельство"
+former_participants,years_listed,int,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,peak_usd_m,float,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,last_usd_m,float,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,last_position,int,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,threshold_next_year,float,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,distance_to_threshold,float,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,reason,str,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,reason_detail,str,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,reason_status,str,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,reason_source,str,6,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,sales_near_exit,list,3,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,capital_after_exit,str,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,group,str,51,51,Группа
+former_participants,group_usd_m_2026,int,14,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_participants,recorded_links,int,51,51,"Служебный или расчётный показатель, см. код и отчёт"
+former_summary,people,int,1,1,Число участников
+former_summary,by_reason,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+former_summary,by_capital,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+former_summary,unknown_reason_near_threshold,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+former_summary,unknown_reason_with_recorded_sale,int,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 generations_people,node,str,93,93,Узел реестра
 generations_people,in_2026,bool,93,93,Участник 2026 года
 generations_people,usd_m,int,93,93,"Состояние, $ млн"
@@ -268,6 +360,10 @@ hypotheses_outside_graph,claim,str,11,11,Гипотеза
 hypotheses_outside_graph,why,str,11,11,Почему не принята
 hypotheses_outside_graph,source_ids,list,10,11,Номера источников из таблицы sources
 hypotheses_outside_graph,decision,str,11,11,Решение
+identifiability,parameter,str,9,9,"Служебный или расчётный показатель, см. код и отчёт"
+identifiability,status,str,9,9,"подтверждённый факт, слабое свидетельство или модель: совпадение"
+identifiability,why,str,9,9,Почему не принята
+identifiability,needed,str,8,9,"Служебный или расчётный показатель, см. код и отчёт"
 incompleteness,year,int,15,15,Год
 incompleteness,mode,str,15,15,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
 incompleteness,dropped,float; int,15,15,Доля случайно удалённых связей
@@ -361,6 +457,7 @@ mobility_data_needs,status,str,8,8,"подтверждённый факт, сл�
 mobility_data_needs,comment,str,8,8,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,name,str,49,49,"Имя, как в реестре"
 newcomer_features,first_listed,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
+newcomer_features,first_listed_in_four_lists,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,usd_m,float,49,49,"Состояние, $ млн"
 newcomer_features,rank_2026,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,in_top50_2026,bool,49,49,Входит в первые 50 строк 2026 года
@@ -374,7 +471,7 @@ newcomer_features,tie_before_detail,str,17,49,"Служебный или рас�
 newcomer_features,tie_at_capital_formation,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,capital_before_tie,str,1,49,"Не пусто, если крупный капитал подтверждён до первой связи с прежним списком"
 newcomer_features,tie_after,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
-newcomer_features,tie_after_detail,str,3,49,"Служебный или расчётный показатель, см. код и отчёт"
+newcomer_features,tie_after_detail,str,5,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,kin_in_list_2013,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,inherited,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,relocated,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
@@ -419,6 +516,18 @@ officials_coverage,offices,str,17,17,Вид должностей
 officials_coverage,period,str,17,17,Годы
 officials_coverage,status,str,17,17,"подтверждённый факт, слабое свидетельство или модель: совпадение"
 officials_coverage,source_ids,list,14,17,Номера источников из таблицы sources
+order_of_events,name,str,76,76,"Имя, как в реестре"
+order_of_events,first_listed,int,76,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,first_usd_m,float,76,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,first_tie_year,int,21,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,first_tie,str,22,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,first_tie_dated,bool,22,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,order,str,76,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,initial_capital,str,76,76,Источник первоначального капитала по прочитанным материалам
+order_of_events,capital_level,str,76,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,recorded_links,int,76,76,"Служебный или расчётный показатель, см. код и отчёт"
+order_of_events,in_2026,bool,76,76,Участник 2026 года
+order_of_events,usd_m_2026,float,49,76,"Служебный или расчётный показатель, см. код и отчёт"
 ownership_relations,asset,str,139,139,Актив
 ownership_relations,a,str,139,139,Первый участник
 ownership_relations,b,str,139,139,Второй участник
@@ -432,11 +541,25 @@ panel_generations,people,int,20,20,Число участников
 panel_generations,with_age,int,20,20,Людей с известным возрастом
 panel_generations,share_people,float,20,20,Доля людей среди первых 50 с известным возрастом
 panel_generations,share_capital,float,20,20,Доля капитала среди первых 50 с известным возрастом
+people_vs_groups,unit,str,42,42,"Служебный или расчётный показатель, см. код и отчёт"
+people_vs_groups,year,int,42,42,Год
+people_vs_groups,units_2013,int,42,42,"Служебный или расчётный показатель, см. код и отчёт"
+people_vs_groups,present,int,42,42,"Служебный или расчётный показатель, см. код и отчёт"
+people_vs_groups,present_share,float,42,42,"Служебный или расчётный показатель, см. код и отчёт"
+people_vs_groups,capital_share,float,42,42,Доля в $61 833 млн
+people_vs_groups,top5_share,float,42,42,"Служебный или расчётный показатель, см. код и отчёт"
 person_removal,year,int,9,9,Год
 person_removal,mode,str,9,9,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
 person_removal,base,float,9,9,Значение до изменения
 person_removal,single,list,9,9,"Служебный или расчётный показатель, см. код и отчёт"
 person_removal,sequence,list,9,9,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,definition,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,certain,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,uncertain,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,uncertain_names,list,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,p_min,float; int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,p_max,float; int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
+political_bounds,assignments,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
 political_sensitivity,definition,str,5,5,"Служебный или расчётный показатель, см. код и отчёт"
 political_sensitivity,people_2026,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
 political_sensitivity,capital_share_2026,float,5,5,"Служебный или расчётный показатель, см. код и отчёт"
@@ -445,16 +568,48 @@ political_sensitivity,linked_stayed,int,5,5,"Служебный или расч�
 political_sensitivity,unlinked_2013,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
 political_sensitivity,unlinked_stayed,int,5,5,"Служебный или расчётный показатель, см. код и отчёт"
 political_sensitivity,p_two_sided,float; int,5,5,Двусторонняя p без поправки
+political_timing,variant,str,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,definition,str,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,linked_2013,int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,linked_stayed,int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,unlinked_2013,int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,unlinked_stayed,int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,linked_share,float,22,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,unlinked_share,float,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,mean_years_linked,float,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,mean_years_unlinked,float,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,p_two_sided,float; int,25,25,Двусторонняя p без поправки
+political_timing,linked_names,list,22,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,p_holm,float; int,25,25,Двусторонняя p с поправкой Холма на все проверки таблицы
+political_timing,q_bh,float; int,25,25,Поправки Холма и Бенджамини — Хохберга внутри одного режима
+political_timing,p_holm_all_variants,float; int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+political_timing,q_bh_all_variants,float; int,25,25,"Служебный или расчётный показатель, см. код и отчёт"
+presence,unit,str,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,name,str,341,341,"Имя, как в реестре"
+presence,first_confirmed,int,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,first_confirmed_note,str,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,last_confirmed,int,341,341,"Последний год, на который есть свидетельство"
+presence,years_listed,int,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,years_in_top50,int,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,spells,list,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,gaps,list,51,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,re_entries,int,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,best_position,int,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,first_usd_m,float,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,last_usd_m,float,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,peak_usd_m,float,341,341,"Служебный или расчётный показатель, см. код и отчёт"
+presence,in_2026,bool,341,341,Участник 2026 года
+presence,group,str,126,341,Группа
 publisher_dropout,publisher,str,36,36,Издатель
 publisher_dropout,links_only_here,int,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 publisher_dropout,documented,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 publisher_dropout,possible,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 publisher_dropout,cumulative,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
-renewal,depth,int,13,13,"Глубина списка, одинаковая для обоих лет"
-renewal,status,str,13,13,"подтверждённый факт, слабое свидетельство или модель: совпадение"
-renewal,people,int,13,13,Число участников
-renewal,capital_share,float,13,13,Доля в $61 833 млн
-renewal,names,list,13,13,"Служебный или расчётный показатель, см. код и отчёт"
+renewal,depth,int,14,14,"Глубина списка, одинаковая для обоих лет"
+renewal,status,str,14,14,"подтверждённый факт, слабое свидетельство или модель: совпадение"
+renewal,people,int,14,14,Число участников
+renewal,capital_share,float,14,14,Доля в $61 833 млн
+renewal,names,list,14,14,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,sizes,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,overlaps,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,all_four,list,0,1,"Служебный или расчётный показатель, см. код и отчёт"
@@ -475,6 +630,13 @@ resources,state_transfers,int,193,193,"Служебный или расчётн�
 resources,state_orders,int,193,193,"Служебный или расчётный показатель, см. код и отчёт"
 resources,state_aid_direct,int,193,193,"Служебный или расчётный показатель, см. код и отчёт"
 resources,state_aid_to_own_assets,int,193,193,"Служебный или расчётный показатель, см. код и отчёт"
+retention,unit,str,315,315,"Служебный или расчётный показатель, см. код и отчёт"
+retention,cohort,int,315,315,"Служебный или расчётный показатель, см. код и отчёт"
+retention,year,int,315,315,Год
+retention,after_years,int,315,315,"Служебный или расчётный показатель, см. код и отчёт"
+retention,size,int,315,315,"Служебный или расчётный показатель, см. код и отчёт"
+retention,present,int,315,315,"Служебный или расчётный показатель, см. код и отчёт"
+retention,share,float,315,315,"Служебный или расчётный показатель, см. код и отчёт"
 robustness,impact,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 robustness,percolation,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 robustness,coservice,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
@@ -530,6 +692,9 @@ sources,page,str,42,217,Место в документе
 sources,page_url,str,217,217,"Ссылка на страницу PDF, если страница известна"
 sources,locator,str,217,217,Насколько точна ссылка
 sources,edges,list,158,217,"Служебный или расчётный показатель, см. код и отчёт"
+survival,curves,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+survival,link_tests,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
+survival,note,str,1,1,Пояснение
 temporal_centrality,node,str,120,120,Узел реестра
 temporal_centrality,in_2026,bool,120,120,Участник 2026 года
 temporal_centrality,mode,str,120,120,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
@@ -552,6 +717,18 @@ temporal_decomposition,widest_source,str,12,12,"Служебный или рас
 temporal_decomposition,widest_source_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
 temporal_decomposition,widest_simultaneous_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
 temporal_decomposition,accumulated_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
+tie_timing_2013,edge_id,str,134,134,"Номер связи в реестре, если есть"
+tie_timing_2013,source,str,134,134,Начальный узел или источник
+tie_timing_2013,target,str,134,134,Конечный узел
+tie_timing_2013,layer,str,134,134,"own собственность, mgmt управление, deal разовая сделка, priv приватизация, kin родство, marriage брак, friend дружба, klass класс, group учебная группа или курс, parallel одна параллель, school школа, univ вуз, faculty факультет, alumni объединение, coserv совпадение службы, career прежнее место работы, office должность, aid господдержка, procure госзаказ"
+tie_timing_2013,start,int,134,134,"Дата или год, как в источнике"
+tie_timing_2013,start_basis,str,134,134,"event — источник называет событие, first_evidence — год первого упоминания"
+tie_timing_2013,timing_2013,str,134,134,"Служебный или расчётный показатель, см. код и отчёт"
+tie_timing_2013,first_published,int,114,134,Год самой ранней публикации
+tie_timing_2013,found_later,bool,134,134,"Служебный или расчётный показатель, см. код и отчёт"
+tie_timing_2013,source_ids,list,134,134,Номера источников из таблицы sources
+trajectories,name,str,126,126,"Имя, как в реестре"
+trajectories,points,list,126,126,"Служебный или расчётный показатель, см. код и отчёт"
 transfer_chains,kind,str,29,29,Вид записи
 transfer_chains,path,list,29,29,"Служебный или расчётный показатель, см. код и отчёт"
 transfer_chains,assets,list,29,29,"Служебный или расчётный показатель, см. код и отчёт"
@@ -565,8 +742,22 @@ transfers,buyer,str,38,38,Покупатель
 transfers,date,str,38,38,Дата
 transfers,stake,str,38,38,Доля или сумма сделки
 transfers,source_ids,list,38,38,Номера источников из таблицы sources
+transitions,unit,str,404,404,"Служебный или расчётный показатель, см. код и отчёт"
+transitions,period,str,404,404,Годы
+transitions,from_state,str,404,404,"Служебный или расчётный показатель, см. код и отчёт"
+transitions,to_state,str,404,404,"Служебный или расчётный показатель, см. код и отчёт"
+transitions,count,int,404,404,"Служебный или расчётный показатель, см. код и отчёт"
+transitions,share,float,324,404,"Служебный или расчётный показатель, см. код и отчёт"
 wealth_history,node,str,28,28,Узел реестра
 wealth_history,label,str,28,28,Подпись узла
 wealth_history,year,int,28,28,Год
 wealth_history,usd_m,int,28,28,"Состояние, $ млн"
 wealth_history,source,str,28,28,Начальный узел или источник
+yearly_stability,unit,str,156,156,"Служебный или расчётный показатель, см. код и отчёт"
+yearly_stability,depth,int,156,156,"Глубина списка, одинаковая для обоих лет"
+yearly_stability,start,int,156,156,"Дата или год, как в источнике"
+yearly_stability,end,int,156,156,"Дата или год, как в источнике"
+yearly_stability,size,int,156,156,"Служебный или расчётный показатель, см. код и отчёт"
+yearly_stability,stayed,int,156,156,Сколько осталось
+yearly_stability,stayed_share,float,156,156,Доля оставшихся
+yearly_stability,capital_weighted,float,156,156,"Служебный или расчётный показатель, см. код и отчёт"

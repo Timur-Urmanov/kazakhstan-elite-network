@@ -1,0 +1,72 @@
+[
+ {
+  "institution": "РФМШ",
+  "a": "Абулгазины",
+  "b": "Т. Кулибаев",
+  "cohort": "разные годы",
+  "graduated": [
+   1986,
+   1983
+  ],
+  "first_joint_business": 2018,
+  "asset": "ADD Invest",
+  "order": "учёба раньше дела",
+  "community": "ADD Invest; Viled; госкомпании нефтяного сектора и «Самрук-Казына»"
+ },
+ {
+  "institution": "РФМШ",
+  "a": "Е. Досаев",
+  "b": "Каниев",
+  "cohort": "одна параллель",
+  "graduated": [
+   1987,
+   1987
+  ],
+  "first_joint_business": 2006,
+  "asset": "Lancaster Group",
+  "order": "учёба раньше дела",
+  "community": "Акцепт и Lancaster"
+ },
+ {
+  "institution": "РФМШ",
+  "a": "Е. Досаев",
+  "b": "Н. Каппаров",
+  "cohort": "одна параллель",
+  "graduated": [
+   1987,
+   1987
+  ],
+  "first_joint_business": 2006,
+  "asset": "Lancaster Group",
+  "order": "учёба раньше дела",
+  "community": "Акцепт и Lancaster"
+ },
+ {
+  "institution": "РФМШ",
+  "a": "Каниев",
+  "b": "Н. Каппаров",
+  "cohort": "одна параллель",
+  "graduated": [
+   1987,
+   1987
+  ],
+  "first_joint_business": 2003,
+  "asset": "Lancaster Group",
+  "order": "учёба раньше дела",
+  "community": "Акцепт и Lancaster"
+ },
+ {
+  "institution": "КазГУ",
+  "a": "Ержан Татишев",
+  "b": "Смагулов",
+  "cohort": "год неизвестен",
+  "graduated": [
+   null,
+   1990
+  ],
+  "first_joint_business": 1993,
+  "asset": "Астана-Холдинг",
+  "order": "неизвестно",
+  "community": "Астана-Холдинг"
+ }
+]

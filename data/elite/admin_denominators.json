@@ -1,0 +1,84 @@
+[
+ {
+  "cohort": "Премьер-министры с 1991 года",
+  "people": 12,
+  "business_before": 1,
+  "business_before_names": [
+   "Масимов"
+  ],
+  "business_after": 0,
+  "business_after_names": [],
+  "bank_role_any_time": 1,
+  "bank_names": [
+   "Масимов"
+  ],
+  "ever_in_forbes": 0,
+  "forbes_names": [],
+  "business_not_checked": 11
+ },
+ {
+  "cohort": "Председатели Нацбанка с 1992 года",
+  "people": 11,
+  "business_before": 1,
+  "business_before_names": [
+   "Е. Досаев"
+  ],
+  "business_after": 1,
+  "business_after_names": [
+   "Сембаев"
+  ],
+  "bank_role_any_time": 1,
+  "bank_names": [
+   "Сембаев"
+  ],
+  "ever_in_forbes": 1,
+  "forbes_names": [
+   "Е. Досаев"
+  ],
+  "business_not_checked": 9
+ },
+ {
+  "cohort": "Министры финансов с 1991 года",
+  "people": 14,
+  "business_before": 1,
+  "business_before_names": [
+   "Е. Досаев"
+  ],
+  "business_after": 3,
+  "business_after_names": [
+   "Е. Досаев",
+   "Павлов",
+   "С. Мынбаев"
+  ],
+  "bank_role_any_time": 1,
+  "bank_names": [
+   "Павлов"
+  ],
+  "ever_in_forbes": 1,
+  "forbes_names": [
+   "Е. Досаев"
+  ],
+  "business_not_checked": 11
+ },
+ {
+  "cohort": "Руководители «Самрук-Казыны» с 2008 года",
+  "people": 7,
+  "business_before": 1,
+  "business_before_names": [
+   "Т. Кулибаев"
+  ],
+  "business_after": 1,
+  "business_after_names": [
+   "Т. Кулибаев"
+  ],
+  "bank_role_any_time": 1,
+  "bank_names": [
+   "Т. Кулибаев"
+  ],
+  "ever_in_forbes": 1,
+  "forbes_names": [
+   "Т. Кулибаев"
+  ],
+  "business_not_checked": 6
+ }
+]

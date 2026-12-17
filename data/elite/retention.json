@@ -1,0 +1,2837 @@
+[
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2013,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2014,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2015,
+  "after_years": 2,
+  "size": 50,
+  "present": 40,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2016,
+  "after_years": 3,
+  "size": 50,
+  "present": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2017,
+  "after_years": 4,
+  "size": 50,
+  "present": 35,
+  "share": 0.7
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2018,
+  "after_years": 5,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2019,
+  "after_years": 6,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2020,
+  "after_years": 7,
+  "size": 50,
+  "present": 30,
+  "share": 0.6
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2021,
+  "after_years": 8,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2022,
+  "after_years": 9,
+  "size": 50,
+  "present": 25,
+  "share": 0.5
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2023,
+  "after_years": 10,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2024,
+  "after_years": 11,
+  "size": 50,
+  "present": 25,
+  "share": 0.5
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2025,
+  "after_years": 12,
+  "size": 50,
+  "present": 24,
+  "share": 0.48
+ },
+ {
+  "unit": "строка",
+  "cohort": 2013,
+  "year": 2026,
+  "after_years": 13,
+  "size": 50,
+  "present": 23,
+  "share": 0.46
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2014,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2015,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2016,
+  "after_years": 2,
+  "size": 50,
+  "present": 40,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2017,
+  "after_years": 3,
+  "size": 50,
+  "present": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2018,
+  "after_years": 4,
+  "size": 50,
+  "present": 33,
+  "share": 0.66
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2019,
+  "after_years": 5,
+  "size": 50,
+  "present": 33,
+  "share": 0.66
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2020,
+  "after_years": 6,
+  "size": 50,
+  "present": 31,
+  "share": 0.62
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2021,
+  "after_years": 7,
+  "size": 50,
+  "present": 29,
+  "share": 0.58
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2022,
+  "after_years": 8,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2023,
+  "after_years": 9,
+  "size": 50,
+  "present": 28,
+  "share": 0.56
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2024,
+  "after_years": 10,
+  "size": 50,
+  "present": 26,
+  "share": 0.52
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2025,
+  "after_years": 11,
+  "size": 50,
+  "present": 25,
+  "share": 0.5
+ },
+ {
+  "unit": "строка",
+  "cohort": 2014,
+  "year": 2026,
+  "after_years": 12,
+  "size": 50,
+  "present": 24,
+  "share": 0.48
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2015,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2016,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2017,
+  "after_years": 2,
+  "size": 50,
+  "present": 40,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2018,
+  "after_years": 3,
+  "size": 50,
+  "present": 36,
+  "share": 0.72
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2019,
+  "after_years": 4,
+  "size": 50,
+  "present": 33,
+  "share": 0.66
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2020,
+  "after_years": 5,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2021,
+  "after_years": 6,
+  "size": 50,
+  "present": 29,
+  "share": 0.58
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2022,
+  "after_years": 7,
+  "size": 50,
+  "present": 28,
+  "share": 0.56
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2023,
+  "after_years": 8,
+  "size": 50,
+  "present": 28,
+  "share": 0.56
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2024,
+  "after_years": 9,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2025,
+  "after_years": 10,
+  "size": 50,
+  "present": 26,
+  "share": 0.52
+ },
+ {
+  "unit": "строка",
+  "cohort": 2015,
+  "year": 2026,
+  "after_years": 11,
+  "size": 50,
+  "present": 24,
+  "share": 0.48
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2016,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2017,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2018,
+  "after_years": 2,
+  "size": 50,
+  "present": 40,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2019,
+  "after_years": 3,
+  "size": 50,
+  "present": 38,
+  "share": 0.76
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2020,
+  "after_years": 4,
+  "size": 50,
+  "present": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2021,
+  "after_years": 5,
+  "size": 50,
+  "present": 34,
+  "share": 0.68
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2022,
+  "after_years": 6,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2023,
+  "after_years": 7,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2024,
+  "after_years": 8,
+  "size": 50,
+  "present": 30,
+  "share": 0.6
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2025,
+  "after_years": 9,
+  "size": 50,
+  "present": 29,
+  "share": 0.58
+ },
+ {
+  "unit": "строка",
+  "cohort": 2016,
+  "year": 2026,
+  "after_years": 10,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2017,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2018,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2019,
+  "after_years": 2,
+  "size": 50,
+  "present": 39,
+  "share": 0.78
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2020,
+  "after_years": 3,
+  "size": 50,
+  "present": 38,
+  "share": 0.76
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2021,
+  "after_years": 4,
+  "size": 50,
+  "present": 35,
+  "share": 0.7
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2022,
+  "after_years": 5,
+  "size": 50,
+  "present": 33,
+  "share": 0.66
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2023,
+  "after_years": 6,
+  "size": 50,
+  "present": 33,
+  "share": 0.66
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2024,
+  "after_years": 7,
+  "size": 50,
+  "present": 31,
+  "share": 0.62
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2025,
+  "after_years": 8,
+  "size": 50,
+  "present": 30,
+  "share": 0.6
+ },
+ {
+  "unit": "строка",
+  "cohort": 2017,
+  "year": 2026,
+  "after_years": 9,
+  "size": 50,
+  "present": 27,
+  "share": 0.54
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2018,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2019,
+  "after_years": 1,
+  "size": 50,
+  "present": 43,
+  "share": 0.86
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2020,
+  "after_years": 2,
+  "size": 50,
+  "present": 40,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2021,
+  "after_years": 3,
+  "size": 50,
+  "present": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2022,
+  "after_years": 4,
+  "size": 50,
+  "present": 35,
+  "share": 0.7
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2023,
+  "after_years": 5,
+  "size": 50,
+  "present": 35,
+  "share": 0.7
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2024,
+  "after_years": 6,
+  "size": 50,
+  "present": 32,
+  "share": 0.64
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2025,
+  "after_years": 7,
+  "size": 50,
+  "present": 31,
+  "share": 0.62
+ },
+ {
+  "unit": "строка",
+  "cohort": 2018,
+  "year": 2026,
+  "after_years": 8,
+  "size": 50,
+  "present": 29,
+  "share": 0.58
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2019,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2020,
+  "after_years": 1,
+  "size": 49,
+  "present": 45,
+  "share": 0.9184
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2021,
+  "after_years": 2,
+  "size": 49,
+  "present": 42,
+  "share": 0.8571
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2022,
+  "after_years": 3,
+  "size": 49,
+  "present": 37,
+  "share": 0.7551
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2023,
+  "after_years": 4,
+  "size": 49,
+  "present": 39,
+  "share": 0.7959
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2024,
+  "after_years": 5,
+  "size": 49,
+  "present": 35,
+  "share": 0.7143
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2025,
+  "after_years": 6,
+  "size": 49,
+  "present": 33,
+  "share": 0.6735
+ },
+ {
+  "unit": "строка",
+  "cohort": 2019,
+  "year": 2026,
+  "after_years": 7,
+  "size": 49,
+  "present": 31,
+  "share": 0.6327
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2020,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2021,
+  "after_years": 1,
+  "size": 50,
+  "present": 46,
+  "share": 0.92
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2022,
+  "after_years": 2,
+  "size": 50,
+  "present": 41,
+  "share": 0.82
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2023,
+  "after_years": 3,
+  "size": 50,
+  "present": 42,
+  "share": 0.84
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2024,
+  "after_years": 4,
+  "size": 50,
+  "present": 39,
+  "share": 0.78
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2025,
+  "after_years": 5,
+  "size": 50,
+  "present": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "строка",
+  "cohort": 2020,
+  "year": 2026,
+  "after_years": 6,
+  "size": 50,
+  "present": 34,
+  "share": 0.68
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2021,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2022,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2023,
+  "after_years": 2,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2024,
+  "after_years": 3,
+  "size": 50,
+  "present": 41,
+  "share": 0.82
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2025,
+  "after_years": 4,
+  "size": 50,
+  "present": 39,
+  "share": 0.78
+ },
+ {
+  "unit": "строка",
+  "cohort": 2021,
+  "year": 2026,
+  "after_years": 5,
+  "size": 50,
+  "present": 36,
+  "share": 0.72
+ },
+ {
+  "unit": "строка",
+  "cohort": 2022,
+  "year": 2022,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2022,
+  "year": 2023,
+  "after_years": 1,
+  "size": 50,
+  "present": 47,
+  "share": 0.94
+ },
+ {
+  "unit": "строка",
+  "cohort": 2022,
+  "year": 2024,
+  "after_years": 2,
+  "size": 50,
+  "present": 43,
+  "share": 0.86
+ },
+ {
+  "unit": "строка",
+  "cohort": 2022,
+  "year": 2025,
+  "after_years": 3,
+  "size": 50,
+  "present": 41,
+  "share": 0.82
+ },
+ {
+  "unit": "строка",
+  "cohort": 2022,
+  "year": 2026,
+  "after_years": 4,
+  "size": 50,
+  "present": 38,
+  "share": 0.76
+ },
+ {
+  "unit": "строка",
+  "cohort": 2023,
+  "year": 2023,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2023,
+  "year": 2024,
+  "after_years": 1,
+  "size": 50,
+  "present": 44,
+  "share": 0.88
+ },
+ {
+  "unit": "строка",
+  "cohort": 2023,
+  "year": 2025,
+  "after_years": 2,
+  "size": 50,
+  "present": 42,
+  "share": 0.84
+ },
+ {
+  "unit": "строка",
+  "cohort": 2023,
+  "year": 2026,
+  "after_years": 3,
+  "size": 50,
+  "present": 39,
+  "share": 0.78
+ },
+ {
+  "unit": "строка",
+  "cohort": 2024,
+  "year": 2024,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2024,
+  "year": 2025,
+  "after_years": 1,
+  "size": 50,
+  "present": 46,
+  "share": 0.92
+ },
+ {
+  "unit": "строка",
+  "cohort": 2024,
+  "year": 2026,
+  "after_years": 2,
+  "size": 50,
+  "present": 43,
+  "share": 0.86
+ },
+ {
+  "unit": "строка",
+  "cohort": 2025,
+  "year": 2025,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "cohort": 2025,
+  "year": 2026,
+  "after_years": 1,
+  "size": 50,
+  "present": 47,
+  "share": 0.94
+ },
+ {
+  "unit": "строка",
+  "cohort": 2026,
+  "year": 2026,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2013,
+  "after_years": 0,
+  "size": 47,
+  "present": 47,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2014,
+  "after_years": 1,
+  "size": 47,
+  "present": 42,
+  "share": 0.8936
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2015,
+  "after_years": 2,
+  "size": 47,
+  "present": 38,
+  "share": 0.8085
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2016,
+  "after_years": 3,
+  "size": 47,
+  "present": 36,
+  "share": 0.766
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2017,
+  "after_years": 4,
+  "size": 47,
+  "present": 34,
+  "share": 0.7234
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2018,
+  "after_years": 5,
+  "size": 47,
+  "present": 31,
+  "share": 0.6596
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2019,
+  "after_years": 6,
+  "size": 47,
+  "present": 31,
+  "share": 0.6596
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2020,
+  "after_years": 7,
+  "size": 47,
+  "present": 29,
+  "share": 0.617
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2021,
+  "after_years": 8,
+  "size": 47,
+  "present": 26,
+  "share": 0.5532
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2022,
+  "after_years": 9,
+  "size": 47,
+  "present": 23,
+  "share": 0.4894
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2023,
+  "after_years": 10,
+  "size": 47,
+  "present": 25,
+  "share": 0.5319
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2024,
+  "after_years": 11,
+  "size": 47,
+  "present": 23,
+  "share": 0.4894
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2025,
+  "after_years": 12,
+  "size": 47,
+  "present": 23,
+  "share": 0.4894
+ },
+ {
+  "unit": "семья",
+  "cohort": 2013,
+  "year": 2026,
+  "after_years": 13,
+  "size": 47,
+  "present": 22,
+  "share": 0.4681
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2014,
+  "after_years": 0,
+  "size": 48,
+  "present": 48,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2015,
+  "after_years": 1,
+  "size": 48,
+  "present": 42,
+  "share": 0.875
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2016,
+  "after_years": 2,
+  "size": 48,
+  "present": 39,
+  "share": 0.8125
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2017,
+  "after_years": 3,
+  "size": 48,
+  "present": 36,
+  "share": 0.75
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2018,
+  "after_years": 4,
+  "size": 48,
+  "present": 32,
+  "share": 0.6667
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2019,
+  "after_years": 5,
+  "size": 48,
+  "present": 32,
+  "share": 0.6667
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2020,
+  "after_years": 6,
+  "size": 48,
+  "present": 30,
+  "share": 0.625
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2021,
+  "after_years": 7,
+  "size": 48,
+  "present": 28,
+  "share": 0.5833
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2022,
+  "after_years": 8,
+  "size": 48,
+  "present": 26,
+  "share": 0.5417
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2023,
+  "after_years": 9,
+  "size": 48,
+  "present": 27,
+  "share": 0.5625
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2024,
+  "after_years": 10,
+  "size": 48,
+  "present": 25,
+  "share": 0.5208
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2025,
+  "after_years": 11,
+  "size": 48,
+  "present": 25,
+  "share": 0.5208
+ },
+ {
+  "unit": "семья",
+  "cohort": 2014,
+  "year": 2026,
+  "after_years": 12,
+  "size": 48,
+  "present": 24,
+  "share": 0.5
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2015,
+  "after_years": 0,
+  "size": 48,
+  "present": 48,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2016,
+  "after_years": 1,
+  "size": 48,
+  "present": 43,
+  "share": 0.8958
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2017,
+  "after_years": 2,
+  "size": 48,
+  "present": 39,
+  "share": 0.8125
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2018,
+  "after_years": 3,
+  "size": 48,
+  "present": 35,
+  "share": 0.7292
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2019,
+  "after_years": 4,
+  "size": 48,
+  "present": 32,
+  "share": 0.6667
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2020,
+  "after_years": 5,
+  "size": 48,
+  "present": 31,
+  "share": 0.6458
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2021,
+  "after_years": 6,
+  "size": 48,
+  "present": 28,
+  "share": 0.5833
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2022,
+  "after_years": 7,
+  "size": 48,
+  "present": 27,
+  "share": 0.5625
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2023,
+  "after_years": 8,
+  "size": 48,
+  "present": 27,
+  "share": 0.5625
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2024,
+  "after_years": 9,
+  "size": 48,
+  "present": 26,
+  "share": 0.5417
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2025,
+  "after_years": 10,
+  "size": 48,
+  "present": 26,
+  "share": 0.5417
+ },
+ {
+  "unit": "семья",
+  "cohort": 2015,
+  "year": 2026,
+  "after_years": 11,
+  "size": 48,
+  "present": 25,
+  "share": 0.5208
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2016,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2017,
+  "after_years": 1,
+  "size": 49,
+  "present": 43,
+  "share": 0.8776
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2018,
+  "after_years": 2,
+  "size": 49,
+  "present": 39,
+  "share": 0.7959
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2019,
+  "after_years": 3,
+  "size": 49,
+  "present": 37,
+  "share": 0.7551
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2020,
+  "after_years": 4,
+  "size": 49,
+  "present": 36,
+  "share": 0.7347
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2021,
+  "after_years": 5,
+  "size": 49,
+  "present": 33,
+  "share": 0.6735
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2022,
+  "after_years": 6,
+  "size": 49,
+  "present": 31,
+  "share": 0.6327
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2023,
+  "after_years": 7,
+  "size": 49,
+  "present": 31,
+  "share": 0.6327
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2024,
+  "after_years": 8,
+  "size": 49,
+  "present": 29,
+  "share": 0.5918
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2025,
+  "after_years": 9,
+  "size": 49,
+  "present": 29,
+  "share": 0.5918
+ },
+ {
+  "unit": "семья",
+  "cohort": 2016,
+  "year": 2026,
+  "after_years": 10,
+  "size": 49,
+  "present": 28,
+  "share": 0.5714
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2017,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2018,
+  "after_years": 1,
+  "size": 49,
+  "present": 43,
+  "share": 0.8776
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2019,
+  "after_years": 2,
+  "size": 49,
+  "present": 38,
+  "share": 0.7755
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2020,
+  "after_years": 3,
+  "size": 49,
+  "present": 37,
+  "share": 0.7551
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2021,
+  "after_years": 4,
+  "size": 49,
+  "present": 34,
+  "share": 0.6939
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2022,
+  "after_years": 5,
+  "size": 49,
+  "present": 32,
+  "share": 0.6531
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2023,
+  "after_years": 6,
+  "size": 49,
+  "present": 32,
+  "share": 0.6531
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2024,
+  "after_years": 7,
+  "size": 49,
+  "present": 30,
+  "share": 0.6122
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2025,
+  "after_years": 8,
+  "size": 49,
+  "present": 30,
+  "share": 0.6122
+ },
+ {
+  "unit": "семья",
+  "cohort": 2017,
+  "year": 2026,
+  "after_years": 9,
+  "size": 49,
+  "present": 28,
+  "share": 0.5714
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2018,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2019,
+  "after_years": 1,
+  "size": 49,
+  "present": 42,
+  "share": 0.8571
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2020,
+  "after_years": 2,
+  "size": 49,
+  "present": 39,
+  "share": 0.7959
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2021,
+  "after_years": 3,
+  "size": 49,
+  "present": 36,
+  "share": 0.7347
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2022,
+  "after_years": 4,
+  "size": 49,
+  "present": 34,
+  "share": 0.6939
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2023,
+  "after_years": 5,
+  "size": 49,
+  "present": 34,
+  "share": 0.6939
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2024,
+  "after_years": 6,
+  "size": 49,
+  "present": 32,
+  "share": 0.6531
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2025,
+  "after_years": 7,
+  "size": 49,
+  "present": 33,
+  "share": 0.6735
+ },
+ {
+  "unit": "семья",
+  "cohort": 2018,
+  "year": 2026,
+  "after_years": 8,
+  "size": 49,
+  "present": 29,
+  "share": 0.5918
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2019,
+  "after_years": 0,
+  "size": 48,
+  "present": 48,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2020,
+  "after_years": 1,
+  "size": 48,
+  "present": 44,
+  "share": 0.9167
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2021,
+  "after_years": 2,
+  "size": 48,
+  "present": 41,
+  "share": 0.8542
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2022,
+  "after_years": 3,
+  "size": 48,
+  "present": 36,
+  "share": 0.75
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2023,
+  "after_years": 4,
+  "size": 48,
+  "present": 38,
+  "share": 0.7917
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2024,
+  "after_years": 5,
+  "size": 48,
+  "present": 35,
+  "share": 0.7292
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2025,
+  "after_years": 6,
+  "size": 48,
+  "present": 34,
+  "share": 0.7083
+ },
+ {
+  "unit": "семья",
+  "cohort": 2019,
+  "year": 2026,
+  "after_years": 7,
+  "size": 48,
+  "present": 31,
+  "share": 0.6458
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2020,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2021,
+  "after_years": 1,
+  "size": 49,
+  "present": 45,
+  "share": 0.9184
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2022,
+  "after_years": 2,
+  "size": 49,
+  "present": 40,
+  "share": 0.8163
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2023,
+  "after_years": 3,
+  "size": 49,
+  "present": 41,
+  "share": 0.8367
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2024,
+  "after_years": 4,
+  "size": 49,
+  "present": 39,
+  "share": 0.7959
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2025,
+  "after_years": 5,
+  "size": 49,
+  "present": 38,
+  "share": 0.7755
+ },
+ {
+  "unit": "семья",
+  "cohort": 2020,
+  "year": 2026,
+  "after_years": 6,
+  "size": 49,
+  "present": 35,
+  "share": 0.7143
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2021,
+  "after_years": 0,
+  "size": 49,
+  "present": 49,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2022,
+  "after_years": 1,
+  "size": 49,
+  "present": 43,
+  "share": 0.8776
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2023,
+  "after_years": 2,
+  "size": 49,
+  "present": 43,
+  "share": 0.8776
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2024,
+  "after_years": 3,
+  "size": 49,
+  "present": 41,
+  "share": 0.8367
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2025,
+  "after_years": 4,
+  "size": 49,
+  "present": 40,
+  "share": 0.8163
+ },
+ {
+  "unit": "семья",
+  "cohort": 2021,
+  "year": 2026,
+  "after_years": 5,
+  "size": 49,
+  "present": 37,
+  "share": 0.7551
+ },
+ {
+  "unit": "семья",
+  "cohort": 2022,
+  "year": 2022,
+  "after_years": 0,
+  "size": 48,
+  "present": 48,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2022,
+  "year": 2023,
+  "after_years": 1,
+  "size": 48,
+  "present": 45,
+  "share": 0.9375
+ },
+ {
+  "unit": "семья",
+  "cohort": 2022,
+  "year": 2024,
+  "after_years": 2,
+  "size": 48,
+  "present": 43,
+  "share": 0.8958
+ },
+ {
+  "unit": "семья",
+  "cohort": 2022,
+  "year": 2025,
+  "after_years": 3,
+  "size": 48,
+  "present": 41,
+  "share": 0.8542
+ },
+ {
+  "unit": "семья",
+  "cohort": 2022,
+  "year": 2026,
+  "after_years": 4,
+  "size": 48,
+  "present": 38,
+  "share": 0.7917
+ },
+ {
+  "unit": "семья",
+  "cohort": 2023,
+  "year": 2023,
+  "after_years": 0,
+  "size": 48,
+  "present": 48,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2023,
+  "year": 2024,
+  "after_years": 1,
+  "size": 48,
+  "present": 44,
+  "share": 0.9167
+ },
+ {
+  "unit": "семья",
+  "cohort": 2023,
+  "year": 2025,
+  "after_years": 2,
+  "size": 48,
+  "present": 42,
+  "share": 0.875
+ },
+ {
+  "unit": "семья",
+  "cohort": 2023,
+  "year": 2026,
+  "after_years": 3,
+  "size": 48,
+  "present": 39,
+  "share": 0.8125
+ },
+ {
+  "unit": "семья",
+  "cohort": 2024,
+  "year": 2024,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2024,
+  "year": 2025,
+  "after_years": 1,
+  "size": 50,
+  "present": 46,
+  "share": 0.92
+ },
+ {
+  "unit": "семья",
+  "cohort": 2024,
+  "year": 2026,
+  "after_years": 2,
+  "size": 50,
+  "present": 43,
+  "share": 0.86
+ },
+ {
+  "unit": "семья",
+  "cohort": 2025,
+  "year": 2025,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "cohort": 2025,
+  "year": 2026,
+  "after_years": 1,
+  "size": 50,
+  "present": 46,
+  "share": 0.92
+ },
+ {
+  "unit": "семья",
+  "cohort": 2026,
+  "year": 2026,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2013,
+  "after_years": 0,
+  "size": 36,
+  "present": 36,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2014,
+  "after_years": 1,
+  "size": 36,
+  "present": 33,
+  "share": 0.9167
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2015,
+  "after_years": 2,
+  "size": 36,
+  "present": 32,
+  "share": 0.8889
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2016,
+  "after_years": 3,
+  "size": 36,
+  "present": 31,
+  "share": 0.8611
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2017,
+  "after_years": 4,
+  "size": 36,
+  "present": 30,
+  "share": 0.8333
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2018,
+  "after_years": 5,
+  "size": 36,
+  "present": 27,
+  "share": 0.75
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2019,
+  "after_years": 6,
+  "size": 36,
+  "present": 26,
+  "share": 0.7222
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2020,
+  "after_years": 7,
+  "size": 36,
+  "present": 24,
+  "share": 0.6667
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2021,
+  "after_years": 8,
+  "size": 36,
+  "present": 21,
+  "share": 0.5833
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2022,
+  "after_years": 9,
+  "size": 36,
+  "present": 20,
+  "share": 0.5556
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2023,
+  "after_years": 10,
+  "size": 36,
+  "present": 22,
+  "share": 0.6111
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2024,
+  "after_years": 11,
+  "size": 36,
+  "present": 22,
+  "share": 0.6111
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2025,
+  "after_years": 12,
+  "size": 36,
+  "present": 21,
+  "share": 0.5833
+ },
+ {
+  "unit": "группа",
+  "cohort": 2013,
+  "year": 2026,
+  "after_years": 13,
+  "size": 36,
+  "present": 21,
+  "share": 0.5833
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2014,
+  "after_years": 0,
+  "size": 38,
+  "present": 38,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2015,
+  "after_years": 1,
+  "size": 38,
+  "present": 35,
+  "share": 0.9211
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2016,
+  "after_years": 2,
+  "size": 38,
+  "present": 33,
+  "share": 0.8684
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2017,
+  "after_years": 3,
+  "size": 38,
+  "present": 31,
+  "share": 0.8158
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2018,
+  "after_years": 4,
+  "size": 38,
+  "present": 28,
+  "share": 0.7368
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2019,
+  "after_years": 5,
+  "size": 38,
+  "present": 27,
+  "share": 0.7105
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2020,
+  "after_years": 6,
+  "size": 38,
+  "present": 25,
+  "share": 0.6579
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2021,
+  "after_years": 7,
+  "size": 38,
+  "present": 23,
+  "share": 0.6053
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2022,
+  "after_years": 8,
+  "size": 38,
+  "present": 23,
+  "share": 0.6053
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2023,
+  "after_years": 9,
+  "size": 38,
+  "present": 24,
+  "share": 0.6316
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2024,
+  "after_years": 10,
+  "size": 38,
+  "present": 24,
+  "share": 0.6316
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2025,
+  "after_years": 11,
+  "size": 38,
+  "present": 23,
+  "share": 0.6053
+ },
+ {
+  "unit": "группа",
+  "cohort": 2014,
+  "year": 2026,
+  "after_years": 12,
+  "size": 38,
+  "present": 23,
+  "share": 0.6053
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2015,
+  "after_years": 0,
+  "size": 41,
+  "present": 41,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2016,
+  "after_years": 1,
+  "size": 41,
+  "present": 37,
+  "share": 0.9024
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2017,
+  "after_years": 2,
+  "size": 41,
+  "present": 34,
+  "share": 0.8293
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2018,
+  "after_years": 3,
+  "size": 41,
+  "present": 31,
+  "share": 0.7561
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2019,
+  "after_years": 4,
+  "size": 41,
+  "present": 28,
+  "share": 0.6829
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2020,
+  "after_years": 5,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2021,
+  "after_years": 6,
+  "size": 41,
+  "present": 24,
+  "share": 0.5854
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2022,
+  "after_years": 7,
+  "size": 41,
+  "present": 24,
+  "share": 0.5854
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2023,
+  "after_years": 8,
+  "size": 41,
+  "present": 25,
+  "share": 0.6098
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2024,
+  "after_years": 9,
+  "size": 41,
+  "present": 25,
+  "share": 0.6098
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2025,
+  "after_years": 10,
+  "size": 41,
+  "present": 24,
+  "share": 0.5854
+ },
+ {
+  "unit": "группа",
+  "cohort": 2015,
+  "year": 2026,
+  "after_years": 11,
+  "size": 41,
+  "present": 24,
+  "share": 0.5854
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2016,
+  "after_years": 0,
+  "size": 41,
+  "present": 41,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2017,
+  "after_years": 1,
+  "size": 41,
+  "present": 36,
+  "share": 0.878
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2018,
+  "after_years": 2,
+  "size": 41,
+  "present": 33,
+  "share": 0.8049
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2019,
+  "after_years": 3,
+  "size": 41,
+  "present": 31,
+  "share": 0.7561
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2020,
+  "after_years": 4,
+  "size": 41,
+  "present": 30,
+  "share": 0.7317
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2021,
+  "after_years": 5,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2022,
+  "after_years": 6,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2023,
+  "after_years": 7,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2024,
+  "after_years": 8,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2025,
+  "after_years": 9,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2016,
+  "year": 2026,
+  "after_years": 10,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2017,
+  "after_years": 0,
+  "size": 41,
+  "present": 41,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2018,
+  "after_years": 1,
+  "size": 41,
+  "present": 36,
+  "share": 0.878
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2019,
+  "after_years": 2,
+  "size": 41,
+  "present": 31,
+  "share": 0.7561
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2020,
+  "after_years": 3,
+  "size": 41,
+  "present": 30,
+  "share": 0.7317
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2021,
+  "after_years": 4,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2022,
+  "after_years": 5,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2023,
+  "after_years": 6,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2024,
+  "after_years": 7,
+  "size": 41,
+  "present": 27,
+  "share": 0.6585
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2025,
+  "after_years": 8,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2017,
+  "year": 2026,
+  "after_years": 9,
+  "size": 41,
+  "present": 26,
+  "share": 0.6341
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2018,
+  "after_years": 0,
+  "size": 39,
+  "present": 39,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2019,
+  "after_years": 1,
+  "size": 39,
+  "present": 32,
+  "share": 0.8205
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2020,
+  "after_years": 2,
+  "size": 39,
+  "present": 29,
+  "share": 0.7436
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2021,
+  "after_years": 3,
+  "size": 39,
+  "present": 27,
+  "share": 0.6923
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2022,
+  "after_years": 4,
+  "size": 39,
+  "present": 26,
+  "share": 0.6667
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2023,
+  "after_years": 5,
+  "size": 39,
+  "present": 27,
+  "share": 0.6923
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2024,
+  "after_years": 6,
+  "size": 39,
+  "present": 28,
+  "share": 0.7179
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2025,
+  "after_years": 7,
+  "size": 39,
+  "present": 27,
+  "share": 0.6923
+ },
+ {
+  "unit": "группа",
+  "cohort": 2018,
+  "year": 2026,
+  "after_years": 8,
+  "size": 39,
+  "present": 27,
+  "share": 0.6923
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2019,
+  "after_years": 0,
+  "size": 35,
+  "present": 35,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2020,
+  "after_years": 1,
+  "size": 35,
+  "present": 31,
+  "share": 0.8857
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2021,
+  "after_years": 2,
+  "size": 35,
+  "present": 29,
+  "share": 0.8286
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2022,
+  "after_years": 3,
+  "size": 35,
+  "present": 27,
+  "share": 0.7714
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2023,
+  "after_years": 4,
+  "size": 35,
+  "present": 29,
+  "share": 0.8286
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2024,
+  "after_years": 5,
+  "size": 35,
+  "present": 29,
+  "share": 0.8286
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2025,
+  "after_years": 6,
+  "size": 35,
+  "present": 28,
+  "share": 0.8
+ },
+ {
+  "unit": "группа",
+  "cohort": 2019,
+  "year": 2026,
+  "after_years": 7,
+  "size": 35,
+  "present": 28,
+  "share": 0.8
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2020,
+  "after_years": 0,
+  "size": 35,
+  "present": 35,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2021,
+  "after_years": 1,
+  "size": 35,
+  "present": 32,
+  "share": 0.9143
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2022,
+  "after_years": 2,
+  "size": 35,
+  "present": 30,
+  "share": 0.8571
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2023,
+  "after_years": 3,
+  "size": 35,
+  "present": 31,
+  "share": 0.8857
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2024,
+  "after_years": 4,
+  "size": 35,
+  "present": 31,
+  "share": 0.8857
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2025,
+  "after_years": 5,
+  "size": 35,
+  "present": 30,
+  "share": 0.8571
+ },
+ {
+  "unit": "группа",
+  "cohort": 2020,
+  "year": 2026,
+  "after_years": 6,
+  "size": 35,
+  "present": 30,
+  "share": 0.8571
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2021,
+  "after_years": 0,
+  "size": 35,
+  "present": 35,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2022,
+  "after_years": 1,
+  "size": 35,
+  "present": 32,
+  "share": 0.9143
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2023,
+  "after_years": 2,
+  "size": 35,
+  "present": 33,
+  "share": 0.9429
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2024,
+  "after_years": 3,
+  "size": 35,
+  "present": 33,
+  "share": 0.9429
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2025,
+  "after_years": 4,
+  "size": 35,
+  "present": 33,
+  "share": 0.9429
+ },
+ {
+  "unit": "группа",
+  "cohort": 2021,
+  "year": 2026,
+  "after_years": 5,
+  "size": 35,
+  "present": 33,
+  "share": 0.9429
+ },
+ {
+  "unit": "группа",
+  "cohort": 2022,
+  "year": 2022,
+  "after_years": 0,
+  "size": 37,
+  "present": 37,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2022,
+  "year": 2023,
+  "after_years": 1,
+  "size": 37,
+  "present": 35,
+  "share": 0.9459
+ },
+ {
+  "unit": "группа",
+  "cohort": 2022,
+  "year": 2024,
+  "after_years": 2,
+  "size": 37,
+  "present": 35,
+  "share": 0.9459
+ },
+ {
+  "unit": "группа",
+  "cohort": 2022,
+  "year": 2025,
+  "after_years": 3,
+  "size": 37,
+  "present": 34,
+  "share": 0.9189
+ },
+ {
+  "unit": "группа",
+  "cohort": 2022,
+  "year": 2026,
+  "after_years": 4,
+  "size": 37,
+  "present": 33,
+  "share": 0.8919
+ },
+ {
+  "unit": "группа",
+  "cohort": 2023,
+  "year": 2023,
+  "after_years": 0,
+  "size": 38,
+  "present": 38,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2023,
+  "year": 2024,
+  "after_years": 1,
+  "size": 38,
+  "present": 38,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2023,
+  "year": 2025,
+  "after_years": 2,
+  "size": 38,
+  "present": 36,
+  "share": 0.9474
+ },
+ {
+  "unit": "группа",
+  "cohort": 2023,
+  "year": 2026,
+  "after_years": 3,
+  "size": 38,
+  "present": 35,
+  "share": 0.9211
+ },
+ {
+  "unit": "группа",
+  "cohort": 2024,
+  "year": 2024,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2024,
+  "year": 2025,
+  "after_years": 1,
+  "size": 50,
+  "present": 45,
+  "share": 0.9
+ },
+ {
+  "unit": "группа",
+  "cohort": 2024,
+  "year": 2026,
+  "after_years": 2,
+  "size": 50,
+  "present": 43,
+  "share": 0.86
+ },
+ {
+  "unit": "группа",
+  "cohort": 2025,
+  "year": 2025,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "cohort": 2025,
+  "year": 2026,
+  "after_years": 1,
+  "size": 50,
+  "present": 46,
+  "share": 0.92
+ },
+ {
+  "unit": "группа",
+  "cohort": 2026,
+  "year": 2026,
+  "after_years": 0,
+  "size": 50,
+  "present": 50,
+  "share": 1.0
+ }
+]

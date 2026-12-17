@@ -1,5 +1,115 @@
 [
  {
+  "table": "admin_denominators",
+  "field": "cohort",
+  "types": [
+   "str"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "people",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Число участников"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "business_before",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "business_before_names",
+  "types": [
+   "list"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "business_after",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "business_after_names",
+  "types": [
+   "list"
+  ],
+  "filled": 3,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "bank_role_any_time",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "bank_names",
+  "types": [
+   "list"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "ever_in_forbes",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "forbes_names",
+  "types": [
+   "list"
+  ],
+  "filled": 3,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "admin_denominators",
+  "field": "business_not_checked",
+  "types": [
+   "int"
+  ],
+  "filled": 4,
+  "rows": 4,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "admin_renewal",
   "field": "snapshots",
   "types": [
@@ -17,6 +127,116 @@
   ],
   "filled": 1,
   "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "annual_list_sources",
+  "field": "year",
+  "types": [
+   "int"
+  ],
+  "filled": 15,
+  "rows": 15,
+  "meaning": "Год"
+ },
+ {
+  "table": "annual_list_sources",
+  "field": "source_id",
+  "types": [
+   "str"
+  ],
+  "filled": 15,
+  "rows": 15,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "annual_list_sources",
+  "field": "status",
+  "types": [
+   "str"
+  ],
+  "filled": 15,
+  "rows": 15,
+  "meaning": "подтверждённый факт, слабое свидетельство или модель: совпадение"
+ },
+ {
+  "table": "annual_list_sources",
+  "field": "url",
+  "types": [
+   "str"
+  ],
+  "filled": 14,
+  "rows": 15,
+  "meaning": "Ссылка"
+ },
+ {
+  "table": "annual_list_sources",
+  "field": "rows",
+  "types": [
+   "int"
+  ],
+  "filled": 15,
+  "rows": 15,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "annual_panel",
+  "field": "year",
+  "types": [
+   "int"
+  ],
+  "filled": 775,
+  "rows": 775,
+  "meaning": "Год"
+ },
+ {
+  "table": "annual_panel",
+  "field": "position",
+  "types": [
+   "int"
+  ],
+  "filled": 775,
+  "rows": 775,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "annual_panel",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 775,
+  "rows": 775,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "annual_panel",
+  "field": "printed_name",
+  "types": [
+   "str"
+  ],
+  "filled": 550,
+  "rows": 775,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "annual_panel",
+  "field": "usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 775,
+  "rows": 775,
+  "meaning": "Состояние, $ млн"
+ },
+ {
+  "table": "annual_panel",
+  "field": "source_id",
+  "types": [
+   "str"
+  ],
+  "filled": 775,
+  "rows": 775,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
@@ -97,6 +317,126 @@
   ],
   "filled": 55,
   "rows": 55,
+  "meaning": "Номера источников из таблицы sources"
+ },
+ {
+  "table": "asset_moves",
+  "field": "asset",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Актив"
+ },
+ {
+  "table": "asset_moves",
+  "field": "date",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Дата"
+ },
+ {
+  "table": "asset_moves",
+  "field": "period",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Годы"
+ },
+ {
+  "table": "asset_moves",
+  "field": "seller",
+  "types": [
+   "str"
+  ],
+  "filled": 37,
+  "rows": 38,
+  "meaning": "Продавец"
+ },
+ {
+  "table": "asset_moves",
+  "field": "buyer",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Покупатель"
+ },
+ {
+  "table": "asset_moves",
+  "field": "stake",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Доля или сумма сделки"
+ },
+ {
+  "table": "asset_moves",
+  "field": "price",
+  "types": [
+   "str"
+  ],
+  "filled": 3,
+  "rows": 38,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "asset_moves",
+  "field": "financing",
+  "types": [
+   "str"
+  ],
+  "filled": 1,
+  "rows": 38,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "asset_moves",
+  "field": "ultimate_beneficiary_confirmed",
+  "types": [
+   "bool"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "asset_moves",
+  "field": "state_involved",
+  "types": [
+   "bool"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "asset_moves",
+  "field": "move",
+  "types": [
+   "str"
+  ],
+  "filled": 38,
+  "rows": 38,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "asset_moves",
+  "field": "source_ids",
+  "types": [
+   "list"
+  ],
+  "filled": 38,
+  "rows": 38,
   "meaning": "Номера источников из таблицы sources"
  },
  {
@@ -930,6 +1270,116 @@
   "meaning": "Пояснение"
  },
  {
+  "table": "distance_to_power",
+  "field": "year",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Год"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "mode",
+  "types": [
+   "str"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "layers",
+  "types": [
+   "str"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "officials",
+  "types": [
+   "str"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "officials_in_registry",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "сам",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "1 шаг",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "2 шага",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "3–4 шага",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "5 и больше",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "distance_to_power",
+  "field": "нет пути",
+  "types": [
+   "int"
+  ],
+  "filled": 36,
+  "rows": 36,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "earliest_paths",
   "field": "source",
   "types": [
@@ -1558,6 +2008,166 @@
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
+  "table": "education_order",
+  "field": "institution",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_order",
+  "field": "a",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Первый участник"
+ },
+ {
+  "table": "education_order",
+  "field": "b",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Второй участник"
+ },
+ {
+  "table": "education_order",
+  "field": "cohort",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_order",
+  "field": "graduated",
+  "types": [
+   "list"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_order",
+  "field": "first_joint_business",
+  "types": [
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_order",
+  "field": "asset",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Актив"
+ },
+ {
+  "table": "education_order",
+  "field": "order",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_order",
+  "field": "community",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_registry",
+  "field": "kind",
+  "types": [
+   "str"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Вид записи"
+ },
+ {
+  "table": "education_registry",
+  "field": "a",
+  "types": [
+   "str"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Первый участник"
+ },
+ {
+  "table": "education_registry",
+  "field": "b",
+  "types": [
+   "str"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Второй участник"
+ },
+ {
+  "table": "education_registry",
+  "field": "institution",
+  "types": [
+   "str"
+  ],
+  "filled": 92,
+  "rows": 154,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_registry",
+  "field": "basis",
+  "types": [
+   "str"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "education_registry",
+  "field": "note",
+  "types": [
+   "str"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Пояснение"
+ },
+ {
+  "table": "education_registry",
+  "field": "source_ids",
+  "types": [
+   "list"
+  ],
+  "filled": 154,
+  "rows": 154,
+  "meaning": "Номера источников из таблицы sources"
+ },
+ {
   "table": "elite_turnover",
   "field": "depth",
   "types": [
@@ -1798,6 +2408,86 @@
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
+  "table": "exit_hazard",
+  "field": "factor",
+  "types": [
+   "str"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "level",
+  "types": [
+   "str"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "person_years",
+  "types": [
+   "int"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "people",
+  "types": [
+   "int"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Число участников"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "exits",
+  "types": [
+   "int"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "annual_exit",
+  "types": [
+   "float"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "lo",
+  "types": [
+   "float"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Нижняя граница интервала модели (2,5%, для дат 5%)"
+ },
+ {
+  "table": "exit_hazard",
+  "field": "hi",
+  "types": [
+   "float"
+  ],
+  "filled": 11,
+  "rows": 11,
+  "meaning": "Верхняя граница интервала модели (97,5%, для дат 95%)"
+ },
+ {
   "table": "exit_tests",
   "field": "factor",
   "types": [
@@ -2005,6 +2695,236 @@
   ],
   "filled": 29,
   "rows": 29,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "former_participants",
+  "field": "first_confirmed",
+  "types": [
+   "int"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "last_confirmed",
+  "types": [
+   "int"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Последний год, на который есть свидетельство"
+ },
+ {
+  "table": "former_participants",
+  "field": "years_listed",
+  "types": [
+   "int"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "peak_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "last_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "last_position",
+  "types": [
+   "int"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "threshold_next_year",
+  "types": [
+   "float"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "distance_to_threshold",
+  "types": [
+   "float"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "reason",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "reason_detail",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "reason_status",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "reason_source",
+  "types": [
+   "str"
+  ],
+  "filled": 6,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "sales_near_exit",
+  "types": [
+   "list"
+  ],
+  "filled": 3,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "capital_after_exit",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "group",
+  "types": [
+   "str"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Группа"
+ },
+ {
+  "table": "former_participants",
+  "field": "group_usd_m_2026",
+  "types": [
+   "int"
+  ],
+  "filled": 14,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_participants",
+  "field": "recorded_links",
+  "types": [
+   "int"
+  ],
+  "filled": 51,
+  "rows": 51,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_summary",
+  "field": "people",
+  "types": [
+   "int"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Число участников"
+ },
+ {
+  "table": "former_summary",
+  "field": "by_reason",
+  "types": [
+   "dict"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_summary",
+  "field": "by_capital",
+  "types": [
+   "dict"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_summary",
+  "field": "unknown_reason_near_threshold",
+  "types": [
+   "int"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "former_summary",
+  "field": "unknown_reason_with_recorded_sale",
+  "types": [
+   "int"
+  ],
+  "filled": 1,
+  "rows": 1,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
@@ -2686,6 +3606,46 @@
   "filled": 11,
   "rows": 11,
   "meaning": "Решение"
+ },
+ {
+  "table": "identifiability",
+  "field": "parameter",
+  "types": [
+   "str"
+  ],
+  "filled": 9,
+  "rows": 9,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "identifiability",
+  "field": "status",
+  "types": [
+   "str"
+  ],
+  "filled": 9,
+  "rows": 9,
+  "meaning": "подтверждённый факт, слабое свидетельство или модель: совпадение"
+ },
+ {
+  "table": "identifiability",
+  "field": "why",
+  "types": [
+   "str"
+  ],
+  "filled": 9,
+  "rows": 9,
+  "meaning": "Почему не принята"
+ },
+ {
+  "table": "identifiability",
+  "field": "needed",
+  "types": [
+   "str"
+  ],
+  "filled": 8,
+  "rows": 9,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
   "table": "incompleteness",
@@ -3620,6 +4580,16 @@
  },
  {
   "table": "newcomer_features",
+  "field": "first_listed_in_four_lists",
+  "types": [
+   "int"
+  ],
+  "filled": 49,
+  "rows": 49,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "newcomer_features",
   "field": "usd_m",
   "types": [
    "float"
@@ -3754,7 +4724,7 @@
   "types": [
    "str"
   ],
-  "filled": 3,
+  "filled": 5,
   "rows": 49,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
@@ -4199,6 +5169,126 @@
   "meaning": "Номера источников из таблицы sources"
  },
  {
+  "table": "order_of_events",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "order_of_events",
+  "field": "first_listed",
+  "types": [
+   "int"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "first_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "first_tie_year",
+  "types": [
+   "int"
+  ],
+  "filled": 21,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "first_tie",
+  "types": [
+   "str"
+  ],
+  "filled": 22,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "first_tie_dated",
+  "types": [
+   "bool"
+  ],
+  "filled": 22,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "order",
+  "types": [
+   "str"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "initial_capital",
+  "types": [
+   "str"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Источник первоначального капитала по прочитанным материалам"
+ },
+ {
+  "table": "order_of_events",
+  "field": "capital_level",
+  "types": [
+   "str"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "recorded_links",
+  "types": [
+   "int"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "order_of_events",
+  "field": "in_2026",
+  "types": [
+   "bool"
+  ],
+  "filled": 76,
+  "rows": 76,
+  "meaning": "Участник 2026 года"
+ },
+ {
+  "table": "order_of_events",
+  "field": "usd_m_2026",
+  "types": [
+   "float"
+  ],
+  "filled": 49,
+  "rows": 76,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "ownership_relations",
   "field": "asset",
   "types": [
@@ -4329,6 +5419,76 @@
   "meaning": "Доля капитала среди первых 50 с известным возрастом"
  },
  {
+  "table": "people_vs_groups",
+  "field": "unit",
+  "types": [
+   "str"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "year",
+  "types": [
+   "int"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Год"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "units_2013",
+  "types": [
+   "int"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "present",
+  "types": [
+   "int"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "present_share",
+  "types": [
+   "float"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "capital_share",
+  "types": [
+   "float"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Доля в $61 833 млн"
+ },
+ {
+  "table": "people_vs_groups",
+  "field": "top5_share",
+  "types": [
+   "float"
+  ],
+  "filled": 42,
+  "rows": 42,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "person_removal",
   "field": "year",
   "types": [
@@ -4376,6 +5536,78 @@
   ],
   "filled": 9,
   "rows": 9,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "definition",
+  "types": [
+   "str"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "certain",
+  "types": [
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "uncertain",
+  "types": [
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "uncertain_names",
+  "types": [
+   "list"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "p_min",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "p_max",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_bounds",
+  "field": "assignments",
+  "types": [
+   "int"
+  ],
+  "filled": 5,
+  "rows": 5,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
@@ -4460,6 +5692,331 @@
   "meaning": "Двусторонняя p без поправки"
  },
  {
+  "table": "political_timing",
+  "field": "variant",
+  "types": [
+   "str"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "definition",
+  "types": [
+   "str"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "linked_2013",
+  "types": [
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "linked_stayed",
+  "types": [
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "unlinked_2013",
+  "types": [
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "unlinked_stayed",
+  "types": [
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "linked_share",
+  "types": [
+   "float"
+  ],
+  "filled": 22,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "unlinked_share",
+  "types": [
+   "float"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "mean_years_linked",
+  "types": [
+   "float"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "mean_years_unlinked",
+  "types": [
+   "float"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "p_two_sided",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Двусторонняя p без поправки"
+ },
+ {
+  "table": "political_timing",
+  "field": "linked_names",
+  "types": [
+   "list"
+  ],
+  "filled": 22,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "p_holm",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Двусторонняя p с поправкой Холма на все проверки таблицы"
+ },
+ {
+  "table": "political_timing",
+  "field": "q_bh",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Поправки Холма и Бенджамини — Хохберга внутри одного режима"
+ },
+ {
+  "table": "political_timing",
+  "field": "p_holm_all_variants",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "political_timing",
+  "field": "q_bh_all_variants",
+  "types": [
+   "float",
+   "int"
+  ],
+  "filled": 25,
+  "rows": 25,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "unit",
+  "types": [
+   "str"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "presence",
+  "field": "first_confirmed",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "first_confirmed_note",
+  "types": [
+   "str"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "last_confirmed",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Последний год, на который есть свидетельство"
+ },
+ {
+  "table": "presence",
+  "field": "years_listed",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "years_in_top50",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "spells",
+  "types": [
+   "list"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "gaps",
+  "types": [
+   "list"
+  ],
+  "filled": 51,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "re_entries",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "best_position",
+  "types": [
+   "int"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "first_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "last_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "peak_usd_m",
+  "types": [
+   "float"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "presence",
+  "field": "in_2026",
+  "types": [
+   "bool"
+  ],
+  "filled": 341,
+  "rows": 341,
+  "meaning": "Участник 2026 года"
+ },
+ {
+  "table": "presence",
+  "field": "group",
+  "types": [
+   "str"
+  ],
+  "filled": 126,
+  "rows": 341,
+  "meaning": "Группа"
+ },
+ {
   "table": "publisher_dropout",
   "field": "publisher",
   "types": [
@@ -4515,8 +6072,8 @@
   "types": [
    "int"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Глубина списка, одинаковая для обоих лет"
  },
  {
@@ -4525,8 +6082,8 @@
   "types": [
    "str"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "подтверждённый факт, слабое свидетельство или модель: совпадение"
  },
  {
@@ -4535,8 +6092,8 @@
   "types": [
    "int"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Число участников"
  },
  {
@@ -4545,8 +6102,8 @@
   "types": [
    "float"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Доля в $61 833 млн"
  },
  {
@@ -4555,8 +6112,8 @@
   "types": [
    "list"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
@@ -4757,6 +6314,76 @@
   ],
   "filled": 193,
   "rows": 193,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "unit",
+  "types": [
+   "str"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "cohort",
+  "types": [
+   "int"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "year",
+  "types": [
+   "int"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Год"
+ },
+ {
+  "table": "retention",
+  "field": "after_years",
+  "types": [
+   "int"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "size",
+  "types": [
+   "int"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "present",
+  "types": [
+   "int"
+  ],
+  "filled": 315,
+  "rows": 315,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "retention",
+  "field": "share",
+  "types": [
+   "float"
+  ],
+  "filled": 315,
+  "rows": 315,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
@@ -5310,6 +6937,36 @@
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
+  "table": "survival",
+  "field": "curves",
+  "types": [
+   "list"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "survival",
+  "field": "link_tests",
+  "types": [
+   "list"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "survival",
+  "field": "note",
+  "types": [
+   "str"
+  ],
+  "filled": 1,
+  "rows": 1,
+  "meaning": "Пояснение"
+ },
+ {
   "table": "temporal_centrality",
   "field": "node",
   "types": [
@@ -5530,6 +7187,126 @@
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {
+  "table": "tie_timing_2013",
+  "field": "edge_id",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Номер связи в реестре, если есть"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "source",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Начальный узел или источник"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "target",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Конечный узел"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "layer",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "own собственность, mgmt управление, deal разовая сделка, priv приватизация, kin родство, marriage брак, friend дружба, klass класс, group учебная группа или курс, parallel одна параллель, school школа, univ вуз, faculty факультет, alumni объединение, coserv совпадение службы, career прежнее место работы, office должность, aid господдержка, procure госзаказ"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "start",
+  "types": [
+   "int"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Дата или год, как в источнике"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "start_basis",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "event — источник называет событие, first_evidence — год первого упоминания"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "timing_2013",
+  "types": [
+   "str"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "first_published",
+  "types": [
+   "int"
+  ],
+  "filled": 114,
+  "rows": 134,
+  "meaning": "Год самой ранней публикации"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "found_later",
+  "types": [
+   "bool"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "tie_timing_2013",
+  "field": "source_ids",
+  "types": [
+   "list"
+  ],
+  "filled": 134,
+  "rows": 134,
+  "meaning": "Номера источников из таблицы sources"
+ },
+ {
+  "table": "trajectories",
+  "field": "name",
+  "types": [
+   "str"
+  ],
+  "filled": 126,
+  "rows": 126,
+  "meaning": "Имя, как в реестре"
+ },
+ {
+  "table": "trajectories",
+  "field": "points",
+  "types": [
+   "list"
+  ],
+  "filled": 126,
+  "rows": 126,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "transfer_chains",
   "field": "kind",
   "types": [
@@ -5660,6 +7437,66 @@
   "meaning": "Номера источников из таблицы sources"
  },
  {
+  "table": "transitions",
+  "field": "unit",
+  "types": [
+   "str"
+  ],
+  "filled": 404,
+  "rows": 404,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "transitions",
+  "field": "period",
+  "types": [
+   "str"
+  ],
+  "filled": 404,
+  "rows": 404,
+  "meaning": "Годы"
+ },
+ {
+  "table": "transitions",
+  "field": "from_state",
+  "types": [
+   "str"
+  ],
+  "filled": 404,
+  "rows": 404,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "transitions",
+  "field": "to_state",
+  "types": [
+   "str"
+  ],
+  "filled": 404,
+  "rows": 404,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "transitions",
+  "field": "count",
+  "types": [
+   "int"
+  ],
+  "filled": 404,
+  "rows": 404,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "transitions",
+  "field": "share",
+  "types": [
+   "float"
+  ],
+  "filled": 324,
+  "rows": 404,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
   "table": "wealth_history",
   "field": "node",
   "types": [
@@ -5708,5 +7545,85 @@
   "filled": 28,
   "rows": 28,
   "meaning": "Начальный узел или источник"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "unit",
+  "types": [
+   "str"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "depth",
+  "types": [
+   "int"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Глубина списка, одинаковая для обоих лет"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "start",
+  "types": [
+   "int"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Дата или год, как в источнике"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "end",
+  "types": [
+   "int"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Дата или год, как в источнике"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "size",
+  "types": [
+   "int"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "stayed",
+  "types": [
+   "int"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Сколько осталось"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "stayed_share",
+  "types": [
+   "float"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Доля оставшихся"
+ },
+ {
+  "table": "yearly_stability",
+  "field": "capital_weighted",
+  "types": [
+   "float"
+  ],
+  "filled": 156,
+  "rows": 156,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  }
 ]

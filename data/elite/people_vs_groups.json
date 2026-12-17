@@ -1,0 +1,380 @@
+[
+ {
+  "unit": "строка",
+  "year": 2013,
+  "units_2013": 50,
+  "present": 50,
+  "present_share": 1.0,
+  "capital_share": 1.0,
+  "top5_share": 0.3905
+ },
+ {
+  "unit": "строка",
+  "year": 2014,
+  "units_2013": 50,
+  "present": 44,
+  "present_share": 0.88,
+  "capital_share": 0.9528,
+  "top5_share": 0.3908
+ },
+ {
+  "unit": "строка",
+  "year": 2015,
+  "units_2013": 50,
+  "present": 40,
+  "present_share": 0.8,
+  "capital_share": 0.9334,
+  "top5_share": 0.4232
+ },
+ {
+  "unit": "строка",
+  "year": 2016,
+  "units_2013": 50,
+  "present": 37,
+  "present_share": 0.74,
+  "capital_share": 0.9103,
+  "top5_share": 0.4665
+ },
+ {
+  "unit": "строка",
+  "year": 2017,
+  "units_2013": 50,
+  "present": 35,
+  "present_share": 0.7,
+  "capital_share": 0.876,
+  "top5_share": 0.5055
+ },
+ {
+  "unit": "строка",
+  "year": 2018,
+  "units_2013": 50,
+  "present": 32,
+  "present_share": 0.64,
+  "capital_share": 0.8751,
+  "top5_share": 0.5573
+ },
+ {
+  "unit": "строка",
+  "year": 2019,
+  "units_2013": 50,
+  "present": 32,
+  "present_share": 0.64,
+  "capital_share": 0.876,
+  "top5_share": 0.5714
+ },
+ {
+  "unit": "строка",
+  "year": 2020,
+  "units_2013": 50,
+  "present": 30,
+  "present_share": 0.6,
+  "capital_share": 0.8438,
+  "top5_share": 0.5421
+ },
+ {
+  "unit": "строка",
+  "year": 2021,
+  "units_2013": 50,
+  "present": 27,
+  "present_share": 0.54,
+  "capital_share": 0.7111,
+  "top5_share": 0.5099
+ },
+ {
+  "unit": "строка",
+  "year": 2022,
+  "units_2013": 50,
+  "present": 25,
+  "present_share": 0.5,
+  "capital_share": 0.7392,
+  "top5_share": 0.4909
+ },
+ {
+  "unit": "строка",
+  "year": 2023,
+  "units_2013": 50,
+  "present": 27,
+  "present_share": 0.54,
+  "capital_share": 0.778,
+  "top5_share": 0.5178
+ },
+ {
+  "unit": "строка",
+  "year": 2024,
+  "units_2013": 50,
+  "present": 25,
+  "present_share": 0.5,
+  "capital_share": 0.7464,
+  "top5_share": 0.5151
+ },
+ {
+  "unit": "строка",
+  "year": 2025,
+  "units_2013": 50,
+  "present": 24,
+  "present_share": 0.48,
+  "capital_share": 0.7201,
+  "top5_share": 0.5393
+ },
+ {
+  "unit": "строка",
+  "year": 2026,
+  "units_2013": 50,
+  "present": 23,
+  "present_share": 0.46,
+  "capital_share": 0.7339,
+  "top5_share": 0.5223
+ },
+ {
+  "unit": "семья",
+  "year": 2013,
+  "units_2013": 47,
+  "present": 47,
+  "present_share": 1.0,
+  "capital_share": 1.0,
+  "top5_share": 0.4466
+ },
+ {
+  "unit": "семья",
+  "year": 2014,
+  "units_2013": 47,
+  "present": 42,
+  "present_share": 0.8936,
+  "capital_share": 0.9528,
+  "top5_share": 0.434
+ },
+ {
+  "unit": "семья",
+  "year": 2015,
+  "units_2013": 47,
+  "present": 38,
+  "present_share": 0.8085,
+  "capital_share": 0.9334,
+  "top5_share": 0.4649
+ },
+ {
+  "unit": "семья",
+  "year": 2016,
+  "units_2013": 47,
+  "present": 36,
+  "present_share": 0.766,
+  "capital_share": 0.9103,
+  "top5_share": 0.5102
+ },
+ {
+  "unit": "семья",
+  "year": 2017,
+  "units_2013": 47,
+  "present": 34,
+  "present_share": 0.7234,
+  "capital_share": 0.876,
+  "top5_share": 0.5377
+ },
+ {
+  "unit": "семья",
+  "year": 2018,
+  "units_2013": 47,
+  "present": 31,
+  "present_share": 0.6596,
+  "capital_share": 0.8751,
+  "top5_share": 0.5855
+ },
+ {
+  "unit": "семья",
+  "year": 2019,
+  "units_2013": 47,
+  "present": 31,
+  "present_share": 0.6596,
+  "capital_share": 0.876,
+  "top5_share": 0.5986
+ },
+ {
+  "unit": "семья",
+  "year": 2020,
+  "units_2013": 47,
+  "present": 29,
+  "present_share": 0.617,
+  "capital_share": 0.8438,
+  "top5_share": 0.5776
+ },
+ {
+  "unit": "семья",
+  "year": 2021,
+  "units_2013": 47,
+  "present": 26,
+  "present_share": 0.5532,
+  "capital_share": 0.7111,
+  "top5_share": 0.5869
+ },
+ {
+  "unit": "семья",
+  "year": 2022,
+  "units_2013": 47,
+  "present": 23,
+  "present_share": 0.4894,
+  "capital_share": 0.7392,
+  "top5_share": 0.5633
+ },
+ {
+  "unit": "семья",
+  "year": 2023,
+  "units_2013": 47,
+  "present": 25,
+  "present_share": 0.5319,
+  "capital_share": 0.778,
+  "top5_share": 0.5881
+ },
+ {
+  "unit": "семья",
+  "year": 2024,
+  "units_2013": 47,
+  "present": 23,
+  "present_share": 0.4894,
+  "capital_share": 0.738,
+  "top5_share": 0.5699
+ },
+ {
+  "unit": "семья",
+  "year": 2025,
+  "units_2013": 47,
+  "present": 23,
+  "present_share": 0.4894,
+  "capital_share": 0.7171,
+  "top5_share": 0.6026
+ },
+ {
+  "unit": "семья",
+  "year": 2026,
+  "units_2013": 47,
+  "present": 22,
+  "present_share": 0.4681,
+  "capital_share": 0.7307,
+  "top5_share": 0.6081
+ },
+ {
+  "unit": "группа",
+  "year": 2013,
+  "units_2013": 36,
+  "present": 36,
+  "present_share": 1.0,
+  "capital_share": 1.0,
+  "top5_share": 0.5777
+ },
+ {
+  "unit": "группа",
+  "year": 2014,
+  "units_2013": 36,
+  "present": 33,
+  "present_share": 0.9167,
+  "capital_share": 0.9598,
+  "top5_share": 0.5454
+ },
+ {
+  "unit": "группа",
+  "year": 2015,
+  "units_2013": 36,
+  "present": 32,
+  "present_share": 0.8889,
+  "capital_share": 0.9452,
+  "top5_share": 0.5316
+ },
+ {
+  "unit": "группа",
+  "year": 2016,
+  "units_2013": 36,
+  "present": 31,
+  "present_share": 0.8611,
+  "capital_share": 0.931,
+  "top5_share": 0.5496
+ },
+ {
+  "unit": "группа",
+  "year": 2017,
+  "units_2013": 36,
+  "present": 30,
+  "present_share": 0.8333,
+  "capital_share": 0.8992,
+  "top5_share": 0.5538
+ },
+ {
+  "unit": "группа",
+  "year": 2018,
+  "units_2013": 36,
+  "present": 27,
+  "present_share": 0.75,
+  "capital_share": 0.9067,
+  "top5_share": 0.6218
+ },
+ {
+  "unit": "группа",
+  "year": 2019,
+  "units_2013": 36,
+  "present": 26,
+  "present_share": 0.7222,
+  "capital_share": 0.9065,
+  "top5_share": 0.6264
+ },
+ {
+  "unit": "группа",
+  "year": 2020,
+  "units_2013": 36,
+  "present": 24,
+  "present_share": 0.6667,
+  "capital_share": 0.885,
+  "top5_share": 0.6178
+ },
+ {
+  "unit": "группа",
+  "year": 2021,
+  "units_2013": 36,
+  "present": 21,
+  "present_share": 0.5833,
+  "capital_share": 0.8477,
+  "top5_share": 0.6737
+ },
+ {
+  "unit": "группа",
+  "year": 2022,
+  "units_2013": 36,
+  "present": 20,
+  "present_share": 0.5556,
+  "capital_share": 0.8533,
+  "top5_share": 0.6767
+ },
+ {
+  "unit": "группа",
+  "year": 2023,
+  "units_2013": 36,
+  "present": 22,
+  "present_share": 0.6111,
+  "capital_share": 0.8191,
+  "top5_share": 0.6517
+ },
+ {
+  "unit": "группа",
+  "year": 2024,
+  "units_2013": 36,
+  "present": 22,
+  "present_share": 0.6111,
+  "capital_share": 0.7663,
+  "top5_share": 0.5932
+ },
+ {
+  "unit": "группа",
+  "year": 2025,
+  "units_2013": 36,
+  "present": 21,
+  "present_share": 0.5833,
+  "capital_share": 0.7301,
+  "top5_share": 0.6184
+ },
+ {
+  "unit": "группа",
+  "year": 2026,
+  "units_2013": 36,
+  "present": 21,
+  "present_share": 0.5833,
+  "capital_share": 0.7391,
+  "top5_share": 0.616
+ }
+]
