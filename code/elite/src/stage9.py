@@ -169,9 +169,9 @@ def dynamic_groups():
         for c in B:
             if len(c)<2: continue
             src=[x for x in A if x&c];old=c&PA
-            if len(src)>1: E.append(dict(year=b,kind="слияние",members=sorted(c),was=[sorted(x) for x in src if len(x)>1] or None))
+            if len(src)>1: E.append(dict(year=b,kind="слияние",members=sorted(c),was=sorted(sorted(x) for x in src if len(x)>1) or None))
             elif not src: E.append(dict(year=b,kind="группа вошла целиком",members=sorted(c),was=None))
-            elif c-PA: E.append(dict(year=b,kind="в список вошёл ещё один член группы",members=sorted(c),was=[sorted(x) for x in src]))
+            elif c-PA: E.append(dict(year=b,kind="в список вошёл ещё один член группы",members=sorted(c),was=sorted(sorted(x) for x in src)))
         for c in A:
             if len(c)<2: continue
             dst=[x for x in B if x&c]
