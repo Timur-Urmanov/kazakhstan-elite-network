@@ -1,0 +1,123 @@
+[
+ {
+  "year": 2016,
+  "contracts": 17078,
+  "sum_kzt": "294384913126.25",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "2123248981.07",
+  "threshold_kzt": "1258243231.92",
+  "suppliers_over_50bn": 0,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2017,
+  "contracts": 14960,
+  "sum_kzt": "466562547749.90",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "2863878986.91",
+  "threshold_kzt": "1764943461.31",
+  "suppliers_over_50bn": 0,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2018,
+  "contracts": 16179,
+  "sum_kzt": "543971051236.02",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "3508560000.00",
+  "threshold_kzt": "2165349000.00",
+  "suppliers_over_50bn": 0,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2019,
+  "contracts": 25727,
+  "sum_kzt": "641411149200.60",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "4157387068.03",
+  "threshold_kzt": "2476504287.52",
+  "suppliers_over_50bn": 0,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2020,
+  "contracts": 19314,
+  "sum_kzt": "743043657038.44",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "5185910680.96",
+  "threshold_kzt": "3301451740.00",
+  "suppliers_over_50bn": 0,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2021,
+  "contracts": 24711,
+  "sum_kzt": "865660102822.24",
+  "unnamed_kzt": "0.00",
+  "median_supplier_kzt": "5836504831.19",
+  "threshold_kzt": "3578400000.00",
+  "suppliers_over_50bn": 1,
+  "rows_without_bin": []
+ },
+ {
+  "year": 2022,
+  "contracts": 53735,
+  "sum_kzt": "1043246351538.78",
+  "unnamed_kzt": "43512472818.21",
+  "median_supplier_kzt": "6990164342.04",
+  "threshold_kzt": "4050762628.52",
+  "suppliers_over_50bn": 2,
+  "rows_without_bin": [
+   3
+  ]
+ },
+ {
+  "year": 2023,
+  "contracts": 47988,
+  "sum_kzt": "1472658609461.71",
+  "unnamed_kzt": "141006405000.00",
+  "median_supplier_kzt": "9406580526.11",
+  "threshold_kzt": "5667954235.88",
+  "suppliers_over_50bn": 2,
+  "rows_without_bin": [
+   1
+  ]
+ },
+ {
+  "year": 2024,
+  "contracts": 48659,
+  "sum_kzt": "1591402707268.84",
+  "unnamed_kzt": "58226725340.12",
+  "median_supplier_kzt": "10270555915.00",
+  "threshold_kzt": "6157867952.52",
+  "suppliers_over_50bn": 4,
+  "rows_without_bin": [
+   4
+  ]
+ },
+ {
+  "year": 2025,
+  "contracts": 43746,
+  "sum_kzt": "3183810104798.45",
+  "unnamed_kzt": "743506987043.78",
+  "median_supplier_kzt": "17488517422.31",
+  "threshold_kzt": "9424394332.68",
+  "suppliers_over_50bn": 8,
+  "rows_without_bin": [
+   1
+  ]
+ },
+ {
+  "year": 2026,
+  "contracts": 49326,
+  "sum_kzt": "8034846728155.25",
+  "unnamed_kzt": "346755431389.00",
+  "median_supplier_kzt": "47717712397.00",
+  "threshold_kzt": "26173033293.32",
+  "suppliers_over_50bn": 48,
+  "rows_without_bin": [
+   4,
+   32
+  ]
+ }
+]

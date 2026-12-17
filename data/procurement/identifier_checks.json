@@ -1,0 +1,11 @@
+{
+ "suppliers_with_id": 459,
+ "id_with_several_bins": [],
+ "id_without_bin": [
+  {
+   "data_id": 968481,
+   "supplier": "China Great Wall Industry Corporation"
+  }
+ ],
+ "zero_id_rows": 6
+}

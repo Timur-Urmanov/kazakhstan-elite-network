@@ -1,0 +1,119 @@
+[
+ {
+  "original": "top_suppliers_18-12-2026_export_1.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2016 год",
+  "original_sha256": "dbbdc2fc8e9eb231f7af4b9f12e5afc59a1904733bdebccd7dd42408bdb5e977",
+  "published": "top100_sum_2016.xls",
+  "published_sha256": "dbbdc2fc8e9eb231f7af4b9f12e5afc59a1904733bdebccd7dd42408bdb5e977",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_2.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2017 год",
+  "original_sha256": "89d10b70ff4e863cd38a583fc6a89b941e387c42bfba189965ca4d97812ebc46",
+  "published": "top100_sum_2017.xls",
+  "published_sha256": "89d10b70ff4e863cd38a583fc6a89b941e387c42bfba189965ca4d97812ebc46",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_3.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2018 год",
+  "original_sha256": "0156888e2498cbd3083ec89c7e5854dbab15bab5be7e6af671b8cadd117ccbe5",
+  "published": "top100_sum_2018.xls",
+  "published_sha256": "0156888e2498cbd3083ec89c7e5854dbab15bab5be7e6af671b8cadd117ccbe5",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_4.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2019 год",
+  "original_sha256": "f6ef10b4ba2712743a0905e93eb4a03b75714fb6f95ed6c91414ef83b8875c86",
+  "published": "top100_sum_2019.xls",
+  "published_sha256": "f6ef10b4ba2712743a0905e93eb4a03b75714fb6f95ed6c91414ef83b8875c86",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_5.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2020 год",
+  "original_sha256": "0de1f7e9343c274a6dead6803d8895c90547d4e60861cfd13d8fefcf356e11e0",
+  "published": "top100_sum_2020.xls",
+  "published_sha256": "ee116ff7b916445a33611a35190b91cfab6ef2197edc67bad34ff6cd5f3b251e",
+  "rows_masked": 1,
+  "note": "скрыты данные частных лиц"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_6.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2021 год",
+  "original_sha256": "f861844711d26d4744faa2f8de45f18daa4f1c27d65e405c21d41fc03465ac65",
+  "published": "top100_sum_2021.xls",
+  "published_sha256": "f861844711d26d4744faa2f8de45f18daa4f1c27d65e405c21d41fc03465ac65",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_7.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2022 год",
+  "original_sha256": "bfe2f960dcbf0420bd9bfad07bae485f6a67c4e90ef92a0e59d02cf5fada6b3f",
+  "published": "top100_sum_2022.xls",
+  "published_sha256": "bfe2f960dcbf0420bd9bfad07bae485f6a67c4e90ef92a0e59d02cf5fada6b3f",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_8.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2023 год",
+  "original_sha256": "5238edb0b7057ec1e365c5795d20b4409df47a586266e2763fccb14cd5e04767",
+  "published": "top100_sum_2023.xls",
+  "published_sha256": "5238edb0b7057ec1e365c5795d20b4409df47a586266e2763fccb14cd5e04767",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_9.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2024 год",
+  "original_sha256": "91d2ba059545ac6d15c9cdaa88d05e94f8b7711eff6cac17920e8c6b3f94ce85",
+  "published": "top100_sum_2024.xls",
+  "published_sha256": "0720daacfb1ae3ede15db56ef7de54e24ab279638c7a5c7e5c3b1af0762f75df",
+  "rows_masked": 1,
+  "note": "скрыты данные частных лиц"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_10.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2025 год",
+  "original_sha256": "3be46474d3d23dad03418a6072de3a99e8c3fd7c91f3b345460f91115efc7aad",
+  "published": "top100_sum_2025.xls",
+  "published_sha256": "3be46474d3d23dad03418a6072de3a99e8c3fd7c91f3b345460f91115efc7aad",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_18-12-2026_export_11.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2026 год",
+  "original_sha256": "c8f4db447a6874ae96a0ecf16e214fd3616aa999c1e18b79fdb632fb35650e1f",
+  "published": "top100_sum_2026.xls",
+  "published_sha256": "c8f4db447a6874ae96a0ecf16e214fd3616aa999c1e18b79fdb632fb35650e1f",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_17-12-2026_export.xls",
+  "title": "TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках",
+  "original_sha256": "2b8eb6a5d6a63da885135912071957a14e3e7b2f79a9b28cfbec8e499065f732",
+  "published": "top100_sum_all_years.xls",
+  "published_sha256": "2b8eb6a5d6a63da885135912071957a14e3e7b2f79a9b28cfbec8e499065f732",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "top_suppliers_17-12-2026_export_3.xls",
+  "title": "TOP 100 Поставщиков с наибольшим количеством заключенных договоров о государственных закупках за 2025,2024,2023,2022,2021,2020,2019,2018,2017,2016 год",
+  "original_sha256": "9863f057e42806a0623693be74810479e4e1f1c88a9de5e4283c93d050f3fb49",
+  "published": null,
+  "published_sha256": null,
+  "rows_masked": 17,
+  "note": "не публикуется: рейтинг по числу договоров, много частных лиц с ИИН"
+ }
+]

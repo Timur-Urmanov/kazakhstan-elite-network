@@ -1,0 +1,756 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+      xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+    <meta http-equiv=Content-Type content="text/html; charset=UTF-8">
+    <title langs="ru">TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2023 год</title>
+    <style>
+        <!--
+        .header{font-size:17px; font-family:Tahoma;padding-left:8px;}
+        .sub_header{font-size:13px; font-family:Tahoma;padding-left:8px;}
+        .date{font-style:italic; font-family:Tahoma;padding-left:8px;}
+        .number{font-size:24px;font-family:Tahoma;font-style:italic;padding-left:8px;}
+        .user{font-size:12px;font-family:Tahoma;font-weight:bold;padding-left:8px;}
+        .summa{font-size:12px;font-family:Tahoma;font-weight:bold;padding-left:15px;}
+
+        table.blank {
+            border-collapse: collapse;
+            width: 585px;
+        }
+        table.blank td {
+            border:0.5pt solid windowtext;
+        }
+
+        table td
+        {
+            vertical-align: top!important;
+        }
+        -->
+    </style>
+</head>
+
+<body bgcolor=white lang=RU style='tab-interval:35.4pt'>
+            <table class="table table-bordered table-striped">
+            <thead>
+                            <tr>
+                    <th colspan="5">
+                        <h3>
+                            TOP 100 Поставщиков с наибольшей суммой заключенных договоров о государственных закупках за 2023 год                        </h3>
+                    </th>
+                </tr>
+                        <tr>
+                <th width="20">Место в рейтинге</th>
+                <th>Наименование Поставщика</th>
+                <th>БИН Поставщика</th>
+                <th>Количество договоров</th>
+                <th>Сумма, тенге</th>
+            </tr>
+            </thead>
+            <tbody>
+                            <tr data-id="0">
+                    <td class="text-center">1</td>
+                    <td></td>
+                    <td></td>
+                    <td>4</td>
+                    <td nowrap="nowrap">141 006 405 000.00</td>
+                </tr>
+                                <tr data-id="34609">
+                    <td class="text-center">2</td>
+                    <td>АО "ЭЛМО"</td>
+                    <td>940940000691</td>
+                    <td>16</td>
+                    <td nowrap="nowrap">51 914 275 009.07</td>
+                </tr>
+                                <tr data-id="17988">
+                    <td class="text-center">3</td>
+                    <td>ТОО "КАЖсервис"</td>
+                    <td>001140000590</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">42 344 189 857.61</td>
+                </tr>
+                                <tr data-id="129005">
+                    <td class="text-center">4</td>
+                    <td>ТОО "Алия-Сервис"</td>
+                    <td>050640011650</td>
+                    <td>14</td>
+                    <td nowrap="nowrap">38 268 386 207.65</td>
+                </tr>
+                                <tr data-id="145832">
+                    <td class="text-center">5</td>
+                    <td>Автономная организация образования "Назарбаев Университет"</td>
+                    <td>090740002542</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">38 259 989 248.39</td>
+                </tr>
+                                <tr data-id="203128">
+                    <td class="text-center">6</td>
+                    <td>Автономная организация образования "Назарбаев Интеллектуальные школы"</td>
+                    <td>080540020707</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">35 330 827 083.40</td>
+                </tr>
+                                <tr data-id="54564">
+                    <td class="text-center">7</td>
+                    <td>ТОО "КСМК-АФ"</td>
+                    <td>041140018441</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">34 217 483 439.27</td>
+                </tr>
+                                <tr data-id="124932">
+                    <td class="text-center">8</td>
+                    <td>Некоммерческое акционерное общество «Государственная корпорация «Правительство для граждан»</td>
+                    <td>160440007161</td>
+                    <td>11950</td>
+                    <td nowrap="nowrap">33 555 434 716.56</td>
+                </tr>
+                                <tr data-id="8094">
+                    <td class="text-center">9</td>
+                    <td>РГКП "ДРС"</td>
+                    <td>000640002314</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">32 819 235 000.00</td>
+                </tr>
+                                <tr data-id="26387">
+                    <td class="text-center">10</td>
+                    <td>АО "НИТ"</td>
+                    <td>000740000728</td>
+                    <td>2441</td>
+                    <td nowrap="nowrap">27 883 616 432.27</td>
+                </tr>
+                                <tr data-id="12562">
+                    <td class="text-center">11</td>
+                    <td>РГП "Больница МЦ УДП РК"</td>
+                    <td>990740002243</td>
+                    <td>12</td>
+                    <td nowrap="nowrap">25 234 587 056.00</td>
+                </tr>
+                                <tr data-id="27921">
+                    <td class="text-center">12</td>
+                    <td>ТОО "BCN Group"</td>
+                    <td>980540001197</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">25 099 223 484.43</td>
+                </tr>
+                                <tr data-id="89586">
+                    <td class="text-center">13</td>
+                    <td>АО "АлЭС"</td>
+                    <td>060640001713</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">24 869 205 975.93</td>
+                </tr>
+                                <tr data-id="25994">
+                    <td class="text-center">14</td>
+                    <td>ТОО "Мелиоратор"</td>
+                    <td>000340001900</td>
+                    <td>12</td>
+                    <td nowrap="nowrap">24 310 803 055.36</td>
+                </tr>
+                                <tr data-id="10591">
+                    <td class="text-center">15</td>
+                    <td>АО "Казахтелеком"</td>
+                    <td>941240000193</td>
+                    <td>27408</td>
+                    <td nowrap="nowrap">24 231 557 316.29</td>
+                </tr>
+                                <tr data-id="549955">
+                    <td class="text-center">16</td>
+                    <td>Товарищество с ограниченной ответственностью "Real Estate Solution"</td>
+                    <td>170140008250</td>
+                    <td>10</td>
+                    <td nowrap="nowrap">23 679 694 565.84</td>
+                </tr>
+                                <tr data-id="24731">
+                    <td class="text-center">17</td>
+                    <td>ТОО "АБЗ плюс"</td>
+                    <td>010340000270</td>
+                    <td>13</td>
+                    <td nowrap="nowrap">22 440 473 410.00</td>
+                </tr>
+                                <tr data-id="432280">
+                    <td class="text-center">18</td>
+                    <td>ТОО "ГрадСтройСервис"</td>
+                    <td>151140003505</td>
+                    <td>106</td>
+                    <td nowrap="nowrap">21 761 629 262.38</td>
+                </tr>
+                                <tr data-id="55084">
+                    <td class="text-center">19</td>
+                    <td>ТОО "Alem Qurylys AQ"</td>
+                    <td>031240001439</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">20 038 100 258.32</td>
+                </tr>
+                                <tr data-id="241918">
+                    <td class="text-center">20</td>
+                    <td>ТОО фирма "В и К ЛТД"</td>
+                    <td>960740000529</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">19 862 510 827.10</td>
+                </tr>
+                                <tr data-id="95689">
+                    <td class="text-center">21</td>
+                    <td>ТОО "Казахдорстрой"</td>
+                    <td>050640000298</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">19 489 617 403.30</td>
+                </tr>
+                                <tr data-id="68989">
+                    <td class="text-center">22</td>
+                    <td>ТОО "КазМунайГаз-Аэро"</td>
+                    <td>100540013228</td>
+                    <td>360</td>
+                    <td nowrap="nowrap">18 535 117 523.96</td>
+                </tr>
+                                <tr data-id="8834">
+                    <td class="text-center">23</td>
+                    <td>РГП на ПХВ "Национальный центр экспертизы" КСЭК МЗ РК</td>
+                    <td>150740006678</td>
+                    <td>124</td>
+                    <td nowrap="nowrap">17 462 934 058.35</td>
+                </tr>
+                                <tr data-id="129055">
+                    <td class="text-center">24</td>
+                    <td>ТОО "Торговый Дом "Allur"</td>
+                    <td>121240019044</td>
+                    <td>323</td>
+                    <td nowrap="nowrap">17 440 204 522.00</td>
+                </tr>
+                                <tr data-id="7949">
+                    <td class="text-center">25</td>
+                    <td>ГКП на ПХВ "Городская недвижимость" акимата города Астана</td>
+                    <td>060240002033</td>
+                    <td>110</td>
+                    <td nowrap="nowrap">16 603 007 301.48</td>
+                </tr>
+                                <tr data-id="8099">
+                    <td class="text-center">26</td>
+                    <td>Республиканское государственное предприятие на праве хозяйственного ведения "Информационно-производственный центр" Министерства внутренних дел Республики Казахстан</td>
+                    <td>990440001531</td>
+                    <td>8</td>
+                    <td nowrap="nowrap">16 339 669 340.33</td>
+                </tr>
+                                <tr data-id="67242">
+                    <td class="text-center">27</td>
+                    <td>ТОО "КазЕвроСтрой"</td>
+                    <td>050940013378</td>
+                    <td>35</td>
+                    <td nowrap="nowrap">15 252 386 424.28</td>
+                </tr>
+                                <tr data-id="10364">
+                    <td class="text-center">28</td>
+                    <td>Республиканское государственное предприятие на праве хозяйственного ведения "Еңбек" учреждений уголовно-исполнительной (пенитенциарной) системы Комитета уголовно-исполнительной системы Министерства внутренних дел Республики Казахстан</td>
+                    <td>080740017519</td>
+                    <td>564</td>
+                    <td nowrap="nowrap">14 928 511 727.37</td>
+                </tr>
+                                <tr data-id="12147">
+                    <td class="text-center">29</td>
+                    <td>Некоммерческое акционерное общество "Евразийский национальный университет имени Л.Н.Гумилева"</td>
+                    <td>010140003594</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">14 726 293 505.00</td>
+                </tr>
+                                <tr data-id="115593">
+                    <td class="text-center">30</td>
+                    <td>ТОО "Казстройподряд"</td>
+                    <td>050540001531</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">14 398 080 055.63</td>
+                </tr>
+                                <tr data-id="19516">
+                    <td class="text-center">31</td>
+                    <td>Республиканское государственное казенное предприятие "Центр судебных экспертиз Министерства юстиции Республики Казахстан"</td>
+                    <td>071040011941</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">14 015 358 000.00</td>
+                </tr>
+                                <tr data-id="74818">
+                    <td class="text-center">32</td>
+                    <td>ТОО "Атырауинжстрой-АИС"</td>
+                    <td>010240004437</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">13 559 931 857.53</td>
+                </tr>
+                                <tr data-id="2958">
+                    <td class="text-center">33</td>
+                    <td>ТОО "Астана Тазалық"</td>
+                    <td>080940019334</td>
+                    <td>9</td>
+                    <td nowrap="nowrap">12 842 853 801.14</td>
+                </tr>
+                                <tr data-id="475283">
+                    <td class="text-center">34</td>
+                    <td>ТОО "QazTehna"</td>
+                    <td>190840008556</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">12 608 700 000.00</td>
+                </tr>
+                                <tr data-id="421629">
+                    <td class="text-center">35</td>
+                    <td>ТОО "BCS Construction"</td>
+                    <td>091240001846</td>
+                    <td>24</td>
+                    <td nowrap="nowrap">12 575 243 249.18</td>
+                </tr>
+                                <tr data-id="19052">
+                    <td class="text-center">36</td>
+                    <td>Республиканское государственное предприятие на праве хозяйственного ведения "Республиканская ветеринарная лаборатория" Комитета ветеринарного контроля и надзора Министерства сельского хозяйства Республики Казахстан</td>
+                    <td>030140001998</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">12 534 900 872.60</td>
+                </tr>
+                                <tr data-id="225249">
+                    <td class="text-center">37</td>
+                    <td>ТОО "Prime Source" (Прайм Сорс)</td>
+                    <td>071140019950</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">12 499 200 000.00</td>
+                </tr>
+                                <tr data-id="10430">
+                    <td class="text-center">38</td>
+                    <td>РГП "Казгидромет"</td>
+                    <td>990540002276</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">12 178 663 000.00</td>
+                </tr>
+                                <tr data-id="18179">
+                    <td class="text-center">39</td>
+                    <td>ТОО "АСТАНА-ЗЕЛЕНСТРОЙ"</td>
+                    <td>060240003537</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">12 146 739 999.98</td>
+                </tr>
+                                <tr data-id="91233">
+                    <td class="text-center">40</td>
+                    <td>ТОО "Integra Construction KZ"</td>
+                    <td>050840000334</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">11 267 905 382.28</td>
+                </tr>
+                                <tr data-id="11415">
+                    <td class="text-center">41</td>
+                    <td>ТОО "TSG Construction"</td>
+                    <td>010240010997</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">11 186 904 687.04</td>
+                </tr>
+                                <tr data-id="91014">
+                    <td class="text-center">42</td>
+                    <td>ТОО "Фирма "Азия"</td>
+                    <td>940240000011</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">11 141 975 186.44</td>
+                </tr>
+                                <tr data-id="66408">
+                    <td class="text-center">43</td>
+                    <td>ТОО "EC ENERGY Qazaqstan"</td>
+                    <td>020440002816</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">10 692 391 400.65</td>
+                </tr>
+                                <tr data-id="10465">
+                    <td class="text-center">44</td>
+                    <td>ТОО "ШЫГЫСЭНЕРГОТРЕЙД"</td>
+                    <td>040940000029</td>
+                    <td>1406</td>
+                    <td nowrap="nowrap">10 524 844 107.13</td>
+                </tr>
+                                <tr data-id="221100">
+                    <td class="text-center">45</td>
+                    <td>АО "Казахстанская компания по управлению электрическими сетями" (Кazakhstan Electricity Grid Operating Company) "KEGOC"</td>
+                    <td>970740000838</td>
+                    <td>8</td>
+                    <td nowrap="nowrap">10 128 193 914.27</td>
+                </tr>
+                                <tr data-id="48984">
+                    <td class="text-center">46</td>
+                    <td>ТОО "Вершина"</td>
+                    <td>970740002243</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">10 070 925 061.32</td>
+                </tr>
+                                <tr data-id="285244">
+                    <td class="text-center">47</td>
+                    <td>ТОО "Компания Гранит-Сервис"</td>
+                    <td>080640010964</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">9 899 323 000.00</td>
+                </tr>
+                                <tr data-id="4700">
+                    <td class="text-center">48</td>
+                    <td>НАО "КазНПУ им. Абая"</td>
+                    <td>031240004969</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">9 802 340 399.00</td>
+                </tr>
+                                <tr data-id="146409">
+                    <td class="text-center">49</td>
+                    <td>ТОО "СП "NEFT"</td>
+                    <td>050540006095</td>
+                    <td>7</td>
+                    <td nowrap="nowrap">9 711 593 684.02</td>
+                </tr>
+                                <tr data-id="30464">
+                    <td class="text-center">50</td>
+                    <td>ТОО "АЙКОМ Ltd."</td>
+                    <td>030440007501</td>
+                    <td>9</td>
+                    <td nowrap="nowrap">9 662 202 816.77</td>
+                </tr>
+                                <tr data-id="68191">
+                    <td class="text-center">51</td>
+                    <td>ТОО "Корпорация АҚ ордасы"</td>
+                    <td>060340003659</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">9 406 580 526.11</td>
+                </tr>
+                                <tr data-id="53115">
+                    <td class="text-center">52</td>
+                    <td>ТОО "Оңдасын Строй"</td>
+                    <td>060440009800</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">9 314 014 681.70</td>
+                </tr>
+                                <tr data-id="66466">
+                    <td class="text-center">53</td>
+                    <td>НАО "КазНИТУ"</td>
+                    <td>150140008602</td>
+                    <td>7</td>
+                    <td nowrap="nowrap">9 279 723 803.99</td>
+                </tr>
+                                <tr data-id="352394">
+                    <td class="text-center">54</td>
+                    <td>ТОО "PetroRetail"</td>
+                    <td>181040037076</td>
+                    <td>361</td>
+                    <td nowrap="nowrap">9 195 015 544.04</td>
+                </tr>
+                                <tr data-id="43503">
+                    <td class="text-center">55</td>
+                    <td>ТОО "Корпорация "Береке А"</td>
+                    <td>981040000510</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">9 083 800 130.99</td>
+                </tr>
+                                <tr data-id="99266">
+                    <td class="text-center">56</td>
+                    <td>ТОО "КазСтройСервис-7"</td>
+                    <td>021040000184</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">9 074 976 207.50</td>
+                </tr>
+                                <tr data-id="23766">
+                    <td class="text-center">57</td>
+                    <td>Товарищество с ограниченной ответственностью "АП-ИМПЭКС"</td>
+                    <td>030340003189</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">9 052 151 788.20</td>
+                </tr>
+                                <tr data-id="117108">
+                    <td class="text-center">58</td>
+                    <td>ТОО "Агидель-Ас"</td>
+                    <td>030140017390</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">9 051 090 461.34</td>
+                </tr>
+                                <tr data-id="36836">
+                    <td class="text-center">59</td>
+                    <td>ТОО "Альянс LTD"</td>
+                    <td>980740001739</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">8 785 322 126.16</td>
+                </tr>
+                                <tr data-id="29635">
+                    <td class="text-center">60</td>
+                    <td>ТОО фирма "Ай-Су Мелиорация"</td>
+                    <td>990940001133</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">8 723 497 570.47</td>
+                </tr>
+                                <tr data-id="61937">
+                    <td class="text-center">61</td>
+                    <td>ТОО "BEREKET-TK"</td>
+                    <td>040240005133</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">8 688 426 350.30</td>
+                </tr>
+                                <tr data-id="106755">
+                    <td class="text-center">62</td>
+                    <td>ТОО "Байсын-А"</td>
+                    <td>070340005757</td>
+                    <td>10</td>
+                    <td nowrap="nowrap">8 506 287 005.07</td>
+                </tr>
+                                <tr data-id="207357">
+                    <td class="text-center">63</td>
+                    <td>ТОО "Средазэнергомонтаж Павлодар"</td>
+                    <td>080940019037</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">8 316 523 191.84</td>
+                </tr>
+                                <tr data-id="16353">
+                    <td class="text-center">64</td>
+                    <td>АО "Национальный центр повышения квалификации "Өрлеу"</td>
+                    <td>120740006206</td>
+                    <td>44</td>
+                    <td nowrap="nowrap">8 264 413 548.00</td>
+                </tr>
+                                <tr data-id="25651">
+                    <td class="text-center">65</td>
+                    <td>ТОО "Мейір-М"</td>
+                    <td>060540010623</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">8 229 754 253.91</td>
+                </tr>
+                                <tr data-id="245263">
+                    <td class="text-center">66</td>
+                    <td>ТОО "УниверсалСтройСервис"</td>
+                    <td>040940024224</td>
+                    <td>30</td>
+                    <td nowrap="nowrap">8 198 490 767.50</td>
+                </tr>
+                                <tr data-id="30922">
+                    <td class="text-center">67</td>
+                    <td>АО "Казавиаспас"</td>
+                    <td>050440005787</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">8 172 470 010.43</td>
+                </tr>
+                                <tr data-id="226655">
+                    <td class="text-center">68</td>
+                    <td>ТОО "Turan ascent"</td>
+                    <td>090740007800</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">8 155 006 024.64</td>
+                </tr>
+                                <tr data-id="378392">
+                    <td class="text-center">69</td>
+                    <td>ТОО "Корпорация Бастау"</td>
+                    <td>041240002240</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">8 138 328 000.00</td>
+                </tr>
+                                <tr data-id="50447">
+                    <td class="text-center">70</td>
+                    <td>ТОО "TOLAGAI GLOBAL"</td>
+                    <td>010140002665</td>
+                    <td>10</td>
+                    <td nowrap="nowrap">7 999 080 326.19</td>
+                </tr>
+                                <tr data-id="38106">
+                    <td class="text-center">71</td>
+                    <td>НАО «КазНацЖенПУ»</td>
+                    <td>990240005438</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">7 862 325 667.07</td>
+                </tr>
+                                <tr data-id="7176">
+                    <td class="text-center">72</td>
+                    <td>ТОО "СемАЗ"</td>
+                    <td>060240015888</td>
+                    <td>140</td>
+                    <td nowrap="nowrap">7 751 695 385.66</td>
+                </tr>
+                                <tr data-id="11273">
+                    <td class="text-center">73</td>
+                    <td>Некоммерческое акционерное общество "Казахский агротехнический исследовательский университет имени Сакена Сейфуллина"</td>
+                    <td>070740004377</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">7 723 583 538.00</td>
+                </tr>
+                                <tr data-id="34252">
+                    <td class="text-center">74</td>
+                    <td>АО "Алматыинжстрой"</td>
+                    <td>950640000206</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">7 566 397 548.25</td>
+                </tr>
+                                <tr data-id="73331">
+                    <td class="text-center">75</td>
+                    <td>Товарищество с ограниченной ответственностью "АЗИЯЭНЕРГОПРОЕКТМОНТАЖ"</td>
+                    <td>050440009640</td>
+                    <td>5</td>
+                    <td nowrap="nowrap">7 441 183 946.64</td>
+                </tr>
+                                <tr data-id="85638">
+                    <td class="text-center">76</td>
+                    <td>ТОО "KAZ Intel Group"</td>
+                    <td>030340001192</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">7 431 706 127.70</td>
+                </tr>
+                                <tr data-id="130953">
+                    <td class="text-center">77</td>
+                    <td>ТОО "SHEBERBUILD"</td>
+                    <td>070240017648</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">7 151 564 709.86</td>
+                </tr>
+                                <tr data-id="73700">
+                    <td class="text-center">78</td>
+                    <td>ТОО "ДСК Приоритет"</td>
+                    <td>080940002042</td>
+                    <td>13</td>
+                    <td nowrap="nowrap">7 093 393 373.23</td>
+                </tr>
+                                <tr data-id="15899">
+                    <td class="text-center">79</td>
+                    <td>ТОО "ҚарағандыЖылуСбыт"</td>
+                    <td>061240003113</td>
+                    <td>637</td>
+                    <td nowrap="nowrap">7 032 686 320.27</td>
+                </tr>
+                                <tr data-id="181534">
+                    <td class="text-center">80</td>
+                    <td>АО "Қазтеміртранс"</td>
+                    <td>031040000572</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">7 014 553 056.00</td>
+                </tr>
+                                <tr data-id="42392">
+                    <td class="text-center">81</td>
+                    <td>ТОО "ПАВЛОДАРЖОЛДАРЫ"</td>
+                    <td>981240000745</td>
+                    <td>8</td>
+                    <td nowrap="nowrap">6 980 793 058.92</td>
+                </tr>
+                                <tr data-id="34924">
+                    <td class="text-center">82</td>
+                    <td>ТОО "Компания "АлматыДорСтрой"</td>
+                    <td>050140013221</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">6 879 520 749.70</td>
+                </tr>
+                                <tr data-id="17747">
+                    <td class="text-center">83</td>
+                    <td>ТОО "АЗА"</td>
+                    <td>920240000305</td>
+                    <td>11</td>
+                    <td nowrap="nowrap">6 623 251 252.41</td>
+                </tr>
+                                <tr data-id="107085">
+                    <td class="text-center">84</td>
+                    <td>ТОО "JANA KZ QURYLYS"</td>
+                    <td>030140000622</td>
+                    <td>11</td>
+                    <td nowrap="nowrap">6 578 489 921.62</td>
+                </tr>
+                                <tr data-id="16249">
+                    <td class="text-center">85</td>
+                    <td>Товарищество с ограниченной ответственностью "Қостанай жолдары"</td>
+                    <td>040840003426</td>
+                    <td>9</td>
+                    <td nowrap="nowrap">6 530 143 398.75</td>
+                </tr>
+                                <tr data-id="12115">
+                    <td class="text-center">86</td>
+                    <td>ГКП на праве хозяйственного ведения "Алматы тазалық" акимата города Алматы</td>
+                    <td>031040002509</td>
+                    <td>6</td>
+                    <td nowrap="nowrap">6 523 864 624.52</td>
+                </tr>
+                                <tr data-id="329892">
+                    <td class="text-center">87</td>
+                    <td>ТОО "Астана Энерго Монтаж НТ"</td>
+                    <td>080740009697</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">6 459 463 598.90</td>
+                </tr>
+                                <tr data-id="10954">
+                    <td class="text-center">88</td>
+                    <td>Республиканское государственное предприятие на праве хозяйственного ведения "Инженерно-технический центр Центральной избирательной комиссии Республики Казахстан"</td>
+                    <td>050840004139</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">6 434 478 697.07</td>
+                </tr>
+                                <tr data-id="1831">
+                    <td class="text-center">89</td>
+                    <td>АО "ЦЭФ"</td>
+                    <td>071140005693</td>
+                    <td>1416</td>
+                    <td nowrap="nowrap">6 156 811 622.31</td>
+                </tr>
+                                <tr data-id="34401">
+                    <td class="text-center">90</td>
+                    <td>ТОО "МКДСМ"</td>
+                    <td>940340000590</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">6 101 814 177.09</td>
+                </tr>
+                                <tr data-id="217872">
+                    <td class="text-center">91</td>
+                    <td>ТОО "Build Stroi"</td>
+                    <td>030640002786</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">6 042 321 783.71</td>
+                </tr>
+                                <tr data-id="8937">
+                    <td class="text-center">92</td>
+                    <td>ТОО "ПКФ ГОРДОРСТРОЙ"</td>
+                    <td>030640007340</td>
+                    <td>16</td>
+                    <td nowrap="nowrap">6 005 313 970.45</td>
+                </tr>
+                                <tr data-id="23056">
+                    <td class="text-center">93</td>
+                    <td>ТОО "Компания Энергодор"</td>
+                    <td>030740000614</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">5 997 199 999.84</td>
+                </tr>
+                                <tr data-id="432460">
+                    <td class="text-center">94</td>
+                    <td>ТОО "Life Stroy Invest"</td>
+                    <td>171040017278</td>
+                    <td>17</td>
+                    <td nowrap="nowrap">5 828 098 536.83</td>
+                </tr>
+                                <tr data-id="8219">
+                    <td class="text-center">95</td>
+                    <td>Государственное коммунальное предприятие на праве хозяйственного ведения "Дворец школьников" Управления образования города Алматы</td>
+                    <td>061140006520</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">5 802 162 038.00</td>
+                </tr>
+                                <tr data-id="69916">
+                    <td class="text-center">96</td>
+                    <td>Товарищество с ограниченной ответственностью "БатысАльянсСтрой"</td>
+                    <td>021040004147</td>
+                    <td>2</td>
+                    <td nowrap="nowrap">5 783 768 933.44</td>
+                </tr>
+                                <tr data-id="66539">
+                    <td class="text-center">97</td>
+                    <td>ТОО "Фирма "ЕЛАМАН"</td>
+                    <td>980840003481</td>
+                    <td>4</td>
+                    <td nowrap="nowrap">5 776 181 258.26</td>
+                </tr>
+                                <tr data-id="1836">
+                    <td class="text-center">98</td>
+                    <td>Некоммерческое акционерное общество "Национальный медицинский университет имени Төрегелді Шарманова"</td>
+                    <td>080940008218</td>
+                    <td>104</td>
+                    <td nowrap="nowrap">5 745 657 126.03</td>
+                </tr>
+                                <tr data-id="18169">
+                    <td class="text-center">99</td>
+                    <td>АО "ЦКБ"</td>
+                    <td>990340005977</td>
+                    <td>1</td>
+                    <td nowrap="nowrap">5 683 639 000.00</td>
+                </tr>
+                                <tr data-id="246863">
+                    <td class="text-center">100</td>
+                    <td>ТОО "Расчетно-финансовый центр по поддержке возобновляемых источников энергии"</td>
+                    <td>130840019312</td>
+                    <td>3</td>
+                    <td nowrap="nowrap">5 667 954 235.88</td>
+                </tr>
+                            </tbody>
+        </table>
+
+</body>
+</html>

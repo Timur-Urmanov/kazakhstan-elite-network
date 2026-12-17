@@ -1,0 +1,794 @@
+[
+ {
+  "data_id": 244944,
+  "supplier": "АО \"Фонд развития промышленности\"",
+  "contracts_all": 550,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "-3983118699.07",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 95689,
+  "supplier": "ТОО \"Казахдорстрой\"",
+  "contracts_all": 34,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "4082587281.17",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 55084,
+  "supplier": "ТОО \"Alem Qurylys AQ\"",
+  "contracts_all": 39,
+  "contracts_excess": -5,
+  "sum_excess_kzt": "-6098952133.23",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 26387,
+  "supplier": "АО \"НИТ\"",
+  "contracts_all": 27574,
+  "contracts_excess": -127,
+  "sum_excess_kzt": "-114980504.71",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 124932,
+  "supplier": "Некоммерческое акционерное общество «Государственная корпорация «Правительство для граждан»",
+  "contracts_all": 99591,
+  "contracts_excess": -3030,
+  "sum_excess_kzt": "-3523892255.21",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 17988,
+  "supplier": "ТОО \"КАЖсервис\"",
+  "contracts_all": 57,
+  "contracts_excess": -20,
+  "sum_excess_kzt": "1854025522.35",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 25994,
+  "supplier": "ТОО \"Мелиоратор\"",
+  "contracts_all": 155,
+  "contracts_excess": -14,
+  "sum_excess_kzt": "-5188172963.74",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 123714,
+  "supplier": "АО \"Павлодарский речной порт\"",
+  "contracts_all": 41,
+  "contracts_excess": -12,
+  "sum_excess_kzt": "-3758614360.63",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 74818,
+  "supplier": "ТОО \"Атырауинжстрой-АИС\"",
+  "contracts_all": 78,
+  "contracts_excess": -17,
+  "sum_excess_kzt": "-5681907548.32",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 16145,
+  "supplier": "ТОО \"Прогресс KZ\"",
+  "contracts_all": 66,
+  "contracts_excess": -14,
+  "sum_excess_kzt": "-8881517181.88",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 27921,
+  "supplier": "ТОО \"BCN Group\"",
+  "contracts_all": 32,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "1352675069.62",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 115593,
+  "supplier": "ТОО \"Казстройподряд\"",
+  "contracts_all": 68,
+  "contracts_excess": -13,
+  "sum_excess_kzt": "-176589955.20",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 69814,
+  "supplier": "ТОО \"Алем Транс Жол\"",
+  "contracts_all": 154,
+  "contracts_excess": -86,
+  "sum_excess_kzt": "-7058974857.16",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 129005,
+  "supplier": "ТОО \"Алия-Сервис\"",
+  "contracts_all": 64,
+  "contracts_excess": -6,
+  "sum_excess_kzt": "6149662980.40",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 65889,
+  "supplier": "ТОО \"АБК-Автодор НС\"",
+  "contracts_all": 34,
+  "contracts_excess": -5,
+  "sum_excess_kzt": "177794711.76",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 50447,
+  "supplier": "ТОО \"TOLAGAI GLOBAL\"",
+  "contracts_all": 63,
+  "contracts_excess": -25,
+  "sum_excess_kzt": "-8583910849.68",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 34609,
+  "supplier": "АО \"ЭЛМО\"",
+  "contracts_all": 143,
+  "contracts_excess": -17,
+  "sum_excess_kzt": "-2198014469.33",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 203128,
+  "supplier": "Автономная организация образования \"Назарбаев Интеллектуальные школы\"",
+  "contracts_all": 42,
+  "contracts_excess": -30,
+  "sum_excess_kzt": "-207594224.47",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 34252,
+  "supplier": "АО \"Алматыинжстрой\"",
+  "contracts_all": 57,
+  "contracts_excess": -11,
+  "sum_excess_kzt": "-4042002502.98",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 145832,
+  "supplier": "Автономная организация образования \"Назарбаев Университет\"",
+  "contracts_all": 76,
+  "contracts_excess": -59,
+  "sum_excess_kzt": "-131317116.81",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 30895,
+  "supplier": "АО \"QAZAQGAZ AIMAQ\"",
+  "contracts_all": 19328,
+  "contracts_excess": -9019,
+  "sum_excess_kzt": "-25793354557.33",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 89586,
+  "supplier": "АО \"АлЭС\"",
+  "contracts_all": 12,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "2753773086.01",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 10364,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Еңбек\" учреждений уголовно-исполнительной (пенитенциарной) системы Комитета уголовно-исполнительной системы Министерства внутренних дел Республики Казахстан",
+  "contracts_all": 7492,
+  "contracts_excess": -681,
+  "sum_excess_kzt": "-4051710608.53",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 64767,
+  "supplier": "ТОО \"Ақ жол құрылыс\"",
+  "contracts_all": 54,
+  "contracts_excess": -16,
+  "sum_excess_kzt": "-7698139587.38",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 12562,
+  "supplier": "РГП \"Больница МЦ УДП РК\"",
+  "contracts_all": 417,
+  "contracts_excess": -295,
+  "sum_excess_kzt": "-2185111633.31",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 23766,
+  "supplier": "Товарищество с ограниченной ответственностью \"АП-ИМПЭКС\"",
+  "contracts_all": 22,
+  "contracts_excess": -5,
+  "sum_excess_kzt": "4936660154.68",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 8099,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Информационно-производственный центр\" Министерства внутренних дел Республики Казахстан",
+  "contracts_all": 297,
+  "contracts_excess": -226,
+  "sum_excess_kzt": "-31489048474.53",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 8094,
+  "supplier": "РГКП \"ДРС\"",
+  "contracts_all": 9,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "95049600.00",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 165175,
+  "supplier": "КОМПАНИЯ B&A CONTRACTORS SA",
+  "contracts_all": 1,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "0.00",
+  "kind": "полное совпадение"
+ },
+ {
+  "data_id": 68989,
+  "supplier": "ТОО \"КазМунайГаз-Аэро\"",
+  "contracts_all": 2752,
+  "contracts_excess": -762,
+  "sum_excess_kzt": "-29073380631.18",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 10591,
+  "supplier": "АО \"Казахтелеком\"",
+  "contracts_all": 140490,
+  "contracts_excess": -5157,
+  "sum_excess_kzt": "-10154265867.17",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 2958,
+  "supplier": "ТОО \"Астана Тазалық\"",
+  "contracts_all": 122,
+  "contracts_excess": -40,
+  "sum_excess_kzt": "-11306505570.08",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 7949,
+  "supplier": "ГКП на ПХВ \"Городская недвижимость\" акимата города Астана",
+  "contracts_all": 828,
+  "contracts_excess": -136,
+  "sum_excess_kzt": "-17411897637.05",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 72951,
+  "supplier": "ТОО \"AK Construction Company\"",
+  "contracts_all": 20,
+  "contracts_excess": -6,
+  "sum_excess_kzt": "-13628335123.61",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 19052,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Республиканская ветеринарная лаборатория\" Комитета ветеринарного контроля и надзора Министерства сельского хозяйства Республики Казахстан",
+  "contracts_all": 61,
+  "contracts_excess": -44,
+  "sum_excess_kzt": "-15544946405.61",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 32909,
+  "supplier": "РГП \"Казводхоз\"",
+  "contracts_all": 34,
+  "contracts_excess": -10,
+  "sum_excess_kzt": "-9831276227.48",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 45120,
+  "supplier": "ТОО \"UNISERV\"",
+  "contracts_all": 14,
+  "contracts_excess": -4,
+  "sum_excess_kzt": "-9912608634.11",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 234977,
+  "supplier": "ТОО \"Saranda Building\" (Саранда Билдинг)",
+  "contracts_all": 2,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "0.00",
+  "kind": "полное совпадение"
+ },
+ {
+  "data_id": 8834,
+  "supplier": "РГП на ПХВ \"Национальный центр экспертизы\" КСЭК МЗ РК",
+  "contracts_all": 861,
+  "contracts_excess": -409,
+  "sum_excess_kzt": "-25051716197.16",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 34180,
+  "supplier": "ТОО \"СЕрВИС НС\"",
+  "contracts_all": 84,
+  "contracts_excess": -25,
+  "sum_excess_kzt": "-11153403159.92",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 91014,
+  "supplier": "ТОО \"Фирма \"Азия\"",
+  "contracts_all": 84,
+  "contracts_excess": -19,
+  "sum_excess_kzt": "-11965163681.36",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 15029,
+  "supplier": "ТОО \"САПА ҚҰРЫЛЫС 2007\"",
+  "contracts_all": 52,
+  "contracts_excess": -7,
+  "sum_excess_kzt": "-909558026.99",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 231666,
+  "supplier": "ТОО \"СП \"Сине Мидас Строй\"",
+  "contracts_all": 5,
+  "contracts_excess": -1,
+  "sum_excess_kzt": "-5606954914.40",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 67242,
+  "supplier": "ТОО \"КазЕвроСтрой\"",
+  "contracts_all": 191,
+  "contracts_excess": -61,
+  "sum_excess_kzt": "-12757735568.06",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 73561,
+  "supplier": "ТОО \"Казкомсервис\"",
+  "contracts_all": 21,
+  "contracts_excess": -8,
+  "sum_excess_kzt": "-5217705161.65",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 10430,
+  "supplier": "РГП \"Казгидромет\"",
+  "contracts_all": 825,
+  "contracts_excess": -653,
+  "sum_excess_kzt": "-19521029526.32",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 34924,
+  "supplier": "ТОО \"Компания \"АлматыДорСтрой\"",
+  "contracts_all": 74,
+  "contracts_excess": -47,
+  "sum_excess_kzt": "-10206108926.75",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 5956,
+  "supplier": "ТОО \"ОблШығысЖол\"",
+  "contracts_all": 61,
+  "contracts_excess": -7,
+  "sum_excess_kzt": "7521709060.87",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 18179,
+  "supplier": "ТОО \"АСТАНА-ЗЕЛЕНСТРОЙ\"",
+  "contracts_all": 107,
+  "contracts_excess": -61,
+  "sum_excess_kzt": "-10528429499.20",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 2197,
+  "supplier": "ТОО \"НС Система\"",
+  "contracts_all": 13,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "1027200657.19",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 19516,
+  "supplier": "Республиканское государственное казенное предприятие \"Центр судебных экспертиз Министерства юстиции Республики Казахстан\"",
+  "contracts_all": 10,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "-4706261583.08",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 6455,
+  "supplier": "РГКП \"Казавиалесоохрана\"",
+  "contracts_all": 11,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "-3145661000.00",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 1834,
+  "supplier": "ТОО \"Almaty Renovation\"",
+  "contracts_all": 9,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "0.00",
+  "kind": "полное совпадение"
+ },
+ {
+  "data_id": 12115,
+  "supplier": "ГКП на праве хозяйственного ведения \"Алматы тазалық\" акимата города Алматы",
+  "contracts_all": 118,
+  "contracts_excess": -30,
+  "sum_excess_kzt": "-7455562761.59",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 15529,
+  "supplier": "ТОО \"АССАНА-ДорСтрой\"",
+  "contracts_all": 75,
+  "contracts_excess": -37,
+  "sum_excess_kzt": "-14450615848.69",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 16249,
+  "supplier": "Товарищество с ограниченной ответственностью \"Қостанай жолдары\"",
+  "contracts_all": 169,
+  "contracts_excess": -75,
+  "sum_excess_kzt": "-21447286270.47",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 33399,
+  "supplier": "ТОО \"Отау-Строй\"",
+  "contracts_all": 77,
+  "contracts_excess": -38,
+  "sum_excess_kzt": "-1279979707.02",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 99519,
+  "supplier": "ТОО \"АСКАДИ\"",
+  "contracts_all": 19,
+  "contracts_excess": -9,
+  "sum_excess_kzt": "-10381937703.88",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 2201,
+  "supplier": "ТОО \"Алматытеплокоммунэнерго\"",
+  "contracts_all": 5,
+  "contracts_excess": -1,
+  "sum_excess_kzt": "-1075200.00",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 43503,
+  "supplier": "ТОО \"Корпорация \"Береке А\"",
+  "contracts_all": 56,
+  "contracts_excess": -16,
+  "sum_excess_kzt": "-4098799246.72",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 50724,
+  "supplier": "ТОО \"Корпорация \"Атамура\"",
+  "contracts_all": 3502,
+  "contracts_excess": -761,
+  "sum_excess_kzt": "-27843528146.00",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 30128,
+  "supplier": "ТОО \"Караганды жолдары\"",
+  "contracts_all": 72,
+  "contracts_excess": -41,
+  "sum_excess_kzt": "-9185782843.86",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 115665,
+  "supplier": "Астанинский Филиал Компании \"B & A Contractors SA\" (Би & Эй Контракторс СА)",
+  "contracts_all": 4,
+  "contracts_excess": -3,
+  "sum_excess_kzt": "-27023740.80",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 30857,
+  "supplier": "ТОО \"Кокшетау Жолдары\"",
+  "contracts_all": 190,
+  "contracts_excess": -117,
+  "sum_excess_kzt": "-19401154137.11",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 91233,
+  "supplier": "ТОО \"Integra Construction KZ\"",
+  "contracts_all": 39,
+  "contracts_excess": -27,
+  "sum_excess_kzt": "-510422288.76",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 123187,
+  "supplier": "ТОО \"Транс Азия Констракшн\"",
+  "contracts_all": 13,
+  "contracts_excess": -4,
+  "sum_excess_kzt": "390982353.46",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 97698,
+  "supplier": "ТОО \"АСТАНАИНЖКОМСТРОЙ\"",
+  "contracts_all": 37,
+  "contracts_excess": -11,
+  "sum_excess_kzt": "-10978996767.40",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 54266,
+  "supplier": "Товарищество с ограниченной ответственностью \"Кокшетауавтодор\"",
+  "contracts_all": 37,
+  "contracts_excess": -18,
+  "sum_excess_kzt": "-3551236957.98",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 56808,
+  "supplier": "Товарищество с ограниченной ответственностью \"Алматыкітап баспасы\"",
+  "contracts_all": 5584,
+  "contracts_excess": -2396,
+  "sum_excess_kzt": "-34130787025.67",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 88690,
+  "supplier": "ТОО \"AN Groups\"",
+  "contracts_all": 77,
+  "contracts_excess": -29,
+  "sum_excess_kzt": "-15067937163.18",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 146409,
+  "supplier": "ТОО \"СП \"NEFT\"",
+  "contracts_all": 74,
+  "contracts_excess": -33,
+  "sum_excess_kzt": "-13693725661.04",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 70131,
+  "supplier": "ТОО \"ТАРАЗСТРОЙ-2004\"",
+  "contracts_all": 44,
+  "contracts_excess": -17,
+  "sum_excess_kzt": "-9157218150.92",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 25651,
+  "supplier": "ТОО \"Мейір-М\"",
+  "contracts_all": 36,
+  "contracts_excess": -16,
+  "sum_excess_kzt": "-8750714054.21",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 10115,
+  "supplier": "ТОО \"Бекболатовтар курылыс компаниясы\"",
+  "contracts_all": 14,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "3649791796.87",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 24731,
+  "supplier": "ТОО \"АБЗ плюс\"",
+  "contracts_all": 71,
+  "contracts_excess": -15,
+  "sum_excess_kzt": "-3883599196.56",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 12147,
+  "supplier": "Некоммерческое акционерное общество \"Евразийский национальный университет имени Л.Н.Гумилева\"",
+  "contracts_all": 99,
+  "contracts_excess": -81,
+  "sum_excess_kzt": "-18122915146.27",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 85436,
+  "supplier": "ТОО \"Актобе-Саулет\"",
+  "contracts_all": 29,
+  "contracts_excess": 5,
+  "sum_excess_kzt": "-1042110728.59",
+  "kind": "в годах больше договоров"
+ },
+ {
+  "data_id": 62186,
+  "supplier": "ТОО \"Алтын Констракшн\"",
+  "contracts_all": 24,
+  "contracts_excess": 8,
+  "sum_excess_kzt": "5030857405.98",
+  "kind": "в годах больше договоров"
+ },
+ {
+  "data_id": 59880,
+  "supplier": "ТОО \"СарыаркаАвтоПром\"",
+  "contracts_all": 1626,
+  "contracts_excess": -661,
+  "sum_excess_kzt": "-19887254931.73",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 23056,
+  "supplier": "ТОО \"Компания Энергодор\"",
+  "contracts_all": 15,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "3082084800.00",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 968481,
+  "supplier": "China Great Wall Industry Corporation",
+  "contracts_all": 1,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "0.00",
+  "kind": "полное совпадение"
+ },
+ {
+  "data_id": 421629,
+  "supplier": "ТОО \"BCS Construction\"",
+  "contracts_all": 42,
+  "contracts_excess": 4,
+  "sum_excess_kzt": "1988801766.80",
+  "kind": "в годах больше договоров"
+ },
+ {
+  "data_id": 13150,
+  "supplier": "ТОО \"А.Р.Т. -Құрылыс\"",
+  "contracts_all": 28,
+  "contracts_excess": 9,
+  "sum_excess_kzt": "6747353767.00",
+  "kind": "в годах больше договоров"
+ },
+ {
+  "data_id": 52831,
+  "supplier": "ТОО \"ЖОЛ\"",
+  "contracts_all": 26,
+  "contracts_excess": -11,
+  "sum_excess_kzt": "-3976508944.37",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 24997,
+  "supplier": "ТОО \"СМЭУ АСТАНА\"",
+  "contracts_all": 37,
+  "contracts_excess": -28,
+  "sum_excess_kzt": "-8669913864.83",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 36836,
+  "supplier": "ТОО \"Альянс LTD\"",
+  "contracts_all": 28,
+  "contracts_excess": -11,
+  "sum_excess_kzt": "-17537224432.80",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 29635,
+  "supplier": "ТОО фирма \"Ай-Су Мелиорация\"",
+  "contracts_all": 48,
+  "contracts_excess": 0,
+  "sum_excess_kzt": "1436434824.49",
+  "kind": "договоров поровну, сумма другая"
+ },
+ {
+  "data_id": 10465,
+  "supplier": "ТОО \"ШЫГЫСЭНЕРГОТРЕЙД\"",
+  "contracts_all": 11389,
+  "contracts_excess": -1883,
+  "sum_excess_kzt": "-5157863951.95",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 66408,
+  "supplier": "ТОО \"EC ENERGY Qazaqstan\"",
+  "contracts_all": 21,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "-21936825287.95",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 8937,
+  "supplier": "ТОО \"ПКФ ГОРДОРСТРОЙ\"",
+  "contracts_all": 156,
+  "contracts_excess": -72,
+  "sum_excess_kzt": "-21480448803.89",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 65398,
+  "supplier": "ТОО \"Производственная компания \"Шымкентдорстрой\"",
+  "contracts_all": 56,
+  "contracts_excess": -34,
+  "sum_excess_kzt": "-4228669507.07",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 108372,
+  "supplier": "ТОО \"Сарыагаш-Аман\"",
+  "contracts_all": 18,
+  "contracts_excess": -9,
+  "sum_excess_kzt": "-20228937257.70",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 374127,
+  "supplier": "ТОО \"Каратас Майнинг\"",
+  "contracts_all": 6,
+  "contracts_excess": -2,
+  "sum_excess_kzt": "-22898909990.15",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 17747,
+  "supplier": "ТОО \"АЗА\"",
+  "contracts_all": 78,
+  "contracts_excess": -22,
+  "sum_excess_kzt": "-27318729966.21",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 73331,
+  "supplier": "Товарищество с ограниченной ответственностью \"АЗИЯЭНЕРГОПРОЕКТМОНТАЖ\"",
+  "contracts_all": 52,
+  "contracts_excess": -16,
+  "sum_excess_kzt": "2312677468.45",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 117108,
+  "supplier": "ТОО \"Агидель-Ас\"",
+  "contracts_all": 13,
+  "contracts_excess": -1,
+  "sum_excess_kzt": "1870910183.23",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 19843,
+  "supplier": "ТОО \"Семей жолдары\"",
+  "contracts_all": 74,
+  "contracts_excess": -56,
+  "sum_excess_kzt": "-34563348397.59",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ },
+ {
+  "data_id": 247058,
+  "supplier": "ТОО \"Караганда-Автодор\"",
+  "contracts_all": 15,
+  "contracts_excess": -6,
+  "sum_excess_kzt": "2119312376.26",
+  "kind": "в годах больше сумма"
+ },
+ {
+  "data_id": 15222,
+  "supplier": "АО \"ДСУ-13\"",
+  "contracts_all": 64,
+  "contracts_excess": -34,
+  "sum_excess_kzt": "-10573330068.23",
+  "kind": "в годах меньше: не все годы вошли в сотню"
+ }
+]
