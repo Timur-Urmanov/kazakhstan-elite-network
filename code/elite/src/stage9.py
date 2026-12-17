@@ -19,13 +19,13 @@ def origin_registry():
     R={x["name"]:x for x in L("capital_registry")};F={x["name"]:x for x in L("capital_first_money")};N9={r[0]:r for r in ORIGIN9};I={x["name"]:x for x in L("initial_capital")};out=[]
     for n in NAMES:
         r,f,q=R[n],F.get(n,{}),N9.get(n);g=lambda i:q[i] if q else None
-        money=f.get("first_money") if f.get("kind") not in ("не описано","продажа крупного актива") else None;money=money or g(4);biz=f.get("first_business") or r["first_business"] or g(2);year=f.get("first_year") or g(3);asset=r["first_major_asset"]
+        money=f.get("first_money") if f.get("kind") not in ("не описано","продажа крупного актива") else None;money=None if (money or "").startswith("не описаны") else money;money=money or g(4);biz=f.get("first_business") or r["first_business"] or g(2);year=f.get("first_year") or g(3);asset=r["first_major_asset"]
         kind=f.get("kind") if f.get("kind") not in (None,"не описано") else g(5) if g(5) and g(5)!="не описано" else None
         state="; ".join(x for x in (r["privatisation"] and "приватизация: "+r["privatisation"],r["state_contracts"] and "заказы: "+r["state_contracts"],r["state_aid"] and "помощь: "+r["state_aid"]) if x) or None
         lvl="1. описаны первые деньги" if money and kind!="наёмная работа" else "2. известно первое дело" if biz else "3. известен только первый крупный актив" if asset else "4. известны только другие обстоятельства" if state or r["partners"] or r["inheritance"] or f or q else "5. в прочитанных источниках не найдено"
         src=sorted(set(r["source_ids"])|set(f.get("source_ids",[]))|set((g(7) or "").split()));missing=[a for a,b in (("первые деньги",money),("первое дело",biz),("год начала",year),("первый крупный актив",asset)) if not b]
         own=f.get("level") if money and f.get("first_money") else (q[6] if q else f.get("level") or (I.get(n,{}).get("level") if biz or asset else None))
-        out.append(dict(name=n,first_listed=FIRST[n],last_listed=LAST[n],peak_usd_m=max(ANNUAL[y].get(n,0) for y in YRS),degree=lvl,before_business=f.get("before_business") or g(1),first_business=biz,start_year=year,first_money=money,kind=kind,first_major_asset=asset,state_resource=state,inheritance=r["inheritance"] or (kind if kind and kind.startswith("наследование") else None),loan=f.get("loan"),source_level=own or "нет сведений",primary_document=False,missing=missing,source_ids=src,new_this_iteration=n in N9))
+        out.append(dict(name=n,first_listed=FIRST[n],last_listed=LAST[n],peak_usd_m=max(ANNUAL[y].get(n,0) for y in YRS),degree=lvl,before_business=f.get("before_business") or g(1),first_business=biz,start_year=year,first_money=money,kind=kind,first_major_asset=asset,state_resource=state,inheritance=r["inheritance"] or (kind if kind and kind.startswith("наследование") else None),loan=f.get("loan"),source_level=own if own not in (None,"нет сведений") else "пресса или справка" if src and (biz or asset) else "нет сведений",primary_document=False,missing=missing,source_ids=src,new_this_iteration=n in N9))
     return out
 def origin_summary(R):
     T=sum(x["peak_usd_m"] for x in R);c=Counter(x["degree"] for x in R);now=ANNUAL[2026];W=sum(now.values());k=Counter((x["kind"] or "").split(",")[0].split(":")[0].split(";")[0] for x in R if x["kind"])
@@ -35,6 +35,7 @@ def origin_summary(R):
 # ---------- 2. сделки
 STATE_T={"Государство","Минфин","Самрук-Қазына","КазМунайГаз"};PROXY={"Halyk Bank":["Т. Кулибаев","Д. Кулибаева"],"Казкоммерцбанк":["Субханбердин"],"Kazakhmys PLC":["Вл. Ким"]};FOREIGN={"Baring Vostok","UniCredit"}
 REVIEWED={("Jusan / Alatau City Bank","2025-07"),("Kcell (KC Holding)","2025-10"),("Kcell (KC Holding)","2026-04"),("Корпорация Казахмыс","2025-12-05"),("Казахтелеком","2024-12"),("Меломан-Марвин","2025"),("Unit Telecom","2025-08"),("Unit Telecom","2026-08-03"),("Казфосфат","2021-05-25")}   # уже были в реестре и названы в тех же обзорах Forbes
+NO_MOVE=re.compile("дальнейшее не найдено|стоимость не раскрыта|итог не прочитан")
 def deals():
     """Одна строка — одна сделка с активом: все продавцы и все покупатели вместе."""
     D=[];m=defaultdict(lambda:[[],[],set()])
@@ -50,7 +51,7 @@ def deals():
     for (a,d),(s,b,q) in m.items():
         bb=[p for x in b for p in PROXY.get(x,[x])];c=U if any(x in FIRST for x in bb) else G if set(b)&STATE_T else I if set(b)&FOREIGN else O;add(d,a,"",s,b,c,None,sorted(q),"реестр прежних версий")
     for a,b,c,d,e,f,s,x in ASSETS8:
-        if s=="реестр": continue
+        if s=="реестр" or NO_MOVE.search(c): continue      # перехода собственности источник не подтверждает
         if a=="Нуриева" and "Казкоммерцбанка" in b:      # тот же покупатель и тот же банк в 2015 году: одна сделка
             d0=next(x for x in D if x["asset"]=="Казкоммерцбанк" and x["date"]=="2015");d0["sellers"].append(a);d0["sellers_listed"].append(a);d0["any_seller_left"]=True;d0["source_ids"]=sorted(set(d0["source_ids"])|set(s.split()));continue
         cls=N if not e else U if f else G if e=="государство" else O
@@ -213,8 +214,9 @@ def ols(X,y,names,cl):
     k=len(G_);V=A@sum(np.outer(g,g) for g in G_.values())@A*k/(k-1);s=np.sqrt(np.diag(V));return dict(n=len(y),clusters=k,terms=[dict(term=t,coef=round(float(c),4),se=round(float(q),4),p=round(float(2*stats.norm.sf(abs(c/q))),4)) for t,c,q in zip(names,b,s)])
 def lagged(Y):
     """Что идёт раньше: связь → рост размера или размер → новая связь."""
-    D={(r["name"],r["year"]):r for r in Y};yr=YRS[:-1];dm=lambda y:[float(y==k) for k in yr[1:]];out=[]
+    D={(r["name"],r["year"]):r for r in Y};out=[]
     for h in (1,3):
+        yr=[y for y in YRS[:-1] if y+h<=YRS[-2]];dm=lambda y:[float(y==k) for k in yr[1:]]
         q=[(r,D[r["name"],r["year"]+h]) for r in Y if (r["name"],r["year"]+h) in D];m=ols([[1,r["link_broad"],r["log_ratio"],r["veteran"]]+dm(r["year"]) for r,_ in q],[s["log_ratio"]-r["log_ratio"] for r,s in q],["константа",KP,KW,KV]+[f"год {k}" for k in yr[1:]],[r["name"] for r,_ in q]);out.append(dict(model=f"связь в году t → рост размера за {h} г., только оставшиеся в списке",n=m["n"],clusters=m["clusters"],terms=m["terms"][1:4]))
     ev=[(r,D[r["name"],r["year"]+1]["link_broad"]) for r in Y if not r["link_broad"] and (r["name"],r["year"]+1) in D];m=S8.logit([[1,r["log_ratio"]] for r,_ in ev],[float(x) for _,x in ev],["константа",KW],[r["name"] for r,_ in ev],ridge=1e-4);out.append(dict(model="размер в году t → новая связь к году t+1, среди тех, у кого связи нет",n=m["n"],events=m["events"],clusters=m["clusters"],terms=m["terms"][1:]));return out
 def link_changes(Y):
@@ -272,7 +274,7 @@ def main():
     g,e,C=dynamic_groups();save("groups_by_date",g);save("groups_by_date_events",e);a,b=group_comparison(C);save("groups_by_date_comparison",a);save("groups_by_date_pairs",b)
     Y=S8.person_years();md=mediation(Y);lg=lagged(Y);lc=link_changes(Y);pb=placebo(Y);ev=confounding(Y);c1=lambda x:str(x).replace(".",",");t=lg[0]["terms"][0];t3=lg[1]["terms"][0];z=lg[2]["terms"][0]
     save("causal_mediation",md);save("causal_mediation_no_interaction",mediation(Y,interaction=False));save("causal_lagged",lg);save("causal_link_changes",lc);save("causal_placebo",pb);save("causal_confounding",ev);save("causal_selection_simulation",collider());save("causal_models",[dict(id=a,name=b,arrows=c,meaning=d,prediction=e) for a,b,c,d,e in MODELS])
-    save("causal_testability",testability(dict(grow=f'прирост логарифма размера: {c1(round(t["coef"],2))} за год (p = {c1(round(t["p"],2))}), {c1(round(t3["coef"],2))} за три года (p = {c1(round(t3["p"],3))}); ответа нет',gain=f'крупные получают связь чаще: отношение шансов {c1(z["odds_ratio"])}, но новых связей всего {lg[2]["events"]}, четыре из них — одна программа помощи банкам',plac=f'выходы среди тех, у кого связь появится или найдётся позже: {pb["future_linked"][0]} из {pb["future_linked"][1]}, у остальных {pb["never_linked"][0]} из {pb["never_linked"][1]}',ev=f'без поправок — {c1(ev[0]["e_value"])}, для границы интервала {c1(ev[0]["e_value_ci"])}')))
+    save("causal_testability",testability(dict(grow=f'прирост логарифма размера: {c1(round(t["coef"],2))} за год (p = {c1(round(t["p"],2))}), {c1(round(t3["coef"],2))} за три года (p = {c1(round(t3["p"],3))}); ответа нет',gain=f'крупные получают связь чаще: отношение шансов {c1(round(z["odds_ratio"],1))}, но новых связей всего {lg[2]["events"]}, четыре из них — одна программа помощи банкам',plac=f'выходы среди тех, у кого связь появится или найдётся позже: {pb["future_linked"][0]} из {pb["future_linked"][1]}, у остальных {pb["never_linked"][0]} из {pb["never_linked"][1]}',ev=f'без поправок — {c1(ev[0]["e_value"])}, для границы интервала {c1(ev[0]["e_value_ci"])}')))
     save("sources_v7_3",[dict(id=k,**v) for k,v in SRC9.items()]);save("not_read",[dict(source=a,why=b) for a,b in NOT_READ])
     save("data_dictionary_v7",[dict(table=t,meaning=m,rows=len(L(t)),fields=sorted({k for r in L(t) for k in r}) if isinstance(L(t),list) else sorted(L(t))) for t,m in TABLES.items() if t!="data_dictionary_v7"])
 if __name__=="__main__": main();print("этап 9 готов")

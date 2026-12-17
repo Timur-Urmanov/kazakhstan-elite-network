@@ -41,7 +41,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -121,7 +121,7 @@
   "state_resource": "помощь: Bank RBK, 2017",
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -385,7 +385,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -836,7 +836,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -863,7 +863,7 @@
   "state_resource": "приватизация: КБТУ; помощь: Halyk Bank, 2009",
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -1181,7 +1181,7 @@
   "state_resource": "помощь: АТФ Банк, 2017",
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -1308,7 +1308,7 @@
   "before_business": null,
   "first_business": "наёмная работа в Coalco, «КазТрансГазе»",
   "start_year": "2000-е",
-  "first_money": "не описаны; в 2011 году купил Орский НПЗ у «Русснефти»",
+  "first_money": null,
   "kind": "наёмная работа",
   "first_major_asset": null,
   "state_resource": null,
@@ -1317,6 +1317,7 @@
   "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
+   "первые деньги",
    "первый крупный актив"
   ],
   "source_ids": [
@@ -1758,7 +1759,7 @@
   "state_resource": "заказы: Астана LRT, 2017; помощь: Allur, 2016; Лаврентьев, 2023",
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -2076,7 +2077,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -2208,7 +2209,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -2235,7 +2236,7 @@
   "state_resource": null,
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",
@@ -2890,7 +2891,7 @@
   "state_resource": "заказы: КТЖ, 2017; помощь: Halyk Bank, 2009",
   "inheritance": null,
   "loan": null,
-  "source_level": "нет сведений",
+  "source_level": "пресса или справка",
   "primary_document": false,
   "missing": [
    "первые деньги",

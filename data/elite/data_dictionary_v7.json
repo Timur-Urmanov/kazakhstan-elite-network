@@ -688,7 +688,7 @@
  {
   "table": "asset_deals",
   "meaning": "Все найденные сделки с активами участников, одна строка — одна сделка",
-  "rows": 101,
+  "rows": 95,
   "fields": [
    "any_seller_left",
    "asset",

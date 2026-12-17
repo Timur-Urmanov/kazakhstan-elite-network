@@ -13,15 +13,16 @@ tr = {f'{x["from_state"]}|{x["to_state"]}':x["share"] for x in L("transitions") 
 keep = [dict(year=y,n=ln[y]["present"],people=ln[y]["present_share"],capital=ln[y]["capital_share"],groups=gr[y]["present"]) for y in sorted(ln)]
 LK = {x["name"]:x["likely_reason"] for x in L("former_assets_summary")["explained"]}; AS = L("former_assets"); SM = L("former_assets_summary"); SRCX = {s["id"]:(s["publisher"],s["url"]) for s in L("sources_v7")}; XM = {m["model"]:{t["term"]:t for t in m["terms"]} for m in L("exit_models")}; lt = "связь с властью, широкое определение"; sz = "размер: log(состояние / порог)"
 MD = [["Связь с властью, без поправок",XM["только связь с властью"][lt]["odds_ratio"],XM["только связь с властью"][lt]["p"]],["Связь с властью при одинаковом размере и стаже",XM["размер, стаж и связь с властью"][lt]["odds_ratio"],XM["размер, стаж и связь с властью"][lt]["p"]],["Состояние больше в 2,7 раза",XM["только размер"][sz]["odds_ratio"],XM["только размер"][sz]["p"]]]
-D = dict(cc=[{k:x[k] for k in ("unit","year","hhi","gini","top5","top10")} for x in L("concentration_by_year")],md=MD,ms=L("exit_by_size"),**{"as":[dict({k:a[k] for k in ("name","asset","event","date","to")},src=[SRCX.get(s) for s in a["source_ids"]]) for a in AS]},keep=keep,tr=tr,hz=[h for k in ("топ-5","6–10","11–25","26–50") for h in HZ if h["level"]==k],pt=[{k:v for k,v in x.items() if k!="linked_names"} for x in PT],tj=L("trajectories"),fm=[{k:x[k] for k in ("name","first_confirmed","last_confirmed","last_usd_m","reason","reason_detail","capital_after_exit")}|{"likely":LK.get(x["name"])} for x in FM],hyp=HYP,id=L("identifiability"))
+D = dict(cc=[{k:x[k] for k in ("unit","year","hhi","gini","top5","top10")} for x in L("concentration_by_year")],md=MD,ms=L("exit_by_size"),keep=keep,tr=tr,hz=[h for k in ("топ-5","6–10","11–25","26–50") for h in HZ if h["level"]==k],pt=[{k:v for k,v in x.items() if k!="linked_names"} for x in PT],rc=L("recipient_shares"),rd=[x for x in L("recipient_detection") if x["sample"].startswith("все")],dl=[{k:d[k] for k in ("date","asset","stake","sellers","buyers","recipient","price")} for d in L("asset_deals") if d["sellers_listed"]],os={k:v for k,v in L("origin_summary").items() if k in ("by_degree","names","capital_2026_with_first_money")},og=[{k:x[k] for k in ("name","degree","before_business","first_business","start_year","first_money","first_major_asset","state_resource","inheritance","source_level")} for x in L("origin_registry")],cm=L("causal_models"),ct=L("causal_testability"),me=L("causal_mediation"),ot={k:v for k,v in L("ownership_tests").items() if k in ("to_state_after_2022","to_state_before_2022","fisher_p","family_share")},tj=L("trajectories"),fm=[{k:x[k] for k in ("name","first_confirmed","last_confirmed","last_usd_m","reason","reason_detail","capital_after_exit")}|{"likely":LK.get(x["name"])} for x in FM],hyp=HYP,id=L("identifiability"))
 J = json.dumps(D,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")
 for a,b in (("v7.html","index.html"),("v7_cards.html","cards.html")):
-    os.makedirs(f"{DOCS}/v7",exist_ok=True); open(f"{DOCS}/v7/{b}","w").write(open(f"{PAGE}/{a}").read().replace("__DATA__",J).replace("__ASN__",str(SM["assets"])).replace("__ASP__",str(SM["people"])).replace("__ASK__",str(SM["with_known_recipient"])).replace("__ASL__",str(SM["to_list_members"])).replace("__NEAR__",str(FS["unknown_reason_near_threshold"])))
+    os.makedirs(f"{DOCS}/v7",exist_ok=True); open(f"{DOCS}/v7/{b}","w").write(open(f"{PAGE}/{a}").read().replace("__DATA__",J).replace("__NEAR__",str(FS["unknown_reason_near_threshold"])))
 os.makedirs(OUT,exist_ok=True); W = lambda n,t: open(f"{OUT}/{n}","w").write(t)
 tb = lambda H,R: "| "+" | ".join(H)+" |\n|"+"---|"*len(H)+"\n"+"".join("| "+" | ".join(str(c) for c in r)+" |\n" for r in R)
 V = list(dict.fromkeys(x["variant"] for x in PT)); last = {v:[x for x in PT if x["variant"]==v] for v in V}; T = L("tie_timing_2013"); BD = L("political_bounds"); bef = [x for x in T if x["timing_2013"]=="до"]
 unit50 = [x for x in L("yearly_stability") if x["unit"]=="строка" and x["depth"]==50]; order = {}
 for x in O: order.setdefault(x["order"],[]).append(x)
+RA=L("recipient_shares")[0];RD2=next(x["corrected_share"] for x in L("recipient_detection") if x["sample"].startswith("все") and x["ratio"]==2);OD={k[0]:v for k,v in L("origin_summary")["by_degree"].items()};OT=L("ownership_tests")
 W("SUMMARY.md",f'''# Кто удерживает капитал в Казахстане, 2013–2026
 
 Краткий отчёт. Рабочая версия 7, 17.12.2026. Независимой проверки ещё не было.
@@ -40,9 +41,17 @@ W("SUMMARY.md",f'''# Кто удерживает капитал в Казахс�
 - **Внизу выпадают из-за колебаний оценок, наверху обычные колебания выход не объясняют.** Там вероятнее отдельные события: продажа, банкротство, следствие, правило рейтинга.
 - **Исключение ли Казахстан, пока неизвестно.** Найденные данные по России и Украине слишком разные.
 
+## Что добавила третья итерация
+Только Казахстан, подробности — в [отчёте](ITERATION_3.md) и [причинных моделях](CAUSAL_MODELS.md).
+
+- **«7 из 10» не подтвердилось как общее правило.** В выборке из {RA["deals"]} сделок активы получили участники рейтингов в {RA["to_listed"]} случаях из {RA["known"]}, где получатель известен. С учётом неизвестных получателей доля от {pc(RA["bound_low"],0)} до {pc(RA["bound_high"],0)}, а если сделки внутри рейтинга замечают вдвое чаще — около {pc(RD2,0)}.
+- **О начале капитала известно мало.** Первые деньги описаны у {OD["1"]} из 127 имён, у {OD["5"]} не найдено ничего. Первичных документов нет.
+- **После 2022 года среди найденных сделок больше переходов к государству:** {OT["to_state_after_2022"][0]} из {OT["to_state_after_2022"][1]} найденных продаж против {OT["to_state_before_2022"][0]} из {OT["to_state_before_2022"][1]} раньше. Выборка мала, p = {num(round(OT["fisher_p"],2))}.
+- **Размер капитала может быть и посредником, и общей причиной.** Обе модели дают одинаковые уравнения, и по нашим данным их не различить.
+
 ## Чего мы не знаем
 - Почему ушли {FS['by_reason']['неизвестно']} из {FS['people']} бывших участников. Выход из списка не значит, что капитал потерян.
-- Откуда взялись первые деньги у большинства. Первые деньги описаны у {L('capital_first_money_summary')['first_money_described']} из {len(CR)}, в основном со слов самих участников.
+- Откуда взялись первые деньги у большинства. Они описаны у {OD["1"]} из 127, в основном со слов самих участников.
 - Какой шанс попасть в этот список у обычного человека. По списку богатых это вычислить нельзя.
 
 Связь, сделка или родство не доказывают нарушения, зависимости или общего контроля.

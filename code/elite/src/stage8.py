@@ -135,5 +135,4 @@ def main():
     save("concentration_by_year",yearly());save("turnover_by_year",turnover());save("group_stability",group_stability());Y=person_years();save("exit_models",models(Y)+[dict(x,model="2013 → 2026: "+x["model"]) for x in cohort_2013()]);save("exit_by_size",mechanical(Y));save("comparison",comparison())
     a,s=akims();save("akims",a);save("akims_summary",s);o,s=origins();save("capital_first_money",o);save("capital_first_money_summary",s);f,s=former_assets();save("former_assets",f);save("former_assets_summary",s);save("listed_2012",listed_2012())
     save("education_additions",[dict(name=n,institution=i,year=y,source_ids=[q]) for n,i,y,q in EDU8]);save("global_forbes_fragments",[dict(year=y,name=n,usd_m=v,source_ids=[q]) for y,n,v,q in GLOBAL8]);save("sources_v7",[dict(id=k,**v) for k,v in SRC8.items()]);manifest()
-    save("data_dictionary_v7",[dict(table=t,meaning=m,rows=len(L(t)),fields=sorted({k for r in L(t) for k in r}) if isinstance(L(t),list) else sorted(L(t))) for t,m in TABLES.items() if t!="data_dictionary_v7"])
 if __name__=="__main__": main();print("этап 8 готов")
