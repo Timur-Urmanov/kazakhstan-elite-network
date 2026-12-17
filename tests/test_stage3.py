@@ -60,5 +60,5 @@ def test_missing_pools_share_one_universe():
 def test_same_degree_models_show_no_excess():
     q = [v["same_degrees"] for v in L("null_models")["links"].values()]; assert len(q)==16 and sum(v["informative"] for v in q)==15 and all(v["p_holm"]>.05 for v in q)
 def test_versions_kept():
-    for v in ("v1","v2","v3"): assert os.path.exists(f"{R}/versions/{v}/edges.json")
+    for v in ("v1","v2","v3","v4"): assert os.path.exists(f"{R}/versions/{v}/edges.json")
     old = {e["id"]:e for e in json.load(open(f"{R}/versions/v2/edges.json"))}; assert all(X[i]["target_label"]==old[i]["target_label"] and X[i]["source_label"]==old[i]["source_label"] for i in old)

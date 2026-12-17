@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from model import *
 from temporal import *
 from registry import HYP, CUTOFF, CONTINUITY_TESTS
+import stage5   # добавляет источники этапа 5 до сохранения таблицы источников
 D = os.path.join(os.path.dirname(__file__), "..", "data"); os.makedirs(D, exist_ok=True)
 FAM = {"Ибрагимовы","Сарсеновы","Беловичи","Сейтжановы","Абулгазины","Мукашевы","Павлингер","Сейсембаевы","Жакулины","Каныбековы"}
 def save(name, rows):
@@ -139,10 +140,20 @@ save("mobility_data_needs", [dict(needed=a,status=b,comment=c) for a,b,c in DATA
 TY_ = {"klass":"один класс, назван источником","group":"учебная группа или курс, названы источником","parallel":"один год выпуска, совпадение","friend":"дружба, названа источником","coserv":"одна организация в одни годы, совпадение","career":"прежнее место работы","school":"школа, факт учёбы","univ":"вуз, факт учёбы","faculty":"факультет, факт учёбы","alumni":"объединение или фонд"}
 save("social_ties", [dict(id=x["id"],a=x["source_label"],b=x["target_label"],type=TY_[x["layer"]],status=x["status"],nature=x["nature"],**{k:x[k] for k in ("fact","study_from","study_to","grad_lo","grad_hi","study_basis","origin_date","observed_years","termination_date","published","source_ids")}) for x in edges if x["layer"] in TY_])
 # ================= ЭТАП 4 =================
-NW = newcomers(); save("newcomers", NW); save("newcomer_categories", newcomer_summary(NW)); save("economic_groups", [dict(name=n,group=g) for n,g in sorted(GROUP.items(),key=lambda t:t[1])]); save("group_turnover", group_turnover())
+save("economic_groups", [dict(name=n,group=g) for n,g in sorted(GROUP.items(),key=lambda t:t[1])]); save("group_turnover", group_turnover())
 OG = origins(); save("capital_origins", OG); save("capital_origins_summary", origin_summary(OG))
-save("officials", officials()); save("officials_coverage", [dict(offices=a,period=b,status=c,source_ids=d.split()) for a,b,c,d in COVERAGE]); save("state_business_transitions", transitions()); save("school_followup", school_followup())
-CL = changelog(); save("changes_v3_v4", CL)
+
+CL = changelog(); save("changes_v4_v5", CL)
+# ================= ЭТАП 5 =================
+from stage5 import *
+save("group_definitions", group_definitions()); save("group_contested", contested_range()); save("group_years", group_years()); save("group_events", group_events()); save("managers_to_owners", managers_to_owners())
+FT = newcomer_features(); save("newcomer_features", FT); save("newcomer_matrix", newcomer_matrix(FT)); save("renewal", renewal(FT,50)+renewal(FT,75))
+SP = school_pairs(); save("school_pairs", SP); save("school_summary", school_summary(SP)); KR = careers(); save("careers", KR); save("career_summary", career_summary(KR))
+OF = officials5(); save("officials", OF); save("officials_coverage", [dict(offices=a,period=b,status=c,source_ids=d.split()) for a,b,c,d in COVERAGE5]); save("admin_renewal", admin_renewal(OF))
+CR,CS = capital_coverage(); save("initial_capital", CR); save("initial_capital_summary", CS); save("asset_history", [dict(asset=a,date=b,seller=c,buyer=d,price=e,level=f,note=g,source_ids=h.split()) for a,b,c,d,e,f,g,h in ASSETS]+[dict(asset=a,date=d,seller=b or "не назван",buyer=c,price="",level="документ" if any(SRC[s][3]=="primary" for s in q.split()) else "деловая пресса",note=x,source_ids=q.split()) for a,b,c,d,x,q in TRANSFERS])
+save("cases", [dict(person=k,phase=a,date=b,event=c,source_ids=q.split()) for k,v in CASES.items() for a,b,c,q in v])
+save("claims", [dict(id=f"C{i+1:02d}",type=a,claim=b,quote=c,source_id=d,title=SRC[d][0],publisher=SRC[d][1],published=SRC[d][2],url=page_url(SRC[d]),place=SRC[d][5] or "не указано",accessed=ACCESSED,level=e,quote_basis=f,refuted_by=g) for i,(a,b,c,d,e,f,g) in enumerate(CLAIMS)])
+save("broker_sensitivity", broker_definitions()); save("political_sensitivity", political_definitions())
 DD = [dict(table=a,field=b.strip(),meaning=c) for a,bs,c in DICT for b in bs.split(", ")]; have = {(x["table"],x["field"]) for x in DD}; auto = []
 for f in sorted(os.listdir(D)):
     if f.endswith(".json") and f not in ("data_dictionary.json","layout.json","hypotheses_outside_graph.json.bak"):

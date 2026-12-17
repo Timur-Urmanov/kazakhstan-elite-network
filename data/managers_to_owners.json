@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Вл. Ким",
+  "company": "Kazakhmys PLC",
+  "managed_from": 1995,
+  "owned_from": 2005,
+  "owner_date_basis": "первое упоминание, начало могло быть раньше",
+  "edge_ids": [
+   "E072",
+   "E073"
+  ],
+  "source_ids": [
+   "HK11",
+   "KKZ06",
+   "KKZ13",
+   "KZMH",
+   "WKAZ"
+  ]
+ },
+ {
+  "name": "Огай",
+  "company": "Казахмыс",
+  "managed_from": null,
+  "owned_from": 2011,
+  "owner_date_basis": "первое упоминание, начало могло быть раньше",
+  "edge_ids": [
+   "E075"
+  ],
+  "source_ids": [
+   "HK11",
+   "ULKM"
+  ]
+ }
+]

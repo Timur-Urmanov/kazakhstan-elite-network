@@ -37,3 +37,8 @@
 - `DATA_DICTIONARY.md`, `SOURCES.md`, `CHANGELOG.md` и их машинные версии: `data/data_dictionary`, `data/sources`, `data/changes_v3_v4`.
 - `versions/v1`, `v2`, `v3` — прежние данные и страницы. Имена режимов в них старые.
 - Режимы v3 и v4: `attested` → `events` и `documented`, `confirmed` → `interpolated`.
+
+## Этап 5
+- `src/stage5.py` — определения групп, признаки новичков, школы, карьеры, чувствительность; `src/sources5.py` — источники, должности, капитал, реестр утверждений.
+- Новые таблицы: `group_definitions`, `group_contested`, `group_years`, `group_events`, `newcomer_features`, `renewal`, `school_pairs`, `careers`, `initial_capital`, `asset_history`, `cases`, `claims`, `admin_renewal`, `political_sensitivity`, `broker_sensitivity`.
+- Граф v4 не изменён.

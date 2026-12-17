@@ -1,0 +1,1322 @@
+[
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.2121,
+  "random_mean": 0.2121
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 1,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 4,
+  "share": 0.1911,
+  "random_mean": 0.2067
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 2,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.201
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 3,
+  "node": "ЦАИК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.1956
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 4,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.1885
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 5,
+  "node": "Нурбанк",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1911,
+  "random_mean": 0.1842
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 6,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 2,
+  "share": 0.1911,
+  "random_mean": 0.1799
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 7,
+  "node": "Администрация президента",
+  "type": "state",
+  "degree": 2,
+  "share": 0.1261,
+  "random_mean": 0.1732
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 8,
+  "node": "Сенат",
+  "type": "state",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.1693
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 9,
+  "node": "Нацбанк",
+  "type": "state",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.1637
+ },
+ {
+  "year": 2007,
+  "mode": "documented",
+  "removed": 10,
+  "node": "Мангистаумунайгаз",
+  "type": "company",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.1586
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.3138,
+  "random_mean": 0.3138
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 1,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 4,
+  "share": 0.2928,
+  "random_mean": 0.3049
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 2,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 4,
+  "share": 0.2928,
+  "random_mean": 0.2966
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 3,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2928,
+  "random_mean": 0.2894
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 4,
+  "node": "ЦАИК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2928,
+  "random_mean": 0.282
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 5,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 3,
+  "share": 0.2928,
+  "random_mean": 0.2715
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 6,
+  "node": "Kazakhmys PLC",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.262
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 7,
+  "node": "ERG / ENRC",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.2561
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 8,
+  "node": "BI Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1911,
+  "random_mean": 0.2497
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 9,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 2,
+  "share": 0.1911,
+  "random_mean": 0.2407
+ },
+ {
+  "year": 2007,
+  "mode": "interpolated",
+  "removed": 10,
+  "node": "Нурбанк",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1911,
+  "random_mean": 0.2323
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.539,
+  "random_mean": 0.539
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 1,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 10,
+  "share": 0.539,
+  "random_mean": 0.5191
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 2,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 9,
+  "share": 0.4056,
+  "random_mean": 0.505
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 3,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 6,
+  "share": 0.4056,
+  "random_mean": 0.4886
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 4,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 5,
+  "share": 0.2928,
+  "random_mean": 0.4732
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 5,
+  "node": "Meridian Capital",
+  "type": "company",
+  "degree": 5,
+  "share": 0.2928,
+  "random_mean": 0.457
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 6,
+  "node": "Астана-Холдинг",
+  "type": "company",
+  "degree": 4,
+  "share": 0.2928,
+  "random_mean": 0.4451
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 7,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 4,
+  "share": 0.2928,
+  "random_mean": 0.4328
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 8,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2928,
+  "random_mean": 0.4216
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 9,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 3,
+  "share": 0.2928,
+  "random_mean": 0.4089
+ },
+ {
+  "year": 2007,
+  "mode": "possible",
+  "removed": 10,
+  "node": "Kazakhmys PLC",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2865,
+  "random_mean": 0.402
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.5781,
+  "random_mean": 0.5781
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 1,
+  "node": "РФМШ",
+  "type": "school",
+  "degree": 19,
+  "share": 0.5781,
+  "random_mean": 0.5777
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 2,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 11,
+  "share": 0.5781,
+  "random_mean": 0.5773
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 3,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 11,
+  "share": 0.5781,
+  "random_mean": 0.577
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 4,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 11,
+  "share": 0.5781,
+  "random_mean": 0.5766
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 5,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 10,
+  "share": 0.5781,
+  "random_mean": 0.5763
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 6,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 8,
+  "share": 0.5781,
+  "random_mean": 0.5758
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 7,
+  "node": "КазГУ",
+  "type": "school",
+  "degree": 8,
+  "share": 0.5617,
+  "random_mean": 0.5754
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 8,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 8,
+  "share": 0.5617,
+  "random_mean": 0.5749
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 9,
+  "node": "Нацбанк",
+  "type": "state",
+  "degree": 6,
+  "share": 0.5617,
+  "random_mean": 0.5744
+ },
+ {
+  "year": 2007,
+  "mode": "cumulative",
+  "removed": 10,
+  "node": "Казахойл",
+  "type": "state",
+  "degree": 5,
+  "share": 0.5617,
+  "random_mean": 0.5741
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.2269,
+  "random_mean": 0.2269
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 1,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2269,
+  "random_mean": 0.2269
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 2,
+  "node": "Банк Каспийский / Kaspi",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2269,
+  "random_mean": 0.2262
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 3,
+  "node": "Allur",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1261,
+  "random_mean": 0.2246
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 4,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 2,
+  "share": 0.1261,
+  "random_mean": 0.2226
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 5,
+  "node": "КБТУ",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1261,
+  "random_mean": 0.2201
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 6,
+  "node": "ADD Invest",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1261,
+  "random_mean": 0.216
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 7,
+  "node": "Сенат",
+  "type": "state",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.2101
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 8,
+  "node": "Самрук-Қазына",
+  "type": "state",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.207
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 9,
+  "node": "Нацбанк",
+  "type": "state",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.2021
+ },
+ {
+  "year": 2018,
+  "mode": "documented",
+  "removed": 10,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 1,
+  "share": 0.1261,
+  "random_mean": 0.1935
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.3661,
+  "random_mean": 0.3661
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 1,
+  "node": "Allur",
+  "type": "company",
+  "degree": 5,
+  "share": 0.3471,
+  "random_mean": 0.3647
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 2,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 4,
+  "share": 0.3461,
+  "random_mean": 0.3631
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 3,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 3,
+  "share": 0.3388,
+  "random_mean": 0.3618
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 4,
+  "node": "Попечительский совет РФМШ",
+  "type": "association",
+  "degree": 3,
+  "share": 0.3388,
+  "random_mean": 0.3601
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 5,
+  "node": "Банк Каспийский / Kaspi",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2082,
+  "random_mean": 0.3587
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 6,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2082,
+  "random_mean": 0.3572
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 7,
+  "node": "ERG / ENRC",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2082,
+  "random_mean": 0.3556
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 8,
+  "node": "BI Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.2082,
+  "random_mean": 0.3527
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 9,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 2,
+  "share": 0.2082,
+  "random_mean": 0.3505
+ },
+ {
+  "year": 2018,
+  "mode": "interpolated",
+  "removed": 10,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 2,
+  "share": 0.2082,
+  "random_mean": 0.3488
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.4141,
+  "random_mean": 0.4141
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 1,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 11,
+  "share": 0.4132,
+  "random_mean": 0.4124
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 2,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 9,
+  "share": 0.4132,
+  "random_mean": 0.4112
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 3,
+  "node": "Эндаумент РФМШ",
+  "type": "association",
+  "degree": 8,
+  "share": 0.4132,
+  "random_mean": 0.4096
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 4,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 8,
+  "share": 0.4132,
+  "random_mean": 0.4079
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 5,
+  "node": "Попечительский совет РФМШ",
+  "type": "association",
+  "degree": 5,
+  "share": 0.4121,
+  "random_mean": 0.4064
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 6,
+  "node": "Meridian Capital",
+  "type": "company",
+  "degree": 5,
+  "share": 0.4121,
+  "random_mean": 0.4048
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 7,
+  "node": "Allur",
+  "type": "company",
+  "degree": 5,
+  "share": 0.3931,
+  "random_mean": 0.4032
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 8,
+  "node": "Банк Каспийский / Kaspi",
+  "type": "company",
+  "degree": 4,
+  "share": 0.3931,
+  "random_mean": 0.4015
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 9,
+  "node": "Астана-Холдинг",
+  "type": "company",
+  "degree": 4,
+  "share": 0.3796,
+  "random_mean": 0.3995
+ },
+ {
+  "year": 2018,
+  "mode": "possible",
+  "removed": 10,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 4,
+  "share": 0.3461,
+  "random_mean": 0.3983
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.7274,
+  "random_mean": 0.7274
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 1,
+  "node": "РФМШ",
+  "type": "school",
+  "degree": 19,
+  "share": 0.7274,
+  "random_mean": 0.7258
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 2,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 14,
+  "share": 0.7274,
+  "random_mean": 0.7242
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 3,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 14,
+  "share": 0.7274,
+  "random_mean": 0.7225
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 4,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 13,
+  "share": 0.7274,
+  "random_mean": 0.7204
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 5,
+  "node": "Нацбанк",
+  "type": "state",
+  "degree": 12,
+  "share": 0.7136,
+  "random_mean": 0.7188
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 6,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 12,
+  "share": 0.7136,
+  "random_mean": 0.7173
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 7,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 10,
+  "share": 0.7136,
+  "random_mean": 0.716
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 8,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 9,
+  "share": 0.7136,
+  "random_mean": 0.7135
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 9,
+  "node": "Эндаумент РФМШ",
+  "type": "association",
+  "degree": 8,
+  "share": 0.7136,
+  "random_mean": 0.7129
+ },
+ {
+  "year": 2018,
+  "mode": "cumulative",
+  "removed": 10,
+  "node": "КазГУ",
+  "type": "school",
+  "degree": 8,
+  "share": 0.7136,
+  "random_mean": 0.7097
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.2609,
+  "random_mean": 0.2609
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 1,
+  "node": "IQanat",
+  "type": "association",
+  "degree": 4,
+  "share": 0.1965,
+  "random_mean": 0.255
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 2,
+  "node": "ERG / ENRC",
+  "type": "company",
+  "degree": 4,
+  "share": 0.1965,
+  "random_mean": 0.2484
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 3,
+  "node": "Viled",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2439
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 4,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2389
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 5,
+  "node": "Kusto Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.235
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 6,
+  "node": "BI Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2299
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 7,
+  "node": "Энергоинвест",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2257
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 8,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2224
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 9,
+  "node": "Саутс-Ойл",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2185
+ },
+ {
+  "year": 2026,
+  "mode": "documented",
+  "removed": 10,
+  "node": "Самрук-Қазына",
+  "type": "state",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2167
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.2609,
+  "random_mean": 0.2609
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 1,
+  "node": "IQanat",
+  "type": "association",
+  "degree": 4,
+  "share": 0.1965,
+  "random_mean": 0.255
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 2,
+  "node": "ERG / ENRC",
+  "type": "company",
+  "degree": 4,
+  "share": 0.1965,
+  "random_mean": 0.2484
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 3,
+  "node": "Viled",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2439
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 4,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2389
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 5,
+  "node": "Kusto Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.235
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 6,
+  "node": "BI Group",
+  "type": "company",
+  "degree": 3,
+  "share": 0.1953,
+  "random_mean": 0.2299
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 7,
+  "node": "Энергоинвест",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2257
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 8,
+  "node": "ЦАТЭК",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2224
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 9,
+  "node": "Саутс-Ойл",
+  "type": "company",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2185
+ },
+ {
+  "year": 2026,
+  "mode": "interpolated",
+  "removed": 10,
+  "node": "Самрук-Қазына",
+  "type": "state",
+  "degree": 2,
+  "share": 0.1953,
+  "random_mean": 0.2167
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.502,
+  "random_mean": 0.502
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 1,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 11,
+  "share": 0.4978,
+  "random_mean": 0.5
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 2,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 9,
+  "share": 0.4978,
+  "random_mean": 0.4982
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 3,
+  "node": "Эндаумент РФМШ",
+  "type": "association",
+  "degree": 8,
+  "share": 0.4978,
+  "random_mean": 0.495
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 4,
+  "node": "Попечительский совет РФМШ",
+  "type": "association",
+  "degree": 5,
+  "share": 0.4978,
+  "random_mean": 0.4927
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 5,
+  "node": "Meridian Capital",
+  "type": "company",
+  "degree": 5,
+  "share": 0.4978,
+  "random_mean": 0.4894
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 6,
+  "node": "Lancaster Group",
+  "type": "company",
+  "degree": 5,
+  "share": 0.4978,
+  "random_mean": 0.4874
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 7,
+  "node": "Астана-Холдинг",
+  "type": "company",
+  "degree": 4,
+  "share": 0.4978,
+  "random_mean": 0.4855
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 8,
+  "node": "IQanat",
+  "type": "association",
+  "degree": 4,
+  "share": 0.4719,
+  "random_mean": 0.4823
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 9,
+  "node": "ERG / ENRC",
+  "type": "company",
+  "degree": 4,
+  "share": 0.4719,
+  "random_mean": 0.4798
+ },
+ {
+  "year": 2026,
+  "mode": "possible",
+  "removed": 10,
+  "node": "КазАзот",
+  "type": "company",
+  "degree": 3,
+  "share": 0.4569,
+  "random_mean": 0.477
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 0,
+  "node": null,
+  "type": null,
+  "degree": null,
+  "share": 0.8578,
+  "random_mean": 0.8578
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 1,
+  "node": "РФМШ",
+  "type": "school",
+  "degree": 19,
+  "share": 0.8578,
+  "random_mean": 0.8571
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 2,
+  "node": "Нацбанк",
+  "type": "state",
+  "degree": 17,
+  "share": 0.8407,
+  "random_mean": 0.8561
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 3,
+  "node": "Аппарат премьера",
+  "type": "state",
+  "degree": 17,
+  "share": 0.8407,
+  "random_mean": 0.8554
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 4,
+  "node": "Минфин",
+  "type": "state",
+  "degree": 15,
+  "share": 0.8407,
+  "random_mean": 0.8541
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 5,
+  "node": "Halyk Bank",
+  "type": "company",
+  "degree": 15,
+  "share": 0.8407,
+  "random_mean": 0.8532
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 6,
+  "node": "Казкоммерцбанк",
+  "type": "company",
+  "degree": 12,
+  "share": 0.8407,
+  "random_mean": 0.8524
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 7,
+  "node": "Фонд выпускников РФМШ",
+  "type": "association",
+  "degree": 10,
+  "share": 0.8407,
+  "random_mean": 0.8513
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 8,
+  "node": "Самрук-Қазына",
+  "type": "state",
+  "degree": 10,
+  "share": 0.8407,
+  "random_mean": 0.8503
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 9,
+  "node": "АТФ Банк",
+  "type": "company",
+  "degree": 9,
+  "share": 0.8407,
+  "random_mean": 0.8496
+ },
+ {
+  "year": 2026,
+  "mode": "cumulative",
+  "removed": 10,
+  "node": "Эндаумент РФМШ",
+  "type": "association",
+  "degree": 8,
+  "share": 0.8407,
+  "random_mean": 0.8485
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "institution": "РФМШ",
+  "cohort": "одна параллель",
+  "pairs": 9,
+  "joint_ownership": 1,
+  "joint_ownership_interpolated": 2,
+  "successive_only": 0,
+  "joint_service": 2,
+  "any_joint": 4,
+  "independent_communities": 2,
+  "communities": [
+   {
+    "name": "госкомпании нефтяного сектора и «Самрук-Казына»",
+    "pairs": [
+     "Абулгазины–Келимбетов"
+    ]
+   },
+   {
+    "name": "Акцепт и Lancaster",
+    "pairs": [
+     "Е. Досаев–Каниев",
+     "Е. Досаев–Н. Каппаров",
+     "Каниев–Н. Каппаров"
+    ]
+   }
+  ],
+  "any_joint_without_largest_community": 1
+ },
+ {
+  "institution": "РФМШ",
+  "cohort": "разные годы",
+  "pairs": 82,
+  "joint_ownership": 1,
+  "joint_ownership_interpolated": 0,
+  "successive_only": 0,
+  "joint_service": 4,
+  "any_joint": 4,
+  "independent_communities": 4,
+  "communities": [
+   {
+    "name": "ADD Invest",
+    "pairs": [
+     "Абулгазины–Т. Кулибаев"
+    ]
+   },
+   {
+    "name": "Viled",
+    "pairs": [
+     "Абулгазины–Т. Кулибаев"
+    ]
+   },
+   {
+    "name": "госкомпании нефтяного сектора и «Самрук-Казына»",
+    "pairs": [
+     "Абулгазины–Т. Кулибаев",
+     "Келимбетов–Т. Кулибаев",
+     "Н. Каппаров–Т. Кулибаев"
+    ]
+   },
+   {
+    "name": "АТФ Банк",
+    "pairs": [
+     "Масимов–Т. Кулибаев"
+    ]
+   }
+  ],
+  "any_joint_without_largest_community": 2
+ },
+ {
+  "institution": "РФМШ",
+  "cohort": "год неизвестен",
+  "pairs": 80,
+  "joint_ownership": 0,
+  "joint_ownership_interpolated": 0,
+  "successive_only": 0,
+  "joint_service": 0,
+  "any_joint": 0,
+  "independent_communities": 0,
+  "communities": [],
+  "any_joint_without_largest_community": 0
+ },
+ {
+  "institution": "КазГУ",
+  "cohort": "год неизвестен",
+  "pairs": 36,
+  "joint_ownership": 1,
+  "joint_ownership_interpolated": 0,
+  "successive_only": 1,
+  "joint_service": 0,
+  "any_joint": 1,
+  "independent_communities": 1,
+  "communities": [
+   {
+    "name": "Астана-Холдинг",
+    "pairs": [
+     "Ержан Татишев–Смагулов"
+    ]
+   }
+  ],
+  "any_joint_without_largest_community": 0
+ }
+]

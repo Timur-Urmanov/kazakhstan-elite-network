@@ -1,0 +1,199 @@
+﻿a,b,mode,size,cut,connected
+Вяч. Ким,Вл. Ким,documented,,,False
+Вяч. Ким,Т. Кулибаев,documented,,,False
+Вяч. Ким,Д. Кулибаева,documented,,,False
+Вяч. Ким,Б. Утемуратов,documented,,,False
+Вяч. Ким,Турлов,documented,,,False
+Вяч. Ким,Ибрагимовы,documented,,,False
+Вяч. Ким,Смагулов,documented,,,False
+Вяч. Ким,Рахимбаев,documented,,,False
+Вяч. Ким,Сарсеновы,documented,,,False
+Вяч. Ким,Лаврентьев,documented,,,False
+Вяч. Ким,Томский,documented,,,False
+Вл. Ким,Т. Кулибаев,documented,,,False
+Вл. Ким,Д. Кулибаева,documented,,,False
+Вл. Ким,Б. Утемуратов,documented,,,False
+Вл. Ким,Турлов,documented,,,False
+Вл. Ким,Ибрагимовы,documented,,,False
+Вл. Ким,Смагулов,documented,,,False
+Вл. Ким,Рахимбаев,documented,,,False
+Вл. Ким,Сарсеновы,documented,,,False
+Вл. Ким,Лаврентьев,documented,,,False
+Вл. Ким,Томский,documented,,,False
+Т. Кулибаев,Д. Кулибаева,documented,,прямая связь,True
+Т. Кулибаев,Б. Утемуратов,documented,,,False
+Т. Кулибаев,Турлов,documented,,,False
+Т. Кулибаев,Ибрагимовы,documented,,,False
+Т. Кулибаев,Смагулов,documented,,,False
+Т. Кулибаев,Рахимбаев,documented,,,False
+Т. Кулибаев,Сарсеновы,documented,,,False
+Т. Кулибаев,Лаврентьев,documented,,,False
+Т. Кулибаев,Томский,documented,,,False
+Д. Кулибаева,Б. Утемуратов,documented,,,False
+Д. Кулибаева,Турлов,documented,,,False
+Д. Кулибаева,Ибрагимовы,documented,,,False
+Д. Кулибаева,Смагулов,documented,,,False
+Д. Кулибаева,Рахимбаев,documented,,,False
+Д. Кулибаева,Сарсеновы,documented,,,False
+Д. Кулибаева,Лаврентьев,documented,,,False
+Д. Кулибаева,Томский,documented,,,False
+Б. Утемуратов,Турлов,documented,,,False
+Б. Утемуратов,Ибрагимовы,documented,,,False
+Б. Утемуратов,Смагулов,documented,,,False
+Б. Утемуратов,Рахимбаев,documented,,,False
+Б. Утемуратов,Сарсеновы,documented,,,False
+Б. Утемуратов,Лаврентьев,documented,,,False
+Б. Утемуратов,Томский,documented,,,False
+Турлов,Ибрагимовы,documented,,,False
+Турлов,Смагулов,documented,,,False
+Турлов,Рахимбаев,documented,,,False
+Турлов,Сарсеновы,documented,,,False
+Турлов,Лаврентьев,documented,,,False
+Турлов,Томский,documented,,,False
+Ибрагимовы,Смагулов,documented,,,False
+Ибрагимовы,Рахимбаев,documented,,,False
+Ибрагимовы,Сарсеновы,documented,,,False
+Ибрагимовы,Лаврентьев,documented,,,False
+Ибрагимовы,Томский,documented,,,False
+Смагулов,Рахимбаев,documented,,,False
+Смагулов,Сарсеновы,documented,,,False
+Смагулов,Лаврентьев,documented,,,False
+Смагулов,Томский,documented,,,False
+Рахимбаев,Сарсеновы,documented,,,False
+Рахимбаев,Лаврентьев,documented,,,False
+Рахимбаев,Томский,documented,,,False
+Сарсеновы,Лаврентьев,documented,,,False
+Сарсеновы,Томский,documented,,,False
+Лаврентьев,Томский,documented,,,False
+Вяч. Ким,Вл. Ким,possible,,,False
+Вяч. Ким,Т. Кулибаев,possible,,,False
+Вяч. Ким,Д. Кулибаева,possible,,,False
+Вяч. Ким,Б. Утемуратов,possible,,,False
+Вяч. Ким,Турлов,possible,,,False
+Вяч. Ким,Ибрагимовы,possible,,,False
+Вяч. Ким,Смагулов,possible,,,False
+Вяч. Ким,Рахимбаев,possible,,,False
+Вяч. Ким,Сарсеновы,possible,,,False
+Вяч. Ким,Лаврентьев,possible,,,False
+Вяч. Ким,Томский,possible,,,False
+Вл. Ким,Т. Кулибаев,possible,,,False
+Вл. Ким,Д. Кулибаева,possible,,,False
+Вл. Ким,Б. Утемуратов,possible,,,False
+Вл. Ким,Турлов,possible,,,False
+Вл. Ким,Ибрагимовы,possible,,,False
+Вл. Ким,Смагулов,possible,,,False
+Вл. Ким,Рахимбаев,possible,,,False
+Вл. Ким,Сарсеновы,possible,,,False
+Вл. Ким,Лаврентьев,possible,,,False
+Вл. Ким,Томский,possible,,,False
+Т. Кулибаев,Д. Кулибаева,possible,,прямая связь,True
+Т. Кулибаев,Б. Утемуратов,possible,,,False
+Т. Кулибаев,Турлов,possible,1,Citix,True
+Т. Кулибаев,Ибрагимовы,possible,,,False
+Т. Кулибаев,Смагулов,possible,,,False
+Т. Кулибаев,Рахимбаев,possible,,,False
+Т. Кулибаев,Сарсеновы,possible,,,False
+Т. Кулибаев,Лаврентьев,possible,1,Allur,True
+Т. Кулибаев,Томский,possible,,,False
+Д. Кулибаева,Б. Утемуратов,possible,,,False
+Д. Кулибаева,Турлов,possible,1,Citix,True
+Д. Кулибаева,Ибрагимовы,possible,,,False
+Д. Кулибаева,Смагулов,possible,,,False
+Д. Кулибаева,Рахимбаев,possible,,,False
+Д. Кулибаева,Сарсеновы,possible,,,False
+Д. Кулибаева,Лаврентьев,possible,1,Allur,True
+Д. Кулибаева,Томский,possible,,,False
+Б. Утемуратов,Турлов,possible,,,False
+Б. Утемуратов,Ибрагимовы,possible,,,False
+Б. Утемуратов,Смагулов,possible,,,False
+Б. Утемуратов,Рахимбаев,possible,,,False
+Б. Утемуратов,Сарсеновы,possible,,,False
+Б. Утемуратов,Лаврентьев,possible,,,False
+Б. Утемуратов,Томский,possible,,,False
+Турлов,Ибрагимовы,possible,,,False
+Турлов,Смагулов,possible,,,False
+Турлов,Рахимбаев,possible,,,False
+Турлов,Сарсеновы,possible,,,False
+Турлов,Лаврентьев,possible,1,Business FM,True
+Турлов,Томский,possible,,,False
+Ибрагимовы,Смагулов,possible,,,False
+Ибрагимовы,Рахимбаев,possible,,,False
+Ибрагимовы,Сарсеновы,possible,,,False
+Ибрагимовы,Лаврентьев,possible,,,False
+Ибрагимовы,Томский,possible,,,False
+Смагулов,Рахимбаев,possible,,,False
+Смагулов,Сарсеновы,possible,,,False
+Смагулов,Лаврентьев,possible,,,False
+Смагулов,Томский,possible,,,False
+Рахимбаев,Сарсеновы,possible,,,False
+Рахимбаев,Лаврентьев,possible,,,False
+Рахимбаев,Томский,possible,,,False
+Сарсеновы,Лаврентьев,possible,,,False
+Сарсеновы,Томский,possible,,,False
+Лаврентьев,Томский,possible,,,False
+Вяч. Ким,Вл. Ким,cumulative,4,Bank RBK; Kazakhmys PLC; Казфосфат; Корпорация Казахмыс,True
+Вяч. Ким,Т. Кулибаев,cumulative,5,Allur; Magnum; Артыкбаев; Банк Каспийский / Kaspi; Есенов,True
+Вяч. Ким,Д. Кулибаева,cumulative,4,Halyk Bank; Mercury Properties; Н. Назарбаев; Т. Кулибаев,True
+Вяч. Ким,Б. Утемуратов,cumulative,1,АТФ Банк,True
+Вяч. Ким,Турлов,cumulative,2,ASTEL; Citix,True
+Вяч. Ким,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Вяч. Ким,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Вяч. Ким,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Вяч. Ким,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
+Вяч. Ким,Лаврентьев,cumulative,2,Allur; Business FM,True
+Вяч. Ким,Томский,cumulative,,,False
+Вл. Ким,Т. Кулибаев,cumulative,4,Kazakhmys PLC; Есенов; КазАзот; Корпорация Казахмыс,True
+Вл. Ким,Д. Кулибаева,cumulative,4,Halyk Bank; Mercury Properties; Н. Назарбаев; Т. Кулибаев,True
+Вл. Ким,Б. Утемуратов,cumulative,1,АТФ Банк,True
+Вл. Ким,Турлов,cumulative,2,ASTEL; Citix,True
+Вл. Ким,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Вл. Ким,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Вл. Ким,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Вл. Ким,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
+Вл. Ким,Лаврентьев,cumulative,2,Allur; Business FM,True
+Вл. Ким,Томский,cumulative,,,False
+Т. Кулибаев,Д. Кулибаева,cumulative,,прямая связь,True
+Т. Кулибаев,Б. Утемуратов,cumulative,1,АТФ Банк,True
+Т. Кулибаев,Турлов,cumulative,2,ASTEL; Citix,True
+Т. Кулибаев,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Т. Кулибаев,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Т. Кулибаев,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Т. Кулибаев,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
+Т. Кулибаев,Лаврентьев,cumulative,2,Allur; Business FM,True
+Т. Кулибаев,Томский,cumulative,,,False
+Д. Кулибаева,Б. Утемуратов,cumulative,1,АТФ Банк,True
+Д. Кулибаева,Турлов,cumulative,2,ASTEL; Citix,True
+Д. Кулибаева,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Д. Кулибаева,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Д. Кулибаева,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Д. Кулибаева,Сарсеновы,cumulative,3,Мангистаумунайгаз; Нурбанк; ПНХЗ,True
+Д. Кулибаева,Лаврентьев,cumulative,2,Allur; Business FM,True
+Д. Кулибаева,Томский,cumulative,,,False
+Б. Утемуратов,Турлов,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Ибрагимовы,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Смагулов,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Рахимбаев,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Сарсеновы,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Лаврентьев,cumulative,1,АТФ Банк,True
+Б. Утемуратов,Томский,cumulative,,,False
+Турлов,Ибрагимовы,cumulative,2,ERG / ENRC; Shubarkol Premium,True
+Турлов,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Турлов,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Турлов,Сарсеновы,cumulative,2,Allur; ПНХЗ,True
+Турлов,Лаврентьев,cumulative,2,Allur; Business FM,True
+Турлов,Томский,cumulative,,,False
+Ибрагимовы,Смагулов,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Ибрагимовы,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Ибрагимовы,Сарсеновы,cumulative,2,Kazakhmys PLC; Ракишев,True
+Ибрагимовы,Лаврентьев,cumulative,2,Allur; Business FM,True
+Ибрагимовы,Томский,cumulative,,,False
+Смагулов,Рахимбаев,cumulative,2,Chocofamily; Quantum STEM,True
+Смагулов,Сарсеновы,cumulative,2,АТФ Банк; Астана-Холдинг,True
+Смагулов,Лаврентьев,cumulative,2,Allur; Business FM,True
+Смагулов,Томский,cumulative,,,False
+Рахимбаев,Сарсеновы,cumulative,2,Allur; ПНХЗ,True
+Рахимбаев,Лаврентьев,cumulative,2,Allur; Business FM,True
+Рахимбаев,Томский,cumulative,,,False
+Сарсеновы,Лаврентьев,cumulative,2,Allur; Business FM,True
+Сарсеновы,Томский,cumulative,,,False
+Лаврентьев,Томский,cumulative,,,False

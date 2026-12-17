@@ -1,10 +1,10 @@
 from test_stage3 import *
-from stage4 import *
+from stage5 import *
 def test_ids_survive_v3():
     old = {e["id"]:e for e in json.load(open(f"{R}/versions/v3/edges.json")) if not e["derived"]}; assert all((X[i]["source_label"],X[i]["target_label"])==(old[i]["source_label"],old[i]["target_label"]) for i in old) and len(X)==len(EDGES)
 def test_changelog_replays():
-    """Журнал изменений полон: старые номера = неизменённые + изменённые + снятые."""
-    c = L("changes_v3_v4"); old = {e["id"] for e in json.load(open(f"{R}/versions/v3/edges.json"))}; s = lambda k:{x["id"] for x in c if x["change"]==k}
+    """Журнал изменений v3 → v4 полон."""
+    c = json.load(open(f"{R}/versions/v4/changes_v3_v4.json")); old = {e["id"] for e in json.load(open(f"{R}/versions/v3/edges.json"))}; s = lambda k:{x["id"] for x in c if x["change"]==k}
     assert old-s("снята")<=set(X) and set(X)-old==s("добавлена") and s("изменена")<=old
 def test_no_study_in_1991_by_default():
     for x in X.values():
@@ -34,7 +34,7 @@ def test_slices_equal_runs():
     for m in ("documented","possible"):
         for y in (1999,2013,2026): assert set(select(y,m,SCEN["econ"][1]))=={i for i in LID(SCEN["econ"][1],m) if any(a<=y<=b for a,b in spans(i,m))}
 def test_newcomers():
-    N = L("newcomers"); old = {SUCCESSOR.get(n,n) for n in PANEL[2013]}; assert len(N)==49 and len(N)+len(old&set(PANEL[2026]))==75 and {x["category"] for x in N}<=set(CAT)
+    N = newcomers(); old = {SUCCESSOR.get(n,n) for n in PANEL[2013]}; assert len(N)==49 and len(N)+len(old&set(PANEL[2026]))==75 and {x["category"] for x in N}<=set(CAT)
     assert sum(x["in_top50_2026"] for x in N)==27 and all(s in SRC for x in N for s in x["source_ids"])
 def test_groups():
     g = next(x for x in L("group_turnover") if (x["start"],x["end"])==(2013,2026)); assert (g["groups_start"],g["stayed"])==(36,18)
@@ -49,7 +49,7 @@ def test_ownership_evidence_levels():
         if x["relation"]=="simultaneous_direct":
             f = lambda n:{y for e in E_ if e["source"]==n and e["target"]==x["asset"] and e["layer"]=="own" for y in e["observed"]}; assert f(x["a"])&f(x["b"])
 def test_officials():
-    O = L("officials"); assert all(x["source_ids"] and all(s in SRC for s in x["source_ids"]) and (not x["end"] or x["start"][:4]<=x["end"][:4]) for x in O)
+    O = L("officials"); assert all(x["source_ids"] and all(s in SRC for s in x["source_ids"]) and (not x["end"] or not x["start"] or x["start"][:4]<=x["end"][:4]) for x in O)
     pm = sorted((x["start"],x["end"] or "9999") for x in O if x["office"].startswith("Премьер-министр")); assert pm
 def test_family_corrections():
     n = L("null_models"); v = [x for k in n["links"].values() for x in k.values() if isinstance(x,dict)]+list(n["interval_order"].values())+[x for x in n["institutions"] if x["testable"]]+n["strata"]; assert len(v)==n["tests_total"]
