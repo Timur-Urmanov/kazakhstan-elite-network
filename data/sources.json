@@ -1011,7 +1011,6 @@
   "url": "https://www.czhr.info/post/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D1%8F-%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2",
   "page": "",
   "edges": [
-   "E246",
    "E247",
    "E248"
   ]
@@ -1352,7 +1351,8 @@
   "edges": [
    "E032",
    "E189",
-   "E190"
+   "E190",
+   "E290"
   ]
  },
  {
@@ -1364,7 +1364,8 @@
   "url": "https://prg.kz/document/?doc_id=30098700",
   "page": "",
   "edges": [
-   "E032"
+   "E032",
+   "E290"
   ]
  },
  {
@@ -1493,9 +1494,6 @@
   "url": "https://www.bbkfoundation.kz/novosti",
   "page": "",
   "edges": [
-   "E246",
-   "E247",
-   "E248",
    "E253"
   ]
  },
@@ -1521,7 +1519,8 @@
   "page": "",
   "edges": [
    "E045",
-   "E205"
+   "E205",
+   "E287"
   ]
  },
  {
@@ -1727,5 +1726,238 @@
   "url": "https://orda.kz/u-oligarha-sarsenova-otobrali-zemli-v-mangistau-stoimostju-v-milliardy-tenge-389097/",
   "page": "",
   "edges": []
+ },
+ {
+  "id": "INF13",
+  "title": "13 октября. Календарь Казинформа: даты, события, имена",
+  "publisher": "Казинформ",
+  "date": "2013-10-13",
+  "type": "secondary",
+  "url": "https://www.inform.kz/amp/13-oktyabrya-kalendar-kazinforma-daty-sobytiya-imena_a2596986",
+  "page": "запись «Абулгазин Данияр Рустэмович»",
+  "edges": [
+   "E225"
+  ]
+ },
+ {
+  "id": "FKAN",
+  "title": "Сел за парту: почему миллионер Берик Каниев занимается школами",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2026-03-12",
+  "type": "testimony",
+  "url": "https://forbes.kz/articles/sel-zapartu-pochemu-millioner-berik-kaniev-zanimaetsya-shkolami",
+  "page": "",
+  "edges": [
+   "E246",
+   "E247",
+   "E248",
+   "E258",
+   "E259",
+   "E260",
+   "E261",
+   "E262",
+   "E263",
+   "E264",
+   "E265",
+   "E266",
+   "E267",
+   "E268",
+   "E269",
+   "E270",
+   "E271",
+   "E272",
+   "E273",
+   "E274",
+   "E275",
+   "E276",
+   "E277"
+  ]
+ },
+ {
+  "id": "BBKN",
+  "title": "Новости фонда: перепечатка «Сел за парту»",
+  "publisher": "Forbes Kazakhstan (перепечатка на сайте фонда Каниевых)",
+  "date": "2026-03-12",
+  "type": "testimony",
+  "url": "https://www.bbkfoundation.kz/novosti",
+  "page": "та же статья, не независимый источник",
+  "edges": [
+   "E246",
+   "E247",
+   "E258",
+   "E259",
+   "E260",
+   "E261",
+   "E262",
+   "E263",
+   "E264",
+   "E265",
+   "E266",
+   "E267",
+   "E268",
+   "E269",
+   "E270",
+   "E271",
+   "E272"
+  ]
+ },
+ {
+  "id": "BBK29",
+  "title": "В Алматы открылся новый кампус РФМШ",
+  "publisher": "Фонд Берика и Баян Каниевых",
+  "date": "2026-08-29",
+  "type": "testimony",
+  "url": "https://www.bbkfoundation.kz/kk/news/v-almaty-otkrylsya-novyy-kampus-rfmsh",
+  "page": "сведений о фонде 1999 года на странице нет",
+  "edges": []
+ },
+ {
+  "id": "KBTA07",
+  "title": "Годовой отчёт АО «Банк ТуранАлем» за 2007 год",
+  "publisher": "KASE",
+  "date": "2008",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/BTAS/btasp_2007.pdf",
+  "page": "с. 3, 6",
+  "edges": [
+   "E055",
+   "E286"
+  ]
+ },
+ {
+  "id": "KBTA01",
+  "title": "ОАО «Банк ТуранАлем»: краткая характеристика",
+  "publisher": "KASE",
+  "date": "2001-02-20",
+  "type": "primary",
+  "url": "https://kase.kz/ru/information/news/show/93695/",
+  "page": "",
+  "edges": [
+   "E285"
+  ]
+ },
+ {
+  "id": "KATF07",
+  "title": "Инвестиционный меморандум АО «АТФБанк»",
+  "publisher": "KASE",
+  "date": "2007",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf",
+  "page": "с. 5–6, 21–22, 34",
+  "edges": [
+   "E020",
+   "E278",
+   "E279"
+  ]
+ },
+ {
+  "id": "KKKB06",
+  "title": "Проспект выпуска акций АО «Казкоммерцбанк»",
+  "publisher": "KASE",
+  "date": "2006",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/KKGB/kkgbf9_2006.pdf",
+  "page": "разделы 12 и 16",
+  "edges": [
+   "E033",
+   "E280",
+   "E281",
+   "E282"
+  ]
+ },
+ {
+  "id": "KCAIC07",
+  "title": "Об изменении косвенной доли Субханбердина Н.С.",
+  "publisher": "АО «Казкоммерцбанк» / zakon.kz",
+  "date": "2007-08",
+  "type": "primary",
+  "url": "https://online.zakon.kz/Document/?doc_id=30114548",
+  "page": "",
+  "edges": [
+   "E283",
+   "E284"
+  ]
+ },
+ {
+  "id": "KCAIC11",
+  "title": "Изменение доли ЦАИК в Казкоммерцбанке",
+  "publisher": "KASE",
+  "date": "2011-02-07",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/KKGB/kkgb_reliz_070211.pdf",
+  "page": "",
+  "edges": [
+   "E282",
+   "E283",
+   "E284"
+  ]
+ },
+ {
+  "id": "KCSB04",
+  "title": "Отчёт АО «Банк «Каспийский» за 2003 год",
+  "publisher": "KASE",
+  "date": "2004",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/CSBN/csbnp_2003.pdf",
+  "page": "с. 2–3",
+  "edges": [
+   "E046",
+   "E287"
+  ]
+ },
+ {
+  "id": "KCSB11",
+  "title": "Инвестиционный меморандум АО «Kaspi Bank»",
+  "publisher": "KASE",
+  "date": "2011",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/CSBN/csbnf7b10-11_2011.pdf",
+  "page": "",
+  "edges": [
+   "E046"
+  ]
+ },
+ {
+  "id": "KEUB15",
+  "title": "Инвестиционный меморандум АО «Евразийский банк»",
+  "publisher": "KASE",
+  "date": "2015",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/EUBN/eubnf7b15_b16_2015.pdf",
+  "page": "раздел 5",
+  "edges": [
+   "E068",
+   "E288",
+   "E289"
+  ]
+ },
+ {
+  "id": "KMMG99",
+  "title": "Итоги годового собрания акционеров ОАО «Мангистаумунайгаз»",
+  "publisher": "KASE",
+  "date": "1999",
+  "type": "primary",
+  "url": "https://kase.kz/ru/news/show/84496/",
+  "page": "",
+  "edges": [
+   "E071"
+  ]
+ },
+ {
+  "id": "FGZ18",
+  "title": "Государственный заказник: 30 крупнейших получателей заказов 2017 года",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2018-04-10",
+  "type": "secondary",
+  "url": "https://forbes.kz/articles/gosudarstvennyiy_zakaznik_2",
+  "page": "выборка Forbes по goszakup.gov.kz и порталу «Самрук-Казыны»",
+  "edges": [
+   "E291",
+   "E292",
+   "E293",
+   "E294",
+   "E295",
+   "E296"
+  ]
  }
 ]

@@ -1,6 +1,6 @@
 """Временная модель и сетевые метрики. Чистые функции без ввода-вывода."""
 import random, networkx as nx
-from registry import EDGES, EXTRA, SRC
+from registry import EDGES, EXTRA, SRC, OBS
 import forbes2026 as F
 W = dict(F.V)                      # $ млн, оценка 2026 года после устранения двойного счёта
 TOTAL = sum(W.values())
@@ -16,12 +16,20 @@ SCEN = {
  "school":  ("То же, школы и объединения", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","edu","alumni"}),
  "state":   ("Все слои, включая государство", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","edu","alumni","office","aid","procure"}),
 }
-MODES = {"confirmed":"Подтверждено на год","possible":"Если конец неизвестен, связь длится","window":f"Подтверждено плюс сделки за {WINDOW} года","cumulative":"Накопленная история"}
+PERMANENT = {"kin","edu","marriage"}
+MODES = {"attested":"Только годы со свидетельством","confirmed":"Между первым и последним свидетельством","possible":"Если конец неизвестен, связь длится","window":f"Подтверждено плюс сделки за {WINDOW} года","cumulative":"Накопленная история"}
 PROB = {"A":0.97,"B":0.85,"C":0.5}   # допущение для проверки чувствительности, не оценка
 USABLE = [i for i,e in enumerate(EDGES) if e["role"]!="excluded"]
 
+def observed(e):
+    """Годы, на которые есть прямое свидетельство. Год окончания входит, только если связь в нём ещё подтверждена."""
+    left = e["start_basis"]=="event" and e["start"]==1991
+    o = {y for y in (None if left else e["start"], e["last_confirmed"]) if y} | {y for y in OBS.get((e["source"],e["target"],e["layer"]),[]) if e["start"]<=y<=(e["end"] or 9999)}
+    return sorted(o) or [1991]
+for _e in EDGES: _e["observed"] = observed(_e)
 def active(e, y, mode):
     if e["start"] > y: return False
+    if mode == "attested": return y <= e["last_confirmed"] if e["layer"] in PERMANENT else y in e["observed"]
     if mode == "cumulative": return True
     if mode == "possible": return e["end"] is None or y <= e["end"]
     ok = y <= e["last_confirmed"]

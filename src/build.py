@@ -2,7 +2,8 @@
 import csv, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from model import *
-from registry import HYP, CUTOFF
+from temporal import *
+from registry import HYP, CUTOFF, CONTINUITY_TESTS
 D = os.path.join(os.path.dirname(__file__), "..", "data"); os.makedirs(D, exist_ok=True)
 FAM = {"Ибрагимовы","Сарсеновы","Беловичи","Сейтжановы","Абулгазины","Мукашевы","Павлингер","Сейсембаевы","Жакулины","Каныбековы"}
 def save(name, rows):
@@ -26,7 +27,7 @@ for i,e in enumerate(EDGES):
     pubs = sorted({s[1] for s in S})
     cls = "primary" if any(s[3]=="primary" for s in S) else "testimony" if all(s[3]=="testimony" for s in S) else "secondary"
     edges.append(dict(id=f"E{i+1:03d}", source=ID[e["source"]], target=ID[e["target"]], source_label=e["source"], target_label=e["target"], **{k:e[k] for k in ("layer","fact","start","start_basis","precision","event_date","end","end_status","last_confirmed","undated")},
-        first_confirmed=e["start"], evidence_class=cls, reliability=e["reliability"], source_ids=e["sources"], publishers=len(pubs), used_in_model=e["role"]!="excluded", role=e["role"], note=e["note"]))
+        **{k:v for k,v in DT[i].items() if k!="end_event"}, evidence_class=cls, reliability=e["reliability"], source_ids=e["sources"], publishers=len(pubs), used_in_model=e["role"]!="excluded", role=e["role"], note=e["note"]))
 save("nodes", nodes); save("edges", edges)
 save("sources", [dict(id=k, title=v[0], publisher=v[1], date=v[2], type=v[3], url=v[4], page=v[5], edges=[x["id"] for x in edges if k in x["source_ids"]]) for k,v in SRC.items()])
 save("dedupe", [
@@ -47,7 +48,6 @@ R = {}
 ids = lambda y,m,s: select(y,m,SCEN[s][1])
 R["impact"] = {f"{y}|{m}|{s}": impact(y,m,s) for y in (2007,2018,2026) for m in MODES for s in ("econ","school")}
 R["percolation"] = {f"{y}|{m}|econ": percolation(y,m,"econ") for y in (2007,2018,2026) for m in ("confirmed","possible","cumulative")}
-R["nulls"] = {f"{y}|{m}|{s}": nulls(y,m,s) for y in (2007,2013,2018,2022,2026) for m in ("confirmed","possible","cumulative") for s in ("econ",)}
 R["coservice"] = [dict(a=a,b=b,org=o,start=lo,end=hi) for a,b,o,lo,hi in coservice()]
 # проверки чувствительности за 2026 год
 def sh(prs): return round(top_share(prs),4)
@@ -77,10 +77,50 @@ for t in ("Турлов","Смагулов","Рахимбаев","Вл. Ким",
         alt[f"{t}|{m}|{s}"] = dict(path=nx.shortest_path(g,a,t) if ok else None, independent=nx.node_connectivity(g,a,t) if ok and not g.has_edge(a,t) else 0)
 R["paths_to_kulibaev"] = alt
 save("robustness", R)
+
+# ================= ЭТАП 2 =================
+REPS = 100_000
+f4 = lambda x: round(float(x),4)
+save("temporal_decomposition", [decompose(m,s) for m in ("confirmed","possible") for s in ("econ","social","school")])
+save("ownership_relations", ownership_pairs())
+from registry import TRANSFERS
+save("transfers", [dict(asset=a,seller=b,buyer=c,date=d,stake=x,source_ids=q.split()) for a,b,c,d,x,q in TRANSFERS])
+same, gen = transfer_chains(); save("transfer_chains", [dict(kind="один актив",**x) for x in same]+[dict(kind="разные активы",**x) for x in gen])
+save("transfer_reach", [dict(source=k,reaches=v) for k,v in sorted(transfer_reach().items())])
+P0 = []
+for a in ("Т. Кулибаев","Н. Назарбаев","Вяч. Ким","Б. Утемуратов"):
+    for b in ("Турлов","Смагулов","Рахимбаев","Вл. Ким","Вяч. Ким","Сарсеновы","Артыкбаев","Т. Кулибаев"):
+        if a!=b:
+            for m in ("confirmed","possible"):
+                for s in ("econ","school"):
+                    x, y = earliest(a,b,m,SCEN[s][1]), earliest(b,a,m,SCEN[s][1])
+                    P0.append(dict(source=a,target=b,mode=m,scenario=s,forward=" → ".join(f"{n} ({t})" for n,t,_ in x) if x else None, backward=" → ".join(f"{n} ({t})" for n,t,_ in y) if y else None))
+save("earliest_paths", P0)
+save("institution_effects", [institutions(y,m) for y in YEARS for m in ("confirmed","possible","cumulative")])
+save("hub_removal", [dict(year=y,mode=m,**r) for y in (2007,2018,2026) for m in ("confirmed","possible","cumulative") for r in hub_attack(y,m)])
+save("intermediaries", intermediaries())
+save("continuity_tests", [dict(link=a,verdict=b,evidence=c,source_ids=d.split()) for a,b,c,d in CONTINUITY_TESTS])
+CG = []
+for y in YEARS:
+    r = dict(year=y, attested=f4(top_share(pairs(select2(y,"attested",SCEN["econ"][1])))))
+    for g in (1,2,3,5,10): r[f"gap_{g}"] = f4(top_share(pairs(select2(y,"confirmed",SCEN["econ"][1],g))))
+    r["interpolated"] = f4(top_share(pairs(select2(y,"confirmed",SCEN["econ"][1])))); r["without_boards_no_stake"] = f4(top_share(pairs([i for i in select2(y,"confirmed",SCEN["econ"][1]) if EDGES[i]["role"]!="independent"]))); r["possible_without_boards_no_stake"] = f4(top_share(pairs([i for i in select2(y,"possible",SCEN["econ"][1]) if EDGES[i]["role"]!="independent"]))); CG.append(r)
+save("continuity_by_gap", CG); save("date_uncertainty", dates_mc(REPS))
+NM = {f"{y}|{m}": nulls2(y,m,reps=REPS) for y in (1999,2007,2018,2026) for m in ("confirmed","possible","cumulative")}
+PV = sorted((min(1,2*min(v["p_upper"],v["p_lower"])),k,n) for k,x in NM.items() for n,v in x.items() if isinstance(v,dict)); run = 0
+for r,(p,k,n) in enumerate(PV): run = max(run, min(1,p*(len(PV)-r))); NM[k][n]["p_two_sided"] = round(p,6); NM[k][n]["p_holm"] = round(run,5)
+TM = {m: null_times(m,reps=REPS) for m in ("confirmed","possible")}; SM = {f"{y}|{m}": null_school(y,m,REPS) for y in (2007,2018,2026) for m in ("confirmed","possible")}
+HL = {f"{y}|confirmed": hidden_links(y,"confirmed",REPS) for y in (2007,2018,2026)}
+f1, f2 = (sum(x["publishers"]==k and x["used_in_model"] for x in edges) for k in (1,2))
+lag = sorted(d["first_published"]-d["start_latest"] for d,e in zip(DT,EDGES) if d["first_published"] and not(e["start_basis"]=="event" and e["start"]==1991)); from collections import Counter
+save("null_models", dict(reps=REPS, links=NM, interval_order=TM, school_group=SM, hidden_links=HL, tests_total=len(PV)))
+save("evidence_dating", dict(continuity=dict(Counter(d["continuity"] for d in DT)), start_event=sum(d["event_start"] is not None for d in DT), start_unknown=sum(d["event_start"] is None for d in DT), end_event=sum(e["end"] is not None for e in EDGES), end_unknown=sum(e["end"] is None and e["last_confirmed"]<2026 for e in EDGES),
+    lag_median=lag[len(lag)//2], lag_over_5=sum(x>5 for x in lag), lag_known=len(lag), publishers_1=f1, publishers_2=f2, chao_hidden_lower_bound=round(f1*f1/(2*f2)), unobserved_link_years=sum(d["unobserved_years"] for d in DT)))
 if __name__ == "__main__":
-    print(json.dumps(R["sensitivity"],ensure_ascii=False,indent=0)); 
-    for k,v in R["nulls"].items(): print(k,v)
-    for k,v in alt.items(): print(k,v)
-    for k in R["impact"]: v=R["impact"][k]; print(k,round(v["base"],3),[(x[0],x[1],x[2]) for x in v["edges"][:4]],[(x[0],x[1]) for x in v["nodes"][:5]],v["layers"])
-    for k,v in R["percolation"].items(): print(k,v["by_reliability"],[(c["p"],round(c["mean"],2)) for c in v["curve"][::4]])
-    print(R["coverage"])
+    print(json.load(open(D+"/evidence_dating.json")))
+    for k,v in NM.items(): print(k,v["observed"],v["links"],{n:(x["mean"],x["lo"],x["hi"],x["p_two_sided"],x["p_holm"]) for n,x in v.items() if isinstance(x,dict)}, v["same_degrees"]["effective_reps"])
+    print(TM); print(SM); print(HL["2026|confirmed"]); print([x for x in CG if x["year"] in (1999,2007,2013,2018,2022,2026)])
+    for k,v in R["sensitivity"].items(): print(k,v)
+    for x in json.load(open(D+"/temporal_decomposition.json")): print(x)
+    for x in P0:
+        if x["source"]=="Т. Кулибаев": print(x)

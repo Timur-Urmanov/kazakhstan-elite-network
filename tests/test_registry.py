@@ -33,6 +33,6 @@ def test_old_links_survive():
     for a,b in [(x[0],x[1]) for x in F.SIB+F.O+F.W]: assert nx.shortest_path_length(G,a,b)<=2, (a,b)
 def test_browser_model_matches_python():
     js = open(R+"/site/model.js").read()+"""
-    const D=require(process.argv[1]),S=JSON.parse(process.argv[2]),o={};for(const s in S)for(const m of ['confirmed','possible','window','cumulative'])for(let y=1991;y<2027;y++){const E=D.edges.filter(e=>S[s].includes(e.l)&&act(e,y,m)),c=comps(D.nodes,E);o[[y,m,s]]=[c[0].w,c[0].n,c.length,bridges(D.nodes,E).size]}console.log(JSON.stringify(o))"""
+    const D=require(process.argv[1]),S=JSON.parse(process.argv[2]),o={};for(const s in S)for(const m of ['attested','confirmed','possible','window','cumulative'])for(let y=1991;y<2027;y++){const E=D.edges.filter(e=>S[s].includes(e.l)&&act(e,y,m)),c=comps(D.nodes,E);o[[y,m,s]]=[c[0].w,c[0].n,c.length,bridges(D.nodes,E).size]}console.log(JSON.stringify(o))"""
     out = json.loads(subprocess.run(["node","-e",js,R+"/site/page_data.json",json.dumps({k:sorted(v[1]) for k,v in SCEN.items()})],capture_output=True,text=True,check=True).stdout)
     for x in json.load(open(R+"/data/metrics_by_year.json")): assert out[f"{x['year']},{x['mode']},{x['scenario']}"]==[x["richest_usd_m"],x["richest_n"],x["components"],x["bridges"]], x

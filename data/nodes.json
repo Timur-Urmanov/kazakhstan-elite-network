@@ -1958,5 +1958,85 @@
   "wealth_year": null,
   "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
   "note": ""
+ },
+ {
+  "id": "N197",
+  "label": "Волож",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь Яндекса"
+ },
+ {
+  "id": "N198",
+  "label": "Жунусов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "выпускник РФМШ, роль неизвестна"
+ },
+ {
+  "id": "N199",
+  "label": "Еренчинов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "выпускник РФМШ"
+ },
+ {
+  "id": "N200",
+  "label": "Ахсамбиев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "выпускник РФМШ"
+ },
+ {
+  "id": "N201",
+  "label": "Бисембаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "вкладчик эндаумента РФМШ"
+ },
+ {
+  "id": "N202",
+  "label": "ЦАИК",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "Центрально-Азиатская инвестиционная компания"
+ },
+ {
+  "id": "N203",
+  "label": "Астана LRT",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N204",
+  "label": "Эндаумент РФМШ",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
  }
 ]

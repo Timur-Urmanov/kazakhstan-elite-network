@@ -15,7 +15,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   1991,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -43,7 +57,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -71,7 +99,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -99,7 +140,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2005,
+   2010
+  ],
+  "first_published": 2005,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -127,7 +182,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2022
+  ],
+  "first_published": 2016,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -155,7 +224,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -183,7 +266,18 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -210,7 +304,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2023
+  ],
+  "first_published": 2023,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -237,7 +344,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -265,7 +385,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2022,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2022,
+  "observed_years": [
+   2022,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2023
+  ],
+  "first_published": 2023,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -292,7 +426,18 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -319,7 +464,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -346,7 +504,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -374,7 +545,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2007",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2020,
+  "published": [],
+  "first_published": null,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -401,7 +584,18 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -428,7 +622,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2015,
+  "observed_years": [
+   2015,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -455,7 +663,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -482,7 +703,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2005,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2005,
+  "observed_years": [
+   2005,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -509,7 +744,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2023,
+  "observed_years": [
+   2023,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2025,
+   2026
+  ],
+  "first_published": 2025,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -528,7 +778,7 @@
   "source_label": "Б. Утемуратов",
   "target_label": "АТФ Банк",
   "layer": "own",
-  "fact": "Основатель; официально раскрыт как владелец в 2006-м, продал UniCredit в 2007-м",
+  "fact": "Основатель; 13,69% на 01.01.2007; продажа UniCredit в 2007-м",
   "start": 1995,
   "start_basis": "event",
   "precision": "год",
@@ -537,13 +787,30 @@
   "end_status": "confirmed",
   "last_confirmed": 2007,
   "undated": false,
-  "first_confirmed": 1995,
-  "evidence_class": "testimony",
-  "reliability": "B",
-  "source_ids": [
-   "FATF"
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2006,
+   2007
   ],
-  "publishers": 1,
+  "end_earliest": 2007,
+  "end_latest": 2007,
+  "published": [
+   2007,
+   2013
+  ],
+  "first_published": 2007,
+  "continuity": "bounded",
+  "unobserved_years": 11,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "FATF",
+   "KATF07"
+  ],
+  "publishers": 2,
   "used_in_model": true,
   "role": "",
   "note": "Доля до 2006 года раскрыта только со слов участника"
@@ -564,7 +831,20 @@
   "end_status": "confirmed",
   "last_confirmed": 1995,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2021,
+  "published": [
+   2013
+  ],
+  "first_published": 2013,
+  "continuity": "bounded",
+  "unobserved_years": 25,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -591,7 +871,22 @@
   "end_status": "confirmed",
   "last_confirmed": 1996,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   1996
+  ],
+  "end_earliest": 1996,
+  "end_latest": 1996,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -619,7 +914,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": "2013",
+  "start_earliest": 2013,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2020,
+  "published": [
+   2013,
+   2020
+  ],
+  "first_published": 2013,
+  "continuity": "bounded",
+  "unobserved_years": 6,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -648,7 +958,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2000,
   "undated": false,
-  "first_confirmed": 1997,
+  "event_start": "1997",
+  "start_earliest": 1997,
+  "start_latest": 1997,
+  "observed_years": [
+   1997,
+   2000
+  ],
+  "end_earliest": 2000,
+  "end_latest": 2000,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -675,7 +999,21 @@
   "end_status": "unknown",
   "last_confirmed": 2004,
   "undated": false,
-  "first_confirmed": 2000,
+  "event_start": "2000-05",
+  "start_earliest": 2000,
+  "start_latest": 2000,
+  "observed_years": [
+   2000,
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2026,
+  "published": [
+   2004
+  ],
+  "first_published": 2004,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -702,7 +1040,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2003,
   "undated": false,
-  "first_confirmed": 2001,
+  "event_start": "2001-11-20",
+  "start_earliest": 2001,
+  "start_latest": 2001,
+  "observed_years": [
+   2001,
+   2003
+  ],
+  "end_earliest": 2003,
+  "end_latest": 2003,
+  "published": [
+   2002
+  ],
+  "first_published": 2002,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "A",
   "source_ids": [
@@ -729,7 +1081,24 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2004,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2004,
+  "observed_years": [
+   2004,
+   2013,
+   2017,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2004,
+   2026
+  ],
+  "first_published": 2004,
+  "continuity": "bracketed",
+  "unobserved_years": 21,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -757,7 +1126,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -785,7 +1169,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -812,7 +1209,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017-07",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017,
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2017,
+   2026
+  ],
+  "first_published": 2017,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -840,7 +1252,20 @@
   "end_status": "unknown",
   "last_confirmed": 2004,
   "undated": false,
-  "first_confirmed": 2004,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2004,
+  "observed_years": [
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2026,
+  "published": [
+   2004
+  ],
+  "first_published": 2004,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -863,11 +1288,23 @@
   "start_basis": "event",
   "precision": "месяц",
   "event_date": "2002-06",
-  "end": 2008,
+  "end": 2004,
   "end_status": "confirmed",
-  "last_confirmed": 2008,
+  "last_confirmed": 2003,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002-06",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2003
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -877,7 +1314,7 @@
   "publishers": 2,
   "used_in_model": true,
   "role": "",
-  "note": "С перерывом в 2004–2007 годах"
+  "note": "Перерыв 2004–2007: работа в «КазМунайГазе»"
  },
  {
   "id": "E033",
@@ -886,7 +1323,7 @@
   "source_label": "Субханбердин",
   "target_label": "Казкоммерцбанк",
   "layer": "own",
-  "fact": "Сооснователь банка",
+  "fact": "Сооснователь; прямая доля 1,29% на 01.10.2005, 12,62% в 2007-м",
   "start": 1991,
   "start_basis": "event",
   "precision": "год",
@@ -895,13 +1332,32 @@
   "end_status": "confirmed",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 1991,
-  "evidence_class": "secondary",
-  "reliability": "B",
-  "source_ids": [
-   "FKKB"
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2005,
+   2007,
+   2011,
+   2015,
+   2016
   ],
-  "publishers": 1,
+  "end_earliest": 2016,
+  "end_latest": 2016,
+  "published": [
+   2006,
+   2015
+  ],
+  "first_published": 2006,
+  "continuity": "bracketed",
+  "unobserved_years": 24,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "FKKB",
+   "KKKB06"
+  ],
+  "publishers": 2,
   "used_in_model": true,
   "role": "",
   "note": ""
@@ -918,11 +1374,24 @@
   "start_basis": "event",
   "precision": "год",
   "event_date": "",
-  "end": 2018,
+  "end": 2005,
   "end_status": "confirmed",
-  "last_confirmed": 2013,
+  "last_confirmed": 1991,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   1991
+  ],
+  "end_earliest": 2005,
+  "end_latest": 2005,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -931,7 +1400,7 @@
   "publishers": 1,
   "used_in_model": true,
   "role": "",
-  "note": "Не позже 2018: Казкоммерцбанк — смерть или прекращение организации"
+  "note": "На 01.10.2005 прямых акций не было (проспект 2006 года). Непрерывное владение с 1991 года опровергнуто"
  },
  {
   "id": "E035",
@@ -947,9 +1416,23 @@
   "event_date": "",
   "end": 2018,
   "end_status": "confirmed",
-  "last_confirmed": 2013,
+  "last_confirmed": 1991,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   1991
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2013,
+   2015
+  ],
+  "first_published": 2013,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -959,7 +1442,7 @@
   "publishers": 1,
   "used_in_model": true,
   "role": "",
-  "note": "Не позже 2018: Казкоммерцбанк — смерть или прекращение организации"
+  "note": "Связь 2013 года из списка Forbes не содержит доли в банке. Не позже 2018: Казкоммерцбанк — смерть или прекращение организации"
  },
  {
   "id": "E036",
@@ -977,7 +1460,19 @@
   "end_status": "confirmed",
   "last_confirmed": 1997,
   "undated": false,
-  "first_confirmed": 1996,
+  "event_start": "1996-03",
+  "start_earliest": 1996,
+  "start_latest": 1996,
+  "observed_years": [
+   1996,
+   1997
+  ],
+  "end_earliest": 1997,
+  "end_latest": 1997,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -1004,7 +1499,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1031,7 +1538,23 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2015
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2013,
+   2015,
+   2016
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1060,7 +1583,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": "2015",
+  "start_earliest": 2015,
+  "start_latest": 2015,
+  "observed_years": [
+   2015,
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2015,
+   2026
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1088,7 +1626,20 @@
   "end_status": "confirmed",
   "last_confirmed": 1998,
   "undated": false,
-  "first_confirmed": 1998,
+  "event_start": "1998-01-26",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2001
+  ],
+  "first_published": 2001,
+  "continuity": "bounded",
+  "unobserved_years": 19,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1115,7 +1666,22 @@
   "end_status": "unknown",
   "last_confirmed": 2006,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2006
+  ],
+  "end_earliest": 2006,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2025
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1143,7 +1709,22 @@
   "end_status": "unknown",
   "last_confirmed": 2006,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2006
+  ],
+  "end_earliest": 2006,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2025
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1171,7 +1752,22 @@
   "end_status": "unknown",
   "last_confirmed": 2006,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2006
+  ],
+  "end_earliest": 2006,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2025
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1199,7 +1795,22 @@
   "end_status": "unknown",
   "last_confirmed": 2011,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2011
+  ],
+  "end_earliest": 2011,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2025
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 8,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1227,7 +1838,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2006,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002-12",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2006
+  ],
+  "end_earliest": 2006,
+  "end_latest": 2006,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bounded",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -1245,7 +1870,7 @@
   "source_label": "Вяч. Ким",
   "target_label": "Банк Каспийский / Kaspi",
   "layer": "own",
-  "fact": "6,2% напрямую; позже крупнейший частный акционер",
+  "fact": "Акционер с 2002 года; 5,85% на 01.04.2004; 49% холдинга-владельца в 2011-м",
   "start": 2002,
   "start_basis": "first_evidence",
   "precision": "год",
@@ -1254,16 +1879,40 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2002,
-  "evidence_class": "secondary",
-  "reliability": "B",
-  "source_ids": [
-   "FVK"
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2004,
+   2009,
+   2011,
+   2013,
+   2015,
+   2018,
+   2026
   ],
-  "publishers": 1,
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2004,
+   2011,
+   2025
+  ],
+  "first_published": 2004,
+  "continuity": "bracketed",
+  "unobserved_years": 23,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "FVK",
+   "KCSB11",
+   "KCSB04"
+  ],
+  "publishers": 2,
   "used_in_model": true,
   "role": "",
-  "note": ""
+  "note": "В отчёте 2004 года указан «Ким В.К.»; акционером с 2002 года назван Вячеслав Константинович в меморандуме 2011 года"
  },
  {
   "id": "E047",
@@ -1281,7 +1930,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": "2018-10-01",
+  "start_earliest": 2015,
+  "start_latest": 2015,
+  "observed_years": [
+   2015,
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2019,
+   2025
+  ],
+  "first_published": 2019,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1309,7 +1973,21 @@
   "end_status": "unknown",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2018,
+  "observed_years": [
+   2018,
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2026,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "bracketed",
+  "unobserved_years": 2,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1336,7 +2014,22 @@
   "end_status": "confirmed",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1993,
+  "event_start": "1993",
+  "start_earliest": 1993,
+  "start_latest": 1993,
+  "observed_years": [
+   1993,
+   1999
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [
+   2010,
+   2018
+  ],
+  "first_published": 2010,
+  "continuity": "bounded",
+  "unobserved_years": 10,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1365,7 +2058,22 @@
   "end_status": "unknown",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1993,
+  "event_start": "1993",
+  "start_earliest": 1993,
+  "start_latest": 1993,
+  "observed_years": [
+   1993,
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2010,
+   2018
+  ],
+  "first_published": 2010,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1394,7 +2102,21 @@
   "end_status": "unknown",
   "last_confirmed": 1993,
   "undated": false,
-  "first_confirmed": 1993,
+  "event_start": "1993",
+  "start_earliest": 1993,
+  "start_latest": 1993,
+  "observed_years": [
+   1993
+  ],
+  "end_earliest": 1993,
+  "end_latest": 2026,
+  "published": [
+   2010,
+   2018
+  ],
+  "first_published": 2010,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1423,7 +2145,20 @@
   "end_status": "unknown",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -1450,7 +2185,22 @@
   "end_status": "unknown",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1998,
+  "event_start": "1998-03",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998,
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2010,
+   2018
+  ],
+  "first_published": 2010,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1479,7 +2229,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2004,
   "undated": false,
-  "first_confirmed": 1997,
+  "event_start": "1997",
+  "start_earliest": 1997,
+  "start_latest": 1997,
+  "observed_years": [
+   1997,
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "bounded",
+  "unobserved_years": 6,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1507,13 +2271,30 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": false,
-  "first_confirmed": 2005,
-  "evidence_class": "testimony",
-  "reliability": "B",
-  "source_ids": [
-   "VED10"
+  "event_start": "2005",
+  "start_earliest": 2005,
+  "start_latest": 2005,
+  "observed_years": [
+   2005,
+   2008,
+   2009
   ],
-  "publishers": 1,
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   2008,
+   2010
+  ],
+  "first_published": 2008,
+  "continuity": "bounded",
+  "unobserved_years": 3,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "VED10",
+   "KBTA07"
+  ],
+  "publishers": 2,
   "used_in_model": true,
   "role": "",
   "note": ""
@@ -1534,7 +2315,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014-07-04",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2015,
+   2026
+  ],
+  "first_published": 2015,
+  "continuity": "bracketed",
+  "unobserved_years": 11,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1562,7 +2358,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014-07-04",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2015
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1590,7 +2400,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2010,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2010-05-14",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2010
+  ],
+  "end_earliest": 2010,
+  "end_latest": 2010,
+  "published": [
+   2011
+  ],
+  "first_published": 2011,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1617,7 +2441,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2010,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2010-05-14",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2010
+  ],
+  "end_earliest": 2010,
+  "end_latest": 2010,
+  "published": [
+   2011
+  ],
+  "first_published": 2011,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1644,7 +2482,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 2010,
+  "event_start": "2010-05-14",
+  "start_earliest": 2010,
+  "start_latest": 2010,
+  "observed_years": [
+   2010,
+   2016
+  ],
+  "end_earliest": 2016,
+  "end_latest": 2016,
+  "published": [
+   2011
+  ],
+  "first_published": 2011,
+  "continuity": "bounded",
+  "unobserved_years": 5,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -1671,7 +2523,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": "2016-04",
+  "start_earliest": 2016,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 9,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1699,7 +2565,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1726,7 +2606,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1753,7 +2647,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017-11",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2018,
+   2026
+  ],
+  "first_published": 2018,
+  "continuity": "bracketed",
+  "unobserved_years": 8,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1781,7 +2690,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": "2018",
+  "start_earliest": 2018,
+  "start_latest": 2018,
+  "observed_years": [
+   2018,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 7,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1808,7 +2731,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1836,7 +2774,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1863,14 +2814,32 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
-  "evidence_class": "secondary",
-  "reliability": "B",
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2015,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2015,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
+  "evidence_class": "primary",
+  "reliability": "A",
   "source_ids": [
    "F13",
-   "FIBR"
+   "FIBR",
+   "KEUB15"
   ],
-  "publishers": 1,
+  "publishers": 2,
   "used_in_model": true,
   "role": "",
   "note": ""
@@ -1891,7 +2860,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": "2023-08",
+  "start_earliest": 2023,
+  "start_latest": 2023,
+  "observed_years": [
+   2023,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1919,7 +2902,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025-07",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2025,
+   2026
+  ],
+  "first_published": 2025,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -1947,18 +2945,36 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": false,
-  "first_confirmed": 1998,
-  "evidence_class": "secondary",
-  "reliability": "B",
+  "event_start": "1998-05",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998,
+   1999,
+   2009
+  ],
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   1999,
+   2011,
+   2026
+  ],
+  "first_published": 1999,
+  "continuity": "bounded",
+  "unobserved_years": 10,
+  "evidence_class": "primary",
+  "reliability": "A",
   "source_ids": [
+   "KMMG99",
    "WSAR",
    "FHEL",
    "FSAR"
   ],
-  "publishers": 2,
+  "publishers": 3,
   "used_in_model": true,
   "role": "",
-  "note": "Госпакет Central Asia Petroleum получила в мае 1997 года"
+  "note": "Госпакет Central Asia Petroleum получила в мае 1997 года. Протокол 1999 года: Сарсенов — глава совета Central Asia Petroleum и член совета «Мангистаумунайгаза»"
  },
  {
   "id": "E072",
@@ -1976,7 +2992,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2014,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2014
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2014,
+  "published": [
+   2005
+  ],
+  "first_published": 2005,
+  "continuity": "bounded",
+  "unobserved_years": 18,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -2004,7 +3034,25 @@
   "end_status": "confirmed",
   "last_confirmed": 2014,
   "undated": false,
-  "first_confirmed": 2005,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2005,
+  "observed_years": [
+   2005,
+   2011,
+   2013,
+   2014
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2014,
+  "published": [
+   2005,
+   2011,
+   2013
+  ],
+  "first_published": 2005,
+  "continuity": "bracketed",
+  "unobserved_years": 8,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -2033,7 +3081,23 @@
   "end_status": "confirmed",
   "last_confirmed": 2014,
   "undated": false,
-  "first_confirmed": 2005,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2005,
+  "observed_years": [
+   2005,
+   2011,
+   2014
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2014,
+  "published": [
+   2005,
+   2011
+  ],
+  "first_published": 2005,
+  "continuity": "bracketed",
+  "unobserved_years": 8,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -2061,7 +3125,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2014,
   "undated": false,
-  "first_confirmed": 2011,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2011,
+  "observed_years": [
+   2011,
+   2014
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2014,
+  "published": [
+   2011,
+   2013
+  ],
+  "first_published": 2011,
+  "continuity": "bracketed",
+  "unobserved_years": 2,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -2089,7 +3168,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2008,
   "undated": false,
-  "first_confirmed": 2004,
+  "event_start": "2004",
+  "start_earliest": 2004,
+  "start_latest": 2004,
+  "observed_years": [
+   2004,
+   2008
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2014,
+  "published": [
+   2005,
+   2010
+  ],
+  "first_published": 2005,
+  "continuity": "bounded",
+  "unobserved_years": 9,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2117,7 +3211,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014-10",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 10,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2145,7 +3253,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2173,7 +3296,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025-12-05",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2201,7 +3338,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014-10",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 11,
   "evidence_class": "primary",
   "reliability": "B",
   "source_ids": [
@@ -2230,7 +3381,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014-10",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 11,
   "evidence_class": "primary",
   "reliability": "B",
   "source_ids": [
@@ -2259,7 +3424,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1994,
+  "event_start": "1994",
+  "start_earliest": 1994,
+  "start_latest": 1994,
+  "observed_years": [
+   1994,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 31,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2287,7 +3466,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1994,
+  "event_start": "1994",
+  "start_earliest": 1994,
+  "start_latest": 1994,
+  "observed_years": [
+   1994,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 31,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2314,7 +3505,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1994,
+  "event_start": "1994",
+  "start_earliest": 1994,
+  "start_latest": 1994,
+  "observed_years": [
+   1994,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 31,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2342,7 +3547,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2013,
   "undated": false,
-  "first_confirmed": 2008,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2008,
+  "observed_years": [
+   2008,
+   2013
+  ],
+  "end_earliest": 2013,
+  "end_latest": 2013,
+  "published": [
+   2010,
+   2013
+  ],
+  "first_published": 2010,
+  "continuity": "bracketed",
+  "unobserved_years": 4,
   "evidence_class": "primary",
   "reliability": "B",
   "source_ids": [
@@ -2371,7 +3591,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": "2026-05",
+  "start_earliest": 2026,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2398,7 +3631,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 2012,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2012,
+  "observed_years": [
+   2012,
+   2016
+  ],
+  "end_earliest": 2016,
+  "end_latest": 2016,
+  "published": [
+   2013,
+   2016
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2426,7 +3674,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2022,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": "2016-11",
+  "start_earliest": 2016,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2022
+  ],
+  "end_earliest": 2022,
+  "end_latest": 2022,
+  "published": [
+   2016,
+   2022
+  ],
+  "first_published": 2016,
+  "continuity": "bounded",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2455,7 +3718,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": "2018",
+  "start_earliest": 2018,
+  "start_latest": 2018,
+  "observed_years": [
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2022
+  ],
+  "first_published": 2022,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2482,7 +3758,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2024,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": "2023",
+  "start_earliest": 2023,
+  "start_latest": 2023,
+  "observed_years": [
+   2023,
+   2024
+  ],
+  "end_earliest": 2024,
+  "end_latest": 2024,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2509,7 +3799,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2024,
+  "event_start": "2024-12",
+  "start_earliest": 2024,
+  "start_latest": 2024,
+  "observed_years": [
+   2024,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2025,
+   2026
+  ],
+  "first_published": 2025,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2537,7 +3842,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2023,
+  "observed_years": [
+   2023,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2564,7 +3883,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025-10",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2591,7 +3924,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": "2026-04",
+  "start_earliest": 2026,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2618,7 +3964,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2007",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2021,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 13,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2645,7 +4003,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2017,
+  "observed_years": [
+   2017,
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2021,
+  "published": [],
+  "first_published": null,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2672,7 +4042,18 @@
   "end_status": "unknown",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2021,
+  "event_start": "2021-05-25",
+  "start_earliest": 2021,
+  "start_latest": 2021,
+  "observed_years": [
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2699,7 +4080,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2727,7 +4123,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025-08",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2754,7 +4164,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 1993,
+  "event_start": "1993",
+  "start_earliest": 1993,
+  "start_latest": 1993,
+  "observed_years": [
+   1993,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2022,
+   2026
+  ],
+  "first_published": 2022,
+  "continuity": "bounded",
+  "unobserved_years": 31,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2782,7 +4207,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025-04-30",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2025,
+   2026
+  ],
+  "first_published": 2025,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2810,7 +4250,20 @@
   "end_status": "unknown",
   "last_confirmed": 2022,
   "undated": false,
-  "first_confirmed": 2022,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2022,
+  "observed_years": [
+   2022
+  ],
+  "end_earliest": 2022,
+  "end_latest": 2026,
+  "published": [
+   2022
+  ],
+  "first_published": 2022,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2838,7 +4291,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2865,7 +4331,21 @@
   "end_status": "confirmed",
   "last_confirmed": 1997,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   1997
+  ],
+  "end_earliest": 1997,
+  "end_latest": 1997,
+  "published": [
+   2015,
+   2022
+  ],
+  "first_published": 2015,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2893,7 +4373,22 @@
   "end_status": "confirmed",
   "last_confirmed": 1997,
   "undated": false,
-  "first_confirmed": 1994,
+  "event_start": "1994",
+  "start_earliest": 1994,
+  "start_latest": 1994,
+  "observed_years": [
+   1994,
+   1997
+  ],
+  "end_earliest": 1997,
+  "end_latest": 1997,
+  "published": [
+   2015,
+   2022
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2921,7 +4416,18 @@
   "end_status": "confirmed",
   "last_confirmed": 1997,
   "undated": false,
-  "first_confirmed": 1997,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1997,
+  "observed_years": [
+   1997
+  ],
+  "end_earliest": 2003,
+  "end_latest": 2003,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2948,7 +4454,18 @@
   "end_status": "confirmed",
   "last_confirmed": 1997,
   "undated": false,
-  "first_confirmed": 1997,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1997,
+  "observed_years": [
+   1997
+  ],
+  "end_earliest": 2003,
+  "end_latest": 2003,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -2975,7 +4492,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2003,
+  "event_start": "2003",
+  "start_earliest": 2003,
+  "start_latest": 2003,
+  "observed_years": [
+   2003,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2013,
+   2024
+  ],
+  "first_published": 2013,
+  "continuity": "bounded",
+  "unobserved_years": 11,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3004,7 +4536,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2003,
+  "event_start": "2003",
+  "start_earliest": 2003,
+  "start_latest": 2003,
+  "observed_years": [
+   2003,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2024
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 22,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3033,7 +4580,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2003,
+  "event_start": "2003",
+  "start_earliest": 2003,
+  "start_latest": 2003,
+  "observed_years": [
+   2003,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2024
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 22,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3062,7 +4624,22 @@
   "end_status": "unknown",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2006,
+  "event_start": "2006",
+  "start_earliest": 2006,
+  "start_latest": 2006,
+  "observed_years": [
+   2006,
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2021
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 14,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3090,7 +4667,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2015,
+  "observed_years": [
+   2015,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2024,
+   2026
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 10,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3119,7 +4711,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2023,
+  "observed_years": [
+   2023,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2024,
+   2026
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3148,7 +4755,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2019,
+   2026
+  ],
+  "first_published": 2019,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3176,7 +4798,22 @@
   "end_status": "unknown",
   "last_confirmed": 2023,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2023
+  ],
+  "end_earliest": 2023,
+  "end_latest": 2026,
+  "published": [
+   2019,
+   2026
+  ],
+  "first_published": 2019,
+  "continuity": "bracketed",
+  "unobserved_years": 8,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3204,7 +4841,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2019,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": "2016-05-27",
+  "start_earliest": 2016,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2019
+  ],
+  "end_earliest": 2019,
+  "end_latest": 2019,
+  "published": [
+   2016,
+   2025
+  ],
+  "first_published": 2016,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3233,7 +4885,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2019,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": "2016-05-27",
+  "start_earliest": 2016,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2019
+  ],
+  "end_earliest": 2019,
+  "end_latest": 2019,
+  "published": [
+   2016,
+   2025
+  ],
+  "first_published": 2016,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3262,7 +4929,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3289,7 +4969,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2019,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017-05",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017,
+   2019
+  ],
+  "end_earliest": 2019,
+  "end_latest": 2019,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3316,7 +5010,21 @@
   "end_status": "unknown",
   "last_confirmed": 2023,
   "undated": false,
-  "first_confirmed": 2019,
+  "event_start": "2019",
+  "start_earliest": 2019,
+  "start_latest": 2019,
+  "observed_years": [
+   2019,
+   2023
+  ],
+  "end_earliest": 2023,
+  "end_latest": 2026,
+  "published": [
+   2025
+  ],
+  "first_published": 2025,
+  "continuity": "bracketed",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3343,7 +5051,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2017,
+  "observed_years": [
+   2017,
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2020,
+  "published": [
+   2020,
+   2025
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3371,7 +5094,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2026
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 30,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3399,7 +5137,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2026
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 30,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3427,7 +5180,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2003,
+  "event_start": "2003",
+  "start_earliest": 2003,
+  "start_latest": 2003,
+  "observed_years": [
+   2003,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017,
+   2026
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 22,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3455,7 +5223,25 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2015,
+   2018,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2007,
+   2018,
+   2026
+  ],
+  "first_published": 2007,
+  "continuity": "bracketed",
+  "unobserved_years": 18,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -3484,7 +5270,25 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2015,
+   2018,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2007,
+   2018,
+   2026
+  ],
+  "first_published": 2007,
+  "continuity": "bracketed",
+  "unobserved_years": 18,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -3513,7 +5317,23 @@
   "end_status": "confirmed",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2015,
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2007,
+   2018
+  ],
+  "first_published": 2007,
+  "continuity": "bracketed",
+  "unobserved_years": 10,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -3541,7 +5361,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3569,7 +5404,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3597,7 +5447,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3625,7 +5490,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3652,7 +5530,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3679,7 +5570,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3706,7 +5610,22 @@
   "end_status": "unknown",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2015
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3734,7 +5653,22 @@
   "end_status": "unknown",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2015
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3762,7 +5696,20 @@
   "end_status": "unknown",
   "last_confirmed": 2013,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013
+  ],
+  "end_earliest": 2013,
+  "end_latest": 2026,
+  "published": [
+   2013
+  ],
+  "first_published": 2013,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3789,7 +5736,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3817,7 +5779,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3845,7 +5822,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3873,7 +5865,20 @@
   "end_status": "unknown",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2026,
+  "published": [
+   2020
+  ],
+  "first_published": 2020,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3900,7 +5905,23 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2018,
+  "observed_years": [
+   2018,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2024,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 7,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3929,7 +5950,23 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2018,
+  "observed_years": [
+   2018,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2024,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 7,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3958,7 +5995,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -3985,7 +6035,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4012,7 +6075,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4039,7 +6115,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4066,7 +6155,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4093,7 +6195,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4121,7 +6238,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4149,7 +6281,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2024,
+  "event_start": "2024",
+  "start_earliest": 2024,
+  "start_latest": 2024,
+  "observed_years": [
+   2024,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4176,7 +6322,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2024,
+  "event_start": "2024",
+  "start_earliest": 2024,
+  "start_latest": 2024,
+  "observed_years": [
+   2024,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4203,7 +6363,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2012,
   "undated": false,
-  "first_confirmed": 2012,
+  "event_start": "2012",
+  "start_earliest": 2012,
+  "start_latest": 2012,
+  "observed_years": [
+   2012
+  ],
+  "end_earliest": 2012,
+  "end_latest": 2012,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4230,7 +6403,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2012,
   "undated": false,
-  "first_confirmed": 2012,
+  "event_start": "2012",
+  "start_earliest": 2012,
+  "start_latest": 2012,
+  "observed_years": [
+   2012
+  ],
+  "end_earliest": 2012,
+  "end_latest": 2012,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4257,7 +6443,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4284,7 +6483,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4311,7 +6523,21 @@
   "end_status": "unknown",
   "last_confirmed": 2023,
   "undated": false,
-  "first_confirmed": 2021,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2021,
+  "observed_years": [
+   2021,
+   2023
+  ],
+  "end_earliest": 2023,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4338,7 +6564,21 @@
   "end_status": "unknown",
   "last_confirmed": 2023,
   "undated": false,
-  "first_confirmed": 2021,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2021,
+  "observed_years": [
+   2021,
+   2023
+  ],
+  "end_earliest": 2023,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4365,7 +6605,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4393,7 +6648,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2020,
+  "observed_years": [
+   2020,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2020,
+   2026
+  ],
+  "first_published": 2020,
+  "continuity": "bracketed",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4421,7 +6691,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4448,7 +6731,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4475,7 +6771,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4502,7 +6811,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4529,7 +6851,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4557,7 +6892,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4585,7 +6933,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4612,7 +6973,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4639,7 +7013,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4667,7 +7056,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2013,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2013,
+  "observed_years": [
+   2013,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2026
+  ],
+  "first_published": 2013,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4695,7 +7099,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4722,7 +7139,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4749,7 +7179,18 @@
   "end_status": "unknown",
   "last_confirmed": 2025,
   "undated": true,
-  "first_confirmed": 2025,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2025,
+  "observed_years": [
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4776,7 +7217,20 @@
   "end_status": "unknown",
   "last_confirmed": 2025,
   "undated": true,
-  "first_confirmed": 2025,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2025,
+  "observed_years": [
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4804,7 +7258,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 2000,
+  "event_start": "2000",
+  "start_earliest": 2000,
+  "start_latest": 2000,
+  "observed_years": [
+   2000,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4831,7 +7299,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": true,
-  "first_confirmed": 2009,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2009,
+  "observed_years": [
+   2009
+  ],
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4858,7 +7339,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": true,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4885,7 +7379,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2024,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2024
+  ],
+  "end_earliest": 2024,
+  "end_latest": 2024,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 9,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4912,7 +7420,22 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": "2018",
+  "start_earliest": 2018,
+  "start_latest": 2018,
+  "observed_years": [
+   2018,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2025,
+   2026
+  ],
+  "first_published": 2025,
+  "continuity": "bounded",
+  "unobserved_years": 6,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4940,7 +7463,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2018,
+  "event_start": "2018",
+  "start_earliest": 2018,
+  "start_latest": 2018,
+  "observed_years": [
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4967,7 +7503,18 @@
   "end_status": "confirmed",
   "last_confirmed": 2019,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2019
+  ],
+  "end_earliest": 2019,
+  "end_latest": 2019,
+  "published": [],
+  "first_published": null,
+  "continuity": "bracketed",
+  "unobserved_years": 27,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -4994,7 +7541,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999-03",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5021,7 +7580,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2005,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002-02",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2005
+  ],
+  "end_earliest": 2005,
+  "end_latest": 2005,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5048,7 +7619,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2011,
   "undated": false,
-  "first_confirmed": 2008,
+  "event_start": "2008-10",
+  "start_earliest": 2008,
+  "start_latest": 2008,
+  "observed_years": [
+   2008,
+   2011
+  ],
+  "end_earliest": 2011,
+  "end_latest": 2011,
+  "published": [
+   2013
+  ],
+  "first_published": 2013,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -5075,7 +7660,21 @@
   "end_status": "confirmed",
   "last_confirmed": 1998,
   "undated": false,
-  "first_confirmed": 1997,
+  "event_start": "1997-07",
+  "start_earliest": 1997,
+  "start_latest": 1997,
+  "observed_years": [
+   1997,
+   1998
+  ],
+  "end_earliest": 1998,
+  "end_latest": 1998,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5102,7 +7701,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 2000,
+  "event_start": "2000",
+  "start_earliest": 2000,
+  "start_latest": 2000,
+  "observed_years": [
+   2000,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5129,7 +7742,21 @@
   "end_status": "confirmed",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1998,
+  "event_start": "1998-04",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998,
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 1999,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5156,7 +7783,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5183,7 +7824,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2001,
   "undated": false,
-  "first_confirmed": 2001,
+  "event_start": "2001",
+  "start_earliest": 2001,
+  "start_latest": 2001,
+  "observed_years": [
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2001,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5210,7 +7864,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2000,
   "undated": false,
-  "first_confirmed": 1995,
+  "event_start": "1995",
+  "start_earliest": 1995,
+  "start_latest": 1995,
+  "observed_years": [
+   1995,
+   2000
+  ],
+  "end_earliest": 2000,
+  "end_latest": 2000,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5237,7 +7903,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2007,
   "undated": false,
-  "first_confirmed": 2004,
+  "event_start": "2004-01",
+  "start_earliest": 2004,
+  "start_latest": 2004,
+  "observed_years": [
+   2004,
+   2007
+  ],
+  "end_earliest": 2007,
+  "end_latest": 2007,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5264,7 +7942,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2012,
   "undated": false,
-  "first_confirmed": 2010,
+  "event_start": "2010",
+  "start_earliest": 2010,
+  "start_latest": 2010,
+  "observed_years": [
+   2010,
+   2012
+  ],
+  "end_earliest": 2012,
+  "end_latest": 2012,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5291,7 +7981,18 @@
   "end_status": "confirmed",
   "last_confirmed": 1998,
   "undated": false,
-  "first_confirmed": 1998,
+  "event_start": "1998-03",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998
+  ],
+  "end_earliest": 1998,
+  "end_latest": 1998,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5318,7 +8019,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2004,
   "undated": false,
-  "first_confirmed": 2003,
+  "event_start": "2003",
+  "start_earliest": 2003,
+  "start_latest": 2003,
+  "observed_years": [
+   2003,
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5345,7 +8058,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2022,
   "undated": false,
-  "first_confirmed": 2019,
+  "event_start": "2019",
+  "start_earliest": 2019,
+  "start_latest": 2019,
+  "observed_years": [
+   2019,
+   2022
+  ],
+  "end_earliest": 2022,
+  "end_latest": 2022,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5372,7 +8097,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2022,
+  "event_start": "2022",
+  "start_earliest": 2022,
+  "start_latest": 2022,
+  "observed_years": [
+   2022,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5399,7 +8136,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2025,
+  "event_start": "2025",
+  "start_earliest": 2025,
+  "start_latest": 2025,
+  "observed_years": [
+   2025,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5426,7 +8175,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2005,
   "undated": false,
-  "first_confirmed": 2004,
+  "event_start": "2004",
+  "start_earliest": 2004,
+  "start_latest": 2004,
+  "observed_years": [
+   2004,
+   2005
+  ],
+  "end_earliest": 2005,
+  "end_latest": 2005,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5453,7 +8214,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2000,
   "undated": false,
-  "first_confirmed": 1996,
+  "event_start": "1996",
+  "start_earliest": 1996,
+  "start_latest": 1996,
+  "observed_years": [
+   1996,
+   2000
+  ],
+  "end_earliest": 2000,
+  "end_latest": 2000,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 3,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -5480,7 +8253,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2002,
   "undated": false,
-  "first_confirmed": 1996,
+  "event_start": "1996",
+  "start_earliest": 1996,
+  "start_latest": 1996,
+  "observed_years": [
+   1996,
+   2002
+  ],
+  "end_earliest": 2002,
+  "end_latest": 2002,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 5,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -5507,7 +8292,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2008,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999,
+   2008
+  ],
+  "end_earliest": 2008,
+  "end_latest": 2008,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 8,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5534,7 +8331,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2012,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2007",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2012
+  ],
+  "end_earliest": 2012,
+  "end_latest": 2012,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5561,7 +8372,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2016
+  ],
+  "end_earliest": 2016,
+  "end_latest": 2016,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5588,7 +8413,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": "2015",
+  "start_earliest": 2015,
+  "start_latest": 2015,
+  "observed_years": [
+   2015,
+   2016
+  ],
+  "end_earliest": 2016,
+  "end_latest": 2016,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5615,7 +8452,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": "2016",
+  "start_earliest": 2016,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2020,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 3,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5642,7 +8491,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2013,
   "undated": false,
-  "first_confirmed": 2007,
+  "event_start": "2007",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2013
+  ],
+  "end_earliest": 2013,
+  "end_latest": 2013,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bounded",
+  "unobserved_years": 5,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5669,7 +8532,18 @@
   "end_status": "confirmed",
   "last_confirmed": 1994,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   1994
+  ],
+  "end_earliest": 1994,
+  "end_latest": 1994,
+  "published": [],
+  "first_published": null,
+  "continuity": "bracketed",
+  "unobserved_years": 2,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5696,7 +8570,19 @@
   "end_status": "confirmed",
   "last_confirmed": 2003,
   "undated": false,
-  "first_confirmed": 2002,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2003
+  ],
+  "end_earliest": 2003,
+  "end_latest": 2003,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5723,7 +8609,21 @@
   "end_status": "confirmed",
   "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1998,
+  "event_start": "1998",
+  "start_earliest": 1998,
+  "start_latest": 1998,
+  "observed_years": [
+   1998,
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 1999,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5750,7 +8650,18 @@
   "end_status": "unknown",
   "last_confirmed": 2021,
   "undated": true,
-  "first_confirmed": 2021,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2021,
+  "observed_years": [
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5777,7 +8688,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": false,
-  "first_confirmed": 2009,
+  "event_start": "2009",
+  "start_earliest": 2009,
+  "start_latest": 2009,
+  "observed_years": [
+   2009
+  ],
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   2009
+  ],
+  "first_published": 2009,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5804,7 +8728,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": false,
-  "first_confirmed": 2009,
+  "event_start": "2009",
+  "start_earliest": 2009,
+  "start_latest": 2009,
+  "observed_years": [
+   2009
+  ],
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   2009
+  ],
+  "first_published": 2009,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5831,7 +8768,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2009,
   "undated": false,
-  "first_confirmed": 2009,
+  "event_start": "2009",
+  "start_earliest": 2009,
+  "start_latest": 2009,
+  "observed_years": [
+   2009
+  ],
+  "end_earliest": 2009,
+  "end_latest": 2009,
+  "published": [
+   2009,
+   2026
+  ],
+  "first_published": 2009,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5859,7 +8810,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2019,
+   2021
+  ],
+  "first_published": 2019,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5887,7 +8852,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2019,
+   2021
+  ],
+  "first_published": 2019,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5915,7 +8894,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2019,
+   2021
+  ],
+  "first_published": 2019,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5943,7 +8936,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 2017,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2019,
+   2021
+  ],
+  "first_published": 2019,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5971,7 +8978,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2020,
   "undated": false,
-  "first_confirmed": 2020,
+  "event_start": "2020",
+  "start_earliest": 2020,
+  "start_latest": 2020,
+  "observed_years": [
+   2020
+  ],
+  "end_earliest": 2020,
+  "end_latest": 2020,
+  "published": [
+   2021
+  ],
+  "first_published": 2021,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -5998,7 +9018,22 @@
   "end_status": "unknown",
   "last_confirmed": 2018,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2018
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2026
+  ],
+  "first_published": 2016,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6026,7 +9061,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2023,
   "undated": false,
-  "first_confirmed": 2023,
+  "event_start": "2023",
+  "start_earliest": 2023,
+  "start_latest": 2023,
+  "observed_years": [
+   2023
+  ],
+  "end_earliest": 2023,
+  "end_latest": 2023,
+  "published": [
+   2023
+  ],
+  "first_published": 2023,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6053,7 +9101,18 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 2015,
+  "event_start": "2015",
+  "start_earliest": 2015,
+  "start_latest": 2015,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6080,7 +9139,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2026,
+  "event_start": "2026-06-13",
+  "start_earliest": 2026,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6107,7 +9179,21 @@
   "end_status": "confirmed",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 2024,
+  "event_start": "2024",
+  "start_earliest": 2024,
+  "start_latest": 2024,
+  "observed_years": [
+   2024,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2025,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "bounded",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6116,7 +9202,7 @@
   "publishers": 1,
   "used_in_model": true,
   "role": "",
-  "note": "Сумма по данным СМИ, выгрузка реестра не проверялась"
+  "note": "Сумма по данным СМИ. В 2017 году Integra принадлежала другим лицам (Forbes, 2018)"
  },
  {
   "id": "E223",
@@ -6134,7 +9220,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016
+  ],
+  "first_published": 2016,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -6162,7 +9261,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2026
+  ],
+  "first_published": 2016,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6181,7 +9294,7 @@
   "source_label": "Абулгазины",
   "target_label": "РФМШ",
   "layer": "edu",
-  "fact": "Данияр Абулгазин: выпускник, год не подтверждён",
+  "fact": "Данияр Абулгазин: выпуск 1986 года",
   "start": 1991,
   "start_basis": "event",
   "precision": "год",
@@ -6190,17 +9303,33 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2013,
+   2014,
+   2016
+  ],
+  "first_published": 2013,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
+   "INF13",
    "FSCH",
    "APG"
   ],
-  "publishers": 2,
+  "publishers": 3,
   "used_in_model": true,
-  "role": "cohort:?",
-  "note": "1986 год из присланной гипотезы подтвердить не удалось"
+  "role": "cohort:1986",
+  "note": "Казинформ, 13.10.2013. Сведений о классе нет"
  },
  {
   "id": "E226",
@@ -6218,7 +9347,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2014,
+   2016
+  ],
+  "first_published": 2014,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6246,7 +9389,21 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2022
+  ],
+  "first_published": 2016,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6274,7 +9431,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2015,
+   2016,
+   2025
+  ],
+  "first_published": 2015,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "primary",
   "reliability": "B",
   "source_ids": [
@@ -6303,7 +9475,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2015,
+   2016,
+   2025
+  ],
+  "first_published": 2015,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "primary",
   "reliability": "B",
   "source_ids": [
@@ -6332,7 +9519,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2014,
+   2022,
+   2025
+  ],
+  "first_published": 2014,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6361,7 +9563,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2022
+  ],
+  "first_published": 2022,
+  "continuity": "bracketed",
+  "unobserved_years": 23,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6389,7 +9604,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2022
+  ],
+  "first_published": 2022,
+  "continuity": "bracketed",
+  "unobserved_years": 23,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6417,7 +9645,20 @@
   "end_status": "unknown",
   "last_confirmed": 2022,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2022
+  ],
+  "end_earliest": 2022,
+  "end_latest": 2026,
+  "published": [
+   2022
+  ],
+  "first_published": 2022,
+  "continuity": "bracketed",
+  "unobserved_years": 30,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6445,7 +9686,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2015,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 23,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6473,7 +9727,20 @@
   "end_status": "unknown",
   "last_confirmed": 2024,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2024
+  ],
+  "end_earliest": 2024,
+  "end_latest": 2026,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 32,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6501,7 +9768,20 @@
   "end_status": "unknown",
   "last_confirmed": 2024,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2024
+  ],
+  "end_earliest": 2024,
+  "end_latest": 2026,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 32,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6529,7 +9809,20 @@
   "end_status": "unknown",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 25,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6556,7 +9849,20 @@
   "end_status": "unknown",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 25,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6583,7 +9889,20 @@
   "end_status": "unknown",
   "last_confirmed": 2017,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "bracketed",
+  "unobserved_years": 25,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6610,7 +9929,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6637,7 +9969,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6664,7 +10009,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2017
+  ],
+  "first_published": 2017,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "testimony",
   "reliability": "B",
   "source_ids": [
@@ -6691,7 +10049,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6718,7 +10089,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "permanent",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6745,7 +10129,20 @@
   "end_status": "confirmed",
   "last_confirmed": 2004,
   "undated": false,
-  "first_confirmed": 1991,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [
+   2024
+  ],
+  "first_published": 2024,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6770,20 +10167,34 @@
   "event_date": "",
   "end": 2015,
   "end_status": "confirmed",
-  "last_confirmed": 2015,
+  "last_confirmed": 1999,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2015,
+  "published": [
+   2022,
+   2026
+  ],
+  "first_published": 2022,
+  "continuity": "bounded",
+  "unobserved_years": 15,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
-   "BIL",
-   "BBK",
-   "CZL"
+   "FKAN",
+   "BBKN",
+   "BIL"
   ],
   "publishers": 3,
   "used_in_model": true,
   "role": "",
-  "note": ""
+  "note": "Свидетельство Каниева: создали вдвоём. Не позже 2015: Н. Каппаров — смерть или прекращение организации"
  },
  {
   "id": "E247",
@@ -6801,18 +10212,35 @@
   "end_status": "unknown",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2026,
+  "published": [
+   2022,
+   2025,
+   2026
+  ],
+  "first_published": 2022,
+  "continuity": "bracketed",
+  "unobserved_years": 25,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
+   "FKAN",
+   "BBKN",
    "BIL",
-   "BBK",
    "CZL"
   ],
-  "publishers": 3,
+  "publishers": 4,
   "used_in_model": true,
   "role": "",
-  "note": ""
+  "note": "Свидетельство Каниева: создали вдвоём"
  },
  {
   "id": "E248",
@@ -6821,7 +10249,7 @@
   "source_label": "Е. Досаев",
   "target_label": "Фонд выпускников РФМШ",
   "layer": "alumni",
-  "fact": "Создатель фонда",
+  "fact": "Приглашён создателями фонда; в других источниках назван сооснователем",
   "start": 1999,
   "start_basis": "event",
   "precision": "год",
@@ -6830,18 +10258,34 @@
   "end_status": "unknown",
   "last_confirmed": 2025,
   "undated": false,
-  "first_confirmed": 1999,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999,
+   2025
+  ],
+  "end_earliest": 2025,
+  "end_latest": 2026,
+  "published": [
+   2022,
+   2025,
+   2026
+  ],
+  "first_published": 2022,
+  "continuity": "bracketed",
+  "unobserved_years": 25,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
+   "FKAN",
    "BIL",
-   "BBK",
    "CZL"
   ],
   "publishers": 3,
   "used_in_model": true,
   "role": "",
-  "note": ""
+  "note": "Источники расходятся о роли"
  },
  {
   "id": "E249",
@@ -6859,7 +10303,21 @@
   "end_status": "unknown",
   "last_confirmed": 2016,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014,
+   2016
+  ],
+  "end_earliest": 2016,
+  "end_latest": 2026,
+  "published": [
+   2016
+  ],
+  "first_published": 2016,
+  "continuity": "bracketed",
+  "unobserved_years": 1,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6886,7 +10344,18 @@
   "end_status": "unknown",
   "last_confirmed": 2014,
   "undated": false,
-  "first_confirmed": 2014,
+  "event_start": "2014",
+  "start_earliest": 2014,
+  "start_latest": 2014,
+  "observed_years": [
+   2014
+  ],
+  "end_earliest": 2014,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "primary",
   "reliability": "A",
   "source_ids": [
@@ -6913,7 +10382,19 @@
   "end_status": "unknown",
   "last_confirmed": 2021,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2021
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2026,
+  "published": [],
+  "first_published": null,
+  "continuity": "bracketed",
+  "unobserved_years": 4,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6940,7 +10421,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2026
+  ],
+  "first_published": 2016,
+  "continuity": "bracketed",
+  "unobserved_years": 9,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6968,7 +10464,22 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": false,
-  "first_confirmed": 2016,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2016,
+  "observed_years": [
+   2016,
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2016,
+   2026
+  ],
+  "first_published": 2016,
+  "continuity": "bracketed",
+  "unobserved_years": 9,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -6996,7 +10507,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": true,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -7023,7 +10547,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": true,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "B",
   "source_ids": [
@@ -7050,7 +10587,20 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": true,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
@@ -7077,11 +10627,1619 @@
   "end_status": "unknown",
   "last_confirmed": 2026,
   "undated": true,
-  "first_confirmed": 2026,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2026,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
   "evidence_class": "secondary",
   "reliability": "C",
   "source_ids": [
    "FW"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E258",
+  "source": "N001",
+  "target": "N194",
+  "source_label": "Вяч. Ким",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E259",
+  "source": "N029",
+  "target": "N194",
+  "source_label": "Абулгазины",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E260",
+  "source": "N110",
+  "target": "N194",
+  "source_label": "Абдрахманов",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E261",
+  "source": "N197",
+  "target": "N194",
+  "source_label": "Волож",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E262",
+  "source": "N198",
+  "target": "N194",
+  "source_label": "Жунусов",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E263",
+  "source": "N199",
+  "target": "N194",
+  "source_label": "Еренчинов",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E264",
+  "source": "N200",
+  "target": "N194",
+  "source_label": "Ахсамбиев",
+  "target_label": "Фонд выпускников РФМШ",
+  "layer": "alumni",
+  "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "start": 1999,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 1999,
+  "undated": false,
+  "event_start": "1999",
+  "start_earliest": 1999,
+  "start_latest": 1999,
+  "observed_years": [
+   1999
+  ],
+  "end_earliest": 1999,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Личный взнос не указан. Собрано около $2 млн"
+ },
+ {
+  "id": "E265",
+  "source": "N105",
+  "target": "N204",
+  "source_label": "Каниев",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E266",
+  "source": "N003",
+  "target": "N204",
+  "source_label": "Т. Кулибаев",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E267",
+  "source": "N029",
+  "target": "N204",
+  "source_label": "Абулгазины",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E268",
+  "source": "N001",
+  "target": "N204",
+  "source_label": "Вяч. Ким",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E269",
+  "source": "N197",
+  "target": "N204",
+  "source_label": "Волож",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E270",
+  "source": "N104",
+  "target": "N204",
+  "source_label": "Е. Досаев",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E271",
+  "source": "N200",
+  "target": "N204",
+  "source_label": "Ахсамбиев",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E272",
+  "source": "N201",
+  "target": "N204",
+  "source_label": "Бисембаев",
+  "target_label": "Эндаумент РФМШ",
+  "layer": "alumni",
+  "fact": "Вкладчик целевого капитала",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN",
+   "BBKN"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": "Свидетельство участника. Суммы не указаны"
+ },
+ {
+  "id": "E273",
+  "source": "N197",
+  "target": "N191",
+  "source_label": "Волож",
+  "target_label": "РФМШ",
+  "layer": "edu",
+  "fact": "Назван выпускником, год не указан",
+  "start": 1991,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2026,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "cohort:?",
+  "note": ""
+ },
+ {
+  "id": "E274",
+  "source": "N198",
+  "target": "N191",
+  "source_label": "Жунусов",
+  "target_label": "РФМШ",
+  "layer": "edu",
+  "fact": "Назван выпускником, год не указан",
+  "start": 1991,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2026,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "cohort:?",
+  "note": ""
+ },
+ {
+  "id": "E275",
+  "source": "N199",
+  "target": "N191",
+  "source_label": "Еренчинов",
+  "target_label": "РФМШ",
+  "layer": "edu",
+  "fact": "Назван выпускником, год не указан",
+  "start": 1991,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2026,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "cohort:?",
+  "note": ""
+ },
+ {
+  "id": "E276",
+  "source": "N200",
+  "target": "N191",
+  "source_label": "Ахсамбиев",
+  "target_label": "РФМШ",
+  "layer": "edu",
+  "fact": "Назван выпускником, год не указан",
+  "start": 1991,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2026,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 1991,
+  "observed_years": [
+   2026
+  ],
+  "end_earliest": 2026,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "permanent",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "cohort:?",
+  "note": ""
+ },
+ {
+  "id": "E277",
+  "source": "N105",
+  "target": "N009",
+  "source_label": "Каниев",
+  "target_label": "Рахимбаев",
+  "layer": "classmate",
+  "fact": "Учились на программе OPM в Гарварде, там возникла идея Quantum",
+  "start": 2019,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2019,
+  "undated": false,
+  "event_start": "2019",
+  "start_earliest": 2019,
+  "start_latest": 2019,
+  "observed_years": [
+   2019
+  ],
+  "end_earliest": 2019,
+  "end_latest": 2026,
+  "published": [
+   2026
+  ],
+  "first_published": 2026,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "testimony",
+  "reliability": "B",
+  "source_ids": [
+   "FKAN"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E278",
+  "source": "N057",
+  "target": "N118",
+  "source_label": "А. Утемуратов",
+  "target_label": "АТФ Банк",
+  "layer": "own",
+  "fact": "9,6% на 01.01.2007",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2007-01-01",
+  "end": 2007,
+  "end_status": "confirmed",
+  "last_confirmed": 2007,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007
+  ],
+  "end_earliest": 2007,
+  "end_latest": 2007,
+  "published": [
+   2007
+  ],
+  "first_published": 2007,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KATF07"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": "Акционерами были оба сына, Алидар (9,61%) и Ануар (9,60%), поэтому связь верна для любого из них"
+ },
+ {
+  "id": "E279",
+  "source": "N008",
+  "target": "N118",
+  "source_label": "Смагулов",
+  "target_label": "АТФ Банк",
+  "layer": "mgmt",
+  "fact": "Член совета директоров, доли нет",
+  "start": 2006,
+  "start_basis": "event",
+  "precision": "день",
+  "event_date": "2006-08-21",
+  "end": 2021,
+  "end_status": "confirmed",
+  "last_confirmed": 2007,
+  "undated": false,
+  "event_start": "2006-08-21",
+  "start_earliest": 2006,
+  "start_latest": 2006,
+  "observed_years": [
+   2006,
+   2007
+  ],
+  "end_earliest": 2021,
+  "end_latest": 2021,
+  "published": [
+   2007
+  ],
+  "first_published": 2007,
+  "continuity": "bounded",
+  "unobserved_years": 14,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KATF07"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "independent",
+  "note": "Не позже 2021: АТФ Банк — смерть или прекращение организации"
+ },
+ {
+  "id": "E280",
+  "source": "N101",
+  "target": "N120",
+  "source_label": "Жусупова",
+  "target_label": "Казкоммерцбанк",
+  "layer": "mgmt",
+  "fact": "Председатель правления",
+  "start": 2002,
+  "start_basis": "event",
+  "precision": "день",
+  "event_date": "2002-10-01",
+  "end": 2018,
+  "end_status": "confirmed",
+  "last_confirmed": 2011,
+  "undated": false,
+  "event_start": "2002-10-01",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2011
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2006
+  ],
+  "first_published": 2006,
+  "continuity": "bounded",
+  "unobserved_years": 15,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KKKB06"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": "Не позже 2018: Казкоммерцбанк — смерть или прекращение организации"
+ },
+ {
+  "id": "E281",
+  "source": "N100",
+  "target": "N120",
+  "source_label": "Алшинбаев",
+  "target_label": "Казкоммерцбанк",
+  "layer": "mgmt",
+  "fact": "Вышел из совета директоров",
+  "start": 2004,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2004-12-13",
+  "end": 2004,
+  "end_status": "confirmed",
+  "last_confirmed": 2004,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2004,
+  "observed_years": [
+   2004
+  ],
+  "end_earliest": 2004,
+  "end_latest": 2004,
+  "published": [
+   2006
+  ],
+  "first_published": 2006,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KKKB06"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": "Дата относится к выходу"
+ },
+ {
+  "id": "E282",
+  "source": "N202",
+  "target": "N120",
+  "source_label": "ЦАИК",
+  "target_label": "Казкоммерцбанк",
+  "layer": "own",
+  "fact": "36,96% на 01.10.2005; 31,06% в 2011-м",
+  "start": 2005,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2005-10-01",
+  "end": 2018,
+  "end_status": "confirmed",
+  "last_confirmed": 2015,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2005,
+  "observed_years": [
+   2005,
+   2007,
+   2011,
+   2015
+  ],
+  "end_earliest": 2018,
+  "end_latest": 2018,
+  "published": [
+   2006,
+   2011
+  ],
+  "first_published": 2006,
+  "continuity": "bracketed",
+  "unobserved_years": 12,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KKKB06",
+   "KCAIC11"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": "Не позже 2018: Казкоммерцбанк — смерть или прекращение организации"
+ },
+ {
+  "id": "E283",
+  "source": "N099",
+  "target": "N202",
+  "source_label": "Субханбердин",
+  "target_label": "ЦАИК",
+  "layer": "own",
+  "fact": "55,2%, с 31.07.2007 87,2%",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2007-07-31",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2015,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2011,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2007,
+   2011
+  ],
+  "first_published": 2007,
+  "continuity": "bracketed",
+  "unobserved_years": 7,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KCAIC07",
+   "KCAIC11"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E284",
+  "source": "N101",
+  "target": "N202",
+  "source_label": "Жусупова",
+  "target_label": "ЦАИК",
+  "layer": "own",
+  "fact": "12,8%",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2007-07-31",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2015,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2011,
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2007,
+   2011
+  ],
+  "first_published": 2007,
+  "continuity": "bracketed",
+  "unobserved_years": 7,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KCAIC07",
+   "KCAIC11"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E285",
+  "source": "N124",
+  "target": "N123",
+  "source_label": "Астана-Холдинг",
+  "target_label": "БТА Банк",
+  "layer": "own",
+  "fact": "Структуры группы: 30,73% на 01.10.2000",
+  "start": 2000,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2000-10-01",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2001,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2000,
+  "observed_years": [
+   2000,
+   2001
+  ],
+  "end_earliest": 2001,
+  "end_latest": 2026,
+  "published": [
+   2001
+  ],
+  "first_published": 2001,
+  "continuity": "bracketed",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KBTA01"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E286",
+  "source": "N024",
+  "target": "N123",
+  "source_label": "Татишев",
+  "target_label": "БТА Банк",
+  "layer": "mgmt",
+  "fact": "Еркин Татишев — член совета директоров",
+  "start": 2008,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2008-01-01",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2008,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2008,
+  "observed_years": [
+   2008
+  ],
+  "end_earliest": 2008,
+  "end_latest": 2026,
+  "published": [
+   2008
+  ],
+  "first_published": 2008,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KBTA07"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E287",
+  "source": "N072",
+  "target": "N122",
+  "source_label": "Ю. Цхай",
+  "target_label": "Банк Каспийский / Kaspi",
+  "layer": "mgmt",
+  "fact": "Председатель совета директоров",
+  "start": 2002,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2006,
+  "end_status": "confirmed",
+  "last_confirmed": 2006,
+  "undated": false,
+  "event_start": "2002",
+  "start_earliest": 2002,
+  "start_latest": 2002,
+  "observed_years": [
+   2002,
+   2004,
+   2006
+  ],
+  "end_earliest": 2006,
+  "end_latest": 2006,
+  "published": [
+   2004,
+   2024
+  ],
+  "first_published": 2004,
+  "continuity": "bounded",
+  "unobserved_years": 3,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KCSB04",
+   "SPT"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E288",
+  "source": "N116",
+  "target": "N128",
+  "source_label": "Машкевич",
+  "target_label": "Евразийский банк",
+  "layer": "own",
+  "fact": "33,33% компании — единственного акционера на 01.03.2015",
+  "start": 2015,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2015-03-01",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2015,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2015,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KEUB15"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E289",
+  "source": "N117",
+  "target": "N128",
+  "source_label": "Шодиев",
+  "target_label": "Евразийский банк",
+  "layer": "own",
+  "fact": "33,33% компании — единственного акционера на 01.03.2015",
+  "start": 2015,
+  "start_basis": "first_evidence",
+  "precision": "день",
+  "event_date": "2015-03-01",
+  "end": null,
+  "end_status": "unknown",
+  "last_confirmed": 2015,
+  "undated": false,
+  "event_start": null,
+  "start_earliest": null,
+  "start_latest": 2015,
+  "observed_years": [
+   2015
+  ],
+  "end_earliest": 2015,
+  "end_latest": 2026,
+  "published": [
+   2015
+  ],
+  "first_published": 2015,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "primary",
+  "reliability": "A",
+  "source_ids": [
+   "KEUB15"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E290",
+  "source": "N029",
+  "target": "N138",
+  "source_label": "Абулгазины",
+  "target_label": "Каспийская ПФГ",
+  "layer": "mgmt",
+  "fact": "Данияр Абулгазин — второй период работы",
+  "start": 2007,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2008,
+  "end_status": "confirmed",
+  "last_confirmed": 2008,
+  "undated": false,
+  "event_start": "2007",
+  "start_earliest": 2007,
+  "start_latest": 2007,
+  "observed_years": [
+   2007,
+   2008
+  ],
+  "end_earliest": 2008,
+  "end_latest": 2008,
+  "published": [],
+  "first_published": null,
+  "continuity": "bounded",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "PRABU",
+   "INABU"
+  ],
+  "publishers": 2,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E291",
+  "source": "N009",
+  "target": "N175",
+  "source_label": "Рахимбаев",
+  "target_label": "Самрук-Қазына",
+  "layer": "procure",
+  "fact": "52,1 млрд ₸ вместе с заказами Атырау и Астаны",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E292",
+  "source": "N003",
+  "target": "N187",
+  "source_label": "Т. Кулибаев",
+  "target_label": "КТЖ",
+  "layer": "procure",
+  "fact": "36,9 млрд ₸, ремонт путей и топливо",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E293",
+  "source": "N051",
+  "target": "N174",
+  "source_label": "Я. Цхай",
+  "target_label": "КазМунайГаз",
+  "layer": "procure",
+  "fact": "26,7 млрд ₸ вместе с партнёром, бурение для дочерних компаний",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E294",
+  "source": "N018",
+  "target": "N183",
+  "source_label": "Беловичи",
+  "target_label": "Акимат Алматы",
+  "layer": "procure",
+  "fact": "19,23 млрд ₸, дороги",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E295",
+  "source": "N011",
+  "target": "N203",
+  "source_label": "Лаврентьев",
+  "target_label": "Астана LRT",
+  "layer": "procure",
+  "fact": "13,9 млрд ₸ вместе с Ю. Цхаем, автобусы",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
+  ],
+  "publishers": 1,
+  "used_in_model": true,
+  "role": "",
+  "note": ""
+ },
+ {
+  "id": "E296",
+  "source": "N072",
+  "target": "N203",
+  "source_label": "Ю. Цхай",
+  "target_label": "Астана LRT",
+  "layer": "procure",
+  "fact": "13,9 млрд ₸ вместе с А. Лаврентьевым, автобусы",
+  "start": 2017,
+  "start_basis": "event",
+  "precision": "год",
+  "event_date": "",
+  "end": 2017,
+  "end_status": "confirmed",
+  "last_confirmed": 2017,
+  "undated": false,
+  "event_start": "2017",
+  "start_earliest": 2017,
+  "start_latest": 2017,
+  "observed_years": [
+   2017
+  ],
+  "end_earliest": 2017,
+  "end_latest": 2017,
+  "published": [
+   2018
+  ],
+  "first_published": 2018,
+  "continuity": "point",
+  "unobserved_years": 0,
+  "evidence_class": "secondary",
+  "reliability": "B",
+  "source_ids": [
+   "FGZ18"
   ],
   "publishers": 1,
   "used_in_model": true,
