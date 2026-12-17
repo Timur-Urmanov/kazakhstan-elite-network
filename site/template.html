@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сеть элиты Казахстана</title>
+<meta name="claude:search" content="Интерактивная карта связей участников рейтинга Forbes Kazakhstan 2026 за 1991–2026 годы. Можно двигать шкалу лет, включать слои связей, сравнивать два года, выделять мосты и посредников и открывать карточки с источниками. Рядом расчёты, проверка гипотез и ограничения.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171a);--pan:light-dark(#f1f2f4,#1f2226);--ink:light-dark(#15171a,#f2f3f5);--mut:light-dark(#565c66,#a9b0ba);--line:light-dark(#d5d8dd,#363b42);--eco:light-dark(#2a78d6,#4f97ea);--soc:light-dark(#d6336c,#f0618f);--ins:light-dark(#b7791f,#c98a2b);--head:light-dark(#12335c,#0f2744)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.08;margin:0 0 14px;font-weight:600;letter-spacing:-.01em;text-wrap:balance}h2{font-size:clamp(24px,3vw,34px);line-height:1.12;margin:0 0 10px;font-weight:600;text-wrap:balance}h3{font-size:18px;line-height:1.3;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit}small,.s{font-size:14px;color:var(--mut)}
+button,select,input{font:inherit;font-size:16px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--eco);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.hero{background:var(--head);color:#fff}.hero p{color:#dbe7f7}.hg{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.hg{grid-template-columns:5fr 7fr;align-items:center}}.hero svg{width:100%;height:330px;display:block}.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;padding:8px 10px;border-radius:8px;max-width:260px;z-index:9;display:none}</style>
+<section class="band hero"><div class="in hg"><div>
+<h1>Единой группы в 2026 году не видно, хотя за 35 лет пути большинства крупных состояний пересеклись</h1>
+<p>На 2026 год подтверждённые действующие связи собирают в крупнейшую компоненту 20% капитала рейтинга. Если считать, что все связи с неизвестным концом продолжаются, выходит 34%. Если сложить всю историю с 1991 года, 83%.</p>
+<p>Это доля оценочных состояний участников одной сетевой компоненты. Она не означает, что капитал принадлежит одной группе.</p></div>
+<div><svg id="hist" role="img" aria-label="Доля капитала в крупнейшей компоненте по годам в трёх режимах"></svg>
+<p style="font-size:14px;margin:8px 0 0">Доля крупнейшей компоненты по родству, собственности, управлению и сделкам. Веса состояний взяты из рейтинга 2026 года для всех лет: это не история богатства. Максимум — если связи с неизвестным концом продолжаются.</p></div></div></section>
+
+<style>.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.ctl label.f{display:grid;gap:2px;font-size:14px;color:var(--mut)}.ctl select{max-width:100%}
+.lay{display:flex;flex-wrap:wrap;gap:6px 8px;margin-bottom:12px}.lay button{min-height:44px;padding:0 12px;font-size:15px;display:flex;align-items:center;gap:8px;color:var(--mut)}.lay i{width:18px;height:4px;border-radius:2px;background:var(--line)}.lay [aria-pressed=true]{color:var(--ink);border-color:var(--ink)}.lay [aria-pressed=true] i{background:var(--c)}
+.yr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px}.yr input{padding:0;border:0;width:100%;accent-color:var(--eco);background:none}.yr b{font-size:34px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.ex{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:960px){.ex{grid-template-columns:minmax(0,1fr) 360px}}
+.cv{position:relative;background:var(--pan);border-radius:12px;overflow:hidden}.cv canvas{display:block;width:100%}.zm{display:flex;gap:8px;margin-top:8px}.zm button{flex:0 0 auto}@media(max-width:560px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl select,.ctl input{width:100%;padding:0 8px}.lay{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 8px}.lay button{flex:none}}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 16px;margin:0 0 14px}@media(max-width:560px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}.kp b{display:block;font-size:26px;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums}.kp span{font-size:14px;color:var(--mut)}
+#card{max-height:760px;overflow:auto}#card article{border-top:1px solid var(--line);padding:12px 0}#card article p{margin:0 0 6px}#card ul{margin:4px 0 0;padding-left:18px;font-size:14px}.key{font-size:14px;color:var(--mut);margin:10px 0 0;max-width:none}</style>
+<section class="band" id="graph"><div class="in"><h2>Карта связей по годам</h2>
+<p>Нажмите на имя или организацию, чтобы увидеть доказательства. Круг — участник рейтинга, его площадь растёт с состоянием. Пустой круг — человек с неизвестным состоянием. Пунктир — связь, которая на выбранный год не подтверждена.</p>
+<div class="yr"><b id="yl">2026</b><input id="yr" type="range" min="1991" max="2026" value="2026" aria-label="Год"><button id="play">Пуск</button></div>
+<div class="ctl"><label class="f">Режим<select id="mode"><option value="confirmed">Подтверждено</option><option value="possible">Верхняя граница</option><option value="window">Плюс сделки 3 лет</option><option value="cumulative">Вся история</option></select></label>
+<label class="f">Сравнить с годом<select id="cmp"></select></label>
+<label class="f">Выделить<select id="hl"><option value="comp">Компоненту</option><option value="bridge">Мосты</option><option value="broker">Посредников</option></select></label>
+<label class="f">Найти<input id="find" list="nl" placeholder="Имя, банк" autocomplete="off"><datalist id="nl"></datalist></label></div>
+<div class="lay" id="lay"></div>
+<div class="kp" id="kp" aria-live="polite"></div>
+<div class="ex"><div><div class="cv"><canvas id="cv" role="img" aria-label="Граф связей. Текстовый список связей открывается в карточке рядом."></canvas></div><div class="zm"><button id="zi">Приблизить</button><button id="zo">Отдалить</button></div>
+<p class="key" id="key"></p></div><div id="card"></div></div></div></section>
+
+<style>.tri{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;margin:0 0 10px;font-size:15px}.bar i{grid-column:1/-1;height:6px;border-radius:0 3px 3px 0;background:var(--c)}.bar span:nth-child(2){font-variant-numeric:tabular-nums}</style>
+<section class="band" style="background:var(--pan)"><div class="in"><h2>Три разных измерения, которые нельзя складывать</h2><p>Списки меняются вместе с годом на карте. Сейчас <b id="ty"></b>, только подтверждённые связи.</p><div class="tri" id="tri"></div></div></section>
+
+<style>.two{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.two svg{width:100%;height:300px;display:block}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);font-weight:400;vertical-align:top}th{color:var(--mut);font-size:14px}td:not(:first-child),th:not(:first-child){text-align:right}</style>
+<section class="band"><div class="in"><h2>Дружба не расширяет сеть, а школа как узел расширяет её искусственно</h2>
+<div class="two"><div><p>Доказанные одноклассники и друзья уже были связаны общим бизнесом, поэтому личный слой прибавляет ноль. Рост даёт только приём, при котором все выпускники РФМШ и участники объединений считаются связанными. Это совпадение учреждения, а не взаимодействие.</p><div class="scroll"><table id="ts"></table></div></div>
+<div><h3>Насколько результат зависит от надёжности связей</h3><svg id="perc" role="img" aria-label="Доля крупнейшей компоненты при случайном удалении связей"></svg><p class="s">2026 год, 400 случайных прогонов на точку. Если верить связям надёжности A на 97%, B на 85% и C на 50%, доля для всей истории лежит между 61% и 83%, для 2026 года — между 18% и 20%. Вероятности заданы условно.</p></div></div></div></section>
+
+<style>.hy{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.hy h3{font-size:22px;margin-bottom:12px}.hy div p{border-top:1px solid var(--line);padding-top:10px}.hy b{font-weight:600}</style>
+<section class="band" style="background:var(--pan)"><div class="in"><h2>Что стало с гипотезами</h2><div class="hy">
+<div><h3>Подтверждено</h3>
+<p><b>Крупные состояния пересекались.</b> За 35 лет 45 из 93 участников попадают в одну компоненту. При случайной раздаче тех же состояний по тем же местам доля в среднем была бы 49%, а не 83%. Для одного 2026 года разница слабая: 14% против 20%.</p>
+<p><b>Часть узлов старше списка Forbes.</b> АТФ Банк в 1995 году соединял Утемуратова, Кулибаева и Масимова. «Астана-Холдинг» с 1993 года соединял Смагулова, Ержана Татишева и Аблязова.</p>
+<p><b>Школьная связь привела к бизнесу в одном случае.</b> Каппаров, Досаев и Каниев — выпуск РФМШ 1987 года, затем «Акцепт», Lancaster Group и фонд выпускников.</p></div>
+<div><h3>Не подтвердилось</h3>
+<p><b>«66% — единая группа».</b> В прежней схеме сделки разных лет складывались вместе. На 2026 год подтверждено 20%, верхняя граница 34%.</p>
+<p><b>«Личные связи скрепляют ядро».</b> Дружба и учёба в одном классе не меняют долю ни в 2007, ни в 2018, ни в 2026 году.</p>
+<p><b>«Сеть сплочённее случайной».</b> Если сохранить у каждого число связей и перемешать партнёров, доля получается не ниже: 87% против 83% для всей истории.</p>
+<p><b>«Народный банк у семьи Кулибаевых с 2001 года».</b> В 2001 году госпакет купил консорциум во главе с «Мангистаумунайгазом». Документ о Кулибаеве датирован апрелем 2004 года.</p></div>
+<div><h3>Не определено</h3>
+<p><b>Когда закончились старые связи.</b> Для 2026 года у 29 экономических связей конец неизвестен. От них зависит разница между 20% и 34%.</p>
+<p><b>Путь Кулибаев — РФМШ — Абдрахманов — ASTEL — Турлов.</b> Каждое звено есть в источниках, но Абдрахманов продал ASTEL в 2025 году, а с Кулибаевым его объединяет только школа. Взаимодействие не доказано.</p>
+<p><b>Один выпуск Абулгазина и Вячеслава Кима.</b> Оба окончили РФМШ, но год Абулгазина не подтверждён.</p>
+<p><b>Доля Кулибаева в «Мангистаумунайгазе».</b> СМИ её называют, биржа в 2009 году указывала владельцем 99% Central Asia Petroleum. В граф не включено.</p></div>
+</div></div></section>
+
+<section class="band"><div class="in two"><div><h2>Чего здесь не хватает</h2>
+<p>Выборка начинается с тех, кто богат в 2026 году. Выбывшие, уехавшие и умершие почти не видны, поэтому ранние годы выглядят разреженнее, чем были.</p>
+<p>Частные сделки 1990-х редко раскрывались. У <span id="fe"></span> связей из <span id="ne"></span> год начала — это год первого найденного упоминания, а не сделки. В 2020 и 2026 годах таких записей особенно много, потому что за эти годы есть подробные списки Forbes.</p>
+<p>Госзакупки покрыты только тремя случаями по данным СМИ. Портал закупок, реестр юрлиц и списки классов РФМШ не проверялись.</p>
+<p>Скачок 2025 года объясняется сменой владельцев: в год сделки в организации числятся и продавец, и покупатель. На конец года подтверждённая доля снова 19%.</p>
+<p>Связь, знакомство, родство или сделка не говорят о зависимости или нарушении.</p></div>
+<div><h2>Проверка исходных чисел</h2><p>Прежние 93 узла, 46 связей и $61,833 млрд пересчитаны и совпали. 93 узла — это 82 человека, одна пара и 10 семей.</p><table id="dd"></table>
+<p class="s" style="margin-top:12px">Спорными остаются $291 млн Анжелы и Карины Сарсеновых: итог может быть от $61,542 до $62,056 млрд. Дата отсечения данных — 17 декабря 2026 года. Надёжность: A — первичный документ, B — деловая пресса или справка, C — один слабый источник.</p></div></div></section>
+<div class="tip" id="tip"></div>
+<script>{
+__MODEL__
+const D=__DATA__;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N=D.nodes,E=D.edges,T=D.total;
+const L={kin:['Родство','soc'],marriage:['Браки','soc'],friend:['Дружба','soc'],classmate:['Одноклассники и однокурсники','soc'],own:['Собственность','eco'],mgmt:['Управление','eco'],deal:['Разовые сделки','eco'],priv:['Приватизация','eco'],edu:['Учебное заведение','ins'],alumni:['Объединения','ins'],office:['Госслужба и госкомпании','ins'],aid:['Господдержка','ins'],procure:['Госзаказ','ins']};
+const ST={confirmed:'подтверждено на этот год',unknown:'конец неизвестен',ended:'прекращено',future:'ещё не началось'},TY={person:'человек вне рейтинга',company:'компания',state:'государственная организация',school:'учебное заведение',association:'объединение'};
+const pc=x=>(100*x).toFixed(x<.995&&x>0?1:0).replace('.',',')+'%',nf=x=>x.toLocaleString('ru-RU'),css=v=>getComputedStyle(document.documentElement).getPropertyValue(v);
+const S={y:2026,m:'confirmed',c:0,h:'comp',L:new Set(['kin','marriage','own','mgmt','deal','priv']),sel:null,z:1,ox:0,oy:0};
+const sel=(y,m,ls)=>E.filter(e=>ls.has(e.l)&&act(e,y,m));
+$('lay').innerHTML=Object.entries(L).map(([k,[n,c]])=>`<button data-l="${k}" aria-pressed="${S.L.has(k)}" style="--c:var(--${c})"><i></i>${n}</button>`).join('');
+$('lay').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.l;S.L.has(k)?S.L.delete(k):S.L.add(k);b.setAttribute('aria-pressed',S.L.has(k));upd()};
+$('cmp').innerHTML='<option value="0">не сравнивать</option>'+Array.from({length:36},(_,i)=>`<option>${1991+i}</option>`).join('');
+$('nl').innerHTML=N.map(n=>`<option value="${esc(n.n)}">`).join('');
+const probe=document.createElement('i');probe.style.display='none';document.body.append(probe);const col=v=>{probe.style.color=`var(--${v})`;return getComputedStyle(probe).color};
+const cv=$('cv'),cx=cv.getContext('2d');let cur=[],prev=[],C=[],BR=new Set,BT=[],vis=[];
+const rad=n=>n.w?5+Math.sqrt(n.w)/5.2:4.5;
+function upd(){cur=sel(S.y,S.m,S.L);prev=S.c?sel(S.c,S.m,S.L):[];C=comps(N,cur);BR=bridges(N,cur);BT=between(N,cur);
+ $('yl').textContent=S.y;$('yr').value=S.y;const k=(E_,C_)=>[pc(C_[0].w/T),C_[0].n,C_.length,new Set(E_.map(e=>Math.min(e.a,e.b)+'-'+Math.max(e.a,e.b))).size];
+ const a=k(cur,C),b=S.c?k(prev,comps(N,prev)):null,t=['капитала в крупнейшей компоненте','её участников рейтинга из 93','отдельных групп и одиночек','связанных пар на карте'];
+ $('kp').innerHTML=a.map((v,i)=>`<div><b>${v}</b><span>${t[i]}${b?`; в ${S.c}: ${b[i]}`:''}</span></div>`).join('');
+ const iso=N.filter((n,i)=>n.w&&!cur.some(e=>e.a===i||e.b===i)).length;
+ const hl={comp:'Ярким показана крупнейшая по капиталу компонента.',bridge:`Толстые линии — мосты (${BR.size}): без такой связи группа распадается.`,broker:'Кольцом отмечены десять главных посредников: через них проходит больше всего кратчайших путей.'}[S.h];
+ $('key').textContent=(S.c?`Сплошные цветные линии есть в ${S.y} и не было в ${S.c}, пунктир — было в ${S.c} и нет в ${S.y}, тонкие серые — в оба года. `:hl+' ')+`Квадрат — компания, ромб — государство, треугольник — школа или объединение. Вне карты ${iso} участников рейтинга без связей в выбранных слоях.`;
+ draw();card();tri()}
+function draw(){const w=cv.clientWidth,narrow=w<560,h=Math.round(w*(narrow?1.22:1.02)),r=devicePixelRatio||1;if(cv.width!==w*r||cv.height!==h*r){cv.width=w*r;cv.height=h*r;cv.style.height=h+'px'}
+ cx.setTransform(r,0,0,r,0,0);cx.clearRect(0,0,w,h);const sx=w/1000*S.z,sy=h/1190*S.z,X=n=>n.x*sx+S.ox,Y=n=>n.y*sy+S.oy,ks=Math.max(.55,Math.min(1.5,w/800))*Math.sqrt(S.z);
+ const big=new Set(C[0].m),c={eco:col('eco'),soc:col('soc'),ins:col('ins'),ink:col('ink'),mut:col('mut'),bg:col('pan'),line:col('line')};
+ const key=e=>e.i,ps=new Set(prev.map(key)),cs=new Set(cur.map(key));let draws=cur.map(e=>[e,S.c?(ps.has(e.i)?'both':'new'):'on']);if(S.c)draws=[...prev.filter(e=>!cs.has(e.i)).map(e=>[e,'gone']),...draws];
+ const on=new Set,nb=new Set;draws.forEach(([e])=>{on.add(e.a).add(e.b);if(e.a===S.sel)nb.add(e.b);if(e.b===S.sel)nb.add(e.a)});if(S.sel!=null){on.add(S.sel);nb.add(S.sel)}
+ const top=S.h==='broker'?new Set(BT.map((v,i)=>[v,i]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,10).map(x=>x[1])):new Set;
+ draws.forEach(([e,s])=>{const a=N[e.a],b=N[e.b],br=S.h==='bridge'&&BR.has(Math.min(e.a,e.b)+'-'+Math.max(e.a,e.b));let al=1;if(S.sel!=null)al=e.a===S.sel||e.b===S.sel?1:.18;else if(!S.c&&S.h==='comp')al=big.has(e.a)?1:.45;else if(!S.c&&S.h==='bridge')al=br?1:.3;
+  cx.globalAlpha=al;cx.strokeStyle=s==='both'?c.mut:c[L[e.l][1]];cx.lineWidth=s==='both'?1:s==='gone'?1.6:br?3.4:2;cx.setLineDash(s==='gone'?[5,5]:!S.c&&stat(e,S.y)!=='confirmed'?[3,4]:[]);cx.beginPath();cx.moveTo(X(a),Y(a));cx.lineTo(X(b),Y(b));cx.stroke()});cx.setLineDash([]);
+ vis=[];N.forEach((n,i)=>{if(!on.has(i))return;const x=X(n),y=Y(n),q=rad(n)*ks;vis.push({i,x,y,q});const dim=S.sel!=null?!nb.has(i):!S.c&&S.h==='comp'&&!big.has(i);cx.globalAlpha=dim?.5:1;cx.beginPath();
+  if(n.t==='company')cx.rect(x-q,y-q,2*q,2*q);else if(n.t==='state'){cx.moveTo(x,y-q*1.4);cx.lineTo(x+q*1.4,y);cx.lineTo(x,y+q*1.4);cx.lineTo(x-q*1.4,y);cx.closePath()}else if(n.t==='school'||n.t==='association'){cx.moveTo(x,y-q*1.5);cx.lineTo(x+q*1.5,y+q);cx.lineTo(x-q*1.5,y+q);cx.closePath()}else cx.arc(x,y,q,0,7);
+  cx.fillStyle=n.w?c.ink:c.bg;cx.fill();cx.strokeStyle=n.w?c.bg:c.ink;cx.lineWidth=1.5;cx.stroke();if(top.has(i)){cx.beginPath();cx.arc(x,y,q+5,0,7);cx.strokeStyle=c.soc;cx.lineWidth=3;cx.stroke()}});
+ const fs=narrow?11:13,box=vis.map(v=>[v.x-v.q,v.y-v.q,v.x+v.q,v.y+v.q]),lab=[],hit2=(b,o)=>o[0]<b[2]&&o[2]>b[0]&&o[1]<b[3]&&o[3]>b[1];cx.textBaseline='middle';cx.lineJoin='round';
+ const pr=v=>(v.i===S.sel?1e9:0)+(nb.has(v.i)?1e8:0)+(top.has(v.i)?1e7:0)+(big.has(v.i)?1e5:0)+(N[v.i].w||700);
+ [...vis].sort((a,b)=>pr(b)-pr(a)).forEach(v=>{const must=v.i===S.sel||nb.has(v.i)||(S.sel==null&&(N[v.i].w>1200||top.has(v.i)));const n=N[v.i];cx.font=`${n.w?600:400} ${fs}px Onest,system-ui,sans-serif`;const tw=cx.measureText(n.n).width,g=v.q+4;
+  const ps4=[[v.x+g,v.y],[v.x-g-tw,v.y],[v.x-tw/2,v.y-g-fs/2],[v.x-tw/2,v.y+g+fs/2]],tr=must?[...ps4.map(q=>[...q,0]),...ps4.map(q=>[...q,1])]:ps4;for(const [x,y,loose] of tr){const b=[x-2,y-fs/2-1,x+tw+2,y+fs/2+1];if(b[0]<2||b[2]>w-2||b[1]<2||b[3]>h-2)continue;if(lab.some(o=>hit2(b,o))||(!loose&&box.some(o=>hit2(b,o))))continue;
+   lab.push(b);cx.globalAlpha=1;cx.strokeStyle=c.bg;cx.lineWidth=4;cx.strokeText(n.n,x,y);cx.fillStyle=S.sel!=null&&!nb.has(v.i)?c.mut:c.ink;cx.fillText(n.n,x,y);break}});cx.globalAlpha=1}
+function card(){const i=S.sel,K=$('card');if(i==null){const g=C.slice(0,5).filter(c=>c.n>0);K.innerHTML=`<h3>Крупнейшие группы, ${S.y}</h3><p class="s">Группа здесь — участники, между которыми есть путь по выбранным слоям.</p>`+g.map(c=>`<article><p><b>${pc(c.w/T)}</b>, $${nf(Math.round(c.w/100)/10)} млрд</p><p class="s">${c.m.filter(j=>N[j].w).sort((a,b)=>N[b].w-N[a].w).map(j=>esc(N[j].n)).join(', ')}</p></article>`).join('');return}
+ const n=N[i],es=E.filter(e=>(e.a===i||e.b===i)&&!e.x).sort((a,b)=>b.s-a.s);
+ K.innerHTML=`<button id="cl">Закрыть</button><h3 style="margin-top:12px">${esc(n.n)}</h3><p class="s">${n.w?`Состояние 2026 года: $${nf(n.w)} млн после устранения двойного счёта`:esc((TY[n.t]||'')+(n.o?'. '+n.o:'')+(n.t==='person'?'. Состояние неизвестно и в суммы не входит':''))}</p>`+es.map(e=>{const o=N[e.a===i?e.b:e.a],s=stat(e,S.y);
+  return `<article><p><b>${esc(o.n)}</b> — ${esc(e.f)}</p><p class="s">${L[e.l][0]}. ${e.u?'Дата события неизвестна, первое упоминание '+e.s:(e.k?(e.s===1991?'Не позже 1991':'С '+(e.d||e.s)):'Первое подтверждение '+(e.d||e.s))}; ${e.e!=null?'окончание '+e.e:'последнее подтверждение '+e.c}. На ${S.y}: ${ST[s]}. Надёжность ${e.r}${e.p<2?', один издатель':''}.${e.o?' '+esc(e.o)+'.':''}</p><ul>${e.q.map(q=>{const z=D.src[q];return `<li><a href="${esc(z[4])}" target="_blank" rel="noopener">${esc(z[0])}</a>, ${esc(z[1])}${z[2]?', '+esc(z[2]):''}${z[5]?', '+esc(z[5]):''}${z[3]==='primary'?' (первичный документ)':z[3]==='testimony'?' (свидетельство участника)':''}</li>`}).join('')}</ul></article>`}).join('')+(es.length?'':'<p>В реестре нет подтверждённых связей. Это не доказывает их отсутствие.</p>');$('cl').onclick=()=>{S.sel=null;upd()}}
+function tri(){$('ty').textContent=S.y;const y=S.y,m='confirmed',eco=sel(y,m,new Set(['kin','marriage','own','mgmt','deal','priv'])),bt=between(N,eco);
+ const cnt=ls=>{const r=N.map(()=>new Set);sel(y,m,new Set(ls)).forEach(e=>{r[e.a].add(e.b);r[e.b].add(e.a)});return r.map(s=>s.size)},own=cnt(['own']),so=cnt(['kin','marriage','friend','classmate']),off=N.map(()=>new Set);
+ E.forEach(e=>{if(e.l==='office'&&!e.x&&e.s<=y)for(let k=e.s;k<=Math.min(y,e.c);k++)off[e.a].add(k)});
+ const P=n=>n.w||n.t==='person',top=(v,c,u)=>{const r=v.map((x,i)=>[x,i]).filter(x=>x[0]>0&&P(N[x[1]])).sort((a,b)=>b[0]-a[0]||(N[b[1]].w||0)-(N[a[1]].w||0)).slice(0,7),M=r[0]?.[0]||1;return r.map(([x,i])=>`<div class="bar" style="--c:var(--${c})"><span>${esc(N[i].n)}</span><span>${x} ${u}</span><i style="width:${100*x/M}%"></i></div>`).join('')||'<p class="s">В этом году записей нет.</p>'};
+ $('tri').innerHTML=`<div><h3>Экономический контроль</h3><p class="s">Число компаний с подтверждённой долей</p>${top(own,'eco','комп.')}</div><div><h3>Социальная связность</h3><p class="s">Родство, брак, дружба, один класс</p>${top(so,'soc','св.')}</div><div><h3>Доступ к государству</h3><p class="s">Лет на госслужбе и в госкомпаниях к этому году</p>${top(off.map(s=>s.size),'ins','лет')}</div>`}
+const set=(k,v)=>{S[k]=v;upd()};$('yr').oninput=e=>set('y',+e.target.value);$('mode').onchange=e=>set('m',e.target.value);$('cmp').onchange=e=>set('c',+e.target.value);$('hl').onchange=e=>set('h',e.target.value);
+$('find').onchange=e=>{const i=N.findIndex(n=>n.n.toLowerCase()===e.target.value.trim().toLowerCase());if(i>=0)set('sel',i)};
+let tm;const stop=()=>{clearInterval(tm);tm=null;$('play').textContent='Пуск'};$('play').onclick=()=>{if(tm)return stop();if(S.y===2026)S.y=1990;$('play').textContent='Пауза';const go=()=>{if(S.y>=2026)return stop();S.y++;upd()};go();tm=setInterval(go,900)};
+const zoom=f=>{const w=cv.clientWidth,h=cv.clientHeight,z=Math.max(1,Math.min(5,S.z*f)),k=z/S.z;S.ox=w/2-(w/2-S.ox)*k;S.oy=h/2-(h/2-S.oy)*k;S.z=z;clamp();draw()},clamp=()=>{const w=cv.clientWidth,h=cv.clientHeight;S.ox=Math.min(0,Math.max(w-w*S.z,S.ox));S.oy=Math.min(0,Math.max(h-h*S.z,S.oy));cv.style.touchAction=S.z>1?'none':'pan-y'};
+$('zi').onclick=()=>zoom(1.5);$('zo').onclick=()=>zoom(1/1.5);let dr=null;const hit=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;return vis.map(v=>[Math.hypot(v.x-x,v.y-y)-v.q,v.i]).sort((a,b)=>a[0]-b[0])[0]};
+cv.onpointerdown=e=>{dr=[e.clientX,e.clientY,0]};cv.onpointermove=e=>{if(dr){const a=e.clientX-dr[0],b=e.clientY-dr[1];dr[2]+=Math.abs(a)+Math.abs(b);dr[0]=e.clientX;dr[1]=e.clientY;if(S.z>1){S.ox+=a;S.oy+=b;clamp();draw()}}else{const t=hit(e);cv.style.cursor=t&&t[0]<10?'pointer':'default'}};
+cv.onpointerup=e=>{if(dr&&dr[2]<9){const t=hit(e);S.sel=t&&t[0]<18?t[1]:null;upd();if(S.sel!=null&&innerWidth<960)$('card').scrollIntoView({behavior:'smooth',block:'nearest'})}dr=null};cv.onpointerleave=cv.onpointercancel=()=>dr=null;
+// графики
+const MN={cumulative:'Вся история',possible:'Максимум',confirmed:'Подтверждено на год'};
+function lines(id,xs,ser,xt,ink,cols){const s=$(id),w=s.clientWidth,h=s.clientHeight,l=46,r=14,t=24,b=34,X=i=>l+(w-l-r)*i/(xs.length-1),Y=v=>t+(h-t-b)*(1-v);let o='';
+ [0,.25,.5,.75,1].forEach(v=>{o+=`<line x1="${l}" x2="${w-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${ink}" stroke-opacity="${v?.18:.5}"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end" font-size="13" fill="${ink}" fill-opacity=".8">${v*100}%</text>`});
+ xt.forEach(([i,n],j)=>{o+=`<text x="${X(i)}" y="${h-10}" text-anchor="${j?j===xt.length-1?'end':'middle':'start'}" font-size="13" fill="${ink}" fill-opacity=".8">${n}</text>`});
+ ser.forEach((q,j)=>{o+=`<polyline fill="none" stroke="${cols[j]}" stroke-width="${j===2?3:2}" stroke-linejoin="round" ${j===1?'stroke-dasharray="6 4"':''} points="${q.v.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`;const e=q.v.at(-1);o+=`<circle cx="${X(xs.length-1)}" cy="${Y(e)}" r="4" fill="${cols[j]}"/>`;const a=q.at;o+=`<text x="${X(a[0])}" y="${Y(a[1])}" text-anchor="${a[2]||'start'}" font-size="14" font-weight="600" fill="${ink}">${q.n}</text>`});
+ o+=`<line id="${id}x" y1="${t}" y2="${h-b}" stroke="${ink}" stroke-opacity="0"/>`;s.innerHTML=o;
+ s.onpointermove=e=>{const bx=s.getBoundingClientRect(),i=Math.max(0,Math.min(xs.length-1,Math.round((e.clientX-bx.left-l)/(w-l-r)*(xs.length-1)))),c=$(id+'x');c.setAttribute('x1',X(i));c.setAttribute('x2',X(i));c.setAttribute('stroke-opacity',.6);const p=$('tip');p.style.display='block';p.innerHTML=`<b>${xs[i]}</b><br>`+ser.map(q=>`${q.n}: ${pc(q.v[i])}`).join('<br>');p.style.left=Math.min(innerWidth-270,e.clientX+12)+'px';p.style.top=e.clientY-90+'px'};s.onpointerleave=()=>{$('tip').style.display='none';$(id+'x').setAttribute('stroke-opacity',0)}}
+const ms=['cumulative','possible','confirmed'];
+function charts(){const w=$('hist').clientWidth;lines('hist',D.hist.years,ms.map((m,j)=>({n:MN[m],v:D.hist[m],at:[[20,.79,'end'],[25,.44],[14,.09]][j]})),[[0,1991],[14,2005],[24,2015],[35,2026]],'#fff',['#8fd0ff','#ffd98a','#fff']);
+ lines('perc',D.perc.p.map(x=>'Остаётся '+Math.round(x*100)+'% связей'),ms.map((m,j)=>({n:['Вся история','Верхняя граница','Подтверждено'][j],v:D.perc[m],at:[[11,.66,'end'],[20,.4,'end'],[20,.1,'end']][j]})),[[0,'0% связей'],[10,'50%'],[20,'100%']],col('ink'),[col('eco'),col('ins'),col('soc')])}
+$('ts').innerHTML='<tr><th>Доля крупнейшей компоненты</th>'+[2007,2018,2026].map(y=>`<th>${y}</th>`).join('')+'</tr>'+[['Родство, бизнес, сделки','econ'],['+ друзья и одноклассники','with_personal'],['+ тот же выпуск школы','with_same_year_graduates'],['+ совместная служба в одни годы','with_coservice'],['+ школа и объединения как узлы','with_school_as_hub']].map(([n,k])=>`<tr><td>${n}</td>`+[2007,2018,2026].map(y=>`<td>${pc(D.sens[y+'|confirmed'][k])}</td>`).join('')+'</tr>').join('');
+$('dd').innerHTML='<tr><th>Шаг</th><th>$ млн</th></tr>'+D.dedupe.slice(0,6).map(r=>`<tr><td>${esc(r.step)}</td><td>${nf(r.usd_m)}</td></tr>`).join('');
+$('fe').textContent=E.filter(e=>!e.k).length;$('ne').textContent=E.length;
+let lw=0;const ro=new ResizeObserver(()=>{if(innerWidth!==lw){lw=innerWidth;clamp();draw();charts()}});ro.observe(document.body);upd();charts();document.fonts?.ready.then(()=>{draw();charts()});
+const mo=new MutationObserver(()=>{draw();charts()});mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{draw();charts()});
+}</script></body></html>

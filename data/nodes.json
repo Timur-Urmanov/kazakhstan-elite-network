@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "N001",
+  "label": "Вяч. Ким",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 7800,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N002",
+  "label": "Вл. Ким",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 5900,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N003",
+  "label": "Т. Кулибаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 5400,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N004",
+  "label": "Д. Кулибаева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 5400,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N005",
+  "label": "Б. Утемуратов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 5400,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N006",
+  "label": "Турлов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 5200,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N007",
+  "label": "Ибрагимовы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 1677,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N008",
+  "label": "Смагулов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 1300,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N009",
+  "label": "Рахимбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 1100,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N010",
+  "label": "Сарсеновы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 972,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N011",
+  "label": "Лаврентьев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 877,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N012",
+  "label": "Томский",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 865,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N013",
+  "label": "Байсеитов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 858,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N014",
+  "label": "Клебанов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 850,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N015",
+  "label": "Огай",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 650,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N016",
+  "label": "Джуманбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 615,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N017",
+  "label": "Идрисов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 605,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N018",
+  "label": "Беловичи",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 600,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N019",
+  "label": "Есенов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 564,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N020",
+  "label": "Д. Назарбаева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 550,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N021",
+  "label": "Артыкбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 508,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N022",
+  "label": "Муталип",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 482,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N023",
+  "label": "С. Кан",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 450,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N024",
+  "label": "Татишев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 435,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N025",
+  "label": "Балфанбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 415,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N026",
+  "label": "Толбасы",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 410,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N027",
+  "label": "Ракишев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 402,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N028",
+  "label": "Сейтжановы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 402,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N029",
+  "label": "Абулгазины",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 392,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N030",
+  "label": "Новачук",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 388,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N031",
+  "label": "Итемгенов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 388,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N032",
+  "label": "Мукашевы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 383,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N033",
+  "label": "Кожабаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 370,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N034",
+  "label": "Чукреев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 363,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N035",
+  "label": "Аблазимов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 327,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N036",
+  "label": "Мынбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 320,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N037",
+  "label": "Ф. Махмудов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 310,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N038",
+  "label": "С. Махмудов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 310,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N039",
+  "label": "Толукпаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 302,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N040",
+  "label": "Павлингер",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 300,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N041",
+  "label": "Н. Алиев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 280,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N042",
+  "label": "Султангазин",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 280,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N043",
+  "label": "Гарбер",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 278,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N044",
+  "label": "Жуман",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 275,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N045",
+  "label": "Карибжанов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 263,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N046",
+  "label": "Исабаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 220,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N047",
+  "label": "А. Есім",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 207,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N048",
+  "label": "Альсенов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 204,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N049",
+  "label": "Марат Сарсенов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 199,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N050",
+  "label": "Денисов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 198,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N051",
+  "label": "Я. Цхай",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 198,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N052",
+  "label": "В. Ли",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 197,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N053",
+  "label": "Э. Ким",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 197,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N054",
+  "label": "Мажибаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 192,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N055",
+  "label": "Копбаев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 191,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N056",
+  "label": "Нуржанов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 188,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N057",
+  "label": "А. Утемуратов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 186,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N058",
+  "label": "Алагузов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 160,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N059",
+  "label": "Акдрашев",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 154,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N060",
+  "label": "Омаров",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 150,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N061",
+  "label": "Арм. Байтасов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 150,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N062",
+  "label": "Сейсембаевы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 147,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N063",
+  "label": "Сытник",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 143,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N064",
+  "label": "Кусаинов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 132,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N065",
+  "label": "Сидельковский",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 131,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N066",
+  "label": "Мамыт",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 130,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N067",
+  "label": "Арутюнян",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 130,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N068",
+  "label": "А. Байтасов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 112,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N069",
+  "label": "Е. Сулейменов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 110,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N070",
+  "label": "Жакулины",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 109,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N071",
+  "label": "Салимов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 102,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N072",
+  "label": "Ю. Цхай",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 100,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N073",
+  "label": "Дериглазов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 96,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N074",
+  "label": "Каныбековы",
+  "type": "family",
+  "in_ranking": true,
+  "wealth_usd_m": 96,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N075",
+  "label": "Оспанов",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 95,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N076",
+  "label": "Анжела Сарсенова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 249,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N077",
+  "label": "Алена Сулейменова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 73,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N078",
+  "label": "Каппарова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 65,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N079",
+  "label": "Досаева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 61,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N080",
+  "label": "Сагдиева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 57,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N081",
+  "label": "Козлова и Соколова",
+  "type": "pair",
+  "in_ranking": true,
+  "wealth_usd_m": 52,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N082",
+  "label": "Дружинина",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 50,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N083",
+  "label": "Баталова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 44,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N084",
+  "label": "Карина Сарсенова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 42,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N085",
+  "label": "Маханова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 39,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N086",
+  "label": "Акентьева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 36,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N087",
+  "label": "Зейнолла",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 35,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N088",
+  "label": "Касымова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 34,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N089",
+  "label": "Кемельбаева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 34,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N090",
+  "label": "Зкрияева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 33,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N091",
+  "label": "Ажмаганбетова",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 31,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N092",
+  "label": "Абыкаева",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 30,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N093",
+  "label": "Жанна Кан",
+  "type": "person",
+  "in_ranking": true,
+  "wealth_usd_m": 28,
+  "wealth_year": 2026,
+  "wealth_basis": "оценка Forbes Kazakhstan 2026 после устранения двойного счёта",
+  "note": ""
+ },
+ {
+  "id": "N094",
+  "label": "Н. Назарбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "первый президент, 1991–2019"
+ },
+ {
+  "id": "N095",
+  "label": "Болат Назарбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "брат президента"
+ },
+ {
+  "id": "N096",
+  "label": "Сатыбалды",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "племянник президента"
+ },
+ {
+  "id": "N097",
+  "label": "Масимов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-премьер"
+ },
+ {
+  "id": "N098",
+  "label": "Нуриева",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший акционер"
+ },
+ {
+  "id": "N099",
+  "label": "Субханбердин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь Казкома, №6 в 2013"
+ },
+ {
+  "id": "N100",
+  "label": "Алшинбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь Казкома, №8 в 2013"
+ },
+ {
+  "id": "N101",
+  "label": "Жусупова",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь Казкома, №48 в 2013"
+ },
+ {
+  "id": "N102",
+  "label": "С. Мынбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-министр"
+ },
+ {
+  "id": "N103",
+  "label": "Н. Каппаров",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "предприниматель и министр, 1970–2015"
+ },
+ {
+  "id": "N104",
+  "label": "Е. Досаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "предприниматель и госслужащий"
+ },
+ {
+  "id": "N105",
+  "label": "Каниев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "Lancaster Group"
+ },
+ {
+  "id": "N106",
+  "label": "Пак",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "Lancaster Group"
+ },
+ {
+  "id": "N107",
+  "label": "Амирханов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший совладелец ЦАТЭК"
+ },
+ {
+  "id": "N108",
+  "label": "Ержан Татишев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "банкир, 1967–2004"
+ },
+ {
+  "id": "N109",
+  "label": "Аблязов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший глава совета БТА"
+ },
+ {
+  "id": "N110",
+  "label": "Абдрахманов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "основатель ASTEL"
+ },
+ {
+  "id": "N111",
+  "label": "А. Есимов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-министр и аким"
+ },
+ {
+  "id": "N112",
+  "label": "Тасмагамбетов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "экс-премьер"
+ },
+ {
+  "id": "N113",
+  "label": "Т. Сулейменов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "первый министр иностранных дел"
+ },
+ {
+  "id": "N114",
+  "label": "Софья Сарсенова",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший владелец Нурбанка"
+ },
+ {
+  "id": "N115",
+  "label": "Ломтадзе",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Kaspi.kz"
+ },
+ {
+  "id": "N116",
+  "label": "Машкевич",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь ERG, 1954–2025"
+ },
+ {
+  "id": "N117",
+  "label": "Шодиев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь ERG"
+ },
+ {
+  "id": "N118",
+  "label": "АТФ Банк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N119",
+  "label": "Halyk Bank",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N120",
+  "label": "Казкоммерцбанк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N121",
+  "label": "Meridian Capital",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N122",
+  "label": "Банк Каспийский / Kaspi",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N123",
+  "label": "БТА Банк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N124",
+  "label": "Астана-Холдинг",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N125",
+  "label": "Нурбанк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N126",
+  "label": "Bank RBK",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N127",
+  "label": "Банк ЦентрКредит",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N128",
+  "label": "Евразийский банк",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N129",
+  "label": "Jusan / Alatau City Bank",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N130",
+  "label": "Мангистаумунайгаз",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N131",
+  "label": "Kazakhmys PLC",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N132",
+  "label": "Корпорация Казахмыс",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N133",
+  "label": "KAZ Minerals",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N134",
+  "label": "ERG / ENRC",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N135",
+  "label": "Казахтелеком",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N136",
+  "label": "Kcell (KC Holding)",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N137",
+  "label": "Казфосфат",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N138",
+  "label": "Каспийская ПФГ",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N139",
+  "label": "Акцепт",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N140",
+  "label": "Lancaster Group",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N141",
+  "label": "Allur",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N142",
+  "label": "Magnum",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N143",
+  "label": "Unit Telecom",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N144",
+  "label": "ASTEL",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N145",
+  "label": "Chocofamily",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N146",
+  "label": "BI Group",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N147",
+  "label": "ЦАТЭК",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N148",
+  "label": "Kusto Group",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N149",
+  "label": "КазАзот",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N150",
+  "label": "Матен Петролеум",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N151",
+  "label": "Алтыналмас",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N152",
+  "label": "Mercury Properties",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N153",
+  "label": "ADD Invest",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N154",
+  "label": "Viled",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N155",
+  "label": "Car City",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N156",
+  "label": "Каражыра",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N157",
+  "label": "Shubarkol Premium",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N158",
+  "label": "KazPetroDrilling",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N159",
+  "label": "Citix",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N160",
+  "label": "Business FM",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N161",
+  "label": "Саутс-Ойл",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N162",
+  "label": "SCAT",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N163",
+  "label": "Энергоинвест",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N164",
+  "label": "Алель Агро",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N165",
+  "label": "Orbis Kazakhstan",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N166",
+  "label": "Европа плюс Казахстан",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N167",
+  "label": "Меломан-Марвин",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N168",
+  "label": "Отель Думан",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N169",
+  "label": "КБТУ",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N170",
+  "label": "Quantum STEM",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N171",
+  "label": "ПНХЗ",
+  "type": "company",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N172",
+  "label": "КазТрансОйл",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N173",
+  "label": "Казахойл",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N174",
+  "label": "КазМунайГаз",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N175",
+  "label": "Самрук-Қазына",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N176",
+  "label": "Минфин",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N177",
+  "label": "Минэнерго",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N178",
+  "label": "Казатомпром",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N179",
+  "label": "Аппарат премьера",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N180",
+  "label": "Администрация президента",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N181",
+  "label": "Сенат",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N182",
+  "label": "Нацбанк",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N183",
+  "label": "Акимат Алматы",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N184",
+  "label": "МИД",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N185",
+  "label": "Продкорпорация",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N186",
+  "label": "БРК и Baiterek",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N187",
+  "label": "КТЖ",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N188",
+  "label": "КазАвтоЖол",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N189",
+  "label": "СЭЗ Атырау",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N190",
+  "label": "QIC",
+  "type": "state",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N191",
+  "label": "РФМШ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N192",
+  "label": "ЦИСИ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N193",
+  "label": "Биофак КазГУ",
+  "type": "school",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N194",
+  "label": "Фонд выпускников РФМШ",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N195",
+  "label": "Попечительский совет РФМШ",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ },
+ {
+  "id": "N196",
+  "label": "IQanat",
+  "type": "association",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": ""
+ }
+]

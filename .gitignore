@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.so
+.venv/
+.env
+.DS_Store
+.claude/
+*.local.json
+_site/
