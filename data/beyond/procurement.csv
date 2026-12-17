@@ -1,6 +1,0 @@
-﻿rank,supplier,contracts,sum_kzt_bn,avg_kzt_bn,owner_kind,owner,owner_ever_listed,ownership_checked,source_ids
-1,Не указано,137,1333.01,9.73,не установлен,,,False,GZ
-2,Фонд развития промышленности,550,954.88,1.736,государство,,,False,GZ
-3,Казахдорстрой,34,628.16,18.475,частный казахстанский,Рахимбаев А.,True,True,GZ; BIG1
-4,Alem Qurylys AQ,39,557.37,14.292,частный казахстанский,Рахимбаев А.,True,True,GZ; BIG2
-5,НИТ,27574,459.52,0.017,государство,,,False,GZ

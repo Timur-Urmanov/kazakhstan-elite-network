@@ -1,0 +1,145 @@
+[
+ {
+  "group": "BI Group",
+  "suppliers": [
+   "ТОО \"Казахдорстрой\"",
+   "ТОО \"Alem Qurylys AQ\"",
+   "ТОО \"АБК-Автодор НС\""
+  ],
+  "contracts": 107,
+  "sum_kzt_bn": 1393.4,
+  "owners": [
+   "Рахимбаев Айдын"
+  ],
+  "forbes_row": "Рахимбаев",
+  "in_forbes": "да"
+ },
+ {
+  "group": "Алматыинжстрой",
+  "suppliers": [
+   "ТОО \"Атырауинжстрой-АИС\"",
+   "АО \"Алматыинжстрой\""
+  ],
+  "contracts": 135,
+  "sum_kzt_bn": 444.8,
+  "owners": [
+   "Пак Владимир Иванович",
+   "Шин Бронислав"
+  ],
+  "forbes_row": null,
+  "in_forbes": "нет"
+ },
+ {
+  "group": "Мелиоратор",
+  "suppliers": [
+   "ТОО \"Мелиоратор\""
+  ],
+  "contracts": 155,
+  "sum_kzt_bn": 298.4,
+  "owners": [
+   "Altyn Land",
+   "Дауылбаев Берик"
+  ],
+  "forbes_row": null,
+  "in_forbes": "нет"
+ },
+ {
+  "group": "Павлодарский речной порт",
+  "suppliers": [
+   "АО \"Павлодарский речной порт\""
+  ],
+  "contracts": 41,
+  "sum_kzt_bn": 282.9,
+  "owners": [
+   "Пшембаева Долорес",
+   "Сагынбек Анетта"
+  ],
+  "forbes_row": null,
+  "in_forbes": "нет"
+ },
+ {
+  "group": "Прогресс KZ",
+  "suppliers": [
+   "ТОО \"Прогресс KZ\""
+  ],
+  "contracts": 66,
+  "sum_kzt_bn": 241.8,
+  "owners": [],
+  "forbes_row": null,
+  "in_forbes": "владелец не установлен"
+ },
+ {
+  "group": "BAZIS-A",
+  "suppliers": [
+   "ТОО \"BCN Group\""
+  ],
+  "contracts": 32,
+  "sum_kzt_bn": 238.3,
+  "owners": [
+   "Беловичи"
+  ],
+  "forbes_row": "Беловичи",
+  "in_forbes": "да"
+ },
+ {
+  "group": "Казстройподряд",
+  "suppliers": [
+   "ТОО \"Казстройподряд\""
+  ],
+  "contracts": 68,
+  "sum_kzt_bn": 229.3,
+  "owners": [],
+  "forbes_row": null,
+  "in_forbes": "владелец не установлен"
+ },
+ {
+  "group": "Алем Транс Жол",
+  "suppliers": [
+   "ТОО \"Алем Транс Жол\""
+  ],
+  "contracts": 154,
+  "sum_kzt_bn": 227.2,
+  "owners": [
+   "Бейкутов Бакытжан"
+  ],
+  "forbes_row": null,
+  "in_forbes": "нет"
+ },
+ {
+  "group": "Алия-Сервис",
+  "suppliers": [
+   "ТОО \"Алия-Сервис\""
+  ],
+  "contracts": 64,
+  "sum_kzt_bn": 209.6,
+  "owners": [],
+  "forbes_row": null,
+  "in_forbes": "владелец не установлен"
+ },
+ {
+  "group": "TOLAGAI GLOBAL",
+  "suppliers": [
+   "ТОО \"TOLAGAI GLOBAL\""
+  ],
+  "contracts": 63,
+  "sum_kzt_bn": 206.1,
+  "owners": [
+   "Жанысбеков Оразхан"
+  ],
+  "forbes_row": null,
+  "in_forbes": "нет"
+ },
+ {
+  "group": "Alageum Electric",
+  "suppliers": [
+   "АО \"ЭЛМО\""
+  ],
+  "contracts": 143,
+  "sum_kzt_bn": 204.6,
+  "owners": [
+   "Кожабаев Сайдулла и семья"
+  ],
+  "forbes_row": "Кожабаев",
+  "in_forbes": "да"
+ }
+]

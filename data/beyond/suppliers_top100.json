@@ -1,0 +1,1639 @@
+[
+ {
+  "rank": 1,
+  "supplier": null,
+  "bin": null,
+  "contracts": 137,
+  "sum_kzt_bn": 1333.008,
+  "avg_kzt_bn": 9.73,
+  "owner_kind": "не установлен",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 2,
+  "supplier": "АО \"Фонд развития промышленности\"",
+  "bin": "050940001237",
+  "contracts": 550,
+  "sum_kzt_bn": 954.88,
+  "avg_kzt_bn": 1.736,
+  "owner_kind": "государство",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 3,
+  "supplier": "ТОО \"Казахдорстрой\"",
+  "bin": "050640000298",
+  "contracts": 34,
+  "sum_kzt_bn": 628.161,
+  "avg_kzt_bn": 18.475,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Рахимбаев Айдын"
+  ],
+  "group": "BI Group",
+  "forbes_row": "Рахимбаев",
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "BIG1"
+  ]
+ },
+ {
+  "rank": 4,
+  "supplier": "ТОО \"Alem Qurylys AQ\"",
+  "bin": "031240001439",
+  "contracts": 39,
+  "sum_kzt_bn": 557.366,
+  "avg_kzt_bn": 14.291,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Рахимбаев Айдын"
+  ],
+  "group": "BI Group",
+  "forbes_row": "Рахимбаев",
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "BIG2"
+  ]
+ },
+ {
+  "rank": 5,
+  "supplier": "АО \"НИТ\"",
+  "bin": "000740000728",
+  "contracts": 27574,
+  "sum_kzt_bn": 459.519,
+  "avg_kzt_bn": 0.017,
+  "owner_kind": "государство",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 6,
+  "supplier": "Некоммерческое акционерное общество «Государственная корпорация «Правительство для граждан»",
+  "bin": "160440007161",
+  "contracts": 99591,
+  "sum_kzt_bn": 452.706,
+  "avg_kzt_bn": 0.005,
+  "owner_kind": "государство",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 7,
+  "supplier": "ТОО \"КАЖсервис\"",
+  "bin": "001140000590",
+  "contracts": 57,
+  "sum_kzt_bn": 397.158,
+  "avg_kzt_bn": 6.968,
+  "owner_kind": "государство",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "QAJ"
+  ]
+ },
+ {
+  "rank": 8,
+  "supplier": "ТОО \"Мелиоратор\"",
+  "bin": "000340001900",
+  "contracts": 155,
+  "sum_kzt_bn": 298.449,
+  "avg_kzt_bn": 1.925,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Altyn Land",
+   "Дауылбаев Берик"
+  ],
+  "group": "Мелиоратор",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "MEL"
+  ]
+ },
+ {
+  "rank": 9,
+  "supplier": "АО \"Павлодарский речной порт\"",
+  "bin": "940140001393",
+  "contracts": 41,
+  "sum_kzt_bn": 282.907,
+  "avg_kzt_bn": 6.9,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Пшембаева Долорес",
+   "Сагынбек Анетта"
+  ],
+  "group": "Павлодарский речной порт",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "PRP"
+  ]
+ },
+ {
+  "rank": 10,
+  "supplier": "ТОО \"Атырауинжстрой-АИС\"",
+  "bin": "010240004437",
+  "contracts": 78,
+  "sum_kzt_bn": 252.861,
+  "avg_kzt_bn": 3.242,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Шин Бронислав",
+   "Пак Владимир Иванович"
+  ],
+  "group": "Алматыинжстрой",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "AIS"
+  ]
+ },
+ {
+  "rank": 11,
+  "supplier": "ТОО \"Прогресс KZ\"",
+  "bin": "070340012412",
+  "contracts": 66,
+  "sum_kzt_bn": 241.761,
+  "avg_kzt_bn": 3.663,
+  "owner_kind": "частный казахстанский",
+  "owners": [],
+  "group": "Прогресс KZ",
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 12,
+  "supplier": "ТОО \"BCN Group\"",
+  "bin": "980540001197",
+  "contracts": 32,
+  "sum_kzt_bn": 238.288,
+  "avg_kzt_bn": 7.447,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Беловичи"
+  ],
+  "group": "BAZIS-A",
+  "forbes_row": "Беловичи",
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "BCN"
+  ]
+ },
+ {
+  "rank": 13,
+  "supplier": "ТОО \"Казстройподряд\"",
+  "bin": "050540001531",
+  "contracts": 68,
+  "sum_kzt_bn": 229.32,
+  "avg_kzt_bn": 3.372,
+  "owner_kind": "частный казахстанский",
+  "owners": [],
+  "group": "Казстройподряд",
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 14,
+  "supplier": "ТОО \"Алем Транс Жол\"",
+  "bin": "090240001982",
+  "contracts": 154,
+  "sum_kzt_bn": 227.168,
+  "avg_kzt_bn": 1.475,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Бейкутов Бакытжан"
+  ],
+  "group": "Алем Транс Жол",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "ATZ"
+  ]
+ },
+ {
+  "rank": 15,
+  "supplier": "ТОО \"Алия-Сервис\"",
+  "bin": "050640011650",
+  "contracts": 64,
+  "sum_kzt_bn": 209.64,
+  "avg_kzt_bn": 3.276,
+  "owner_kind": "частный казахстанский",
+  "owners": [],
+  "group": "Алия-Сервис",
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 16,
+  "supplier": "ТОО \"АБК-Автодор НС\"",
+  "bin": "990140000661",
+  "contracts": 34,
+  "sum_kzt_bn": 207.885,
+  "avg_kzt_bn": 6.114,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Рахимбаев Айдын"
+  ],
+  "group": "BI Group",
+  "forbes_row": "Рахимбаев",
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "ABK"
+  ]
+ },
+ {
+  "rank": 17,
+  "supplier": "ТОО \"TOLAGAI GLOBAL\"",
+  "bin": "010140002665",
+  "contracts": 63,
+  "sum_kzt_bn": 206.123,
+  "avg_kzt_bn": 3.272,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Жанысбеков Оразхан"
+  ],
+  "group": "TOLAGAI GLOBAL",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "TOL"
+  ]
+ },
+ {
+  "rank": 18,
+  "supplier": "АО \"ЭЛМО\"",
+  "bin": "940940000691",
+  "contracts": 143,
+  "sum_kzt_bn": 204.648,
+  "avg_kzt_bn": 1.431,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Кожабаев Сайдулла и семья"
+  ],
+  "group": "Alageum Electric",
+  "forbes_row": "Кожабаев",
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "ALG"
+  ]
+ },
+ {
+  "rank": 19,
+  "supplier": "Автономная организация образования \"Назарбаев Интеллектуальные школы\"",
+  "bin": "080540020707",
+  "contracts": 42,
+  "sum_kzt_bn": 195.801,
+  "avg_kzt_bn": 4.662,
+  "owner_kind": "государство",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 20,
+  "supplier": "АО \"Алматыинжстрой\"",
+  "bin": "950640000206",
+  "contracts": 57,
+  "sum_kzt_bn": 191.938,
+  "avg_kzt_bn": 3.367,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Шин Бронислав"
+  ],
+  "group": "Алматыинжстрой",
+  "forbes_row": null,
+  "ownership_checked": true,
+  "source_ids": [
+   "GZ",
+   "AIS2"
+  ]
+ },
+ {
+  "rank": 21,
+  "supplier": "Автономная организация образования \"Назарбаев Университет\"",
+  "bin": "090740002542",
+  "contracts": 76,
+  "sum_kzt_bn": 188.263,
+  "avg_kzt_bn": 2.477,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 22,
+  "supplier": "АО \"QAZAQGAZ AIMAQ\"",
+  "bin": "020440001144",
+  "contracts": 19328,
+  "sum_kzt_bn": 187.623,
+  "avg_kzt_bn": 0.01,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 23,
+  "supplier": "АО \"АлЭС\"",
+  "bin": "060640001713",
+  "contracts": 12,
+  "sum_kzt_bn": 186.51,
+  "avg_kzt_bn": 15.543,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 24,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Еңбек\" учреждений уголовно-исполнительной (пенитенциарной) системы Комитета уголовно-исполнительной системы Министерства внутренних дел Республики Казахстан",
+  "bin": "080740017519",
+  "contracts": 7492,
+  "sum_kzt_bn": 184.559,
+  "avg_kzt_bn": 0.025,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 25,
+  "supplier": "ТОО \"Ақ жол құрылыс\"",
+  "bin": "030940002856",
+  "contracts": 54,
+  "sum_kzt_bn": 176.631,
+  "avg_kzt_bn": 3.271,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 26,
+  "supplier": "РГП \"Больница МЦ УДП РК\"",
+  "bin": "990740002243",
+  "contracts": 417,
+  "sum_kzt_bn": 176.502,
+  "avg_kzt_bn": 0.423,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 27,
+  "supplier": "Товарищество с ограниченной ответственностью \"АП-ИМПЭКС\"",
+  "bin": "030340003189",
+  "contracts": 22,
+  "sum_kzt_bn": 174.917,
+  "avg_kzt_bn": 7.951,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 28,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Информационно-производственный центр\" Министерства внутренних дел Республики Казахстан",
+  "bin": "990440001531",
+  "contracts": 297,
+  "sum_kzt_bn": 154.488,
+  "avg_kzt_bn": 0.52,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 29,
+  "supplier": "РГКП \"ДРС\"",
+  "bin": "000640002314",
+  "contracts": 9,
+  "sum_kzt_bn": 151.675,
+  "avg_kzt_bn": 16.853,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 30,
+  "supplier": "КОМПАНИЯ B&A CONTRACTORS SA",
+  "bin": "140850001841",
+  "contracts": 1,
+  "sum_kzt_bn": 149.76,
+  "avg_kzt_bn": 149.76,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 31,
+  "supplier": "ТОО \"КазМунайГаз-Аэро\"",
+  "bin": "100540013228",
+  "contracts": 2752,
+  "sum_kzt_bn": 141.574,
+  "avg_kzt_bn": 0.051,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 32,
+  "supplier": "АО \"Казахтелеком\"",
+  "bin": "941240000193",
+  "contracts": 140490,
+  "sum_kzt_bn": 136.107,
+  "avg_kzt_bn": 0.001,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 33,
+  "supplier": "ТОО \"Астана Тазалық\"",
+  "bin": "080940019334",
+  "contracts": 122,
+  "sum_kzt_bn": 133.304,
+  "avg_kzt_bn": 1.093,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 34,
+  "supplier": "ГКП на ПХВ \"Городская недвижимость\" акимата города Астана",
+  "bin": "060240002033",
+  "contracts": 828,
+  "sum_kzt_bn": 128.406,
+  "avg_kzt_bn": 0.155,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 35,
+  "supplier": "ТОО \"AK Construction Company\"",
+  "bin": "040440006426",
+  "contracts": 20,
+  "sum_kzt_bn": 127.034,
+  "avg_kzt_bn": 6.352,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 36,
+  "supplier": "Республиканское государственное предприятие на праве хозяйственного ведения \"Республиканская ветеринарная лаборатория\" Комитета ветеринарного контроля и надзора Министерства сельского хозяйства Республики Казахстан",
+  "bin": "030140001998",
+  "contracts": 61,
+  "sum_kzt_bn": 126.722,
+  "avg_kzt_bn": 2.077,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 37,
+  "supplier": "РГП \"Казводхоз\"",
+  "bin": "110740000364",
+  "contracts": 34,
+  "sum_kzt_bn": 125.98,
+  "avg_kzt_bn": 3.705,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 38,
+  "supplier": "ТОО \"UNISERV\"",
+  "bin": "020140002290",
+  "contracts": 14,
+  "sum_kzt_bn": 125.12,
+  "avg_kzt_bn": 8.937,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 39,
+  "supplier": "ТОО \"Saranda Building\" (Саранда Билдинг)",
+  "bin": "051040007583",
+  "contracts": 2,
+  "sum_kzt_bn": 124.704,
+  "avg_kzt_bn": 62.352,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 40,
+  "supplier": "РГП на ПХВ \"Национальный центр экспертизы\" КСЭК МЗ РК",
+  "bin": "150740006678",
+  "contracts": 861,
+  "sum_kzt_bn": 119.049,
+  "avg_kzt_bn": 0.138,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 41,
+  "supplier": "ТОО \"СЕрВИС НС\"",
+  "bin": "000340005764",
+  "contracts": 84,
+  "sum_kzt_bn": 118.446,
+  "avg_kzt_bn": 1.41,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 42,
+  "supplier": "ТОО \"Фирма \"Азия\"",
+  "bin": "940240000011",
+  "contracts": 84,
+  "sum_kzt_bn": 116.851,
+  "avg_kzt_bn": 1.391,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 43,
+  "supplier": "ТОО \"САПА ҚҰРЫЛЫС 2007\"",
+  "bin": "070340007367",
+  "contracts": 52,
+  "sum_kzt_bn": 116.194,
+  "avg_kzt_bn": 2.235,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 44,
+  "supplier": "ТОО \"СП \"Сине Мидас Строй\"",
+  "bin": "060340007296",
+  "contracts": 5,
+  "sum_kzt_bn": 113.929,
+  "avg_kzt_bn": 22.786,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 45,
+  "supplier": "ТОО \"КазЕвроСтрой\"",
+  "bin": "050940013378",
+  "contracts": 191,
+  "sum_kzt_bn": 113.619,
+  "avg_kzt_bn": 0.595,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 46,
+  "supplier": "ТОО \"Казкомсервис\"",
+  "bin": "940940000909",
+  "contracts": 21,
+  "sum_kzt_bn": 108.169,
+  "avg_kzt_bn": 5.151,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 47,
+  "supplier": "РГП \"Казгидромет\"",
+  "bin": "990540002276",
+  "contracts": 825,
+  "sum_kzt_bn": 107.876,
+  "avg_kzt_bn": 0.131,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 48,
+  "supplier": "ТОО \"Компания \"АлматыДорСтрой\"",
+  "bin": "050140013221",
+  "contracts": 74,
+  "sum_kzt_bn": 106.443,
+  "avg_kzt_bn": 1.438,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 49,
+  "supplier": "ТОО \"ОблШығысЖол\"",
+  "bin": "080240021886",
+  "contracts": 61,
+  "sum_kzt_bn": 105.818,
+  "avg_kzt_bn": 1.735,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 50,
+  "supplier": "ТОО \"АСТАНА-ЗЕЛЕНСТРОЙ\"",
+  "bin": "060240003537",
+  "contracts": 107,
+  "sum_kzt_bn": 100.912,
+  "avg_kzt_bn": 0.943,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 51,
+  "supplier": "ТОО \"НС Система\"",
+  "bin": "020940003416",
+  "contracts": 13,
+  "sum_kzt_bn": 100.888,
+  "avg_kzt_bn": 7.761,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 52,
+  "supplier": "Республиканское государственное казенное предприятие \"Центр судебных экспертиз Министерства юстиции Республики Казахстан\"",
+  "bin": "071040011941",
+  "contracts": 10,
+  "sum_kzt_bn": 100.104,
+  "avg_kzt_bn": 10.01,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 53,
+  "supplier": "РГКП \"Казавиалесоохрана\"",
+  "bin": "920340000686",
+  "contracts": 11,
+  "sum_kzt_bn": 99.498,
+  "avg_kzt_bn": 9.045,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 54,
+  "supplier": "ТОО \"Almaty Renovation\"",
+  "bin": "080840017805",
+  "contracts": 9,
+  "sum_kzt_bn": 99.354,
+  "avg_kzt_bn": 11.039,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 55,
+  "supplier": "ГКП на праве хозяйственного ведения \"Алматы тазалық\" акимата города Алматы",
+  "bin": "031040002509",
+  "contracts": 118,
+  "sum_kzt_bn": 97.354,
+  "avg_kzt_bn": 0.825,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 56,
+  "supplier": "ТОО \"АССАНА-ДорСтрой\"",
+  "bin": "130440015157",
+  "contracts": 75,
+  "sum_kzt_bn": 94.849,
+  "avg_kzt_bn": 1.265,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 57,
+  "supplier": "Товарищество с ограниченной ответственностью \"Қостанай жолдары\"",
+  "bin": "040840003426",
+  "contracts": 169,
+  "sum_kzt_bn": 94.738,
+  "avg_kzt_bn": 0.561,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 58,
+  "supplier": "ТОО \"Отау-Строй\"",
+  "bin": "040140001989",
+  "contracts": 77,
+  "sum_kzt_bn": 93.591,
+  "avg_kzt_bn": 1.215,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 59,
+  "supplier": "ТОО \"АСКАДИ\"",
+  "bin": "040940005921",
+  "contracts": 19,
+  "sum_kzt_bn": 93.318,
+  "avg_kzt_bn": 4.911,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 60,
+  "supplier": "ТОО \"Алматытеплокоммунэнерго\"",
+  "bin": "931240001318",
+  "contracts": 5,
+  "sum_kzt_bn": 89.977,
+  "avg_kzt_bn": 17.995,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 61,
+  "supplier": "ТОО \"Корпорация \"Береке А\"",
+  "bin": "981040000510",
+  "contracts": 56,
+  "sum_kzt_bn": 89.254,
+  "avg_kzt_bn": 1.594,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 62,
+  "supplier": "ТОО \"Корпорация \"Атамура\"",
+  "bin": "950440003283",
+  "contracts": 3502,
+  "sum_kzt_bn": 88.965,
+  "avg_kzt_bn": 0.025,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 63,
+  "supplier": "ТОО \"Караганды жолдары\"",
+  "bin": "040440000219",
+  "contracts": 72,
+  "sum_kzt_bn": 85.582,
+  "avg_kzt_bn": 1.189,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 64,
+  "supplier": "Астанинский Филиал Компании \"B & A Contractors SA\" (Би & Эй Контракторс СА)",
+  "bin": "100541016496",
+  "contracts": 4,
+  "sum_kzt_bn": 84.67,
+  "avg_kzt_bn": 21.168,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 65,
+  "supplier": "ТОО \"Кокшетау Жолдары\"",
+  "bin": "060540003994",
+  "contracts": 190,
+  "sum_kzt_bn": 81.48,
+  "avg_kzt_bn": 0.429,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 66,
+  "supplier": "ТОО \"Integra Construction KZ\"",
+  "bin": "050840000334",
+  "contracts": 39,
+  "sum_kzt_bn": 81.169,
+  "avg_kzt_bn": 2.081,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 67,
+  "supplier": "ТОО \"Транс Азия Констракшн\"",
+  "bin": "050740006657",
+  "contracts": 13,
+  "sum_kzt_bn": 79.33,
+  "avg_kzt_bn": 6.102,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 68,
+  "supplier": "ТОО \"АСТАНАИНЖКОМСТРОЙ\"",
+  "bin": "051040005224",
+  "contracts": 37,
+  "sum_kzt_bn": 79.288,
+  "avg_kzt_bn": 2.143,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 69,
+  "supplier": "Товарищество с ограниченной ответственностью \"Кокшетауавтодор\"",
+  "bin": "051140000014",
+  "contracts": 37,
+  "sum_kzt_bn": 78.502,
+  "avg_kzt_bn": 2.122,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 70,
+  "supplier": "Товарищество с ограниченной ответственностью \"Алматыкітап баспасы\"",
+  "bin": "060940004520",
+  "contracts": 5584,
+  "sum_kzt_bn": 78.249,
+  "avg_kzt_bn": 0.014,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 71,
+  "supplier": "ТОО \"AN Groups\"",
+  "bin": "970340000010",
+  "contracts": 77,
+  "sum_kzt_bn": 75.764,
+  "avg_kzt_bn": 0.984,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 72,
+  "supplier": "ТОО \"СП \"NEFT\"",
+  "bin": "050540006095",
+  "contracts": 74,
+  "sum_kzt_bn": 74.786,
+  "avg_kzt_bn": 1.011,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 73,
+  "supplier": "ТОО \"ТАРАЗСТРОЙ-2004\"",
+  "bin": "041140004937",
+  "contracts": 44,
+  "sum_kzt_bn": 74.772,
+  "avg_kzt_bn": 1.699,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 74,
+  "supplier": "ТОО \"Мейір-М\"",
+  "bin": "060540010623",
+  "contracts": 36,
+  "sum_kzt_bn": 73.274,
+  "avg_kzt_bn": 2.035,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 75,
+  "supplier": "ТОО \"Бекболатовтар курылыс компаниясы\"",
+  "bin": "940340000858",
+  "contracts": 14,
+  "sum_kzt_bn": 72.858,
+  "avg_kzt_bn": 5.204,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 76,
+  "supplier": "ТОО \"АБЗ плюс\"",
+  "bin": "010340000270",
+  "contracts": 71,
+  "sum_kzt_bn": 69.733,
+  "avg_kzt_bn": 0.982,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 77,
+  "supplier": "Некоммерческое акционерное общество \"Евразийский национальный университет имени Л.Н.Гумилева\"",
+  "bin": "010140003594",
+  "contracts": 99,
+  "sum_kzt_bn": 68.519,
+  "avg_kzt_bn": 0.692,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 78,
+  "supplier": "ТОО \"Актобе-Саулет\"",
+  "bin": "040540006757",
+  "contracts": 29,
+  "sum_kzt_bn": 68.492,
+  "avg_kzt_bn": 2.362,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 79,
+  "supplier": "ТОО \"Алтын Констракшн\"",
+  "bin": "070340014459",
+  "contracts": 24,
+  "sum_kzt_bn": 67.767,
+  "avg_kzt_bn": 2.824,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 80,
+  "supplier": "ТОО \"СарыаркаАвтоПром\"",
+  "bin": "100540013595",
+  "contracts": 1626,
+  "sum_kzt_bn": 67.636,
+  "avg_kzt_bn": 0.042,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 81,
+  "supplier": "ТОО \"Компания Энергодор\"",
+  "bin": "030740000614",
+  "contracts": 15,
+  "sum_kzt_bn": 67.571,
+  "avg_kzt_bn": 4.505,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 82,
+  "supplier": "China Great Wall Industry Corporation",
+  "bin": null,
+  "contracts": 1,
+  "sum_kzt_bn": 67.0,
+  "avg_kzt_bn": 67.0,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 83,
+  "supplier": "ТОО \"BCS Construction\"",
+  "bin": "091240001846",
+  "contracts": 42,
+  "sum_kzt_bn": 65.336,
+  "avg_kzt_bn": 1.556,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 84,
+  "supplier": "ТОО \"А.Р.Т. -Құрылыс\"",
+  "bin": "050140006259",
+  "contracts": 28,
+  "sum_kzt_bn": 64.064,
+  "avg_kzt_bn": 2.288,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 85,
+  "supplier": "ТОО \"ЖОЛ\"",
+  "bin": "041140004530",
+  "contracts": 26,
+  "sum_kzt_bn": 63.952,
+  "avg_kzt_bn": 2.46,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 86,
+  "supplier": "ТОО \"СМЭУ АСТАНА\"",
+  "bin": "031240003118",
+  "contracts": 37,
+  "sum_kzt_bn": 63.348,
+  "avg_kzt_bn": 1.712,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 87,
+  "supplier": "ТОО \"Альянс LTD\"",
+  "bin": "980740001739",
+  "contracts": 28,
+  "sum_kzt_bn": 63.34,
+  "avg_kzt_bn": 2.262,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 88,
+  "supplier": "ТОО фирма \"Ай-Су Мелиорация\"",
+  "bin": "990940001133",
+  "contracts": 48,
+  "sum_kzt_bn": 62.265,
+  "avg_kzt_bn": 1.297,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 89,
+  "supplier": "ТОО \"ШЫГЫСЭНЕРГОТРЕЙД\"",
+  "bin": "040940000029",
+  "contracts": 11389,
+  "sum_kzt_bn": 61.155,
+  "avg_kzt_bn": 0.005,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 90,
+  "supplier": "ТОО \"EC ENERGY Qazaqstan\"",
+  "bin": "020440002816",
+  "contracts": 21,
+  "sum_kzt_bn": 59.218,
+  "avg_kzt_bn": 2.82,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 91,
+  "supplier": "ТОО \"ПКФ ГОРДОРСТРОЙ\"",
+  "bin": "030640007340",
+  "contracts": 156,
+  "sum_kzt_bn": 58.315,
+  "avg_kzt_bn": 0.374,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 92,
+  "supplier": "ТОО \"Производственная компания \"Шымкентдорстрой\"",
+  "bin": "931240000687",
+  "contracts": 56,
+  "sum_kzt_bn": 57.622,
+  "avg_kzt_bn": 1.029,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 93,
+  "supplier": "ТОО \"Сарыагаш-Аман\"",
+  "bin": "980440000670",
+  "contracts": 18,
+  "sum_kzt_bn": 57.062,
+  "avg_kzt_bn": 3.17,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 94,
+  "supplier": "ТОО \"Каратас Майнинг\"",
+  "bin": "081040005136",
+  "contracts": 6,
+  "sum_kzt_bn": 56.301,
+  "avg_kzt_bn": 9.383,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 95,
+  "supplier": "ТОО \"АЗА\"",
+  "bin": "920240000305",
+  "contracts": 78,
+  "sum_kzt_bn": 55.967,
+  "avg_kzt_bn": 0.718,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 96,
+  "supplier": "Товарищество с ограниченной ответственностью \"АЗИЯЭНЕРГОПРОЕКТМОНТАЖ\"",
+  "bin": "050440009640",
+  "contracts": 52,
+  "sum_kzt_bn": 55.133,
+  "avg_kzt_bn": 1.06,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 97,
+  "supplier": "ТОО \"Агидель-Ас\"",
+  "bin": "030140017390",
+  "contracts": 13,
+  "sum_kzt_bn": 54.898,
+  "avg_kzt_bn": 4.223,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 98,
+  "supplier": "ТОО \"Семей жолдары\"",
+  "bin": "050540008203",
+  "contracts": 74,
+  "sum_kzt_bn": 53.692,
+  "avg_kzt_bn": 0.726,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 99,
+  "supplier": "ТОО \"Караганда-Автодор\"",
+  "bin": "110340010555",
+  "contracts": 15,
+  "sum_kzt_bn": 53.532,
+  "avg_kzt_bn": 3.569,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "rank": 100,
+  "supplier": "АО \"ДСУ-13\"",
+  "bin": "960640000189",
+  "contracts": 64,
+  "sum_kzt_bn": 53.462,
+  "avg_kzt_bn": 0.835,
+  "owner_kind": "не разобран",
+  "owners": [],
+  "group": null,
+  "forbes_row": null,
+  "ownership_checked": false,
+  "source_ids": [
+   "GZ"
+  ]
+ }
+]

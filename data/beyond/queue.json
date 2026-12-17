@@ -1,42 +1,42 @@
 [
  {
-  "company": "КАЖсервис",
-  "contracts": "364 млрд ₸",
+  "company": "Прогресс KZ",
+  "contracts": "242 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "ZAI"
+   "GZ"
   ]
  },
  {
-  "company": "Мелиоратор",
-  "contracts": "198 млрд ₸",
+  "company": "Казстройподряд",
+  "contracts": "229 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "ZAI"
+   "GZ"
   ]
  },
  {
-  "company": "Алем Транс Жол",
+  "company": "Алия-Сервис",
+  "contracts": "210 млрд ₸",
+  "owner": "не установлен",
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "company": "Ақ жол құрылыс",
+  "contracts": "177 млрд ₸",
+  "owner": "не установлен",
+  "source_ids": [
+   "GZ"
+  ]
+ },
+ {
+  "company": "АП-ИМПЭКС",
   "contracts": "175 млрд ₸",
   "owner": "не установлен",
   "source_ids": [
-   "ZAI"
-  ]
- },
- {
-  "company": "Прогресс KZ",
-  "contracts": "154 млрд ₸",
-  "owner": "не установлен",
-  "source_ids": [
-   "ZAI"
-  ]
- },
- {
-  "company": "Сине Мидас Строй",
-  "contracts": "115 млрд ₸",
-  "owner": "не установлен",
-  "source_ids": [
-   "ZAI"
+   "GZ"
   ]
  }
 ]

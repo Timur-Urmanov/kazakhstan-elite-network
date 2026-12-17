@@ -37,7 +37,16 @@ def test_private_owners_named_and_unknown_kept():
 def test_queue_owner_not_invented(): assert all(r["owner"] == "не установлен" for r in L("queue"))
 def test_no_wealth_assigned():
     for n in ("owners", "missed_by_ranking"): assert not any("usd" in k or "kzt" in k for r in L(n) for k in r)
-def test_procurement_unnamed_supplier_stays_unnamed():
-    Q = L("procurement"); u = Q[0]; assert u["supplier"] == "Не указано" and u["owner"] is None and u["owner_kind"] == "не установлен" and not u["ownership_checked"]
-    x = [r["sum_kzt_bn"] for r in Q]; assert x == sorted(x, reverse=True)
-    assert round(sum(r["sum_kzt_bn"] for r in Q if r["owner"] == "Рахимбаев А."), 2) == 1185.53
+def test_suppliers_complete_and_sorted():
+    S = L("suppliers_top100"); assert [r["rank"] for r in S] == list(range(1, 101)); x = [r["sum_kzt_bn"] for r in S]; assert x == sorted(x, reverse=True)
+    assert [r["rank"] for r in S if not r["bin"]] == [1, 82]
+    ids = {s["id"] for s in L("sources")}; assert all(set(r["source_ids"]) <= ids for r in S)
+def test_unnamed_supplier_stays_unnamed():
+    u = L("suppliers_top100")[0]; assert u["supplier"] is None and u["bin"] is None and not u["owners"] and not u["group"] and u["owner_kind"] == "не установлен"
+def test_private_groups_add_up():
+    S, G, z = L("suppliers_top100"), L("suppliers_groups"), L("suppliers_summary")
+    assert abs(sum(g["sum_kzt_bn"] for g in G)-sum(r["sum_kzt_bn"] for r in S if r["owner_kind"] == P_)) < 1
+    assert sum(z[k][0] for k in ("groups_listed", "groups_not_listed", "groups_unknown")) == len(G)
+    assert G[0]["group"] == "BI Group" and len(G[0]["suppliers"]) == 3
+def test_namesake_pak_not_matched():
+    assert next(r for r in L("suppliers_top100") if r["rank"] == 10)["forbes_row"] is None

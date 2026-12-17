@@ -57,13 +57,26 @@ def taxpayers():
     return out
 def tax_summary(T):
     A = sum(r["tax_kzt_bn"] for r in T); P = [r for r in T if r["owner_kind"] == P_]; return dict(total_kzt_bn=round(A, 1), by_owner={k: dict(companies=sum(r["owner_kind"] == k for r in T), tax_kzt_bn=round(sum(r["tax_kzt_bn"] for r in T if r["owner_kind"] == k), 1), share=round(sum(r["tax_kzt_bn"] for r in T if r["owner_kind"] == k)/A, 4)) for k in (G_, M_, I_, P_, U_)}, private_companies=len(P), private_with_listed_owner=sum(r["owners_listed_2024"] > 0 for r in P), private_with_all_owners_ever_listed=sum(r["owners_ever_listed"] == len(r["owners"]) for r in P), ownership_not_checked=sum(not r["ownership_checked"] for r in T))
+def suppliers():
+    out = []
+    for r in csv.DictReader(open(R/"code/beyond/input/top_suppliers_2026-12-17.csv", encoding="utf-8")):
+        i = int(r["rank"]); k, q, g, row, s = OWNERS100.get(i, ("не разобран", "", "", None, "нет")); t = float(r["sum_kzt"])/1e9; n = int(r["contracts"])
+        out.append(dict(rank=i, supplier=r["supplier"] or None, bin=r["bin"] or None, contracts=n, sum_kzt_bn=round(t, 3), avg_kzt_bn=round(t/n, 3), owner_kind=k, owners=[x for x in q.split(";") if x], group=g or None, forbes_row=row, ownership_checked=s not in ("нет", "GZ"), source_ids=["GZ"]+([s] if s not in ("нет", "GZ") else [])))
+    return out
+def supplier_groups(S):
+    """Частные поставщики из первых двадцати, сложенные по группам владельцев."""
+    m = defaultdict(list); [m[r["group"]].append(r) for r in S if r["owner_kind"] == P_]
+    return sorted((dict(group=g, suppliers=[r["supplier"] for r in q], contracts=sum(r["contracts"] for r in q), sum_kzt_bn=round(sum(r["sum_kzt_bn"] for r in q), 1), owners=sorted({x for r in q for x in r["owners"]}), forbes_row=q[0]["forbes_row"], in_forbes="владелец не установлен" if not q[0]["owners"] else "да" if q[0]["forbes_row"] and 2026 in Y[q[0]["forbes_row"]] else "нет") for g, q in m.items()), key=lambda r: -r["sum_kzt_bn"])
+def supplier_summary(S, G):
+    A = sum(r["sum_kzt_bn"] for r in S); u = S[0]
+    return dict(rows=len(S), total_kzt_bn=round(A, 1), unnamed_contracts=u["contracts"], unnamed_kzt_bn=u["sum_kzt_bn"], unnamed_share=round(u["sum_kzt_bn"]/A, 4), rows_without_bin=[r["rank"] for r in S if not r["bin"]], top20_private_groups=len(G), **{f"groups_{k}": [sum(g["in_forbes"] == v for g in G), round(sum(g["sum_kzt_bn"] for g in G if g["in_forbes"] == v), 1)] for k, v in (("listed", "да"), ("not_listed", "нет"), ("unknown", "владелец не установлен"))})
 def main():
-    D.mkdir(exist_ok=True); O = owners(); C = capture(O); B = by_company(O); T = taxpayers(); s = tax_summary(T)
+    D.mkdir(exist_ok=True); O = owners(); C = capture(O); B = by_company(O); T = taxpayers(); s = tax_summary(T); S = suppliers(); G = supplier_groups(S); Z = supplier_summary(S, G)
     i, b = next(c for c in C if c["frame"].startswith("только")), next(c for c in C if "банков" in c["frame"])
     gap = dict(banks=[b["ever_in_list"], b["people"]], insurers=[i["ever_in_list"], i["people"]], fisher_p=round(float(fisher_exact([[b["ever_in_list"], b["people"]-b["ever_in_list"]], [i["ever_in_list"], i["people"]-i["ever_in_list"]]])[1]), 4), note="Люди из одной семьи зависимы, поэтому p по людям занижено. Основной расчёт — по группам")
     f = families(O); (a, n), (c, m) = f["банк"], f["страховая"]; gap.update(groups_banks=[a, n], groups_insurers=[c, m], groups_fisher_p=round(float(fisher_exact([[a, n-a], [c, m-c]])[1]), 4))
     miss = [dict(person=r["person"], frame=r["frame"], companies=r["companies"], unsure=r["unsure"], source_ids=r["source_ids"]) for r in O if not r["ever_in_list"] and not r["foreign"]]
-    for n, d in (("owners", O), ("capture", C), ("companies", B), ("top_taxpayers", T), ("top_taxpayers_summary", s), ("banks_vs_insurers", gap), ("missed_by_ranking", miss), ("procurement", [dict(rank=i, supplier=c, contracts=n, sum_kzt_bn=t, avg_kzt_bn=round(t/n, 3), owner_kind=k, owner=o or None, owner_ever_listed=status(o, 2026)["ever"] if o else None, ownership_checked=s != "нет" and c != "Не указано", source_ids=["GZ"]+([s] if s not in ("нет", "GZ") else [])) for i, c, n, t, k, o, s in PROC]), ("queue", [dict(company=a, contracts=b, owner="не установлен", source_ids=["ZAI"]) for a, b in QUEUE]), ("sources", [dict(id=k, title=a, publisher=p, url=u, date=d) for k, (a, p, u, d) in SRC.items()])): save(n, d)
+    for n, d in (("owners", O), ("capture", C), ("companies", B), ("top_taxpayers", T), ("top_taxpayers_summary", s), ("banks_vs_insurers", gap), ("missed_by_ranking", miss), ("suppliers_top100", S), ("suppliers_groups", G), ("suppliers_summary", Z), ("queue", [dict(company=a, contracts=b, owner="не установлен", source_ids=["GZ"]) for a, b in QUEUE]), ("sources", [dict(id=k, title=a, publisher=p, url=u, date=d) for k, (a, p, u, d) in SRC.items()])): save(n, d)
     return O, C, B, T, s, gap, miss
 if __name__ == "__main__":
     for x in main()[1]: print(x)

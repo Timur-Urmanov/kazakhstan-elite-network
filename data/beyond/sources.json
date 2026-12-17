@@ -50,10 +50,10 @@
  },
  {
   "id": "GZ",
-  "title": "ТОП-100 поставщиков госзакупок по сумме договоров",
+  "title": "ТОП-100 поставщиков с наибольшей суммой договоров",
   "publisher": "goszakup.gov.kz",
   "url": "https://old.goszakup.gov.kz/ru/top/suppliers?sort=sum&excel=Y",
-  "date": "первые пять строк передал владелец репозитория 17.12.2026; автоматически страница не открывается, период в строках не указан"
+  "date": "выгрузка от 17.12.2026, передана владельцем репозитория; период в файле не указан"
  },
  {
   "id": "ZAI",
@@ -75,6 +75,76 @@
   "publisher": "Курсив",
   "url": "https://kz.kursiv.media/2026-09-23/zhnb-avtodorozhnaya-kompaniya-aidyna-rahimbaeva-narastila-pribyl-v-25-raza/",
   "date": "2026-09-23"
+ },
+ {
+  "id": "ABK",
+  "title": "Строящая автодороги компания Айдына Рахимбаева заработала более 5 млрд",
+  "publisher": "Курсив",
+  "url": "https://kz.kursiv.media/2026-09-21/zhnb-stroyashhaya-avtodorogi-kompaniya-aidyna-rahimbaeva-zarabotala-bolee-5-mlrd/",
+  "date": "2026-09-21"
+ },
+ {
+  "id": "QAJ",
+  "title": "О ТОО «КАЖсервис»",
+  "publisher": "ҚазАвтоЖол",
+  "url": "https://ru.qaj.kz/kazhservice/",
+  "date": "2026"
+ },
+ {
+  "id": "MEL",
+  "title": "Два казахстанца построят больницу стоимостью 54 млрд тенге",
+  "publisher": "Курсив",
+  "url": "https://kz.kursiv.media/2026-04-01/zhnb-kompaniya-dvuh-predprinimatelei-postroit-bolniczu-stoimostyu-54-mlrd-tenge/",
+  "date": "2026-04-01"
+ },
+ {
+  "id": "PRP",
+  "title": "АО «Павлодарский речной порт»",
+  "publisher": "Forbes Kazakhstan, список крупнейших частных компаний",
+  "url": "https://forbes.kz/ranking/object/%D0%90%D0%9E%C2%A0Pavlodarskiy%20rechnoi%20port",
+  "date": "2026"
+ },
+ {
+  "id": "AIS",
+  "title": "Короли госзаказа",
+  "publisher": "juzmedia.kz",
+  "url": "https://juzmedia.kz/news/3913-koroli-goszakaza-kto-stroit-kazakhstanskie-dorogi-i-zarabatyvaet-na-etom-sotni-milliardov/",
+  "date": "2026-02-16"
+ },
+ {
+  "id": "AIS2",
+  "title": "АО «Алматыинжстрой»",
+  "publisher": "Forbes Kazakhstan, список крупнейших частных компаний",
+  "url": "https://forbes.kz/ranking/object/912",
+  "date": "2025-12"
+ },
+ {
+  "id": "BCN",
+  "title": "Белович обошел Муталипа в борьбе за госконтракт на 16 млрд теңге",
+  "publisher": "КазТАГ",
+  "url": "https://kaztag.kz/ru/news/belovich-oboshel-mutalipa-v-borbe-za-goskontrakt-na-16-mlrd-te-ge-v-astane",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "ATZ",
+  "title": "Кто ремонтирует дороги в Шымкенте",
+  "publisher": "czhr.kz",
+  "url": "https://www.czhr.kz/post/%D0%BA%D1%82%D0%BE-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B8%D1%80%D1%83%D0%B5%D1%82-%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B8-%D0%B2-%D1%88%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%D0%B5",
+  "date": "2026-06"
+ },
+ {
+  "id": "TOL",
+  "title": "Стройка экс-фирмы племянницы Назарбаевой подорожала на десятки миллиардов",
+  "publisher": "Orda.kz",
+  "url": "https://orda.kz/strojka-jeks-firmy-plemjannicy-nazarbaevoj-podorozhala-na-desjatki-milliardov-406018/",
+  "date": "2025-08"
+ },
+ {
+  "id": "ALG",
+  "title": "Сайдулла Кожабаев",
+  "publisher": "Forbes Kazakhstan",
+  "url": "https://forbes.kz/ranking/object/948",
+  "date": "2026"
  },
  {
   "id": "SPK",
