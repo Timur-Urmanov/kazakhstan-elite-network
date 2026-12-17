@@ -115,5 +115,23 @@
   "published_sha256": null,
   "rows_masked": 17,
   "note": "не публикуется: рейтинг по числу договоров, много частных лиц с ИИН"
+ },
+ {
+  "original": "contract_18-12-2026_export.xlsx",
+  "title": "Реестр договоров: поиск по номеру",
+  "original_sha256": "326abda5c97304b73764787ac74136273a68f1410b7e3783240597e3763e5e3b",
+  "published": "registry_240054.xlsx",
+  "published_sha256": "326abda5c97304b73764787ac74136273a68f1410b7e3783240597e3763e5e3b",
+  "rows_masked": 0,
+  "note": "без изменений"
+ },
+ {
+  "original": "contract_18-12-2026_export_1.xlsx",
+  "title": "Реестр договоров: поиск по номеру",
+  "original_sha256": "2640616076ef0e25ff30ac2e2e9bedc0eb157a3bebbc64b5a5931a9e84e5c187",
+  "published": "registry_250023.xlsx",
+  "published_sha256": "2640616076ef0e25ff30ac2e2e9bedc0eb157a3bebbc64b5a5931a9e84e5c187",
+  "rows_masked": 0,
+  "note": "без изменений; файл передан дважды, копии одинаковы"
  }
 ]
