@@ -63,6 +63,13 @@ def suppliers():
         i = int(r["rank"]); k, q, g, row, s = OWNERS100.get(i, ("не разобран", "", "", None, "нет")); t = float(r["sum_kzt"])/1e9; n = int(r["contracts"])
         out.append(dict(rank=i, supplier=r["supplier"] or None, bin=r["bin"] or None, contracts=n, sum_kzt_bn=round(t, 3), avg_kzt_bn=round(t/n, 3), owner_kind=k, owners=[x for x in q.split(";") if x], group=g or None, forbes_row=row, ownership_checked=s not in ("нет", "GZ"), source_ids=["GZ"]+([s] if s not in ("нет", "GZ") else [])))
     return out
+def supplier_periods(S):
+    """Организации, попавшие в обе выгрузки: за все годы и за 2016–2025. Разница — 2026 год и договоры без указанного года."""
+    m = {r["bin"]: r for r in S}; out = []
+    for r in csv.DictReader(open(R/"code/beyond/input/suppliers_2016_2025_overlap.csv", encoding="utf-8")):
+        a = m[r["bin"]]; n = int(r["contracts"]); t = round(float(r["sum_kzt"])/1e9, 3)
+        out.append(dict(supplier=a["supplier"], bin=r["bin"], contracts_all=a["contracts"], contracts_2016_2025=n, contracts_rest=a["contracts"]-n, sum_all_bn=a["sum_kzt_bn"], sum_2016_2025_bn=t, sum_rest_bn=round(a["sum_kzt_bn"]-t, 3), source_ids=["GZ", "GZ10"]))
+    return out
 def supplier_groups(S):
     """Частные поставщики из первых двадцати, сложенные по группам владельцев."""
     m = defaultdict(list); [m[r["group"]].append(r) for r in S if r["owner_kind"] == P_]
@@ -76,7 +83,7 @@ def main():
     gap = dict(banks=[b["ever_in_list"], b["people"]], insurers=[i["ever_in_list"], i["people"]], fisher_p=round(float(fisher_exact([[b["ever_in_list"], b["people"]-b["ever_in_list"]], [i["ever_in_list"], i["people"]-i["ever_in_list"]]])[1]), 4), note="Люди из одной семьи зависимы, поэтому p по людям занижено. Основной расчёт — по группам")
     f = families(O); (a, n), (c, m) = f["банк"], f["страховая"]; gap.update(groups_banks=[a, n], groups_insurers=[c, m], groups_fisher_p=round(float(fisher_exact([[a, n-a], [c, m-c]])[1]), 4))
     miss = [dict(person=r["person"], frame=r["frame"], companies=r["companies"], unsure=r["unsure"], source_ids=r["source_ids"]) for r in O if not r["ever_in_list"] and not r["foreign"]]
-    for n, d in (("owners", O), ("capture", C), ("companies", B), ("top_taxpayers", T), ("top_taxpayers_summary", s), ("banks_vs_insurers", gap), ("missed_by_ranking", miss), ("suppliers_top100", S), ("suppliers_groups", G), ("suppliers_summary", Z), ("queue", [dict(company=a, contracts=b, owner="не установлен", source_ids=["GZ"]) for a, b in QUEUE]), ("sources", [dict(id=k, title=a, publisher=p, url=u, date=d) for k, (a, p, u, d) in SRC.items()])): save(n, d)
+    for n, d in (("owners", O), ("capture", C), ("companies", B), ("top_taxpayers", T), ("top_taxpayers_summary", s), ("banks_vs_insurers", gap), ("missed_by_ranking", miss), ("suppliers_top100", S), ("suppliers_groups", G), ("suppliers_periods", supplier_periods(S)), ("suppliers_summary", Z), ("queue", [dict(company=a, contracts=b, owner="не установлен", source_ids=["GZ"]) for a, b in QUEUE]), ("sources", [dict(id=k, title=a, publisher=p, url=u, date=d) for k, (a, p, u, d) in SRC.items()])): save(n, d)
     return O, C, B, T, s, gap, miss
 if __name__ == "__main__":
     for x in main()[1]: print(x)

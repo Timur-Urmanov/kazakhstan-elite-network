@@ -50,3 +50,8 @@ def test_private_groups_add_up():
     assert G[0]["group"] == "BI Group" and len(G[0]["suppliers"]) == 3
 def test_namesake_pak_not_matched():
     assert next(r for r in L("suppliers_top100") if r["rank"] == 10)["forbes_row"] is None
+def test_periods_consistent_and_no_personal_ids():
+    P = L("suppliers_periods"); assert len(P) == 6
+    assert all(r["contracts_rest"] >= 0 and r["sum_rest_bn"] >= 0 for r in P)
+    # в БИН пятая цифра 4, 5 или 6; в ИИН это день рождения, то есть 0-3
+    assert all(r["bin"][4] in "456" for n in ("suppliers_periods", "suppliers_top100") for r in L(n) if r["bin"])

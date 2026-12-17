@@ -9,6 +9,7 @@ SRC = {
 "UCH": ("Карточка ТОО «Сенимди Курылыс»", "uchet.kz", "https://pk.uchet.kz/search/bin/001140001023", "2026"),
 "ORKN": ("Акции «Каспий нефти» исключат из биржи", "Orda.kz", "https://orda.kz/akcii-neftjanoj-kompanii-kaspij-neft-timura-kulibaeva-iskljuchat-iz-birzhi-379696/", "2023-12"),
 "GZ": ("ТОП-100 поставщиков с наибольшей суммой договоров", "goszakup.gov.kz", "https://old.goszakup.gov.kz/ru/top/suppliers?sort=sum&excel=Y", "выгрузка от 17.12.2026, передана владельцем репозитория; период в файле не указан"),
+"GZ10": ("ТОП-100 поставщиков с наибольшим количеством договоров за 2016–2025 годы", "goszakup.gov.kz", "https://old.goszakup.gov.kz/ru/top/suppliers", "выгрузка от 17.12.2026, передана владельцем репозитория; целиком не публикуется, потому что содержит ИИН частных лиц"),
 "ZAI": ("Рейтинг поставщиков за 2024–2026 годы", "Zakup AI, независимый сервис", "https://zakup-gov.kz/postavshchiki/", "2026-12-17"),
 "BIG1": ("Кто ремонтирует дороги в Астане", "czhr.kz", "https://www.czhr.kz/post/%D0%BA%D1%82%D0%BE-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B8%D1%80%D1%83%D0%B5%D1%82-%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B8-%D0%B2-%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D0%B5", "2026-06"),
 "BIG2": ("Автодорожная компания Айдына Рахимбаева нарастила прибыль", "Курсив", "https://kz.kursiv.media/2026-09-23/zhnb-avtodorozhnaya-kompaniya-aidyna-rahimbaeva-narastila-pribyl-v-25-raza/", "2026-09-23"),
