@@ -13,21 +13,22 @@ def test_origin_never_after_observation():
 def test_observation_not_after_publication():
     for e,x in zip(EDGES,L("edges")):
         P = [pubyear(s) for s in e["sources"]]
-        if None not in P and e["layer"] not in PERMANENT and not e["derived"]: assert e["last_confirmed"]<=max(P), x["id"]
-def test_attested_is_not_interpolated():
+        if None not in P and e["nature"]=="датированная связь": assert e["last_confirmed"]<=max(P), x["id"]
+def test_events_are_only_observed_years():
     for i in USABLE:
         e = EDGES[i]
-        if e["layer"] not in PERMANENT:
-            for y in YEARS: assert active(e,y,"attested") == (y in e["observed"] and e["role"]!="past")
+        for y in YEARS:
+            assert active(e,y,"events") == (y in e["observed"] and alive(e,y)), (e["id"],y)
+            if active(e,y,"documented") and not active(e,y,"events"): assert e["term"] or e["nature"]=="родство", e["id"]
 def test_past_roles_have_no_year():
-    q = [e for e in EDGES if e["role"]=="past"]; assert q and not any(active(e,y,m) for e in q for y in YEARS for m in ("attested","confirmed","window"))
+    q = [e for e in EDGES if e["role"]=="past"]; assert q and not any(active(e,y,m) for e in q for y in YEARS for m in ("events","documented","interpolated","window"))
 def test_derived_are_marked_and_outside_control():
     assert all(x["status"]=="модель: совпадение" for x in X.values() if x["derived"]); assert not any(EDGES[i]["derived"] for i in USABLE if EDGES[i]["layer"] in SCEN["econ"][1])
 def test_chao_removed(): assert "chao_hidden_lower_bound" not in L("evidence_dating")
 def test_panel():
     assert [len(PANEL[y]) for y in (2013,2020,2021,2026)]==[50,50,50,75]
     v = {n:PANEL[2026][n][0] for n in PANEL[2026]}; assert all(v[n]==W[n] for n in v)
-    t = next(x for x in L("elite_turnover") if (x["start"],x["end"])==(2013,2026)); assert (t["stayed_any"],t["left"],t["top10_stayed_top10"])==(26,24,6)
+    t = {x["depth"]:x["stayed"] for x in L("elite_turnover") if (x["start"],x["end"])==(2013,2026)}; assert t=={10:6,20:11,30:16,50:23}; assert L("extended_list")[0]["in_extended_75_2026"]==26
 def test_birth_consistent_with_every_list():
     for n,b in BIRTH.items():
         for y in PANEL:
@@ -44,13 +45,20 @@ def test_min_cuts_really_cut():
     assert sum(x["size"]==1 for x in c)==10 and sum(x["size"]==2 for x in c)==35 and {n for x in c if x["size"]==1 for n in x["cut"]}=={"АТФ Банк"}
     for x in c:
         if x["size"]: H = G.copy(); H.remove_nodes_from(x["cut"]); assert not nx.has_path(H,x["a"],x["b"])
-def test_single_person_removal_claim():
-    q = next(x for x in L("person_removal") if x["year"]==2026 and x["mode"]=="cumulative"); assert q["single"][0]["loss_of_others"]<.01
+def test_person_removal_same_states():
+    for q in L("person_removal"):
+        for x in q["single"]:
+            assert x["remaining_usd_m"]==TOTAL-W.get(x["node"],0) and abs(x["share_before"]-x["share_after"]-x["connectivity_loss"])<2e-4 and 0<=x["share_after"]<=x["share_before"]<=1 and x["pairs_after"]<=x["pairs_before"]
+    f = lambda m: next(x for x in L("person_removal") if x["year"]==2026 and x["mode"]==m)["single"][0]; assert f("cumulative")["connectivity_loss"]<.0075 and f("possible")["node"]=="Я. Цхай"
+def test_removal_of_isolated_person_costs_nothing():
+    pr = [("Вл. Ким","X"),("X","Вяч. Ким")]; assert removal(pr,"Турлов")["connectivity_loss"]==0 and removal(pr,"Турлов")["pairs_before"]==2
 def test_missing_scenarios():
-    for x in L("missing_links"): assert x["base"]-1e-9<=x["lo"]<=x["mean"]+1e-9 and x["mean"]<=x["if_all_true"]+1e-9
-    f = lambda s:next(round(100*x["mean"]) for x in L("missing_links") if x["year"]==2026 and x["mode"]=="attested" and x["scenario"]==s and x["added"]==20); assert (f("деловое сообщество"),f("отрасль"))==(42,25)
+    for x in L("missing_links"): assert x["base"]-1e-9<=x["lo"]<=x["hi"]<=x["if_all_true"]+1e-9 and x["base"]-1e-9<=x["mean"]<=x["if_all_true"]+1e-9
+    f = lambda e:next(round(100*x["mean"]) for x in L("missing_links") if x["year"]==2026 and x["mode"]=="documented" and x["scenario"]=="деловое сообщество" and x["endpoints"]==e and x["added"]==20); assert (f("все пары"),f("оба в рейтинге 2026"),f("через человека вне рейтинга"))==(41,61,37)
+def test_missing_pools_share_one_universe():
+    p = missing_pools(2026); assert all(p[k]<=p["без условия"] for k in p) and len(p["без условия"])==len(universe(2026))*(len(universe(2026))-1)//2; assert not {n for q in p["без условия"] for n in q}&{n for n in PERSON_DEATH if PERSON_DEATH[n]<2026}
 def test_same_degree_models_show_no_excess():
     q = [v["same_degrees"] for v in L("null_models")["links"].values()]; assert len(q)==16 and sum(v["informative"] for v in q)==15 and all(v["p_holm"]>.05 for v in q)
 def test_versions_kept():
-    for v in ("v1","v2"): assert os.path.exists(f"{R}/versions/{v}/edges.json")
+    for v in ("v1","v2","v3"): assert os.path.exists(f"{R}/versions/{v}/edges.json")
     old = {e["id"]:e for e in json.load(open(f"{R}/versions/v2/edges.json"))}; assert all(X[i]["target_label"]==old[i]["target_label"] and X[i]["source_label"]==old[i]["source_label"] for i in old)

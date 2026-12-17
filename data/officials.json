@@ -1,0 +1,1937 @@
+[
+ {
+  "person": "А. Есимов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2008-04-04",
+  "end": "2015-08-09",
+  "status": "завершена",
+  "edge_id": "E448",
+  "source_ids": [
+   "WAKA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "А. Есимов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2017-12",
+  "end": "2021-03",
+  "status": "завершена",
+  "edge_id": "E209",
+  "source_ids": [
+   "WSK",
+   "ULSK",
+   "FESI"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абдикадиров",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1991",
+  "end": "1992-11",
+  "status": "завершена",
+  "edge_id": "E431",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абдуллаев Калык",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08-31",
+  "end": "1992-07",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абильсиитов Галым",
+  "office": "Министр науки и новых технологий",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1994-08",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абильсиитов Галым",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-10-11",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абишев Сыздык",
+  "office": "Министр внешнеэкономических связей",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-12",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абишев Сыздык",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-22",
+  "end": "1994-06-13",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Аблязов",
+  "office": "Министр энергетики, индустрии и торговли",
+  "organisation": "Минэнерго",
+  "start": "1998",
+  "end": "1999",
+  "status": "завершена",
+  "edge_id": "E208",
+  "source_ids": [
+   "BNEWS"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Данияр Абулгазин: вице-министр, глава Комитета госимущества и приватизации в 1999–2000",
+  "organisation": "Минфин",
+  "start": "1995",
+  "end": "2000",
+  "status": "завершена",
+  "edge_id": "E189",
+  "source_ids": [
+   "INABU"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Управляющий директор",
+  "organisation": "КазМунайГаз",
+  "start": "2004-01",
+  "end": "2007",
+  "status": "завершена",
+  "edge_id": "E190",
+  "source_ids": [
+   "INABU"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Абулгазины",
+  "office": "Управляющий директор",
+  "organisation": "Самрук-Қазына",
+  "start": "2010",
+  "end": "2012",
+  "status": "завершена",
+  "edge_id": "E191",
+  "source_ids": [
+   "IBABU"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Айтимова Бырганым",
+  "office": "Министр по делам молодёжи",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-12-17",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Акишев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2015",
+  "end": "2019",
+  "status": "завершена",
+  "edge_id": "E428",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Аманбаев Аксултан",
+  "office": "Министр здравоохранения",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990",
+  "end": "1992-04-28",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Ашляев Серик",
+  "office": "Министр культуры",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-10-26",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Б. Утемуратов",
+  "office": "Помощник президента, секретарь Совбеза, управляющий делами",
+  "organisation": "Администрация президента",
+  "start": "1999",
+  "end": "2008",
+  "status": "завершена",
+  "edge_id": "E200",
+  "source_ids": [
+   "KAPUT"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Байкенов Кадыр",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Байкенов Кадыр",
+  "office": "Министр энергетики и топливных ресурсов",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Байназаров",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1992",
+  "end": "1993",
+  "status": "завершена",
+  "edge_id": "E422",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Балгимбаев",
+  "office": "Первый президент компании",
+  "organisation": "Казахойл",
+  "start": "1997",
+  "end": "1997",
+  "status": "завершена",
+  "edge_id": "E451",
+  "source_ids": [
+   "WKMG"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Балгимбаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1997-10-10",
+  "end": "1999-10-01",
+  "status": "завершена",
+  "edge_id": "E413",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Бейсенов Саят",
+  "office": "Министр труда",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-03-14",
+  "end": "1993-11-24",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Бекбулатов Шамиль",
+  "office": "Министр автодорог",
+  "organisation": "Правительство 1991–1994",
+  "start": "1981-01",
+  "end": "1992-02-12",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Бектенов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2024-02-06",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E420",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Берсенев Михаил",
+  "office": "Министр внутренних дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-04",
+  "end": "1992-04-17",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "В. Школьник",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "2009",
+  "end": "2014",
+  "status": "завершена",
+  "edge_id": "E338",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Власов Иван",
+  "office": "Министр промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-02-25",
+  "end": "1992-02-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Д. Ахметов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2003-06-11",
+  "end": "2007-01-10",
+  "status": "завершена",
+  "edge_id": "E415",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Д. Назарбаева",
+  "office": "Вице-премьер",
+  "organisation": "Аппарат премьера",
+  "start": "2015",
+  "end": "2016",
+  "status": "завершена",
+  "edge_id": "E203",
+  "source_ids": [
+   "KAPDN"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Д. Назарбаева",
+  "office": "Сенатор, с 2019 года спикер",
+  "organisation": "Сенат",
+  "start": "2016",
+  "end": "2020",
+  "status": "завершена",
+  "edge_id": "E204",
+  "source_ids": [
+   "KAPDN"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Д. Сатыбалды",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2025-05-24",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E449",
+  "source_ids": [
+   "AIRA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Дамитов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1998",
+  "end": "1999",
+  "status": "завершена",
+  "edge_id": "E423",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Двуреченский Валентин",
+  "office": "Министр сельского хозяйства",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-12",
+  "end": "1992-02-07",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Девятко Василий",
+  "office": "Министр здравоохранения",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-04-28",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Дербисов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1992-11",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": "E432",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Джакишев",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "1998",
+  "end": "2001",
+  "status": "завершена",
+  "edge_id": "E335",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Джакишев",
+  "office": "Руководитель, второй период",
+  "organisation": "Казатомпром",
+  "start": "2002",
+  "end": "2009",
+  "status": "завершена",
+  "edge_id": "E336",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Джаксыбековы",
+  "office": "Адильбек Джаксыбеков — руководитель администрации",
+  "organisation": "Администрация президента",
+  "start": "2017",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E303",
+  "source_ids": [
+   "P17B"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Дунаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2004-04",
+  "end": "2006-01",
+  "status": "завершена",
+  "edge_id": "E438",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Советник премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1998-03",
+  "end": "1998",
+  "status": "завершена",
+  "edge_id": "E192",
+  "source_ids": [
+   "INDO"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2003",
+  "end": "2004-04",
+  "status": "завершена",
+  "edge_id": "E193",
+  "source_ids": [
+   "KAPDO",
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2019",
+  "end": "2022",
+  "status": "завершена",
+  "edge_id": "E194",
+  "source_ids": [
+   "KAPDO"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2022",
+  "end": "2025",
+  "status": "завершена",
+  "edge_id": "E195",
+  "source_ids": [
+   "KAPDO"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Е. Досаев",
+  "office": "Заместитель руководителя",
+  "organisation": "Администрация президента",
+  "start": "2025",
+  "end": "2026",
+  "status": "завершена",
+  "edge_id": "E196",
+  "source_ids": [
+   "KAPDO"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Ежиков-Бабаханов Евгений",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1992-02-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Ержанов Галихан",
+  "office": "Министр юстиции",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-05",
+  "end": "1993-06-16",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Есенбаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1999",
+  "end": "2002-01",
+  "status": "завершена",
+  "edge_id": "E436",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Есенгарин Нигматжан",
+  "office": "Министр транспорта",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-02",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жабагин Асыгат",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-09-01",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жакупов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2023-04",
+  "end": "2026",
+  "status": "завершена",
+  "edge_id": "E332",
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жамаубаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2020-05-18",
+  "end": "2024",
+  "status": "завершена",
+  "edge_id": "E340",
+  "source_ids": [
+   "WJAM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жамаубаев",
+  "office": "Первый заместитель председателя",
+  "organisation": "Нацбанк",
+  "start": "2025-02-17",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E341",
+  "source_ids": [
+   "WJAM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жамишев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2007-11",
+  "end": "2013-11",
+  "status": "завершена",
+  "edge_id": "E440",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жандосов",
+  "office": "Председатель, сменил Сембаева",
+  "organisation": "Нацбанк",
+  "start": "1996-01",
+  "end": "1998",
+  "status": "завершена",
+  "edge_id": "E314",
+  "source_ids": [
+   "WSEM",
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жандосов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1999-01",
+  "end": "1999-10",
+  "status": "завершена",
+  "edge_id": "E435",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Желтиков Октябрь",
+  "office": "Министр торговли",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-06-05",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жолдасбеков Мырзатай",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Жукеев Толеген",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-03-18",
+  "end": "1994-10-14",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Изтелеуов Бейсенбай",
+  "office": "Министр экономики",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01",
+  "end": "1994-02",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кадырова Зауре",
+  "office": "Министр социальной защиты",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кажегельдин",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-12-18",
+  "end": "1994-10-12",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кажегельдин",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1994-10-12",
+  "end": "1997-10-10",
+  "status": "завершена",
+  "edge_id": "E412",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Карибжанов",
+  "office": "Управляющий директор",
+  "organisation": "КазМунайГаз",
+  "start": "2004",
+  "end": "2005",
+  "status": "завершена",
+  "edge_id": "E197",
+  "source_ids": [
+   "TNKAR"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Карибжанов Жанибек",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-06-12",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кармаков Владимир",
+  "office": "Министр энергетики и угольной промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Касабеков",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "2001",
+  "end": "2002",
+  "status": "завершена",
+  "edge_id": "E337",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Касымбек",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2026",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E333",
+  "source_ids": [
+   "WSK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Келимбетов",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2008",
+  "end": "2011",
+  "status": "завершена",
+  "edge_id": "E329",
+  "source_ids": [
+   "WSK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Келимбетов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2013",
+  "end": "2015",
+  "status": "завершена",
+  "edge_id": "E427",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Коржова",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2006-01",
+  "end": "2007-11",
+  "status": "завершена",
+  "edge_id": "E439",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Костюченко Вячеслав",
+  "office": "Министр промышленности и торговли",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кулагин Сергей",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-22",
+  "end": "1994-10-11",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кулибаев Аскар",
+  "office": "Министр строительства и жилья",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-09-20",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Кулмаханов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1994-06",
+  "end": "1997-06",
+  "status": "завершена",
+  "edge_id": "E445",
+  "source_ids": [
+   "WAKA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Мамбетказиев Ережеп",
+  "office": "Министр образования",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-10-15",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Мамин",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2019-02-21",
+  "end": "2022-01-05",
+  "status": "завершена",
+  "edge_id": "E418",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Марченко",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1999",
+  "end": "2004",
+  "status": "завершена",
+  "edge_id": "E424",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Марченко",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2009",
+  "end": "2013",
+  "status": "завершена",
+  "edge_id": "E425",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Масимов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2007-01-10",
+  "end": "2012-09-24",
+  "status": "завершена",
+  "edge_id": "E201",
+  "source_ids": [
+   "WPM",
+   "AIRM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Масимов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2014-04-02",
+  "end": "2016-09-08",
+  "status": "завершена",
+  "edge_id": "E202",
+  "source_ids": [
+   "WPM",
+   "AIRM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Медведев Святослав",
+  "office": "Министр экологии",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Президент компании",
+  "organisation": "КазТрансОйл",
+  "start": "1997-07",
+  "end": "1998",
+  "status": "завершена",
+  "edge_id": "E184",
+  "source_ids": [
+   "RATK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Президент компании",
+  "organisation": "Казахойл",
+  "start": "1998-04",
+  "end": "1999",
+  "status": "завершена",
+  "edge_id": "E186",
+  "source_ids": [
+   "RATK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Вице-министр",
+  "organisation": "Минэнерго",
+  "start": "1999",
+  "end": "2001",
+  "status": "завершена",
+  "edge_id": "E187",
+  "source_ids": [
+   "RATK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Член совета директоров",
+  "organisation": "КазТрансОйл",
+  "start": "2000",
+  "end": "2001",
+  "status": "завершена",
+  "edge_id": "E185",
+  "source_ids": [
+   "RATK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Председатель совета директоров",
+  "organisation": "Казатомпром",
+  "start": "2001",
+  "end": "2001",
+  "status": "завершена",
+  "edge_id": "E188",
+  "source_ids": [
+   "RATK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Каппаров",
+  "office": "Председатель правления",
+  "organisation": "Казатомпром",
+  "start": "2014",
+  "end": "2015",
+  "status": "завершена",
+  "edge_id": "E339",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Н. Назарбаев",
+  "office": "Президент",
+  "organisation": "Администрация президента",
+  "start": "1991",
+  "end": "2019",
+  "status": "завершена",
+  "edge_id": "E180",
+  "source_ids": [
+   "WNAZ"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Нуржанов Булат",
+  "office": "Министр энергетики и электрификации",
+  "organisation": "Правительство 1991–1994",
+  "start": "1990-04",
+  "end": "1992-02-07",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Нуркадилов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1992",
+  "end": "1994",
+  "status": "завершена",
+  "edge_id": "E444",
+  "source_ids": [
+   "WAKA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Нурмагамбетов Сагадат",
+  "office": "Министр обороны",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-05-07",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Павлов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1994-10",
+  "end": "1998-02",
+  "status": "завершена",
+  "edge_id": "E433",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Павлов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2002-01",
+  "end": "2003-06",
+  "status": "завершена",
+  "edge_id": "E437",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Пирматов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2022",
+  "end": "2023",
+  "status": "завершена",
+  "edge_id": "E429",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Рахмадиев Еркегали",
+  "office": "Министр культуры",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-12",
+  "end": "1993-10-26",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "С. Ахметов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2012-09-24",
+  "end": "2014-04-02",
+  "status": "завершена",
+  "edge_id": "E416",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "1998",
+  "end": "1999",
+  "status": "завершена",
+  "edge_id": "E434",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "С. Мынбаев",
+  "office": "Министр нефти и газа",
+  "organisation": "Минэнерго",
+  "start": "2010-03-12",
+  "end": "2013-07-03",
+  "status": "завершена",
+  "edge_id": "E454",
+  "source_ids": [
+   "WMYN"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сагинтаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2016-09-08",
+  "end": "2019-02-21",
+  "status": "завершена",
+  "edge_id": "E417",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сайденов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2004",
+  "end": "2009",
+  "status": "завершена",
+  "edge_id": "E426",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Саламатин Альберт",
+  "office": "Министр промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-12-26",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сарсенбайулы Алтынбек",
+  "office": "Министр печати",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-20",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Саткалиев",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2021",
+  "end": "2023",
+  "status": "завершена",
+  "edge_id": "E331",
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сатыбалды",
+  "office": "Вице-президент",
+  "organisation": "Казахойл",
+  "start": "2000",
+  "end": "2002",
+  "status": "завершена",
+  "edge_id": "E452",
+  "source_ids": [
+   "WKMG"
+  ],
+  "note": "Не позже 2002: Казахойл — смерть или прекращение организации"
+ },
+ {
+  "person": "Саудабаев Канат",
+  "office": "Министр иностранных дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-04-18",
+  "end": "1994-10-12",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сембаев",
+  "office": "Заместитель, затем первый заместитель премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1991",
+  "end": "1993",
+  "status": "завершена",
+  "edge_id": "E311",
+  "source_ids": [
+   "WSEM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сембаев",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-10-16",
+  "end": "1992-02-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сембаев",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-06",
+  "end": "1993-12-17",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сембаев",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "1993-12-17",
+  "end": "1996-01-10",
+  "status": "завершена",
+  "edge_id": "E312",
+  "source_ids": [
+   "WSEM",
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Смагулов",
+  "office": "Советник премьер-министра",
+  "organisation": "Аппарат премьера",
+  "start": "1996",
+  "end": "2000",
+  "status": "завершена",
+  "edge_id": "E198",
+  "source_ids": [
+   "ASTGR"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Смагулов",
+  "office": "Работа в государственной корпорации",
+  "organisation": "Продкорпорация",
+  "start": "1996",
+  "end": "2002",
+  "status": "завершена",
+  "edge_id": "E199",
+  "source_ids": [
+   "ASTGR"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Смаилов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2018-09",
+  "end": "2020-05",
+  "status": "завершена",
+  "edge_id": "E441",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Смаилов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2022-01-05",
+  "end": "2024-02-05",
+  "status": "завершена",
+  "edge_id": "E419",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Соболев Виктор",
+  "office": "Министр труда",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-11-24",
+  "end": "1994-10-11",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сосковец Олег",
+  "office": "Первый вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-06",
+  "end": "1992-11-05",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Сулейменов Тулеутай",
+  "office": "Министр иностранных дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-12",
+  "end": "1994-04",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Султанов",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2013-11",
+  "end": "2018-09",
+  "status": "завершена",
+  "edge_id": "E443",
+  "source_ids": [
+   "WMF",
+   "MATR"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Султанов Куаныш",
+  "office": "Министр печати",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08",
+  "end": "1993-01-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Султанов Куаныш",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-01-18",
+  "end": "1994-03-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Вице-президент по экономике и финансам",
+  "organisation": "Казахойл",
+  "start": "1997-05",
+  "end": "1999-03",
+  "status": "завершена",
+  "edge_id": "E450",
+  "source_ids": [
+   "WKMG"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Президент компании",
+  "organisation": "КазТрансОйл",
+  "start": "1999-03",
+  "end": "2001",
+  "status": "завершена",
+  "edge_id": "E181",
+  "source_ids": [
+   "WKUL"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Первый вице-президент",
+  "organisation": "КазМунайГаз",
+  "start": "2002-02",
+  "end": "2005",
+  "status": "завершена",
+  "edge_id": "E182",
+  "source_ids": [
+   "WKUL"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т. Кулибаев",
+  "office": "Заместитель, затем глава фонда",
+  "organisation": "Самрук-Қазына",
+  "start": "2008-10",
+  "end": "2011",
+  "status": "завершена",
+  "edge_id": "E183",
+  "source_ids": [
+   "FATF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т. Сулейменов",
+  "office": "Министр",
+  "organisation": "МИД",
+  "start": "1991",
+  "end": "1994",
+  "status": "завершена",
+  "edge_id": "E206",
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Т.М. Сулейменов",
+  "office": "Председатель",
+  "organisation": "Нацбанк",
+  "start": "2023",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E430",
+  "source_ids": [
+   "WNB"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Такиев",
+  "office": "Министр",
+  "organisation": "Минфин",
+  "start": "2024-02-06",
+  "end": null,
+  "status": "в должности на дату источника",
+  "edge_id": "E442",
+  "source_ids": [
+   "WMF"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Тасмагамбетов",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "2002-01-28",
+  "end": "2003-06-11",
+  "status": "завершена",
+  "edge_id": "E421",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Тасмагамбетов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "2004",
+  "end": "2008",
+  "status": "завершена",
+  "edge_id": "E447",
+  "source_ids": [
+   "WAKA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Терещенко",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1991-10-16",
+  "end": "1994-10-12",
+  "status": "завершена",
+  "edge_id": "E411",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Токаев",
+  "office": "Премьер-министр",
+  "organisation": "Аппарат премьера",
+  "start": "1999-10-01",
+  "end": "2002-01-28",
+  "status": "завершена",
+  "edge_id": "E414",
+  "source_ids": [
+   "WPM"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Трубников Лев",
+  "office": "Министр геологии",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1993-11-24",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Турапов Канат",
+  "office": "Министр материальных ресурсов",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-11",
+  "end": "1992-12-12",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Турсумбаев Балташ",
+  "office": "Вице-премьер",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-06-25",
+  "end": "1993-01-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Турсумбаев Балташ",
+  "office": "Министр сельского хозяйства",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-02-07",
+  "end": "1993-11-18",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Турысов Каратай",
+  "office": "Министр туризма и спорта",
+  "organisation": "Правительство 1991–1994",
+  "start": "1991-08",
+  "end": "1993-12-17",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Тутенов Байкарим",
+  "office": "Министр социальной защиты",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Ульянов Игорь",
+  "office": "Министр связи",
+  "organisation": "Правительство 1991–1994",
+  "start": "1987-03",
+  "end": "1994-06",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Уркумбаев Марс",
+  "office": "Министр экономики",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-02",
+  "end": "1994-09",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Храпунов",
+  "office": "Аким",
+  "organisation": "Акимат Алматы",
+  "start": "1997-06-16",
+  "end": "2004-12-09",
+  "status": "завершена",
+  "edge_id": "E446",
+  "source_ids": [
+   "WAKA"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Чердабаев Равиль",
+  "office": "Министр нефтяной и газовой промышленности",
+  "organisation": "Правительство 1991–1994",
+  "start": "1994-06",
+  "end": "1994-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шайкенов Нагашбай",
+  "office": "Министр юстиции",
+  "organisation": "Правительство 1991–1994",
+  "start": "1993-06-16",
+  "end": "1995-10",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шаяхметов",
+  "office": "Руководитель",
+  "organisation": "Казатомпром",
+  "start": "1996",
+  "end": "1998",
+  "status": "завершена",
+  "edge_id": "E334",
+  "source_ids": [
+   "WKAP"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шаяхметов Шайсултан",
+  "office": "Министр образования",
+  "organisation": "Правительство 1991–1994",
+  "start": "1988-06",
+  "end": "1993-10-15",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шукеев",
+  "office": "Вице-премьер, с 2009 года первый",
+  "organisation": "Аппарат премьера",
+  "start": "2007",
+  "end": "2011",
+  "status": "завершена",
+  "edge_id": "E453",
+  "source_ids": [
+   "WSHU"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шукеев",
+  "office": "Председатель правления",
+  "organisation": "Самрук-Қазына",
+  "start": "2011",
+  "end": "2017",
+  "status": "завершена",
+  "edge_id": "E330",
+  "source_ids": [
+   "WSK",
+   "ULSK"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Шумов Владимир",
+  "office": "Министр внутренних дел",
+  "organisation": "Правительство 1991–1994",
+  "start": "1992-04-17",
+  "end": "1994-09",
+  "status": "завершена",
+  "edge_id": null,
+  "source_ids": [
+   "WTER"
+  ],
+  "note": ""
+ },
+ {
+  "person": "Ю. Цхай",
+  "office": "Сенатор",
+  "organisation": "Сенат",
+  "start": "2007",
+  "end": "2013",
+  "status": "завершена",
+  "edge_id": "E205",
+  "source_ids": [
+   "SPT"
+  ],
+  "note": ""
+ }
+]

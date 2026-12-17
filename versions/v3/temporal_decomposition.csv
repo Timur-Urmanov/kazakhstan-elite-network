@@ -1,0 +1,10 @@
+﻿mode,scenario,accumulated_ordered,simultaneous,successive_only,impossible,one_way_only,one_link_per_year,carried_by_people,carried_successive,causal_fidelity,widest_source,widest_source_share,widest_simultaneous_share,accumulated_share
+attested,econ,1992,252,625,1115,335,486,564,312,0.4403,Т. Кулибаев,0.7055,0.3252,0.831
+attested,ties,1992,338,671,983,359,599,809,471,0.5065,Смагулов,0.831,0.426,0.831
+attested,school,1992,938,592,462,314,959,1367,429,0.7681,Вяч. Ким,0.831,0.6143,0.831
+confirmed,econ,1992,420,558,1014,362,594,902,482,0.491,Т. Кулибаев,0.7921,0.3651,0.831
+confirmed,ties,1992,550,545,897,369,743,1067,517,0.5497,Смагулов,0.831,0.5217,0.831
+confirmed,school,1992,1246,342,404,276,1117,1588,342,0.7972,Вяч. Ким,0.831,0.6252,0.831
+possible,econ,1992,1032,374,586,300,953,1406,374,0.7058,Вл. Ким,0.8052,0.536,0.831
+possible,ties,1992,1074,408,510,290,1056,1482,408,0.744,Т. Кулибаев,0.831,0.5732,0.831
+possible,school,1992,1738,135,119,113,1401,1873,135,0.9403,Вяч. Ким,0.831,0.7953,0.831

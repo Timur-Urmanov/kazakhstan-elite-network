@@ -1,0 +1,1226 @@
+[
+ {
+  "asset": "АТФ Банк",
+  "a": "А. Утемуратов",
+  "b": "Б. Утемуратов",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2007,
+  "transfer_date": null
+ },
+ {
+  "asset": "АТФ Банк",
+  "a": "А. Утемуратов",
+  "b": "Есенов",
+  "relation": "successive",
+  "from_year": 2007,
+  "to_year": 2013,
+  "transfer_date": null
+ },
+ {
+  "asset": "АТФ Банк",
+  "a": "Б. Утемуратов",
+  "b": "Есенов",
+  "relation": "successive",
+  "from_year": 2007,
+  "to_year": 2013,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Д. Кулибаева",
+  "relation": "undetermined",
+  "from_year": 2013,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2004,
+  "to_year": 2004,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Абуов",
+  "b": "Я. Цхай",
+  "relation": "undetermined",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Д. Кулибаева",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2013,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Д. Кулибаева",
+  "b": "Я. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "Halyk Bank",
+  "a": "Т. Кулибаев",
+  "b": "Я. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Алшинбаев",
+  "b": "Жусупова",
+  "relation": "simultaneous",
+  "from_year": 1991,
+  "to_year": 1991,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Алшинбаев",
+  "b": "Нуриева",
+  "relation": "undetermined",
+  "from_year": 2013,
+  "to_year": 2018,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Алшинбаев",
+  "b": "Ракишев",
+  "relation": "undetermined",
+  "from_year": 2015,
+  "to_year": 2017,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Алшинбаев",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 1991,
+  "to_year": 1991,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Жусупова",
+  "b": "Нуриева",
+  "relation": "successive",
+  "from_year": 2005,
+  "to_year": 2013,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Жусупова",
+  "b": "Ракишев",
+  "relation": "successive",
+  "from_year": 2005,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Жусупова",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 1991,
+  "to_year": 1991,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Нуриева",
+  "b": "Ракишев",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Нуриева",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2013,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казкоммерцбанк",
+  "a": "Ракишев",
+  "b": "Субханбердин",
+  "relation": "transfer",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": "2015"
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Алшинбаев",
+  "b": "Жусупова",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Алшинбаев",
+  "b": "С. Мынбаев",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Алшинбаев",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Алшинбаев",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Жусупова",
+  "b": "С. Мынбаев",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Жусупова",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Жусупова",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "С. Мынбаев",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "С. Мынбаев",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2011,
+  "transfer_date": null
+ },
+ {
+  "asset": "Meridian Capital",
+  "a": "Субханбердин",
+  "b": "Фельд",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Вяч. Ким",
+  "b": "Ломтадзе",
+  "relation": "simultaneous",
+  "from_year": 2018,
+  "to_year": 2021,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Вяч. Ким",
+  "b": "Сатыбалды",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2018,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Вяч. Ким",
+  "b": "Ю. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2002,
+  "to_year": 2006,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Ломтадзе",
+  "b": "Сатыбалды",
+  "relation": "simultaneous",
+  "from_year": 2018,
+  "to_year": 2018,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Ломтадзе",
+  "b": "Ю. Цхай",
+  "relation": "successive",
+  "from_year": 2006,
+  "to_year": 2018,
+  "transfer_date": null
+ },
+ {
+  "asset": "Банк Каспийский / Kaspi",
+  "a": "Сатыбалды",
+  "b": "Ю. Цхай",
+  "relation": "successive",
+  "from_year": 2006,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Астана-Холдинг",
+  "a": "Аблязов",
+  "b": "Ержан Татишев",
+  "relation": "simultaneous",
+  "from_year": 1993,
+  "to_year": 1999,
+  "transfer_date": null
+ },
+ {
+  "asset": "Астана-Холдинг",
+  "a": "Аблязов",
+  "b": "Смагулов",
+  "relation": "simultaneous",
+  "from_year": 1993,
+  "to_year": 1993,
+  "transfer_date": null
+ },
+ {
+  "asset": "Астана-Холдинг",
+  "a": "Ержан Татишев",
+  "b": "Смагулов",
+  "relation": "simultaneous",
+  "from_year": 1993,
+  "to_year": 1993,
+  "transfer_date": null
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Д. Назарбаева",
+  "b": "Н. Алиев",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2010,
+  "transfer_date": null
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Д. Назарбаева",
+  "b": "Сарсеновы",
+  "relation": "successive",
+  "from_year": 2010,
+  "to_year": 2016,
+  "transfer_date": null
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Д. Назарбаева",
+  "b": "Софья Сарсенова",
+  "relation": "transfer",
+  "from_year": 2010,
+  "to_year": 2010,
+  "transfer_date": "2010-05-14"
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Н. Алиев",
+  "b": "Сарсеновы",
+  "relation": "successive",
+  "from_year": 2010,
+  "to_year": 2016,
+  "transfer_date": null
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Н. Алиев",
+  "b": "Софья Сарсенова",
+  "relation": "transfer",
+  "from_year": 2010,
+  "to_year": 2010,
+  "transfer_date": "2010-05-14"
+ },
+ {
+  "asset": "Нурбанк",
+  "a": "Сарсеновы",
+  "b": "Софья Сарсенова",
+  "relation": "transfer",
+  "from_year": 2016,
+  "to_year": 2016,
+  "transfer_date": "2016-04"
+ },
+ {
+  "asset": "Bank RBK",
+  "a": "Аблазимов",
+  "b": "Вл. Ким",
+  "relation": "transfer",
+  "from_year": 2017,
+  "to_year": 2017,
+  "transfer_date": "2017-11"
+ },
+ {
+  "asset": "Bank RBK",
+  "a": "Аблазимов",
+  "b": "Идрисов",
+  "relation": "simultaneous",
+  "from_year": 2014,
+  "to_year": 2017,
+  "transfer_date": null
+ },
+ {
+  "asset": "Bank RBK",
+  "a": "Вл. Ким",
+  "b": "Идрисов",
+  "relation": "transfer",
+  "from_year": 2017,
+  "to_year": 2017,
+  "transfer_date": "2017-11"
+ },
+ {
+  "asset": "Банк ЦентрКредит",
+  "a": "Байсеитов",
+  "b": "В. Ли",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Евразийский банк",
+  "a": "Ибрагимовы",
+  "b": "Машкевич",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Евразийский банк",
+  "a": "Ибрагимовы",
+  "b": "Шодиев",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Евразийский банк",
+  "a": "Машкевич",
+  "b": "Шодиев",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Jusan / Alatau City Bank",
+  "a": "Вяч. Ким",
+  "b": "Есенов",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-07"
+ },
+ {
+  "asset": "Kazakhmys PLC",
+  "a": "Вл. Ким",
+  "b": "Новачук",
+  "relation": "simultaneous",
+  "from_year": 2005,
+  "to_year": 2014,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kazakhmys PLC",
+  "a": "Вл. Ким",
+  "b": "Огай",
+  "relation": "simultaneous",
+  "from_year": 2011,
+  "to_year": 2014,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kazakhmys PLC",
+  "a": "Новачук",
+  "b": "Огай",
+  "relation": "simultaneous",
+  "from_year": 2011,
+  "to_year": 2014,
+  "transfer_date": null
+ },
+ {
+  "asset": "Корпорация Казахмыс",
+  "a": "Артыкбаев",
+  "b": "Вл. Ким",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-12-05"
+ },
+ {
+  "asset": "Корпорация Казахмыс",
+  "a": "Артыкбаев",
+  "b": "Огай",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-12-05"
+ },
+ {
+  "asset": "Корпорация Казахмыс",
+  "a": "Вл. Ким",
+  "b": "Огай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2025,
+  "transfer_date": null
+ },
+ {
+  "asset": "KAZ Minerals",
+  "a": "Вл. Ким",
+  "b": "Владислав Ким",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "KAZ Minerals",
+  "a": "Вл. Ким",
+  "b": "Новачук",
+  "relation": "simultaneous",
+  "from_year": 2014,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "KAZ Minerals",
+  "a": "Владислав Ким",
+  "b": "Новачук",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Ибрагимовы",
+  "b": "Машкевич",
+  "relation": "simultaneous",
+  "from_year": 1994,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Ибрагимовы",
+  "b": "Муталип",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Ибрагимовы",
+  "b": "Шодиев",
+  "relation": "simultaneous",
+  "from_year": 1994,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Машкевич",
+  "b": "Муталип",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Машкевич",
+  "b": "Шодиев",
+  "relation": "simultaneous",
+  "from_year": 1994,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ERG / ENRC",
+  "a": "Муталип",
+  "b": "Шодиев",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Артыкбаев",
+  "b": "Есенов",
+  "relation": "transfer",
+  "from_year": 2024,
+  "to_year": 2024,
+  "transfer_date": "2024-12"
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Артыкбаев",
+  "b": "Нуриева",
+  "relation": "successive",
+  "from_year": 2016,
+  "to_year": 2024,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Артыкбаев",
+  "b": "Сатыбалды",
+  "relation": "successive",
+  "from_year": 2022,
+  "to_year": 2024,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Есенов",
+  "b": "Нуриева",
+  "relation": "successive",
+  "from_year": 2016,
+  "to_year": 2023,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Есенов",
+  "b": "Сатыбалды",
+  "relation": "successive",
+  "from_year": 2022,
+  "to_year": 2023,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казахтелеком",
+  "a": "Нуриева",
+  "b": "Сатыбалды",
+  "relation": "simultaneous",
+  "from_year": 2016,
+  "to_year": 2016,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kcell (KC Holding)",
+  "a": "Артыкбаев",
+  "b": "Вяч. Ким",
+  "relation": "transfer",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": "2026-04"
+ },
+ {
+  "asset": "Kcell (KC Holding)",
+  "a": "Артыкбаев",
+  "b": "Есенов",
+  "relation": "successive",
+  "from_year": 2025,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kcell (KC Holding)",
+  "a": "Вяч. Ким",
+  "b": "Есенов",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-10"
+ },
+ {
+  "asset": "Казфосфат",
+  "a": "А. Есім",
+  "b": "Вл. Ким",
+  "relation": "transfer",
+  "from_year": 2021,
+  "to_year": 2021,
+  "transfer_date": "2021-05-25"
+ },
+ {
+  "asset": "Казфосфат",
+  "a": "А. Есім",
+  "b": "Есенов",
+  "relation": "simultaneous",
+  "from_year": 2017,
+  "to_year": 2021,
+  "transfer_date": null
+ },
+ {
+  "asset": "Казфосфат",
+  "a": "Вл. Ким",
+  "b": "Есенов",
+  "relation": "transfer",
+  "from_year": 2021,
+  "to_year": 2021,
+  "transfer_date": "2021-05-25"
+ },
+ {
+  "asset": "Unit Telecom",
+  "a": "Есенов",
+  "b": "Н. Алиев",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-08"
+ },
+ {
+  "asset": "ASTEL",
+  "a": "Абдрахманов",
+  "b": "Турлов",
+  "relation": "transfer",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": "2025-04-30"
+ },
+ {
+  "asset": "Chocofamily",
+  "a": "Абдрахманов",
+  "b": "Рахимбаев",
+  "relation": "undetermined",
+  "from_year": 2022,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Досаева",
+  "b": "Е. Досаев",
+  "relation": "undetermined",
+  "from_year": 2023,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Досаева",
+  "b": "Каниев",
+  "relation": "simultaneous",
+  "from_year": 2023,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Досаева",
+  "b": "Каппарова",
+  "relation": "simultaneous",
+  "from_year": 2023,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Досаева",
+  "b": "Н. Каппаров",
+  "relation": "successive",
+  "from_year": 2015,
+  "to_year": 2023,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Досаева",
+  "b": "Пак",
+  "relation": "simultaneous",
+  "from_year": 2023,
+  "to_year": 2024,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Е. Досаев",
+  "b": "Каниев",
+  "relation": "simultaneous",
+  "from_year": 2006,
+  "to_year": 2021,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Е. Досаев",
+  "b": "Каппарова",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2021,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Е. Досаев",
+  "b": "Н. Каппаров",
+  "relation": "simultaneous",
+  "from_year": 2006,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Е. Досаев",
+  "b": "Пак",
+  "relation": "simultaneous",
+  "from_year": 2006,
+  "to_year": 2021,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Каниев",
+  "b": "Каппарова",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Каниев",
+  "b": "Н. Каппаров",
+  "relation": "simultaneous",
+  "from_year": 2003,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Каниев",
+  "b": "Пак",
+  "relation": "simultaneous",
+  "from_year": 2003,
+  "to_year": 2024,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Каппарова",
+  "b": "Н. Каппаров",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Каппарова",
+  "b": "Пак",
+  "relation": "simultaneous",
+  "from_year": 2015,
+  "to_year": 2024,
+  "transfer_date": null
+ },
+ {
+  "asset": "Lancaster Group",
+  "a": "Н. Каппаров",
+  "b": "Пак",
+  "relation": "simultaneous",
+  "from_year": 2003,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Allur",
+  "a": "Лаврентьев",
+  "b": "Ю. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2014,
+  "to_year": 2023,
+  "transfer_date": "2023"
+ },
+ {
+  "asset": "Magnum",
+  "a": "Вяч. Ким",
+  "b": "Гарбер",
+  "relation": "simultaneous",
+  "from_year": 2017,
+  "to_year": 2019,
+  "transfer_date": null
+ },
+ {
+  "asset": "Magnum",
+  "a": "Вяч. Ким",
+  "b": "Ракишев",
+  "relation": "transfer",
+  "from_year": 2017,
+  "to_year": 2017,
+  "transfer_date": "2017-05"
+ },
+ {
+  "asset": "Magnum",
+  "a": "Гарбер",
+  "b": "Ракишев",
+  "relation": "simultaneous",
+  "from_year": 2017,
+  "to_year": 2017,
+  "transfer_date": null
+ },
+ {
+  "asset": "BI Group",
+  "a": "Исабаев",
+  "b": "Омаров",
+  "relation": "simultaneous",
+  "from_year": 2003,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "BI Group",
+  "a": "Исабаев",
+  "b": "Рахимбаев",
+  "relation": "simultaneous",
+  "from_year": 1995,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "BI Group",
+  "a": "Омаров",
+  "b": "Рахимбаев",
+  "relation": "simultaneous",
+  "from_year": 2003,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "ЦАТЭК",
+  "a": "Амирханов",
+  "b": "Клебанов",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2018,
+  "transfer_date": "2018-08"
+ },
+ {
+  "asset": "ЦАТЭК",
+  "a": "Амирханов",
+  "b": "С. Кан",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2018,
+  "transfer_date": "2018-08"
+ },
+ {
+  "asset": "ЦАТЭК",
+  "a": "Клебанов",
+  "b": "С. Кан",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kusto Group",
+  "a": "Копбаев",
+  "b": "Нуржанов",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kusto Group",
+  "a": "Копбаев",
+  "b": "Татишев",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Kusto Group",
+  "a": "Нуржанов",
+  "b": "Татишев",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "КазАзот",
+  "a": "Аблазимов",
+  "b": "Идрисов",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "КазАзот",
+  "a": "Аблазимов",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "КазАзот",
+  "a": "Идрисов",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "Матен Петролеум",
+  "a": "Аблазимов",
+  "b": "Идрисов",
+  "relation": "simultaneous",
+  "from_year": 2013,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Алтыналмас",
+  "a": "Джуманбаев",
+  "b": "Т. Кулибаев",
+  "relation": "undetermined",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Mercury Properties",
+  "a": "Д. Кулибаева",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Mercury Properties",
+  "a": "Д. Кулибаева",
+  "b": "Я. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "Mercury Properties",
+  "a": "Т. Кулибаев",
+  "b": "Я. Цхай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ },
+ {
+  "asset": "ADD Invest",
+  "a": "Абулгазины",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2018,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Viled",
+  "a": "Абулгазины",
+  "b": "Алена Сулейменова",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Viled",
+  "a": "Абулгазины",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Viled",
+  "a": "Алена Сулейменова",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Car City",
+  "a": "Сагдиева",
+  "b": "Т. Кулибаев",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Каражыра",
+  "a": "Джуманбаев",
+  "b": "Огай",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Shubarkol Premium",
+  "a": "Ибрагимовы",
+  "b": "Ракишев",
+  "relation": "simultaneous",
+  "from_year": 2024,
+  "to_year": 2025,
+  "transfer_date": null
+ },
+ {
+  "asset": "Citix",
+  "a": "Арм. Байтасов",
+  "b": "Турлов",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Business FM",
+  "a": "Арм. Байтасов",
+  "b": "Лаврентьев",
+  "relation": "simultaneous",
+  "from_year": 2021,
+  "to_year": 2023,
+  "transfer_date": null
+ },
+ {
+  "asset": "Саутс-Ойл",
+  "a": "Каныбековы",
+  "b": "Сейтжановы",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "SCAT",
+  "a": "Денисов",
+  "b": "Сытник",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Энергоинвест",
+  "a": "Салимов",
+  "b": "Сидельковский",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Алель Агро",
+  "a": "Есенов",
+  "b": "Сейсембаевы",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Orbis Kazakhstan",
+  "a": "С. Махмудов",
+  "b": "Ф. Махмудов",
+  "relation": "simultaneous",
+  "from_year": 2026,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Европа плюс Казахстан",
+  "a": "Д. Назарбаева",
+  "b": "Н. Алиев",
+  "relation": "simultaneous",
+  "from_year": 2013,
+  "to_year": 2026,
+  "transfer_date": null
+ },
+ {
+  "asset": "Quantum STEM",
+  "a": "Каниев",
+  "b": "Рахимбаев",
+  "relation": "simultaneous",
+  "from_year": 2025,
+  "to_year": 2025,
+  "transfer_date": null
+ },
+ {
+  "asset": "ЦАИК",
+  "a": "Жусупова",
+  "b": "Субханбердин",
+  "relation": "simultaneous",
+  "from_year": 2007,
+  "to_year": 2015,
+  "transfer_date": null
+ },
+ {
+  "asset": "Circle Maritime",
+  "a": "С. Кан",
+  "b": "Я. Клебанов",
+  "relation": "simultaneous",
+  "from_year": 2020,
+  "to_year": 2020,
+  "transfer_date": null
+ }
+]

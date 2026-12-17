@@ -1,0 +1,134 @@
+{
+ "rows": [
+  {
+   "institution": "КазГУ",
+   "ranking_2026": 4,
+   "ever_forbes": 8,
+   "in_registry": 9,
+   "officials_2017": "свыше 100",
+   "graduates_known": null,
+   "names": [
+    "Бекшенов",
+    "Боранбаев",
+    "Д. Назарбаева",
+    "Ержан Татишев",
+    "Н. Каппаров",
+    "Новачук",
+    "Сарсеновы",
+    "Смагулов",
+    "Субханбердин"
+   ],
+   "break_even_graduates": 16000
+  },
+  {
+   "institution": "РФМШ",
+   "ranking_2026": 3,
+   "ever_forbes": 6,
+   "in_registry": 16,
+   "officials_2017": "не указано",
+   "graduates_known": 12000,
+   "names": [
+    "Абдрахманов",
+    "Абулгазины",
+    "Ахсамбиев",
+    "Волож",
+    "Вяч. Ким",
+    "Е. Досаев",
+    "Еренчинов",
+    "Жунусов",
+    "Каниев",
+    "Келимбетов",
+    "Кожамжаров",
+    "Масимов",
+    "Н. Каппаров",
+    "Сагадиев",
+    "Султанов",
+    "Т. Кулибаев"
+   ],
+   "break_even_graduates": null
+  },
+  {
+   "institution": "МГУ",
+   "ranking_2026": 2,
+   "ever_forbes": 3,
+   "in_registry": 3,
+   "officials_2017": "7",
+   "graduates_known": null,
+   "names": [
+    "Д. Назарбаева",
+    "Субханбердин",
+    "Т. Кулибаев"
+   ],
+   "break_even_graduates": 8000
+  },
+  {
+   "institution": "Нархоз",
+   "ranking_2026": 2,
+   "ever_forbes": 3,
+   "in_registry": 4,
+   "officials_2017": "35",
+   "graduates_known": null,
+   "names": [
+    "Б. Утемуратов",
+    "Жамаубаев",
+    "Нуриева",
+    "Ракишев"
+   ],
+   "break_even_graduates": 8000
+  },
+  {
+   "institution": "ЦИСИ",
+   "ranking_2026": 3,
+   "ever_forbes": 3,
+   "in_registry": 3,
+   "officials_2017": "не указано",
+   "graduates_known": null,
+   "names": [
+    "Исабаев",
+    "Омаров",
+    "Рахимбаев"
+   ],
+   "break_even_graduates": 12000
+  },
+  {
+   "institution": "ААСИ",
+   "ranking_2026": 1,
+   "ever_forbes": 1,
+   "in_registry": 1,
+   "officials_2017": "не указано",
+   "graduates_known": null,
+   "names": [
+    "Вл. Ким"
+   ],
+   "break_even_graduates": 4000
+  },
+  {
+   "institution": "КазПТИ",
+   "ranking_2026": 1,
+   "ever_forbes": 1,
+   "in_registry": 2,
+   "officials_2017": "11",
+   "graduates_known": null,
+   "names": [
+    "Абдрахманов",
+    "Сарсеновы"
+   ],
+   "break_even_graduates": 4000
+  },
+  {
+   "institution": "Энергоинститут",
+   "ranking_2026": 0,
+   "ever_forbes": 1,
+   "in_registry": 1,
+   "officials_2017": "не указано",
+   "graduates_known": null,
+   "names": [
+    "Е. Досаев"
+   ],
+   "break_even_graduates": null
+  }
+ ],
+ "ranking_nodes_with_known_education": 20,
+ "ranking_nodes": 93,
+ "rfmsh_rate_per_10000_lower_bound": 2.5
+}

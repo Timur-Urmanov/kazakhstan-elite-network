@@ -1,0 +1,240 @@
+[
+ {
+  "publisher": "Forbes Kazakhstan",
+  "links_only_here": 121,
+  "attested": 0.1261,
+  "possible": 0.1261,
+  "cumulative": 0.6659
+ },
+ {
+  "publisher": "KASE",
+  "links_only_here": 36,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "NUR.KZ",
+  "links_only_here": 13,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Википедия",
+  "links_only_here": 11,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Wikipedia",
+  "links_only_here": 10,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Kapital.kz",
+  "links_only_here": 8,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.8232
+ },
+ {
+  "publisher": "ratel.kz",
+  "links_only_here": 6,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "informburo.kz",
+  "links_only_here": 5,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "КазНУ",
+  "links_only_here": 4,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Tengrinews",
+  "links_only_here": 3,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Airpress",
+  "links_only_here": 3,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Казинформ",
+  "links_only_here": 3,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Bloomberg / Forbes Kazakhstan",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "inbusiness.kz",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "prg.kz",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Спорт-страна",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Astana Group",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Ulysmedia",
+  "links_only_here": 2,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "BES.media",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Exclusive.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Азаттык",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.81
+ },
+ {
+  "publisher": "Обозреватель",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "czhr.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.2395,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "vanya-sport.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.827
+ },
+ {
+  "publisher": "dic.academic.ru",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Курсив",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "BNews.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Время",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "подкаст",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "NewTimes.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "КазТАГ",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "НОК Казахстана",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "365info.kz",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ },
+ {
+  "publisher": "Матрица.kz / BNews",
+  "links_only_here": 1,
+  "attested": 0.1965,
+  "possible": 0.3418,
+  "cumulative": 0.831
+ }
+]

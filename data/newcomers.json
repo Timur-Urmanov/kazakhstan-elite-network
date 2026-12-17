@@ -1,0 +1,652 @@
+[
+ {
+  "name": "Турлов",
+  "rank_2026": 6,
+  "in_top50_2026": true,
+  "usd_m": 5200.0,
+  "first_listed": 2021,
+  "category": "новый предприниматель",
+  "evidence": "Основатель Freedom Holding. Связь с прежней крупной группой в реестре не найдена; историю бизнеса до Казахстана источники реестра не описывают",
+  "source_ids": [
+   "FV26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Лаврентьев",
+  "rank_2026": 11,
+  "in_top50_2026": true,
+  "usd_m": 877.0,
+  "first_listed": 2026,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Совладелец Allur вместе с Юрием Цхаем",
+  "source_ids": [
+   "FLAV",
+   "FALL",
+   "FN25"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Томский",
+  "rank_2026": 12,
+  "in_top50_2026": true,
+  "usd_m": 865.0,
+  "first_listed": 2026,
+  "category": "перенёс бизнес из другой страны",
+  "evidence": "Гражданство Казахстана получено в декабре 2023 года, офис перенесён в Астану весной 2022 года",
+  "source_ids": [
+   "FN24"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Огай",
+  "rank_2026": 15,
+  "in_top50_2026": true,
+  "usd_m": 650.0,
+  "first_listed": 2020,
+  "category": "бывший менеджер прежней группы",
+  "evidence": "Директор, затем совладелец структур Казахмыса",
+  "source_ids": [
+   "HK11",
+   "ULKM"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Джуманбаев",
+  "rank_2026": 16,
+  "in_top50_2026": true,
+  "usd_m": 615.0,
+  "first_listed": 2020,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Артыкбаев",
+  "rank_2026": 21,
+  "in_top50_2026": true,
+  "usd_m": 508.0,
+  "first_listed": 2026,
+  "category": "новый предприниматель",
+  "evidence": "Основатель Qazaq Stroy; позже купил активы у Есенова и Владимира Кима",
+  "source_ids": [
+   "FN25",
+   "KAPKC"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Муталип",
+  "rank_2026": 22,
+  "in_top50_2026": true,
+  "usd_m": 482.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "Владелец Integra Construction; как компания перешла к нему, источники описывают по-разному",
+  "source_ids": [
+   "FN26",
+   "FGZ18"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Татишев",
+  "rank_2026": 24,
+  "in_top50_2026": true,
+  "usd_m": 435.0,
+  "first_listed": 2020,
+  "category": "родственник",
+  "evidence": "Брат Ержана Татишева; в 2008 году член совета БТА Банка",
+  "source_ids": [
+   "INTAT",
+   "KBTA07"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Балфанбаев",
+  "rank_2026": 25,
+  "in_top50_2026": true,
+  "usd_m": 415.0,
+  "first_listed": 2020,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Абулгазины",
+  "rank_2026": 29,
+  "in_top50_2026": true,
+  "usd_m": 392.0,
+  "first_listed": 2020,
+  "category": "выходец из государственного сектора",
+  "evidence": "Данияр Абулгазин: Минфин, КазМунайГаз, Самрук-Казына; также партнёр Кулибаева",
+  "source_ids": [
+   "INABU",
+   "IBABU",
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Итемгенов",
+  "rank_2026": 31,
+  "in_top50_2026": true,
+  "usd_m": 388.0,
+  "first_listed": 2021,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Кожабаев",
+  "rank_2026": 33,
+  "in_top50_2026": true,
+  "usd_m": 370.0,
+  "first_listed": 2020,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Чукреев",
+  "rank_2026": 34,
+  "in_top50_2026": true,
+  "usd_m": 363.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Аблазимов",
+  "rank_2026": 35,
+  "in_top50_2026": true,
+  "usd_m": 327.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Совладелец «Матен Петролеум» вместе с Идрисовым",
+  "source_ids": [
+   "F13",
+   "F15"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Ф. Махмудов",
+  "rank_2026": 37,
+  "in_top50_2026": true,
+  "usd_m": 310.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "С. Махмудов",
+  "rank_2026": 38,
+  "in_top50_2026": true,
+  "usd_m": 310.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Толукпаев",
+  "rank_2026": 39,
+  "in_top50_2026": true,
+  "usd_m": 302.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Павлингер",
+  "rank_2026": 40,
+  "in_top50_2026": true,
+  "usd_m": 300.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Султангазин",
+  "rank_2026": 42,
+  "in_top50_2026": true,
+  "usd_m": 280.0,
+  "first_listed": 2020,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Гарбер",
+  "rank_2026": 43,
+  "in_top50_2026": true,
+  "usd_m": 278.0,
+  "first_listed": 2020,
+  "category": "бывший менеджер прежней группы",
+  "evidence": "Назван среди топ-менеджеров «Астана-Холдинга»; затем основатель Magnum",
+  "source_ids": [
+   "TIM18",
+   "F20"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Жуман",
+  "rank_2026": 44,
+  "in_top50_2026": true,
+  "usd_m": 275.0,
+  "first_listed": 2026,
+  "category": "новый предприниматель",
+  "evidence": "Основатель транспортного холдинга Atasu Group",
+  "source_ids": [
+   "FN24"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Карибжанов",
+  "rank_2026": 45,
+  "in_top50_2026": true,
+  "usd_m": 263.0,
+  "first_listed": 2020,
+  "category": "бывший менеджер прежней группы",
+  "evidence": "Руководил инвестиционными структурами Казкоммерцбанка, затем «КазМунайГаз» и Visor",
+  "source_ids": [
+   "TNKAR"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Исабаев",
+  "rank_2026": 46,
+  "in_top50_2026": true,
+  "usd_m": 220.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Сооснователь BI Group",
+  "source_ids": [
+   "FBI"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "А. Есім",
+  "rank_2026": 47,
+  "in_top50_2026": true,
+  "usd_m": 207.0,
+  "first_listed": 2026,
+  "category": "родственник",
+  "evidence": "Бывшая жена Есенова, дочь Ахметжана Есимова; получила 50% Kazphosphate Limited",
+  "source_ids": [
+   "FESI"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Альсенов",
+  "rank_2026": 48,
+  "in_top50_2026": true,
+  "usd_m": 204.0,
+  "first_listed": 2026,
+  "category": "новый предприниматель",
+  "evidence": "Основатель Harvest Group, базируется в Швейцарии",
+  "source_ids": [
+   "FV26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Марат Сарсенов",
+  "rank_2026": 49,
+  "in_top50_2026": true,
+  "usd_m": 199.0,
+  "first_listed": 2020,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Денисов",
+  "rank_2026": 50,
+  "in_top50_2026": true,
+  "usd_m": 198.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Я. Цхай",
+  "rank_2026": 51,
+  "in_top50_2026": false,
+  "usd_m": 198.0,
+  "first_listed": 2020,
+  "category": "родственник",
+  "evidence": "Брат Юрия Цхая",
+  "source_ids": [
+   "CZC"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "В. Ли",
+  "rank_2026": 52,
+  "in_top50_2026": false,
+  "usd_m": 197.0,
+  "first_listed": 2026,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Акционер Банка ЦентрКредит вместе с Байсеитовым",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Копбаев",
+  "rank_2026": 55,
+  "in_top50_2026": false,
+  "usd_m": 191.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Партнёр Kusto Group",
+  "source_ids": [
+   "F20"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Нуржанов",
+  "rank_2026": 56,
+  "in_top50_2026": false,
+  "usd_m": 188.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Партнёр Kusto Group",
+  "source_ids": [
+   "F20"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "А. Утемуратов",
+  "rank_2026": 57,
+  "in_top50_2026": false,
+  "usd_m": 186.0,
+  "first_listed": 2026,
+  "category": "родственник",
+  "evidence": "Сын Булата Утемуратова; акционер АТФ Банка в 2007 году",
+  "source_ids": [
+   "OBO",
+   "KATF07"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Алагузов",
+  "rank_2026": 58,
+  "in_top50_2026": false,
+  "usd_m": 160.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Акдрашев",
+  "rank_2026": 59,
+  "in_top50_2026": false,
+  "usd_m": 154.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Омаров",
+  "rank_2026": 60,
+  "in_top50_2026": false,
+  "usd_m": 150.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Партнёр BI Group с 2003 года",
+  "source_ids": [
+   "FBI"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Сейсембаевы",
+  "rank_2026": 62,
+  "in_top50_2026": false,
+  "usd_m": 147.0,
+  "first_listed": 2021,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Сытник",
+  "rank_2026": 63,
+  "in_top50_2026": false,
+  "usd_m": 143.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Кусаинов",
+  "rank_2026": 64,
+  "in_top50_2026": false,
+  "usd_m": 132.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Сидельковский",
+  "rank_2026": 65,
+  "in_top50_2026": false,
+  "usd_m": 131.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Мамыт",
+  "rank_2026": 66,
+  "in_top50_2026": false,
+  "usd_m": 130.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Арутюнян",
+  "rank_2026": 67,
+  "in_top50_2026": false,
+  "usd_m": 130.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "А. Байтасов",
+  "rank_2026": 68,
+  "in_top50_2026": false,
+  "usd_m": 112.0,
+  "first_listed": 2026,
+  "category": "новый предприниматель",
+  "evidence": "Основатель ресторанной компании abr",
+  "source_ids": [
+   "WABA"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Е. Сулейменов",
+  "rank_2026": 69,
+  "in_top50_2026": false,
+  "usd_m": 110.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Жакулины",
+  "rank_2026": 70,
+  "in_top50_2026": false,
+  "usd_m": 109.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Салимов",
+  "rank_2026": 71,
+  "in_top50_2026": false,
+  "usd_m": 102.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Ю. Цхай",
+  "rank_2026": 72,
+  "in_top50_2026": false,
+  "usd_m": 100.0,
+  "first_listed": 2026,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Председатель совета Банка Каспийский, затем совладелец Allur; сенатор в 2007–2013 годах",
+  "source_ids": [
+   "KCSB04",
+   "SPT",
+   "FN26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Дериглазов",
+  "rank_2026": 73,
+  "in_top50_2026": false,
+  "usd_m": 96.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ },
+ {
+  "name": "Каныбековы",
+  "rank_2026": 74,
+  "in_top50_2026": false,
+  "usd_m": 96.0,
+  "first_listed": 2020,
+  "category": "бывший или действующий партнёр",
+  "evidence": "Совладельцы «Саутс-Ойл» вместе с Сейтжановыми",
+  "source_ids": [
+   "F20"
+  ],
+  "linked_to_2013_group": true
+ },
+ {
+  "name": "Оспанов",
+  "rank_2026": 75,
+  "in_top50_2026": false,
+  "usd_m": 95.0,
+  "first_listed": 2026,
+  "category": "происхождение капитала не установлено",
+  "evidence": "В прочитанных источниках происхождение не описано",
+  "source_ids": [
+   "F26"
+  ],
+  "linked_to_2013_group": false
+ }
+]

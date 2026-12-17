@@ -28,9 +28,9 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -40,10 +40,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0009,
-  "degree_social": 2,
-  "betw_social": 0.0009,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -90,7 +90,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -102,7 +102,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -233,9 +233,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0009,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0009,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -546,7 +546,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -714,7 +714,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -1121,9 +1121,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0024,
+  "betw_econ": 0.0016,
   "degree_social": 4,
-  "betw_social": 0.0022,
+  "betw_social": 0.0016,
   "office_now": 1,
   "office_years": 1
  },
@@ -1170,8 +1170,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -1242,8 +1242,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0005,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -1276,9 +1276,9 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -1288,10 +1288,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.001,
-  "degree_social": 2,
-  "betw_social": 0.0009,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -1338,7 +1338,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -1350,7 +1350,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -1481,9 +1481,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.001,
+  "betw_econ": 0.0008,
   "degree_social": 2,
-  "betw_social": 0.0009,
+  "betw_social": 0.0008,
   "office_now": 0,
   "office_years": 0
  },
@@ -1794,7 +1794,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -1962,7 +1962,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -2369,9 +2369,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0025,
+  "betw_econ": 0.0017,
   "degree_social": 4,
-  "betw_social": 0.0023,
+  "betw_social": 0.0017,
   "office_now": 1,
   "office_years": 2
  },
@@ -2418,8 +2418,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -2466,8 +2466,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0005,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -2500,9 +2500,9 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -2512,10 +2512,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0009,
-  "degree_social": 2,
-  "betw_social": 0.0008,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -2562,7 +2562,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -2574,7 +2574,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -2705,9 +2705,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0009,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0008,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -3018,7 +3018,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -3186,7 +3186,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -3593,9 +3593,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0023,
+  "betw_econ": 0.0016,
   "degree_social": 4,
-  "betw_social": 0.0022,
+  "betw_social": 0.0016,
   "office_now": 1,
   "office_years": 3
  },
@@ -3642,7 +3642,7 @@
   "companies": 1,
   "degree_econ": 2,
   "betw_econ": 0.0005,
-  "degree_social": 3,
+  "degree_social": 2,
   "betw_social": 0.0005,
   "office_now": 0,
   "office_years": 0
@@ -3714,8 +3714,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0005,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -3748,9 +3748,9 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -3760,10 +3760,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0008,
-  "degree_social": 2,
-  "betw_social": 0.0008,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -3810,7 +3810,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -3822,7 +3822,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -3953,9 +3953,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0008,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0008,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -4266,7 +4266,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -4434,7 +4434,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -4841,9 +4841,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0021,
+  "betw_econ": 0.0015,
   "degree_social": 4,
-  "betw_social": 0.0021,
+  "betw_social": 0.0015,
   "office_now": 1,
   "office_years": 4
  },
@@ -4890,8 +4890,8 @@
   "companies": 1,
   "degree_econ": 2,
   "betw_econ": 0.0003,
-  "degree_social": 3,
-  "betw_social": 0.0008,
+  "degree_social": 2,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -4986,8 +4986,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -4998,8 +4998,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -5032,10 +5032,10 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0037,
-  "degree_social": 2,
-  "betw_social": 0.0035,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -5044,10 +5044,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0038,
-  "degree_social": 2,
-  "betw_social": 0.0037,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -5057,9 +5057,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0014,
+  "betw_econ": 0.0005,
   "degree_social": 2,
-  "betw_social": 0.0013,
+  "betw_social": 0.0005,
   "office_now": 0,
   "office_years": 0
  },
@@ -5094,7 +5094,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -5106,8 +5106,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -5119,7 +5119,7 @@
   "degree_econ": 2,
   "betw_econ": 0.0002,
   "degree_social": 2,
-  "betw_social": 0.0001,
+  "betw_social": 0.0002,
   "office_now": 0,
   "office_years": 0
  },
@@ -5237,9 +5237,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0014,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0013,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -5550,8 +5550,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -5718,7 +5718,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -6125,9 +6125,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0044,
+  "betw_econ": 0.0014,
   "degree_social": 4,
-  "betw_social": 0.0043,
+  "betw_social": 0.0014,
   "office_now": 1,
   "office_years": 5
  },
@@ -6174,8 +6174,8 @@
   "companies": 1,
   "degree_econ": 2,
   "betw_econ": 0.0003,
-  "degree_social": 3,
-  "betw_social": 0.0007,
+  "degree_social": 2,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -6282,8 +6282,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -6294,8 +6294,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -6328,9 +6328,9 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -6340,10 +6340,10 @@
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0008,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -6390,7 +6390,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 2,
   "office_years": 1
@@ -6402,8 +6402,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -6415,7 +6415,7 @@
   "degree_econ": 2,
   "betw_econ": 0.0002,
   "degree_social": 2,
-  "betw_social": 0.0001,
+  "betw_social": 0.0002,
   "office_now": 0,
   "office_years": 0
  },
@@ -6533,9 +6533,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0008,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -6846,8 +6846,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -7014,7 +7014,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -7421,9 +7421,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.002,
+  "betw_econ": 0.0014,
   "degree_social": 4,
-  "betw_social": 0.0019,
+  "betw_social": 0.0014,
   "office_now": 1,
   "office_years": 6
  },
@@ -7470,8 +7470,8 @@
   "companies": 1,
   "degree_econ": 3,
   "betw_econ": 0.0017,
-  "degree_social": 4,
-  "betw_social": 0.0025,
+  "degree_social": 3,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -7578,8 +7578,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -7590,8 +7590,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -7624,22 +7624,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 1
  },
  {
   "year": 1997,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -7686,7 +7686,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 2,
   "office_years": 2
@@ -7698,8 +7698,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -7829,9 +7829,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -8142,8 +8142,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -8310,7 +8310,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -8717,9 +8717,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0019,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 7
  },
@@ -8766,8 +8766,8 @@
   "companies": 1,
   "degree_econ": 4,
   "betw_econ": 0.0024,
-  "degree_social": 5,
-  "betw_social": 0.0034,
+  "degree_social": 4,
+  "betw_social": 0.0024,
   "office_now": 0,
   "office_years": 0
  },
@@ -8874,7 +8874,7 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 1
@@ -8886,7 +8886,7 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -8898,7 +8898,7 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -8910,7 +8910,7 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -8944,22 +8944,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 2
  },
  {
   "year": 1998,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -9006,7 +9006,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 2,
   "office_years": 3
@@ -9018,8 +9018,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -9149,9 +9149,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -9462,8 +9462,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -9630,7 +9630,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -10037,9 +10037,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0018,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 8
  },
@@ -10086,8 +10086,8 @@
   "companies": 1,
   "degree_econ": 3,
   "betw_econ": 0.0004,
-  "degree_social": 4,
-  "betw_social": 0.001,
+  "degree_social": 3,
+  "betw_social": 0.0004,
   "office_now": 0,
   "office_years": 0
  },
@@ -10216,22 +10216,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
-  "office_now": 1,
-  "office_years": 1
+  "office_now": 2,
+  "office_years": 3
  },
  {
   "year": 1999,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -10278,7 +10278,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 2,
   "office_years": 4
@@ -10290,8 +10290,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -10421,9 +10421,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -10734,8 +10734,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -10902,7 +10902,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -11309,9 +11309,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0018,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 9
  },
@@ -11358,8 +11358,8 @@
   "companies": 1,
   "degree_econ": 3,
   "betw_econ": 0.0006,
-  "degree_social": 4,
-  "betw_social": 0.0013,
+  "degree_social": 3,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -11500,22 +11500,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 2
+  "office_years": 4
  },
  {
   "year": 2000,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -11562,7 +11562,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 2,
   "office_years": 5
@@ -11574,8 +11574,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -11705,9 +11705,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -12018,8 +12018,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -12186,7 +12186,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -12593,9 +12593,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0019,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 10
  },
@@ -12620,8 +12620,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 1
  },
  {
   "year": 2000,
@@ -12642,8 +12642,8 @@
   "companies": 0,
   "degree_econ": 2,
   "betw_econ": 0.0003,
-  "degree_social": 3,
-  "betw_social": 0.0007,
+  "degree_social": 2,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -12738,8 +12738,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0004,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 2,
   "office_years": 4
  },
@@ -12772,22 +12772,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 3
+  "office_years": 5
  },
  {
   "year": 2001,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -12834,7 +12834,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 6
@@ -12846,8 +12846,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -12977,9 +12977,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -13290,8 +13290,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -13458,7 +13458,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -13865,9 +13865,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0019,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 11
  },
@@ -13893,7 +13893,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2001,
@@ -13914,8 +13914,8 @@
   "companies": 0,
   "degree_econ": 2,
   "betw_econ": 0.0003,
-  "degree_social": 3,
-  "betw_social": 0.0007,
+  "degree_social": 2,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -13998,8 +13998,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0004,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 3,
   "office_years": 5
  },
@@ -14032,22 +14032,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 4
+  "office_years": 6
  },
  {
   "year": 2002,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0007,
-  "degree_social": 2,
-  "betw_social": 0.0007,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -14094,7 +14094,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 7
@@ -14106,8 +14106,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -14237,9 +14237,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0006,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -14550,8 +14550,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -14718,7 +14718,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -15125,9 +15125,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0018,
+  "betw_econ": 0.0013,
   "degree_social": 4,
-  "betw_social": 0.0017,
+  "betw_social": 0.0013,
   "office_now": 1,
   "office_years": 12
  },
@@ -15153,7 +15153,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2002,
@@ -15174,8 +15174,8 @@
   "companies": 0,
   "degree_econ": 2,
   "betw_econ": 0.0001,
-  "degree_social": 3,
-  "betw_social": 0.0004,
+  "degree_social": 2,
+  "betw_social": 0.0001,
   "office_now": 0,
   "office_years": 0
  },
@@ -15249,7 +15249,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2002,
@@ -15328,22 +15328,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 5
+  "office_years": 7
  },
  {
   "year": 2003,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0006,
-  "degree_social": 2,
-  "betw_social": 0.0006,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -15390,7 +15390,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 7
@@ -15402,7 +15402,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -15533,9 +15533,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0006,
+  "betw_econ": 0.0005,
   "degree_social": 2,
-  "betw_social": 0.0006,
+  "betw_social": 0.0005,
   "office_now": 0,
   "office_years": 0
  },
@@ -15846,7 +15846,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -16014,7 +16014,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -16421,9 +16421,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0017,
+  "betw_econ": 0.0012,
   "degree_social": 4,
-  "betw_social": 0.0017,
+  "betw_social": 0.0012,
   "office_now": 1,
   "office_years": 13
  },
@@ -16449,7 +16449,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2003,
@@ -16470,8 +16470,8 @@
   "companies": 0,
   "degree_econ": 2,
   "betw_econ": 0.0001,
-  "degree_social": 3,
-  "betw_social": 0.0004,
+  "degree_social": 2,
+  "betw_social": 0.0001,
   "office_now": 0,
   "office_years": 0
  },
@@ -16545,7 +16545,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2003,
@@ -16590,7 +16590,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 5
@@ -16602,7 +16602,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -16614,7 +16614,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -16672,22 +16672,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0083,
-  "degree_social": 2,
-  "betw_social": 0.0082,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 6
+  "office_years": 8
  },
  {
   "year": 2004,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0081,
-  "degree_social": 2,
-  "betw_social": 0.008,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -16734,7 +16734,7 @@
   "companies": 0,
   "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 7
@@ -16746,7 +16746,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -16877,9 +16877,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0018,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -16984,10 +16984,10 @@
   "node": "Абулгазины",
   "usd_m": 392,
   "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
+  "degree_econ": 2,
+  "betw_econ": 0.0012,
+  "degree_social": 2,
+  "betw_social": 0.0012,
   "office_now": 1,
   "office_years": 7
  },
@@ -17190,7 +17190,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -17358,7 +17358,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -17765,9 +17765,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0089,
+  "betw_econ": 0.002,
   "degree_social": 4,
-  "betw_social": 0.0088,
+  "betw_social": 0.002,
   "office_now": 1,
   "office_years": 14
  },
@@ -17777,9 +17777,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0035,
+  "betw_econ": 0.0012,
   "degree_social": 2,
-  "betw_social": 0.0034,
+  "betw_social": 0.0012,
   "office_now": 0,
   "office_years": 0
  },
@@ -17793,7 +17793,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2004,
@@ -17814,8 +17814,8 @@
   "companies": 0,
   "degree_econ": 2,
   "betw_econ": 0.0001,
-  "degree_social": 3,
-  "betw_social": 0.0003,
+  "degree_social": 2,
+  "betw_social": 0.0001,
   "office_now": 0,
   "office_years": 0
  },
@@ -17889,7 +17889,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2004,
@@ -17934,7 +17934,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 5
@@ -17946,7 +17946,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -17958,7 +17958,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -17985,7 +17985,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 2
+  "office_years": 7
  },
  {
   "year": 2004,
@@ -18100,22 +18100,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0011,
-  "degree_social": 2,
-  "betw_social": 0.0011,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 7
+  "office_years": 9
  },
  {
   "year": 2005,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.002,
-  "degree_social": 2,
-  "betw_social": 0.002,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -18125,9 +18125,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 1,
   "office_years": 7
  },
@@ -18174,7 +18174,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -18305,9 +18305,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0011,
+  "betw_econ": 0.0009,
   "degree_social": 2,
-  "betw_social": 0.0011,
+  "betw_social": 0.0009,
   "office_now": 0,
   "office_years": 0
  },
@@ -18352,9 +18352,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -18618,7 +18618,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -18786,7 +18786,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -18929,9 +18929,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -19000,9 +19000,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -19193,9 +19193,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0044,
+  "betw_econ": 0.0027,
   "degree_social": 4,
-  "betw_social": 0.0043,
+  "betw_social": 0.0027,
   "office_now": 1,
   "office_years": 15
  },
@@ -19205,9 +19205,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0026,
+  "betw_econ": 0.0019,
   "degree_social": 2,
-  "betw_social": 0.0026,
+  "betw_social": 0.0019,
   "office_now": 0,
   "office_years": 0
  },
@@ -19221,23 +19221,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2005,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2005,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -19273,25 +19261,13 @@
  },
  {
   "year": 2005,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0004,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2005,
   "node": "Субханбердин",
   "usd_m": null,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0008,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0008,
   "office_now": 0,
   "office_years": 0
  },
@@ -19313,9 +19289,9 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0008,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0008,
   "office_now": 0,
   "office_years": 0
  },
@@ -19329,7 +19305,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2005,
@@ -19381,12 +19357,24 @@
  },
  {
   "year": 2005,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2005,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -19398,7 +19386,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -19468,22 +19456,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0011,
-  "degree_social": 2,
-  "betw_social": 0.0011,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 7
+  "office_years": 9
  },
  {
   "year": 2006,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.002,
-  "degree_social": 2,
-  "betw_social": 0.002,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -19542,7 +19530,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -19673,9 +19661,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0011,
+  "betw_econ": 0.0009,
   "degree_social": 2,
-  "betw_social": 0.0011,
+  "betw_social": 0.0009,
   "office_now": 0,
   "office_years": 0
  },
@@ -19720,9 +19708,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -19986,7 +19974,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -20154,7 +20142,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -20297,9 +20285,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -20368,9 +20356,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -20561,9 +20549,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0044,
+  "betw_econ": 0.0027,
   "degree_social": 4,
-  "betw_social": 0.0044,
+  "betw_social": 0.0027,
   "office_now": 1,
   "office_years": 16
  },
@@ -20573,9 +20561,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0026,
+  "betw_econ": 0.0019,
   "degree_social": 2,
-  "betw_social": 0.0026,
+  "betw_social": 0.0019,
   "office_now": 0,
   "office_years": 0
  },
@@ -20589,23 +20577,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2006,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2006,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -20638,18 +20614,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2006,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2006,
@@ -20697,7 +20661,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2006,
@@ -20749,12 +20713,24 @@
  },
  {
   "year": 2006,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2006,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -20766,7 +20742,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -20778,7 +20754,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -20836,22 +20812,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0012,
-  "degree_social": 2,
-  "betw_social": 0.0012,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 7
+  "office_years": 9
  },
  {
   "year": 2007,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0021,
-  "degree_social": 2,
-  "betw_social": 0.0021,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -20910,7 +20886,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -21041,9 +21017,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0021,
+  "betw_econ": 0.0017,
   "degree_social": 3,
-  "betw_social": 0.0021,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -21088,9 +21064,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -21354,7 +21330,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -21522,7 +21498,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -21736,9 +21712,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -21929,9 +21905,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.005,
+  "betw_econ": 0.0032,
   "degree_social": 4,
-  "betw_social": 0.005,
+  "betw_social": 0.0032,
   "office_now": 1,
   "office_years": 17
  },
@@ -21941,9 +21917,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0028,
+  "betw_econ": 0.0021,
   "degree_social": 2,
-  "betw_social": 0.0028,
+  "betw_social": 0.0021,
   "office_now": 0,
   "office_years": 0
  },
@@ -21957,23 +21933,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2007,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2007,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -22009,18 +21973,6 @@
  },
  {
   "year": 2007,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2007,
   "node": "Субханбердин",
   "usd_m": null,
   "companies": 2,
@@ -22041,7 +21993,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2007,
@@ -22093,12 +22045,24 @@
  },
  {
   "year": 2007,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2007,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -22110,7 +22074,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -22122,7 +22086,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -22204,22 +22168,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0017,
-  "degree_social": 2,
-  "betw_social": 0.0017,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 8
+  "office_years": 10
  },
  {
   "year": 2008,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0031,
-  "degree_social": 2,
-  "betw_social": 0.0031,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -22278,7 +22242,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -22409,9 +22373,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0031,
+  "betw_econ": 0.0027,
   "degree_social": 3,
-  "betw_social": 0.0031,
+  "betw_social": 0.0027,
   "office_now": 0,
   "office_years": 0
  },
@@ -22456,10 +22420,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0002,
-  "degree_social": 2,
-  "betw_social": 0.0002,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -22722,7 +22686,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -22890,7 +22854,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -23104,9 +23068,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -23297,9 +23261,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0086,
+  "betw_econ": 0.0058,
   "degree_social": 4,
-  "betw_social": 0.0086,
+  "betw_social": 0.0058,
   "office_now": 1,
   "office_years": 18
  },
@@ -23309,9 +23273,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0068,
+  "betw_econ": 0.0052,
   "degree_social": 2,
-  "betw_social": 0.0068,
+  "betw_social": 0.0052,
   "office_now": 0,
   "office_years": 0
  },
@@ -23325,23 +23289,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2008,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2008,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -23360,8 +23312,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 1
  },
  {
   "year": 2008,
@@ -23374,18 +23326,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2008,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2008,
@@ -23409,7 +23349,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2008,
@@ -23461,12 +23401,24 @@
  },
  {
   "year": 2008,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2008,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -23478,7 +23430,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -23490,7 +23442,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -23560,22 +23512,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0008,
-  "degree_social": 2,
-  "betw_social": 0.0008,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 9
+  "office_years": 11
  },
  {
   "year": 2009,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0015,
-  "degree_social": 2,
-  "betw_social": 0.0015,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -23634,7 +23586,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -23765,9 +23717,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0015,
+  "betw_econ": 0.001,
   "degree_social": 3,
-  "betw_social": 0.0015,
+  "betw_social": 0.001,
   "office_now": 0,
   "office_years": 0
  },
@@ -23812,9 +23764,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24078,7 +24030,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24246,7 +24198,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24460,9 +24412,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24653,9 +24605,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0027,
+  "betw_econ": 0.0015,
   "degree_social": 4,
-  "betw_social": 0.0027,
+  "betw_social": 0.0015,
   "office_now": 1,
   "office_years": 19
  },
@@ -24681,23 +24633,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2009,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2009,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -24716,8 +24656,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 2
  },
  {
   "year": 2009,
@@ -24730,18 +24670,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2009,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2009,
@@ -24765,7 +24693,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 2
  },
  {
   "year": 2009,
@@ -24817,12 +24745,24 @@
  },
  {
   "year": 2009,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2009,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24834,7 +24774,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -24846,7 +24786,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -24916,22 +24856,22 @@
   "node": "Т. Кулибаев",
   "usd_m": 5400,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0013,
-  "degree_social": 2,
-  "betw_social": 0.0013,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 10
+  "office_years": 12
  },
  {
   "year": 2010,
   "node": "Д. Кулибаева",
   "usd_m": 5400,
   "companies": 0,
-  "degree_econ": 2,
-  "betw_econ": 0.0023,
-  "degree_social": 2,
-  "betw_social": 0.0023,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -24990,7 +24930,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -25001,9 +24941,9 @@
   "usd_m": 972,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0013,
+  "betw_econ": 0.001,
   "degree_social": 2,
-  "betw_social": 0.0013,
+  "betw_social": 0.001,
   "office_now": 0,
   "office_years": 0
  },
@@ -25121,9 +25061,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0039,
+  "betw_econ": 0.0026,
   "degree_social": 3,
-  "betw_social": 0.0039,
+  "betw_social": 0.0026,
   "office_now": 0,
   "office_years": 0
  },
@@ -25168,9 +25108,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -25434,7 +25374,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -25602,7 +25542,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -25816,9 +25756,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26009,9 +25949,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0048,
+  "betw_econ": 0.0028,
   "degree_social": 4,
-  "betw_social": 0.0048,
+  "betw_social": 0.0028,
   "office_now": 1,
   "office_years": 20
  },
@@ -26037,7 +25977,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2010,
@@ -26045,21 +25985,9 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0023,
+  "betw_econ": 0.0018,
   "degree_social": 2,
-  "betw_social": 0.0023,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2010,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
+  "betw_social": 0.0018,
   "office_now": 0,
   "office_years": 0
  },
@@ -26072,8 +26000,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 3
  },
  {
   "year": 2010,
@@ -26086,18 +26014,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2010,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2010,
@@ -26120,8 +26036,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 3
  },
  {
   "year": 2010,
@@ -26161,12 +26077,24 @@
  },
  {
   "year": 2010,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2010,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26178,7 +26106,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26190,7 +26118,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -26265,7 +26193,7 @@
   "degree_social": 2,
   "betw_social": 0.0008,
   "office_now": 1,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2011,
@@ -26334,7 +26262,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26512,9 +26440,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26778,7 +26706,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -26946,7 +26874,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -27160,9 +27088,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -27381,7 +27309,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2011,
@@ -27397,18 +27325,6 @@
  },
  {
   "year": 2011,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2011,
   "node": "А. Есимов",
   "usd_m": null,
   "companies": 0,
@@ -27416,8 +27332,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 4
  },
  {
   "year": 2011,
@@ -27430,18 +27346,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2011,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2011,
@@ -27464,8 +27368,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 4
  },
  {
   "year": 2011,
@@ -27505,12 +27409,24 @@
  },
  {
   "year": 2011,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2011,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -27522,7 +27438,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -27534,7 +27450,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -27605,11 +27521,11 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0008,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0008,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2012,
@@ -27617,9 +27533,9 @@
   "usd_m": 5400,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0012,
+  "betw_econ": 0.0013,
   "degree_social": 2,
-  "betw_social": 0.0012,
+  "betw_social": 0.0013,
   "office_now": 0,
   "office_years": 0
  },
@@ -27678,7 +27594,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -27689,9 +27605,9 @@
   "usd_m": 972,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -27797,9 +27713,9 @@
   "usd_m": 564,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -27809,9 +27725,9 @@
   "usd_m": 550,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0007,
+  "betw_econ": 0.0008,
   "degree_social": 2,
-  "betw_social": 0.0007,
+  "betw_social": 0.0008,
   "office_now": 0,
   "office_years": 0
  },
@@ -27856,9 +27772,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28122,7 +28038,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28133,9 +28049,9 @@
   "usd_m": 207,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -28181,9 +28097,9 @@
   "usd_m": 198,
   "companies": 0,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -28290,7 +28206,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28504,9 +28420,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28697,9 +28613,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0021,
+  "betw_econ": 0.0022,
   "degree_social": 4,
-  "betw_social": 0.0021,
+  "betw_social": 0.0022,
   "office_now": 1,
   "office_years": 22
  },
@@ -28725,7 +28641,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2012,
@@ -28733,21 +28649,9 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0002,
+  "betw_econ": 0.0003,
   "degree_social": 2,
-  "betw_social": 0.0002,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2012,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -28760,8 +28664,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 5
  },
  {
   "year": 2012,
@@ -28774,18 +28678,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2012,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0005,
-  "degree_social": 5,
-  "betw_social": 0.0005,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2012,
@@ -28849,12 +28741,24 @@
  },
  {
   "year": 2012,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2012,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28866,7 +28770,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -28878,7 +28782,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -28953,7 +28857,7 @@
   "degree_social": 3,
   "betw_social": 0.0008,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2013,
@@ -29022,7 +28926,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -29153,9 +29057,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0013,
+  "betw_econ": 0.0014,
   "degree_social": 3,
-  "betw_social": 0.0013,
+  "betw_social": 0.0014,
   "office_now": 0,
   "office_years": 0
  },
@@ -29200,9 +29104,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -29466,7 +29370,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -29634,7 +29538,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -29848,9 +29752,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -30069,7 +29973,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2013,
@@ -30085,18 +29989,6 @@
  },
  {
   "year": 2013,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2013,
   "node": "А. Есимов",
   "usd_m": null,
   "companies": 0,
@@ -30104,8 +29996,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 6
  },
  {
   "year": 2013,
@@ -30118,18 +30010,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2013,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0004,
-  "degree_social": 5,
-  "betw_social": 0.0004,
-  "office_now": 0,
-  "office_years": 5
  },
  {
   "year": 2013,
@@ -30193,12 +30073,24 @@
  },
  {
   "year": 2013,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 0,
+  "office_years": 5
+ },
+ {
+  "year": 2013,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -30210,7 +30102,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -30222,7 +30114,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -30369,7 +30261,7 @@
   "degree_social": 2,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2014,
@@ -30377,9 +30269,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0014,
+  "betw_econ": 0.0015,
   "degree_social": 3,
-  "betw_social": 0.0014,
+  "betw_social": 0.0015,
   "office_now": 0,
   "office_years": 0
  },
@@ -30438,7 +30330,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -30616,9 +30508,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -30882,7 +30774,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31050,7 +30942,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31264,9 +31156,9 @@
   "node": "Каппарова",
   "usd_m": 65,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31485,7 +31377,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2014,
@@ -31501,18 +31393,6 @@
  },
  {
   "year": 2014,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2014,
   "node": "А. Есимов",
   "usd_m": null,
   "companies": 0,
@@ -31520,8 +31400,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 7
  },
  {
   "year": 2014,
@@ -31534,18 +31414,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2014,
-  "node": "Н. Каппаров",
-  "usd_m": null,
-  "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0004,
-  "degree_social": 5,
-  "betw_social": 0.0004,
-  "office_now": 1,
-  "office_years": 6
  },
  {
   "year": 2014,
@@ -31609,12 +31477,24 @@
  },
  {
   "year": 2014,
+  "node": "Н. Каппаров",
+  "usd_m": null,
+  "companies": 1,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
+  "office_now": 1,
+  "office_years": 6
+ },
+ {
+  "year": 2014,
   "node": "Каниев",
   "usd_m": null,
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31626,7 +31506,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31638,7 +31518,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -31725,7 +31605,7 @@
   "degree_social": 2,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2015,
@@ -31733,9 +31613,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0018,
+  "betw_econ": 0.0019,
   "degree_social": 3,
-  "betw_social": 0.0018,
+  "betw_social": 0.0019,
   "office_now": 0,
   "office_years": 0
  },
@@ -31794,7 +31674,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -31972,9 +31852,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -32238,7 +32118,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -32406,7 +32286,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -32813,9 +32693,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0044,
+  "betw_econ": 0.0045,
   "degree_social": 4,
-  "betw_social": 0.0044,
+  "betw_social": 0.0045,
   "office_now": 1,
   "office_years": 25
  },
@@ -32837,11 +32717,11 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0018,
+  "betw_econ": 0.0019,
   "degree_social": 2,
-  "betw_social": 0.0018,
+  "betw_social": 0.0019,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2015,
@@ -32857,18 +32737,6 @@
  },
  {
   "year": 2015,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2015,
   "node": "А. Есимов",
   "usd_m": null,
   "companies": 0,
@@ -32876,8 +32744,8 @@
   "betw_econ": 0.0,
   "degree_social": 1,
   "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
+  "office_now": 1,
+  "office_years": 8
  },
  {
   "year": 2015,
@@ -32889,7 +32757,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 2
+  "office_years": 7
  },
  {
   "year": 2015,
@@ -32910,8 +32778,8 @@
   "companies": 1,
   "degree_econ": 2,
   "betw_econ": 0.0,
-  "degree_social": 5,
-  "betw_social": 0.0002,
+  "degree_social": 2,
+  "betw_social": 0.0,
   "office_now": 1,
   "office_years": 7
  },
@@ -32982,7 +32850,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -32994,7 +32862,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -33006,7 +32874,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -33093,7 +32961,7 @@
   "degree_social": 2,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2016,
@@ -33101,9 +32969,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0033,
+  "betw_econ": 0.0034,
   "degree_social": 3,
-  "betw_social": 0.0033,
+  "betw_social": 0.0034,
   "office_now": 0,
   "office_years": 0
  },
@@ -33162,7 +33030,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -33293,9 +33161,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0049,
+  "betw_econ": 0.005,
   "degree_social": 4,
-  "betw_social": 0.0049,
+  "betw_social": 0.005,
   "office_now": 2,
   "office_years": 2
  },
@@ -33340,9 +33208,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -33376,10 +33244,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 2,
-  "degree_econ": 3,
-  "betw_econ": 0.0003,
-  "degree_social": 3,
-  "betw_social": 0.0003,
+  "degree_econ": 2,
+  "betw_econ": 0.0001,
+  "degree_social": 2,
+  "betw_social": 0.0001,
   "office_now": 0,
   "office_years": 0
  },
@@ -33606,7 +33474,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -33774,7 +33642,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -34181,9 +34049,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0101,
+  "betw_econ": 0.0104,
   "degree_social": 4,
-  "betw_social": 0.0101,
+  "betw_social": 0.0104,
   "office_now": 1,
   "office_years": 26
  },
@@ -34205,11 +34073,11 @@
   "usd_m": null,
   "companies": 2,
   "degree_econ": 4,
-  "betw_econ": 0.0095,
+  "betw_econ": 0.0098,
   "degree_social": 4,
-  "betw_social": 0.0095,
+  "betw_social": 0.0098,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2016,
@@ -34225,18 +34093,6 @@
  },
  {
   "year": 2016,
-  "node": "Ержан Татишев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2016,
   "node": "А. Есимов",
   "usd_m": null,
   "companies": 0,
@@ -34245,19 +34101,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2016,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 8
  },
  {
   "year": 2016,
@@ -34326,7 +34170,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -34338,7 +34182,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -34350,7 +34194,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -34397,9 +34241,9 @@
   "usd_m": 7800,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.006,
+  "betw_econ": 0.0054,
   "degree_social": 3,
-  "betw_social": 0.006,
+  "betw_social": 0.0054,
   "office_now": 0,
   "office_years": 0
  },
@@ -34409,9 +34253,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0012,
+  "betw_econ": 0.0013,
   "degree_social": 3,
-  "betw_social": 0.0012,
+  "betw_social": 0.0013,
   "office_now": 0,
   "office_years": 0
  },
@@ -34425,7 +34269,7 @@
   "degree_social": 2,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2017,
@@ -34433,9 +34277,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0058,
+  "betw_econ": 0.0053,
   "degree_social": 3,
-  "betw_social": 0.0058,
+  "betw_social": 0.0053,
   "office_now": 0,
   "office_years": 0
  },
@@ -34494,7 +34338,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -34625,9 +34469,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0065,
+  "betw_econ": 0.0064,
   "degree_social": 4,
-  "betw_social": 0.0065,
+  "betw_social": 0.0064,
   "office_now": 1,
   "office_years": 3
  },
@@ -34672,9 +34516,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -34708,10 +34552,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 3,
-  "degree_econ": 4,
-  "betw_econ": 0.0062,
-  "degree_social": 4,
-  "betw_social": 0.0062,
+  "degree_econ": 3,
+  "betw_econ": 0.004,
+  "degree_social": 3,
+  "betw_social": 0.004,
   "office_now": 0,
   "office_years": 0
  },
@@ -34938,7 +34782,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -35106,7 +34950,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -35513,9 +35357,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0126,
+  "betw_econ": 0.0124,
   "degree_social": 4,
-  "betw_social": 0.0126,
+  "betw_social": 0.0124,
   "office_now": 1,
   "office_years": 27
  },
@@ -35537,27 +35381,15 @@
   "usd_m": null,
   "companies": 2,
   "degree_econ": 4,
-  "betw_econ": 0.0097,
+  "betw_econ": 0.0099,
   "degree_social": 4,
-  "betw_social": 0.0097,
+  "betw_social": 0.0099,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2017,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2017,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -35577,19 +35409,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 1
- },
- {
-  "year": 2017,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 9
  },
  {
   "year": 2017,
@@ -35646,7 +35466,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -35658,7 +35478,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -35670,7 +35490,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -35717,9 +35537,9 @@
   "usd_m": 7800,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0063,
+  "betw_econ": 0.0064,
   "degree_social": 3,
-  "betw_social": 0.0063,
+  "betw_social": 0.0064,
   "office_now": 0,
   "office_years": 0
  },
@@ -35729,9 +35549,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0008,
+  "betw_econ": 0.0009,
   "degree_social": 3,
-  "betw_social": 0.0008,
+  "betw_social": 0.0009,
   "office_now": 0,
   "office_years": 0
  },
@@ -35741,11 +35561,11 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0084,
+  "betw_econ": 0.0087,
   "degree_social": 3,
-  "betw_social": 0.0084,
+  "betw_social": 0.0087,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2018,
@@ -35753,9 +35573,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0196,
+  "betw_econ": 0.0202,
   "degree_social": 4,
-  "betw_social": 0.0196,
+  "betw_social": 0.0202,
   "office_now": 0,
   "office_years": 0
  },
@@ -35873,9 +35693,9 @@
   "usd_m": 850,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0108,
+  "betw_econ": 0.0112,
   "degree_social": 2,
-  "betw_social": 0.0108,
+  "betw_social": 0.0112,
   "office_now": 0,
   "office_years": 0
  },
@@ -35945,9 +35765,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0087,
+  "betw_econ": 0.0089,
   "degree_social": 4,
-  "betw_social": 0.0087,
+  "betw_social": 0.0089,
   "office_now": 1,
   "office_years": 4
  },
@@ -35981,9 +35801,9 @@
   "usd_m": 450,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.003,
+  "betw_econ": 0.0031,
   "degree_social": 2,
-  "betw_social": 0.003,
+  "betw_social": 0.0031,
   "office_now": 0,
   "office_years": 0
  },
@@ -35992,9 +35812,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -36028,10 +35848,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -36053,9 +35873,9 @@
   "usd_m": 392,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.003,
+  "betw_econ": 0.0031,
   "degree_social": 2,
-  "betw_social": 0.003,
+  "betw_social": 0.0031,
   "office_now": 0,
   "office_years": 13
  },
@@ -36569,9 +36389,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.003,
+  "betw_econ": 0.0031,
   "degree_social": 2,
-  "betw_social": 0.003,
+  "betw_social": 0.0031,
   "office_now": 0,
   "office_years": 7
  },
@@ -36833,9 +36653,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0285,
+  "betw_econ": 0.0293,
   "degree_social": 4,
-  "betw_social": 0.0285,
+  "betw_social": 0.0293,
   "office_now": 1,
   "office_years": 28
  },
@@ -36857,27 +36677,15 @@
   "usd_m": null,
   "companies": 2,
   "degree_econ": 4,
-  "betw_econ": 0.0295,
+  "betw_econ": 0.0304,
   "degree_social": 4,
-  "betw_social": 0.0295,
+  "betw_social": 0.0304,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2018,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2018,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -36897,19 +36705,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 2
- },
- {
-  "year": 2018,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 10
  },
  {
   "year": 2018,
@@ -36978,7 +36774,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -36990,7 +36786,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -37002,7 +36798,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 3
@@ -37049,9 +36845,9 @@
   "usd_m": 7800,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0087,
+  "betw_econ": 0.009,
   "degree_social": 3,
-  "betw_social": 0.0087,
+  "betw_social": 0.009,
   "office_now": 0,
   "office_years": 0
  },
@@ -37073,11 +36869,11 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0065,
+  "betw_econ": 0.0067,
   "degree_social": 3,
-  "betw_social": 0.0065,
+  "betw_social": 0.0067,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2019,
@@ -37085,9 +36881,9 @@
   "usd_m": 5400,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0117,
+  "betw_econ": 0.012,
   "degree_social": 4,
-  "betw_social": 0.0117,
+  "betw_social": 0.012,
   "office_now": 0,
   "office_years": 0
  },
@@ -37147,7 +36943,7 @@
   "degree_econ": 1,
   "betw_econ": 0.0,
   "degree_social": 2,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -37277,9 +37073,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0068,
+  "betw_econ": 0.007,
   "degree_social": 4,
-  "betw_social": 0.0068,
+  "betw_social": 0.007,
   "office_now": 1,
   "office_years": 5
  },
@@ -37324,9 +37120,9 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -37360,10 +37156,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -37385,9 +37181,9 @@
   "usd_m": 392,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0024,
+  "betw_econ": 0.0025,
   "degree_social": 2,
-  "betw_social": 0.0024,
+  "betw_social": 0.0025,
   "office_now": 0,
   "office_years": 13
  },
@@ -37901,9 +37697,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0024,
+  "betw_econ": 0.0025,
   "degree_social": 2,
-  "betw_social": 0.0024,
+  "betw_social": 0.0025,
   "office_now": 0,
   "office_years": 7
  },
@@ -38165,9 +37961,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0186,
+  "betw_econ": 0.0192,
   "degree_social": 4,
-  "betw_social": 0.0186,
+  "betw_social": 0.0192,
   "office_now": 1,
   "office_years": 29
  },
@@ -38189,27 +37985,15 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0151,
+  "betw_econ": 0.0156,
   "degree_social": 3,
-  "betw_social": 0.0151,
+  "betw_social": 0.0156,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2019,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2019,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -38229,19 +38013,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 3
- },
- {
-  "year": 2019,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 11
  },
  {
   "year": 2019,
@@ -38310,8 +38082,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 4,
-  "betw_social": 0.0017,
+  "degree_social": 2,
+  "betw_social": 0.0018,
   "office_now": 0,
   "office_years": 0
  },
@@ -38322,7 +38094,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -38334,7 +38106,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 4
@@ -38381,9 +38153,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0029,
+  "betw_econ": 0.003,
   "degree_social": 3,
-  "betw_social": 0.0029,
+  "betw_social": 0.003,
   "office_now": 0,
   "office_years": 0
  },
@@ -38393,11 +38165,11 @@
   "usd_m": 5400,
   "companies": 4,
   "degree_econ": 5,
-  "betw_econ": 0.0105,
+  "betw_econ": 0.0108,
   "degree_social": 5,
-  "betw_social": 0.0105,
+  "betw_social": 0.0108,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2020,
@@ -38405,9 +38177,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0132,
+  "betw_econ": 0.0135,
   "degree_social": 5,
-  "betw_social": 0.0132,
+  "betw_social": 0.0135,
   "office_now": 0,
   "office_years": 0
  },
@@ -38597,9 +38369,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0075,
+  "betw_econ": 0.0077,
   "degree_social": 4,
-  "betw_social": 0.0075,
+  "betw_social": 0.0077,
   "office_now": 1,
   "office_years": 6
  },
@@ -38644,10 +38416,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -38680,10 +38452,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -38969,9 +38741,9 @@
   "usd_m": 198,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0057,
+  "betw_econ": 0.0059,
   "degree_social": 3,
-  "betw_social": 0.0057,
+  "betw_social": 0.0059,
   "office_now": 0,
   "office_years": 0
  },
@@ -39221,9 +38993,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.004,
+  "betw_econ": 0.0041,
   "degree_social": 2,
-  "betw_social": 0.004,
+  "betw_social": 0.0041,
   "office_now": 0,
   "office_years": 7
  },
@@ -39485,9 +39257,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0129,
+  "betw_econ": 0.0133,
   "degree_social": 4,
-  "betw_social": 0.0129,
+  "betw_social": 0.0133,
   "office_now": 0,
   "office_years": 29
  },
@@ -39513,23 +39285,11 @@
   "degree_social": 2,
   "betw_social": 0.0021,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2020,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2020,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -39549,19 +39309,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 4
- },
- {
-  "year": 2020,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 12
  },
  {
   "year": 2020,
@@ -39630,7 +39378,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -39642,7 +39390,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -39654,7 +39402,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 5
@@ -39725,9 +39473,9 @@
   "usd_m": 5900,
   "companies": 4,
   "degree_econ": 4,
-  "betw_econ": 0.0064,
+  "betw_econ": 0.0066,
   "degree_social": 4,
-  "betw_social": 0.0064,
+  "betw_social": 0.0066,
   "office_now": 0,
   "office_years": 0
  },
@@ -39737,11 +39485,11 @@
   "usd_m": 5400,
   "companies": 3,
   "degree_econ": 4,
-  "betw_econ": 0.0042,
+  "betw_econ": 0.0044,
   "degree_social": 4,
-  "betw_social": 0.0042,
+  "betw_social": 0.0044,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2021,
@@ -39749,9 +39497,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0075,
+  "betw_econ": 0.0077,
   "degree_social": 5,
-  "betw_social": 0.0075,
+  "betw_social": 0.0077,
   "office_now": 0,
   "office_years": 0
  },
@@ -39833,9 +39581,9 @@
   "usd_m": 877,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0006,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0006,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -39881,9 +39629,9 @@
   "usd_m": 650,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0032,
+  "betw_econ": 0.0033,
   "degree_social": 2,
-  "betw_social": 0.0032,
+  "betw_social": 0.0033,
   "office_now": 0,
   "office_years": 0
  },
@@ -39941,9 +39689,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0055,
+  "betw_econ": 0.0056,
   "degree_social": 4,
-  "betw_social": 0.0055,
+  "betw_social": 0.0056,
   "office_now": 0,
   "office_years": 6
  },
@@ -39988,10 +39736,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -40024,10 +39772,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -40049,9 +39797,9 @@
   "usd_m": 392,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0016,
+  "betw_econ": 0.0017,
   "degree_social": 2,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 13
  },
@@ -40193,9 +39941,9 @@
   "usd_m": 280,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0016,
+  "betw_econ": 0.0017,
   "degree_social": 3,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -40829,9 +40577,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0087,
+  "betw_econ": 0.009,
   "degree_social": 4,
-  "betw_social": 0.0087,
+  "betw_social": 0.009,
   "office_now": 0,
   "office_years": 29
  },
@@ -40853,27 +40601,15 @@
   "usd_m": null,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0016,
+  "betw_econ": 0.0017,
   "degree_social": 2,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2021,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2021,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -40893,19 +40629,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
-  "office_years": 5
- },
- {
-  "year": 2021,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2021,
@@ -40974,7 +40698,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -40986,7 +40710,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -40998,7 +40722,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 1,
   "office_years": 6
@@ -41023,7 +40747,7 @@
   "degree_econ": 3,
   "betw_econ": 0.0027,
   "degree_social": 3,
-  "betw_social": 0.0026,
+  "betw_social": 0.0027,
   "office_now": 0,
   "office_years": 0
  },
@@ -41033,11 +40757,11 @@
   "usd_m": 5400,
   "companies": 3,
   "degree_econ": 4,
-  "betw_econ": 0.0044,
+  "betw_econ": 0.0045,
   "degree_social": 4,
-  "betw_social": 0.0043,
+  "betw_social": 0.0045,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2022,
@@ -41045,9 +40769,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0077,
+  "betw_econ": 0.0079,
   "degree_social": 5,
-  "betw_social": 0.0076,
+  "betw_social": 0.0079,
   "office_now": 0,
   "office_years": 0
  },
@@ -41116,10 +40840,10 @@
   "node": "Сарсеновы",
   "usd_m": 972,
   "companies": 1,
-  "degree_econ": 4,
-  "betw_econ": 0.0007,
-  "degree_social": 4,
-  "betw_social": 0.0007,
+  "degree_econ": 3,
+  "betw_econ": 0.0003,
+  "degree_social": 3,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -41177,9 +40901,9 @@
   "usd_m": 650,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.002,
+  "betw_econ": 0.0021,
   "degree_social": 2,
-  "betw_social": 0.002,
+  "betw_social": 0.0021,
   "office_now": 0,
   "office_years": 0
  },
@@ -41237,9 +40961,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0056,
+  "betw_econ": 0.0058,
   "degree_social": 4,
-  "betw_social": 0.0056,
+  "betw_social": 0.0058,
   "office_now": 0,
   "office_years": 6
  },
@@ -41284,10 +41008,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -41320,10 +41044,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -41347,7 +41071,7 @@
   "degree_econ": 2,
   "betw_econ": 0.0017,
   "degree_social": 2,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 13
  },
@@ -41491,7 +41215,7 @@
   "degree_econ": 3,
   "betw_econ": 0.0017,
   "degree_social": 3,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -41861,9 +41585,9 @@
   "usd_m": 100,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0004,
+  "betw_econ": 0.0005,
   "degree_social": 2,
-  "betw_social": 0.0004,
+  "betw_social": 0.0005,
   "office_now": 0,
   "office_years": 7
  },
@@ -41908,9 +41632,9 @@
   "node": "Анжела Сарсенова",
   "usd_m": 249,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -42125,9 +41849,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.009,
+  "betw_econ": 0.0092,
   "degree_social": 4,
-  "betw_social": 0.0088,
+  "betw_social": 0.0092,
   "office_now": 0,
   "office_years": 29
  },
@@ -42151,25 +41875,13 @@
   "degree_econ": 2,
   "betw_econ": 0.0017,
   "degree_social": 2,
-  "betw_social": 0.0016,
+  "betw_social": 0.0017,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2022,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2022,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -42189,19 +41901,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2022,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2022,
@@ -42258,8 +41958,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -42270,8 +41970,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -42293,9 +41993,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0025,
+  "betw_econ": 0.0027,
   "degree_social": 3,
-  "betw_social": 0.0025,
+  "betw_social": 0.0027,
   "office_now": 0,
   "office_years": 0
  },
@@ -42305,11 +42005,11 @@
   "usd_m": 5400,
   "companies": 3,
   "degree_econ": 4,
-  "betw_econ": 0.0039,
+  "betw_econ": 0.004,
   "degree_social": 4,
-  "betw_social": 0.0039,
+  "betw_social": 0.004,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2023,
@@ -42317,9 +42017,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0066,
+  "betw_econ": 0.0069,
   "degree_social": 5,
-  "betw_social": 0.0066,
+  "betw_social": 0.0069,
   "office_now": 0,
   "office_years": 0
  },
@@ -42389,9 +42089,9 @@
   "usd_m": 972,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0006,
+  "betw_econ": 0.0007,
   "degree_social": 4,
-  "betw_social": 0.0006,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -42401,9 +42101,9 @@
   "usd_m": 877,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0006,
+  "betw_econ": 0.0007,
   "degree_social": 2,
-  "betw_social": 0.0006,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -42449,9 +42149,9 @@
   "usd_m": 650,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0019,
+  "betw_econ": 0.002,
   "degree_social": 2,
-  "betw_social": 0.0019,
+  "betw_social": 0.002,
   "office_now": 0,
   "office_years": 0
  },
@@ -42461,9 +42161,9 @@
   "usd_m": 615,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0008,
+  "betw_econ": 0.0009,
   "degree_social": 2,
-  "betw_social": 0.0008,
+  "betw_social": 0.0009,
   "office_now": 0,
   "office_years": 0
  },
@@ -42509,9 +42209,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.005,
+  "betw_econ": 0.0052,
   "degree_social": 4,
-  "betw_social": 0.005,
+  "betw_social": 0.0052,
   "office_now": 0,
   "office_years": 6
  },
@@ -42556,10 +42256,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -42592,10 +42292,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -43216,10 +42916,10 @@
   "node": "Досаева",
   "usd_m": 61,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0004,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -43397,9 +43097,9 @@
   "usd_m": null,
   "companies": 0,
   "degree_econ": 4,
-  "betw_econ": 0.0071,
+  "betw_econ": 0.0074,
   "degree_social": 4,
-  "betw_social": 0.0071,
+  "betw_social": 0.0074,
   "office_now": 0,
   "office_years": 29
  },
@@ -43425,23 +43125,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2023,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2023,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -43461,19 +43149,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2023,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2023,
@@ -43486,18 +43162,6 @@
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 4
- },
- {
-  "year": 2023,
-  "node": "Е. Досаев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 2,
-  "betw_social": 0.0001,
-  "office_now": 1,
-  "office_years": 8
  },
  {
   "year": 2023,
@@ -43542,7 +43206,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -43554,8 +43218,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -43589,9 +43253,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0026,
+  "betw_econ": 0.0027,
   "degree_social": 3,
-  "betw_social": 0.0026,
+  "betw_social": 0.0027,
   "office_now": 0,
   "office_years": 0
  },
@@ -43601,11 +43265,11 @@
   "usd_m": 5400,
   "companies": 3,
   "degree_econ": 4,
-  "betw_econ": 0.004,
+  "betw_econ": 0.0038,
   "degree_social": 4,
-  "betw_social": 0.004,
+  "betw_social": 0.0038,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2024,
@@ -43613,9 +43277,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0068,
+  "betw_econ": 0.0063,
   "degree_social": 5,
-  "betw_social": 0.0068,
+  "betw_social": 0.0063,
   "office_now": 0,
   "office_years": 0
  },
@@ -43649,9 +43313,9 @@
   "usd_m": 1677,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0021,
+  "betw_econ": 0.0017,
   "degree_social": 3,
-  "betw_social": 0.0021,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -43684,10 +43348,10 @@
   "node": "Сарсеновы",
   "usd_m": 972,
   "companies": 1,
-  "degree_econ": 4,
-  "betw_econ": 0.0007,
-  "degree_social": 4,
-  "betw_social": 0.0007,
+  "degree_econ": 3,
+  "betw_econ": 0.0003,
+  "degree_social": 3,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -43745,9 +43409,9 @@
   "usd_m": 650,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.002,
+  "betw_econ": 0.0021,
   "degree_social": 2,
-  "betw_social": 0.002,
+  "betw_social": 0.0021,
   "office_now": 0,
   "office_years": 0
  },
@@ -43793,9 +43457,9 @@
   "usd_m": 564,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0005,
+  "betw_econ": 0.0006,
   "degree_social": 3,
-  "betw_social": 0.0005,
+  "betw_social": 0.0006,
   "office_now": 0,
   "office_years": 0
  },
@@ -43805,9 +43469,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 4,
-  "betw_econ": 0.0051,
+  "betw_econ": 0.0049,
   "degree_social": 4,
-  "betw_social": 0.0051,
+  "betw_social": 0.0049,
   "office_now": 0,
   "office_years": 6
  },
@@ -43852,10 +43516,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -43888,10 +43552,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 2,
-  "degree_econ": 3,
-  "betw_econ": 0.0014,
-  "degree_social": 3,
-  "betw_social": 0.0014,
+  "degree_econ": 2,
+  "betw_econ": 0.0007,
+  "degree_social": 2,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -44476,9 +44140,9 @@
   "node": "Анжела Сарсенова",
   "usd_m": 249,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -44513,9 +44177,9 @@
   "usd_m": 61,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.0004,
+  "betw_econ": 0.0005,
   "degree_social": 2,
-  "betw_social": 0.0001,
+  "betw_social": 0.0005,
   "office_now": 0,
   "office_years": 0
  },
@@ -44692,24 +44356,12 @@
   "node": "Н. Назарбаев",
   "usd_m": null,
   "companies": 0,
-  "degree_econ": 4,
-  "betw_econ": 0.0073,
-  "degree_social": 4,
-  "betw_social": 0.0073,
+  "degree_econ": 3,
+  "betw_econ": 0.006,
+  "degree_social": 3,
+  "betw_social": 0.006,
   "office_now": 0,
   "office_years": 29
- },
- {
-  "year": 2024,
-  "node": "Болат Назарбаев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
  },
  {
   "year": 2024,
@@ -44721,23 +44373,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2024,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2024,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -44757,19 +44397,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2024,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2024,
@@ -44790,8 +44418,8 @@
   "companies": 0,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 1,
   "office_years": 9
  },
@@ -44838,7 +44466,7 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 2,
+  "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -44850,8 +44478,8 @@
   "companies": 1,
   "degree_econ": 1,
   "betw_econ": 0.0,
-  "degree_social": 3,
-  "betw_social": 0.0002,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -44873,9 +44501,9 @@
   "usd_m": 5900,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0035,
+  "betw_econ": 0.0036,
   "degree_social": 3,
-  "betw_social": 0.0035,
+  "betw_social": 0.0036,
   "office_now": 0,
   "office_years": 0
  },
@@ -44885,11 +44513,11 @@
   "usd_m": 5400,
   "companies": 3,
   "degree_econ": 4,
-  "betw_econ": 0.0053,
+  "betw_econ": 0.0052,
   "degree_social": 4,
-  "betw_social": 0.0053,
+  "betw_social": 0.0052,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2025,
@@ -44897,9 +44525,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 5,
-  "betw_econ": 0.0099,
+  "betw_econ": 0.0095,
   "degree_social": 5,
-  "betw_social": 0.0099,
+  "betw_social": 0.0095,
   "office_now": 0,
   "office_years": 0
  },
@@ -44933,9 +44561,9 @@
   "usd_m": 1677,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0021,
+  "betw_econ": 0.0017,
   "degree_social": 3,
-  "betw_social": 0.0021,
+  "betw_social": 0.0017,
   "office_now": 0,
   "office_years": 0
  },
@@ -44957,9 +44585,9 @@
   "usd_m": 1100,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.002,
+  "betw_econ": 0.0021,
   "degree_social": 2,
-  "betw_social": 0.002,
+  "betw_social": 0.0021,
   "office_now": 0,
   "office_years": 0
  },
@@ -44968,10 +44596,10 @@
   "node": "Сарсеновы",
   "usd_m": 972,
   "companies": 1,
-  "degree_econ": 4,
-  "betw_econ": 0.0007,
-  "degree_social": 4,
-  "betw_social": 0.0007,
+  "degree_econ": 3,
+  "betw_econ": 0.0003,
+  "degree_social": 3,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -45029,9 +44657,9 @@
   "usd_m": 650,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0026,
+  "betw_econ": 0.0027,
   "degree_social": 2,
-  "betw_social": 0.0026,
+  "betw_social": 0.0027,
   "office_now": 0,
   "office_years": 0
  },
@@ -45077,9 +44705,9 @@
   "usd_m": 564,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0066,
+  "betw_econ": 0.0064,
   "degree_social": 3,
-  "betw_social": 0.0066,
+  "betw_social": 0.0064,
   "office_now": 0,
   "office_years": 0
  },
@@ -45089,9 +44717,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0096,
+  "betw_econ": 0.0091,
   "degree_social": 3,
-  "betw_social": 0.0096,
+  "betw_social": 0.0091,
   "office_now": 0,
   "office_years": 6
  },
@@ -45136,10 +44764,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -45172,10 +44800,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 2,
-  "degree_econ": 3,
-  "betw_econ": 0.0014,
-  "degree_social": 3,
-  "betw_social": 0.0014,
+  "degree_econ": 2,
+  "betw_econ": 0.0007,
+  "degree_social": 2,
+  "betw_social": 0.0007,
   "office_now": 0,
   "office_years": 0
  },
@@ -45197,9 +44825,9 @@
   "usd_m": 392,
   "companies": 1,
   "degree_econ": 2,
-  "betw_econ": 0.002,
+  "betw_econ": 0.0019,
   "degree_social": 2,
-  "betw_social": 0.002,
+  "betw_social": 0.0019,
   "office_now": 0,
   "office_years": 13
  },
@@ -45341,9 +44969,9 @@
   "usd_m": 280,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0085,
+  "betw_econ": 0.0082,
   "degree_social": 3,
-  "betw_social": 0.0085,
+  "betw_social": 0.0082,
   "office_now": 0,
   "office_years": 0
  },
@@ -45760,9 +45388,9 @@
   "node": "Анжела Сарсенова",
   "usd_m": 249,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -45976,24 +45604,12 @@
   "node": "Н. Назарбаев",
   "usd_m": null,
   "companies": 0,
-  "degree_econ": 4,
-  "betw_econ": 0.0117,
-  "degree_social": 4,
-  "betw_social": 0.0117,
+  "degree_econ": 3,
+  "betw_econ": 0.0101,
+  "degree_social": 3,
+  "betw_social": 0.0101,
   "office_now": 0,
   "office_years": 29
- },
- {
-  "year": 2025,
-  "node": "Болат Назарбаев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
  },
  {
   "year": 2025,
@@ -46005,23 +45621,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2025,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2025,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -46041,19 +45645,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2025,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2025,
@@ -46121,9 +45713,9 @@
   "usd_m": null,
   "companies": 2,
   "degree_econ": 2,
-  "betw_econ": 0.0022,
+  "betw_econ": 0.0023,
   "degree_social": 2,
-  "betw_social": 0.0022,
+  "betw_social": 0.0023,
   "office_now": 0,
   "office_years": 0
  },
@@ -46133,9 +45725,9 @@
   "usd_m": 7800,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0009,
+  "betw_econ": 0.001,
   "degree_social": 3,
-  "betw_social": 0.0009,
+  "betw_social": 0.001,
   "office_now": 0,
   "office_years": 0
  },
@@ -46157,11 +45749,11 @@
   "usd_m": 5400,
   "companies": 5,
   "degree_econ": 6,
-  "betw_econ": 0.0078,
+  "betw_econ": 0.0074,
   "degree_social": 6,
-  "betw_social": 0.0078,
+  "betw_social": 0.0074,
   "office_now": 0,
-  "office_years": 11
+  "office_years": 13
  },
  {
   "year": 2026,
@@ -46169,9 +45761,9 @@
   "usd_m": 5400,
   "companies": 2,
   "degree_econ": 4,
-  "betw_econ": 0.0063,
+  "betw_econ": 0.0055,
   "degree_social": 4,
-  "betw_social": 0.0063,
+  "betw_social": 0.0055,
   "office_now": 0,
   "office_years": 0
  },
@@ -46205,9 +45797,9 @@
   "usd_m": 1677,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0009,
+  "betw_econ": 0.001,
   "degree_social": 3,
-  "betw_social": 0.0009,
+  "betw_social": 0.001,
   "office_now": 0,
   "office_years": 0
  },
@@ -46240,10 +45832,10 @@
   "node": "Сарсеновы",
   "usd_m": 972,
   "companies": 1,
-  "degree_econ": 4,
-  "betw_econ": 0.0006,
-  "degree_social": 4,
-  "betw_social": 0.0006,
+  "degree_econ": 3,
+  "betw_econ": 0.0003,
+  "degree_social": 3,
+  "betw_social": 0.0003,
   "office_now": 0,
   "office_years": 0
  },
@@ -46361,9 +45953,9 @@
   "usd_m": 550,
   "companies": 1,
   "degree_econ": 3,
-  "betw_econ": 0.0029,
+  "betw_econ": 0.0028,
   "degree_social": 3,
-  "betw_social": 0.0029,
+  "betw_social": 0.0028,
   "office_now": 0,
   "office_years": 6
  },
@@ -46373,9 +45965,9 @@
   "usd_m": 508,
   "companies": 3,
   "degree_econ": 3,
-  "betw_econ": 0.0009,
+  "betw_econ": 0.001,
   "degree_social": 3,
-  "betw_social": 0.0009,
+  "betw_social": 0.001,
   "office_now": 0,
   "office_years": 0
  },
@@ -46408,10 +46000,10 @@
   "node": "Татишев",
   "usd_m": 435,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0003,
-  "degree_social": 2,
-  "betw_social": 0.0003,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -46444,10 +46036,10 @@
   "node": "Ракишев",
   "usd_m": 402,
   "companies": 1,
-  "degree_econ": 2,
-  "betw_econ": 0.0001,
-  "degree_social": 2,
-  "betw_social": 0.0001,
+  "degree_econ": 1,
+  "betw_econ": 0.0,
+  "degree_social": 1,
+  "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
  },
@@ -46469,9 +46061,9 @@
   "usd_m": 392,
   "companies": 2,
   "degree_econ": 3,
-  "betw_econ": 0.0017,
+  "betw_econ": 0.0016,
   "degree_social": 3,
-  "betw_social": 0.0017,
+  "betw_social": 0.0016,
   "office_now": 0,
   "office_years": 13
  },
@@ -47032,9 +46624,9 @@
   "node": "Анжела Сарсенова",
   "usd_m": 249,
   "companies": 0,
-  "degree_econ": 1,
+  "degree_econ": 0,
   "betw_econ": 0.0,
-  "degree_social": 1,
+  "degree_social": 0,
   "betw_social": 0.0,
   "office_now": 0,
   "office_years": 0
@@ -47248,24 +46840,12 @@
   "node": "Н. Назарбаев",
   "usd_m": null,
   "companies": 0,
-  "degree_econ": 4,
-  "betw_econ": 0.0065,
-  "degree_social": 4,
-  "betw_social": 0.0065,
+  "degree_econ": 3,
+  "betw_econ": 0.0051,
+  "degree_social": 3,
+  "betw_social": 0.0051,
   "office_now": 0,
   "office_years": 29
- },
- {
-  "year": 2026,
-  "node": "Болат Назарбаев",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
  },
  {
   "year": 2026,
@@ -47277,23 +46857,11 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 0
+  "office_years": 3
  },
  {
   "year": 2026,
   "node": "Софья Сарсенова",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 0
- },
- {
-  "year": 2026,
-  "node": "Ержан Татишев",
   "usd_m": null,
   "companies": 0,
   "degree_econ": 1,
@@ -47313,19 +46881,7 @@
   "degree_social": 1,
   "betw_social": 0.0,
   "office_now": 0,
-  "office_years": 5
- },
- {
-  "year": 2026,
-  "node": "Тасмагамбетов",
-  "usd_m": null,
-  "companies": 0,
-  "degree_econ": 1,
-  "betw_econ": 0.0,
-  "degree_social": 1,
-  "betw_social": 0.0,
-  "office_now": 0,
-  "office_years": 2
+  "office_years": 13
  },
  {
   "year": 2026,

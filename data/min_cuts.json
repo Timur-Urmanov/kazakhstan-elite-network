@@ -2,7 +2,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Вл. Ким",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -10,7 +10,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Т. Кулибаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -18,7 +18,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Д. Кулибаева",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -26,7 +26,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Б. Утемуратов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -34,7 +34,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Турлов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -42,7 +42,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -50,7 +50,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -58,7 +58,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -66,7 +66,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -74,7 +74,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -82,7 +82,7 @@
  {
   "a": "Вяч. Ким",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -90,7 +90,7 @@
  {
   "a": "Вл. Ким",
   "b": "Т. Кулибаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -98,7 +98,7 @@
  {
   "a": "Вл. Ким",
   "b": "Д. Кулибаева",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -106,7 +106,7 @@
  {
   "a": "Вл. Ким",
   "b": "Б. Утемуратов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -114,7 +114,7 @@
  {
   "a": "Вл. Ким",
   "b": "Турлов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -122,7 +122,7 @@
  {
   "a": "Вл. Ким",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -130,7 +130,7 @@
  {
   "a": "Вл. Ким",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -138,7 +138,7 @@
  {
   "a": "Вл. Ким",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -146,7 +146,7 @@
  {
   "a": "Вл. Ким",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -154,7 +154,7 @@
  {
   "a": "Вл. Ким",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -162,7 +162,7 @@
  {
   "a": "Вл. Ким",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -170,7 +170,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Д. Кулибаева",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [
    "прямая связь"
@@ -180,7 +180,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Б. Утемуратов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -188,7 +188,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Турлов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -196,7 +196,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -204,7 +204,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -212,7 +212,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -220,7 +220,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -228,7 +228,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -236,7 +236,7 @@
  {
   "a": "Т. Кулибаев",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -244,7 +244,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Б. Утемуратов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -252,7 +252,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Турлов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -260,7 +260,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -268,7 +268,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -276,7 +276,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -284,7 +284,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -292,7 +292,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -300,7 +300,7 @@
  {
   "a": "Д. Кулибаева",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -308,7 +308,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Турлов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -316,7 +316,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -324,7 +324,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -332,7 +332,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -340,7 +340,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -348,7 +348,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -356,7 +356,7 @@
  {
   "a": "Б. Утемуратов",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -364,7 +364,7 @@
  {
   "a": "Турлов",
   "b": "Ибрагимовы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -372,7 +372,7 @@
  {
   "a": "Турлов",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -380,7 +380,7 @@
  {
   "a": "Турлов",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -388,7 +388,7 @@
  {
   "a": "Турлов",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -396,7 +396,7 @@
  {
   "a": "Турлов",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -404,7 +404,7 @@
  {
   "a": "Турлов",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -412,7 +412,7 @@
  {
   "a": "Ибрагимовы",
   "b": "Смагулов",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -420,7 +420,7 @@
  {
   "a": "Ибрагимовы",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -428,7 +428,7 @@
  {
   "a": "Ибрагимовы",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -436,7 +436,7 @@
  {
   "a": "Ибрагимовы",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -444,7 +444,7 @@
  {
   "a": "Ибрагимовы",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -452,7 +452,7 @@
  {
   "a": "Смагулов",
   "b": "Рахимбаев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -460,7 +460,7 @@
  {
   "a": "Смагулов",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -468,7 +468,7 @@
  {
   "a": "Смагулов",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -476,7 +476,7 @@
  {
   "a": "Смагулов",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -484,7 +484,7 @@
  {
   "a": "Рахимбаев",
   "b": "Сарсеновы",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -492,7 +492,7 @@
  {
   "a": "Рахимбаев",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -500,7 +500,7 @@
  {
   "a": "Рахимбаев",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -508,7 +508,7 @@
  {
   "a": "Сарсеновы",
   "b": "Лаврентьев",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -516,7 +516,7 @@
  {
   "a": "Сарсеновы",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false
@@ -524,7 +524,7 @@
  {
   "a": "Лаврентьев",
   "b": "Томский",
-  "mode": "attested",
+  "mode": "documented",
   "size": null,
   "cut": [],
   "connected": false

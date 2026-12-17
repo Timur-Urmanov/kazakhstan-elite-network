@@ -14,38 +14,32 @@ P = lambda v: v.ctypes.data_as(ctypes.c_void_p)
 Y0, Y1 = 1991, 2026; NY = Y1-Y0+1
 TYPE = {n: "rank" if n in W else EXTRA[n][0] for n in NAMES}
 LO = I([max(BORN.get(n,-9999)+18, FOUNDED.get(n,-9999)) if n in BORN or n in FOUNDED else -9999 for n in NAMES]); HI = I([CEASED.get(n,9999) for n in NAMES])
-PERM = PERMANENT
 KEEP = I([TYPE[n] in ("rank","person") for n in NAMES]); C.set_keep(NN,P(KEEP))
 # --- даты и непрерывность
 def pubyear(s): d = SRC[s][2][:4]; return int(d) if d.isdigit() else None
 def dating(e):
     """Год события, год, на который есть сведения, и год публикации хранятся раздельно."""
-    ev = e["start_basis"]=="event"; left = ev and e["start"]==1991
+    ev = e["start_basis"]=="event" and e["nature"]=="датированная связь"; left = ev and e["start"]==1991 and not e["event_date"]
     pubs = sorted({p for p in map(pubyear, e["sources"]) if p})
     obs = e["observed"]
-    if e["layer"] in PERM: cls = "permanent"
+    if e["nature"]!="датированная связь": cls = {"родство":"kinship","исторический факт":"fact","совпадение":"coincidence"}[e["nature"]]
+    elif e["role"]=="past": cls = "past"
+    elif e["term"]: cls = "term"
     elif e["end"] is not None and ev and not left: cls = "bounded" if e["end"]>e["start"] else "point"
     elif e["last_confirmed"]==e["start"]: cls = "point"
     else: cls = "bracketed"
     return dict(event_start=None if not ev or left else (e["event_date"] or str(e["start"])), start_earliest=e["start"] if ev and not left else None, start_latest=e["start"],
-        observed_years=obs, end_event=e["end"], end_earliest=e["end"] or e["last_confirmed"], end_latest=e["end"] or Y1, origin_date=None if not ev or left else (e["event_date"] or str(e["start"])), origin_not_later=str(e["start"]), observation_date=e["event_date"] if not ev and e["event_date"] else None, termination_date=(e["end_date"] or str(e["end"])) if e["end"] else None, published=pubs, first_published=pubs[0] if pubs else None,
+        observed_years=obs, end_event=e["end"], end_earliest=e["end"] or e["last_confirmed"], end_latest=e["end"] or Y1, origin_date=None if not ev or left else (e["event_date"] or str(e["start"])), origin_not_later=str(e["start"]) if e["nature"]=="датированная связь" else (str(e["grad_hi"]) if e.get("grad_hi") else None), origin_unknown=not ev or left, observation_date=e["event_date"] if not ev and e["event_date"] else None, termination_date=(e["end_date"] or str(e["end"])) if e["end"] else None, published=pubs, first_published=pubs[0] if pubs else None,
         continuity=cls, unobserved_years=max(0, (e["end"] or e["last_confirmed"])-e["start"]-1) if cls in ("bracketed","bounded") else 0)
 DT = [dating(e) for e in EDGES]
-def iv(i, mode):
-    """Интервал использования связи. attested: только годы со свидетельством. cumulative не имеет смысла для путей."""
-    e = EDGES[i]
-    last = e["last_confirmed"] if mode=="confirmed" else e["end"] or Y1
-    return e["start"], max(e["start"], min(last, *(CEASED.get(e[k],9999) for k in ("source","target"))))   # через умершего путь не проходит
 def select2(y, mode, layers, gap=None):
     """gap: предел расстояния (лет) до ближайшего свидетельства."""
     ids = select(y, mode, layers)
-    return ids if gap is None else [i for i in ids if EDGES[i]["layer"] in PERM or min(abs(y-o) for o in DT[i]["observed_years"])<=gap]
+    return ids if gap is None else [i for i in ids if EDGES[i]["nature"]=="родство" or EDGES[i]["term"] or min(abs(y-o) for o in DT[i]["observed_years"])<=gap]
 # --- пути во времени
-def LID(layers, mode): return [i for i in USABLE if EDGES[i]["layer"] in layers and (EDGES[i]["role"]!="past" or mode=="possible")]
-def spans(i, mode):
-    """Интервалы, когда по связи можно пройти. attested: отдельные годы со свидетельством, без интерполяции."""
-    if mode!="attested" or EDGES[i]["layer"] in PERMANENT: return [iv(i, "confirmed" if mode=="attested" else mode)]
-    top = iv(i,"confirmed")[1]; return [(y,y) for y in EDGES[i]["observed"] if y<=top] or [(EDGES[i]["start"],EDGES[i]["start"])]
+RUN = {m: [runs(e,m) for e in EDGES] for m in MODES if m!="cumulative"}
+def LID(layers, mode): return [i for i in USABLE if EDGES[i]["layer"] in layers and RUN[mode][i]]
+def spans(i, mode): return RUN[mode][i]
 def arrays(ids, mode):
     R = [(IX[EDGES[i]["source"]],IX[EDGES[i]["target"]],s,t) for i in ids for s,t in spans(i,mode)]; return tuple(I(x) for x in zip(*R))
 def reach(ids, mode, hop=0):
@@ -111,14 +105,15 @@ def ownership_pairs():
         L = sorted(o)
         for k,x in enumerate(L):
             for y in L[k+1:]:
-                best = "unknown"; yrs = None
-                c = [(max(EDGES[i]["start"],EDGES[j]["start"]), min(EDGES[i]["last_confirmed"],EDGES[j]["last_confirmed"])) for i in o[x] for j in o[y]]
-                p = [(max(EDGES[i]["start"],EDGES[j]["start"]), min(EDGES[i]["end"] or Y1,EDGES[j]["end"] or Y1)) for i in o[x] for j in o[y]]
-                d = sold.get((asset,x,y)) or sold.get((asset,y,x)); lo,hi = max(c,key=lambda t:t[1]-t[0]); pl,ph = max(p,key=lambda t:t[1]-t[0])
-                if hi>lo or (hi==lo and not d): best,yrs = "simultaneous",(lo,hi)
+                A,B = [EDGES[i] for i in o[x]],[EDGES[j] for j in o[y]]; d = sold.get((asset,x,y)) or sold.get((asset,y,x))
+                direct = sorted({v for p in A for q in B for v in set(p["observed"])&set(q["observed"])}-({int(d[:4])} if d else set()))
+                S = lambda m: [v for v in YEARS if any(active(p,v,m) for p in A) and any(active(q,v,m) for q in B)]
+                it,ps = S("interpolated"),S("possible"); it = [v for v in it if not d or v!=int(d[:4])]
+                if direct: best,yrs = "simultaneous_direct",(direct[0],direct[-1])
+                elif it: best,yrs = "simultaneous_interpolated",(it[0],it[-1])
                 elif d: best,yrs = "transfer",(int(d[:4]),int(d[:4]))
-                elif ph<pl: best,yrs = "successive",(ph,pl)
-                else: best,yrs = "undetermined",(pl,ph)
+                elif not ps: best,yrs = "successive",tuple(sorted((min(max(p["last_confirmed"] for p in A),max(q["last_confirmed"] for q in B)),max(min(p["start"] for p in A),min(q["start"] for q in B)))))
+                else: best,yrs = "undetermined",(ps[0],ps[-1])
                 rows.append(dict(asset=asset,a=x,b=y,relation=best,from_year=yrs[0],to_year=yrs[1],transfer_date=d))
     return rows
 # --- нулевые модели
@@ -167,36 +162,44 @@ def null_times(mode, scen="econ", reps=100_000, seed=21):
     ids = LID(SCEN[scen][1], mode); ls = sorted({EDGES[i]["layer"] for i in ids}); ids.sort(key=lambda i:ls.index(EDGES[i]["layer"])); a,b,S,E = arrays(ids,mode)
     g = I([ls.index(EDGES[i]["layer"]) for i in ids for _ in spans(i,mode)]); v = np.zeros(reps); C.seed(ctypes.c_uint64(seed)); C.null_times(NN,P(WV),len(a),P(a),P(b),P(S),P(E),P(g),P(LO),Y0,NY,reps,P(v))
     r = len(RANK); Q = reach(ids,mode)[:r,:r]; obs = (Q.sum()-r)/(r*(r-1)); return dict(observed=round(float(obs),4), **stat(v,obs))
-def null_school(y, mode, reps=100_000, seed=31):
-    """Случайная группа людей того же размера вместо выпускников РФМШ. Узнаёт, особенна ли школа."""
-    ids = select2(y, mode, SCEN["social"][1]); a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); out = {}
-    def one(nm, mem, s):
-        rk = [IX[n] for n in mem if n in W]; x = I(list(a)+rk); z = I(list(b)+[IX["РФМШ"]]*len(rk)); obs = C.share1(NN,P(WV),TT,len(x),P(x),P(z)); po = I([i for i in range(len(RANK)) if LO[i]<=y]); v = np.zeros(reps)
-        C.seed(ctypes.c_uint64(seed+s)); C.null_group(NN,P(WV),TT,len(a),P(a),P(b),IX["РФМШ"],len(rk),len(po),P(po),reps,P(v)); out[nm] = dict(observed=round(obs,4), members_in_ranking=len(rk), **stat(v,obs))
-    sch = [e for e in EDGES if e["layer"]=="edu" and e["target"]=="РФМШ"]
-    one("all_graduates", [e["source"] for e in sch], 0); one("class_of_1986", [e["source"] for e in sch if e["role"]=="cohort:1986"], 1); return out
+def facts(y, layers):
+    """Исторические факты учёбы к году y у живых людей. Это модельный общий узел, а не действующая связь."""
+    return [i for i in USABLE if EDGES[i]["layer"] in layers and EDGES[i]["start"]<=y and y<=CEASED.get(EDGES[i]["source"],9999)]
+def INST():
+    """Каждое учреждение отдельно; факультет входит в свой университет."""
+    d = {}
+    for i in USABLE:
+        e = EDGES[i]
+        if e["layer"] in STUDY_LAYERS: d.setdefault("КазГУ" if e["target"]=="Биофак КазГУ" else e["target"],[]).append(i)
+    return d
+def null_institutions(y, mode, reps=100_000, seed=31):
+    """Каждое учреждение сравнивается со случайной группой участников рейтинга такого же размера."""
+    ids = select2(y, mode, SCEN["social"][1]); a = [IX[EDGES[i]["source"]] for i in ids]; b = [IX[EDGES[i]["target"]] for i in ids]; out = []; po = I([i for i in range(len(RANK)) if LO[i]<=y]); ok = set(facts(y,STUDY_LAYERS)); base = C.share1(NN,P(WV),TT,len(a),P(I(a)),P(I(b)))
+    for s,(t,es) in enumerate(sorted(INST().items())):
+        rk = sorted({IX[EDGES[i]["source"]] for i in es if i in ok and EDGES[i]["source"] in W})
+        if len(rk)<2: out.append(dict(year=y,mode=mode,institution=t,type=EXTRA[t][0] if t in EXTRA else "school",members_in_ranking=len(rk),testable=False)); continue
+        x = I(a+rk); z = I(b+[IX[t]]*len(rk)); obs = C.share1(NN,P(WV),TT,len(x),P(x),P(z)); v = np.zeros(reps); C.seed(ctypes.c_uint64(seed+s))
+        C.null_group(NN,P(WV),TT,len(a),P(I(a)),P(I(b)),IX[t],len(rk),len(po),P(po),reps,P(v)); out.append(dict(year=y,mode=mode,institution=t,members_in_ranking=len(rk),testable=True,base=round(base,4),observed=round(obs,4),**stat(v,obs)))
+    return out
 def hidden_links(y, mode, reps=100_000):
     ids = select2(y, mode, SCEN["econ"][1]); a,b,*_ = block_arrays(ids); po = I(range(len(RANK))); R = []
     for h in (0,5,10,15,20,30,40): v = np.zeros(reps); C.seed(ctypes.c_uint64(41+h)); C.add_random(NN,P(WV),TT,len(a),P(a),P(b),h,len(po),P(po),reps,P(v)); R.append(dict(added=h, mean=round(float(v.mean()),4), lo=round(float(np.quantile(v,.025)),4), hi=round(float(np.quantile(v,.975)),4), above_half=round(float((v>.5).mean()),4)))
     return R
 def dates_mc(reps=100_000, scen="econ"):
-    ids = LID(SCEN[scen][1], "confirmed"); a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); sl,sh,el,eh = [],[],[],[]
+    ids = LID(SCEN[scen][1], "interpolated"); a = I([IX[EDGES[i]["source"]] for i in ids]); b = I([IX[EDGES[i]["target"]] for i in ids]); sl,sh,el,eh = [],[],[],[]
     for i in ids:
         e,d = EDGES[i],DT[i]; lo = max([1991]+[int(LO[IX[e[k]]]) for k in ("source","target")]); one = e["layer"] in EVENTS
         s = e["start"]; sl.append(s if e["start_basis"]=="event" or one else min(lo,s)); sh.append(s); el.append(e["last_confirmed"]); eh.append(e["last_confirmed"] if one else d["end_latest"])
     v = np.zeros((reps,NY), np.float32); C.seed(ctypes.c_uint64(51)); C.dates_mc(NN,P(WV),TT,len(ids),P(a),P(b),P(I(sl)),P(I(sh)),P(I(el)),P(I(eh)),Y0,NY,reps,P(v))
     return [dict(year=Y0+t, mean=round(float(v[:,t].mean()),4), lo=round(float(np.quantile(v[:,t],.05)),4), hi=round(float(np.quantile(v[:,t],.95)),4)) for t in range(NY)]
 # --- школы, объединения, крупные институты
-GROUPS = {"РФМШ":("edu","РФМШ"),"Прочие учебные заведения":("edu",None),"Фонд 1999":("alumni","Фонд выпускников РФМШ"),"Эндаумент 2017":("alumni","Эндаумент РФМШ"),"Попечительский совет":("alumni","Попечительский совет РФМШ"),"IQanat":("alumni","IQanat")}
 def institutions(y, mode):
-    base = select2(y, mode, SCEN["social"][1]); allx = select2(y, mode, {"edu","alumni"}); f = lambda x: round(top_share(pairs(base+x)),4)
-    ed = [i for i in allx if EDGES[i]["layer"]=="edu"]; al = [i for i in allx if EDGES[i]["layer"]=="alumni"]; co = {}
-    for i in ed:
-        r = EDGES[i]["role"]
-        if r.startswith("cohort:1"): co.setdefault(r,[]).append(EDGES[i]["source"])
-    cp = [(a,b) for g in co.values() for k,a in enumerate(g) for b in g[k+1:]]
-    out = dict(year=y, mode=mode, base=f([]), schools=f(ed), associations=f(al), both=f(allx), same_year_graduates=round(top_share(pairs(base)+cp),4))
-    for k,(l,t) in GROUPS.items(): out[k] = f([i for i in allx if EDGES[i]["layer"]==l and (EDGES[i]["target"]==t if t else EDGES[i]["target"]!="РФМШ")])
+    """Модель: что будет, если считать учреждение общим узлом. Школа и каждый вуз считаются отдельно и не суммируются."""
+    base = pairs(select2(y, mode, SCEN["social"][1])); ok = set(facts(y,STUDY_LAYERS)); f = lambda x: round(top_share(base+x),4); out = dict(year=y, mode=mode, base=f([]))
+    out["школа"] = {t: f(pairs([i for i in es if i in ok])) for t,es in INST().items() if t=="РФМШ"}
+    out["вуз"] = {t: f(pairs([i for i in es if i in ok])) for t,es in sorted(INST().items()) if t!="РФМШ"}
+    out["параллель"] = f(pairs([i for i in USABLE if EDGES[i]["layer"]=="parallel" and alive(EDGES[i],y)]))
+    al = [i for i in USABLE if EDGES[i]["layer"]=="alumni" and active(EDGES[i],y,"possible")]; out["объединения"] = {t: f(pairs([i for i in al if EDGES[i]["target"]==t])) for t in sorted({EDGES[i]["target"] for i in al})}
     return out
 def hub_attack(y, mode, scen="state", k=10, reps=2000):
     """Последовательное удаление институтов с наибольшим числом связей и случайных институтов."""
@@ -209,7 +212,7 @@ def hub_attack(y, mode, scen="state", k=10, reps=2000):
     return rows
 def intermediaries():
     """Люди вне рейтинга 2026: сколько направленных пар участников рейтинга теряют путь без них."""
-    r = len(RANK); out = []; res = {}; MS = ("attested","confirmed","possible")
+    r = len(RANK); out = []; res = {}; MS = ("documented","interpolated","possible")
     for scen in ("econ","school"):
         base = {m: int(reach(LID(SCEN[scen][1],m),m)[:r,:r].sum()) for m in MS}; al = [i for i in USABLE if EDGES[i]["layer"] in SCEN[scen][1]]; bs = int(static(al)[:r,:r].sum())
         for n in EXTRA:
@@ -217,7 +220,7 @@ def intermediaries():
             f = lambda ids: [i for i in ids if n not in (EDGES[i]["source"],EDGES[i]["target"])]
             res.setdefault(n,{})[scen] = [base[m]-int(reach(f(LID(SCEN[scen][1],m)),m)[:r,:r].sum()) for m in MS]+[bs-int(static(f(al))[:r,:r].sum())]
     for n,v in res.items():
-        E = [e for e in EDGES if n in (e["source"],e["target"]) and e["role"]!="excluded" and not e["derived"]]; D = [e for e in E if e["layer"] not in ("kin","edu")]
-        out.append(dict(node=n, note=EXTRA[n][1], links=len(E), layers=sorted({e["layer"] for e in E}), first_year=min((e["start"] for e in D), default=None), last_attested=max((e["last_confirmed"] for e in D), default=None), office_orgs=len({e["target"] for e in E if e["layer"]=="office"}), primary_links=sum(any(SRC[s][3]=="primary" for s in e["sources"]) for e in E),
-            pairs_lost_attested=v["econ"][0], pairs_lost_confirmed=v["econ"][1], pairs_lost_possible=v["econ"][2], pairs_lost_accumulated=v["econ"][3], pairs_lost_attested_with_school=v["school"][0]))
-    return sorted(out, key=lambda x:(-x["pairs_lost_attested"],-x["pairs_lost_confirmed"],-x["pairs_lost_possible"]))
+        E = [e for e in EDGES if n in (e["source"],e["target"]) and e["role"]!="excluded" and not e["derived"]]; D = [e for e in E if e["nature"]=="датированная связь"]
+        out.append(dict(node=n, note=EXTRA[n][1], links=len(E), layers=sorted({e["layer"] for e in E}), first_year=min((e["start"] for e in D), default=None), last_documented=max((e["last_confirmed"] for e in D), default=None), office_orgs=len({e["target"] for e in E if e["layer"]=="office"}), primary_links=sum(any(SRC[s][3]=="primary" for s in e["sources"]) for e in E),
+            pairs_lost_documented=v["econ"][0], pairs_lost_interpolated=v["econ"][1], pairs_lost_possible=v["econ"][2], pairs_lost_accumulated=v["econ"][3], pairs_lost_documented_with_school=v["school"][0]))
+    return sorted(out, key=lambda x:(-x["pairs_lost_documented"],-x["pairs_lost_interpolated"],-x["pairs_lost_possible"]))

@@ -1,0 +1,18 @@
+{
+ "continuity": {
+  "permanent": 63,
+  "bounded": 104,
+  "bracketed": 102,
+  "point": 141
+ },
+ "start_event": 211,
+ "start_unknown": 199,
+ "end_event": 192,
+ "end_unknown": 89,
+ "lag_median": 1,
+ "lag_over_5": 91,
+ "lag_known": 292,
+ "publishers_1": 251,
+ "publishers_2": 118,
+ "unobserved_link_years": 1478
+}

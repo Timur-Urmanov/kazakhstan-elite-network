@@ -1,0 +1,121 @@
+﻿node,in_2026,mode,mean_betweenness,articulation_years,active_years,paths_lost
+Н. Назарбаев,False,attested,23.08,36,36,123
+Д. Кулибаева,True,attested,13.54,36,36,40
+Д. Назарбаева,True,attested,9.44,36,36,54
+Т. Кулибаев,True,attested,7.71,7,36,132
+Сатыбалды,False,attested,2.69,5,36,33
+Сарсеновы,True,attested,1.92,36,36,53
+Ракишев,True,attested,1.36,5,14,16
+Н. Алиев,True,attested,1.33,2,36,18
+Есенов,True,attested,1.07,6,19,45
+Абулгазины,True,attested,0.92,6,36,0
+Я. Цхай,True,attested,0.75,2,36,6
+Болат Назарбаев,False,attested,0.75,2,36,25
+А. Есім,True,attested,0.61,15,36,0
+Вяч. Ким,True,attested,0.49,2,13,0
+Софья Сарсенова,False,attested,0.44,1,36,0
+Ержан Татишев,False,attested,0.33,5,36,9
+Б. Утемуратов,True,attested,0.31,2,36,15
+Вл. Ким,True,attested,0.25,2,9,69
+Ибрагимовы,True,attested,0.25,1,5,9
+Артыкбаев,True,attested,0.25,1,3,46
+Ю. Цхай,True,attested,0.22,5,36,3
+Татишев,True,attested,0.22,3,36,6
+Джуманбаев,True,attested,0.14,2,2,0
+Жусупова,False,attested,0.14,1,6,0
+Досаева,True,attested,0.11,2,4,0
+Клебанов,True,attested,0.08,1,4,38
+Огай,True,attested,0.08,1,5,21
+Турлов,True,attested,0.06,1,2,2
+Карибжанов,True,attested,0.03,1,3,0
+Новачук,True,attested,0.03,0,4,0
+Смагулов,True,attested,0.0,0,3,3
+Рахимбаев,True,attested,0.0,0,4,4
+Лаврентьев,True,attested,0.0,0,4,0
+Байсеитов,True,attested,0.0,0,2,0
+Идрисов,True,attested,0.0,0,5,0
+Муталип,True,attested,0.0,0,1,0
+С. Кан,True,attested,0.0,0,6,0
+Сейтжановы,True,attested,0.0,0,2,0
+Итемгенов,True,attested,0.0,0,1,0
+Аблазимов,True,attested,0.0,0,5,0
+Н. Назарбаев,False,confirmed,52.41,36,36,105
+Д. Кулибаева,True,confirmed,35.08,35,36,34
+Д. Назарбаева,True,confirmed,25.0,36,36,66
+Т. Кулибаев,True,confirmed,19.51,20,36,148
+Сатыбалды,False,confirmed,18.49,8,36,49
+Вл. Ким,True,confirmed,6.53,13,32,95
+Вяч. Ким,True,confirmed,6.43,8,25,2
+Абулгазины,True,confirmed,4.69,13,36,0
+Н. Алиев,True,confirmed,4.39,6,36,30
+Ю. Цхай,True,confirmed,4.36,15,36,10
+Болат Назарбаев,False,confirmed,4.22,5,36,19
+Огай,True,confirmed,3.58,6,11,32
+Сарсеновы,True,confirmed,3.31,36,36,55
+Есенов,True,confirmed,3.18,18,19,61
+Клебанов,True,confirmed,2.89,1,20,46
+Ракишев,True,confirmed,2.76,12,14,16
+Ибрагимовы,True,confirmed,2.26,13,33,10
+Я. Цхай,True,confirmed,1.73,2,36,12
+Джуманбаев,True,confirmed,1.58,7,7,0
+С. Кан,True,confirmed,1.39,8,20,0
+Ержан Татишев,False,confirmed,1.36,12,36,9
+А. Есім,True,confirmed,1.33,15,36,0
+Н. Каппаров,False,confirmed,1.08,10,22,0
+Софья Сарсенова,False,confirmed,0.78,6,36,0
+Б. Утемуратов,True,confirmed,0.72,12,36,17
+Татишев,True,confirmed,0.64,8,36,6
+Рахимбаев,True,confirmed,0.58,2,32,12
+Каниев,False,confirmed,0.56,1,25,12
+Досаева,True,confirmed,0.53,4,4,0
+Артыкбаев,True,confirmed,0.53,2,3,45
+Лаврентьев,True,confirmed,0.5,3,14,54
+Нуриева,False,confirmed,0.47,3,5,0
+Субханбердин,False,confirmed,0.42,0,25,0
+Жусупова,False,confirmed,0.42,0,15,0
+Турлов,True,confirmed,0.06,1,2,3
+Карибжанов,True,confirmed,0.06,1,32,0
+Абдрахманов,False,confirmed,0.03,1,33,6
+Идрисов,True,confirmed,0.03,0,6,0
+Новачук,True,confirmed,0.03,0,22,0
+Аблазимов,True,confirmed,0.03,0,6,0
+Т. Кулибаев,True,possible,334.13,32,36,207
+Н. Назарбаев,False,possible,221.52,36,36,108
+Д. Кулибаева,True,possible,217.51,34,36,28
+Смагулов,True,possible,119.16,12,34,52
+Д. Назарбаева,True,possible,86.14,36,36,62
+Джуманбаев,True,possible,79.75,7,7,16
+Огай,True,possible,65.92,6,11,9
+Вл. Ким,True,possible,55.97,13,32,73
+Сатыбалды,False,possible,53.72,6,36,0
+Болат Назарбаев,False,possible,47.89,11,36,14
+Я. Цхай,True,possible,46.02,8,36,132
+Ю. Цхай,True,possible,43.19,18,36,131
+Есенов,True,possible,42.88,18,19,36
+Татишев,True,possible,33.17,19,36,122
+Вяч. Ким,True,possible,21.81,8,25,0
+Н. Алиев,True,possible,19.08,6,36,0
+Лаврентьев,True,possible,18.97,6,14,182
+Ракишев,True,possible,17.56,12,14,26
+Абулгазины,True,possible,15.42,14,36,0
+Гарбер,True,possible,14.99,1,28,0
+А. Есім,True,possible,13.33,15,36,0
+Чукин,False,possible,10.22,4,23,39
+Субханбердин,False,possible,8.42,0,36,0
+Жусупова,False,possible,8.42,0,36,0
+Алшинбаев,False,possible,7.47,0,36,0
+Клебанов,True,possible,6.56,1,20,58
+Идрисов,True,possible,5.01,0,14,0
+Аблазимов,True,possible,5.01,0,14,0
+Сарсеновы,True,possible,4.78,36,36,69
+Ибрагимовы,True,possible,4.29,5,33,14
+Б. Утемуратов,True,possible,4.0,12,36,0
+Рахимбаев,True,possible,3.75,7,32,80
+Арм. Байтасов,True,possible,3.25,1,6,125
+С. Кан,True,possible,2.97,14,20,0
+Ержан Татишев,False,possible,2.72,12,36,7
+Каниев,False,possible,2.25,2,30,48
+Софья Сарсенова,False,possible,2.11,6,36,0
+Артыкбаев,True,possible,1.94,2,3,0
+Турлов,True,possible,1.14,1,2,80
+Н. Каппаров,False,possible,1.08,10,22,0

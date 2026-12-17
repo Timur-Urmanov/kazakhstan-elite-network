@@ -2,19 +2,19 @@
  {
   "factor": "log состояния 2013",
   "n": 50,
-  "stayed": 26,
-  "mean_stayed": 5.91,
-  "mean_left": 5.5,
-  "difference": 0.408,
-  "p_two_sided": 0.1107
+  "stayed": 23,
+  "mean_stayed": 6.05,
+  "mean_left": 5.42,
+  "difference": 0.636,
+  "p_two_sided": 0.0119
  },
  {
   "factor": "возраст в 2013",
   "n": 47,
-  "stayed": 25,
-  "mean_stayed": 47.0,
-  "mean_left": 46.5,
-  "difference": 0.5,
-  "p_two_sided": 0.8483
+  "stayed": 22,
+  "mean_stayed": 47.27,
+  "mean_left": 46.32,
+  "difference": 0.953,
+  "p_two_sided": 0.7003
  }
 ]

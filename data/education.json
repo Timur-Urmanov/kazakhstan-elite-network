@@ -2,11 +2,12 @@
  "rows": [
   {
    "institution": "КазГУ",
+   "kind": "вуз",
+   "named_in_registry": 9,
    "ranking_2026": 4,
    "ever_forbes": 8,
-   "in_registry": 9,
+   "held_office": 3,
    "officials_2017": "свыше 100",
-   "graduates_known": null,
    "names": [
     "Бекшенов",
     "Боранбаев",
@@ -17,22 +18,103 @@
     "Сарсеновы",
     "Смагулов",
     "Субханбердин"
-   ],
-   "break_even_graduates": 16000
+   ]
+  },
+  {
+   "institution": "МГУ",
+   "kind": "вуз",
+   "named_in_registry": 3,
+   "ranking_2026": 2,
+   "ever_forbes": 3,
+   "held_office": 2,
+   "officials_2017": "7",
+   "names": [
+    "Д. Назарбаева",
+    "Субханбердин",
+    "Т. Кулибаев"
+   ]
+  },
+  {
+   "institution": "Нархоз",
+   "kind": "вуз",
+   "named_in_registry": 4,
+   "ranking_2026": 2,
+   "ever_forbes": 3,
+   "held_office": 2,
+   "officials_2017": "35",
+   "names": [
+    "Б. Утемуратов",
+    "Жамаубаев",
+    "Нуриева",
+    "Ракишев"
+   ]
+  },
+  {
+   "institution": "ЦИСИ",
+   "kind": "вуз",
+   "named_in_registry": 3,
+   "ranking_2026": 3,
+   "ever_forbes": 3,
+   "held_office": 0,
+   "officials_2017": "не указано",
+   "names": [
+    "Исабаев",
+    "Омаров",
+    "Рахимбаев"
+   ]
+  },
+  {
+   "institution": "ААСИ",
+   "kind": "вуз",
+   "named_in_registry": 1,
+   "ranking_2026": 1,
+   "ever_forbes": 1,
+   "held_office": 0,
+   "officials_2017": "не указано",
+   "names": [
+    "Вл. Ким"
+   ]
+  },
+  {
+   "institution": "КазПТИ",
+   "kind": "вуз",
+   "named_in_registry": 2,
+   "ranking_2026": 1,
+   "ever_forbes": 1,
+   "held_office": 0,
+   "officials_2017": "11",
+   "names": [
+    "Абдрахманов",
+    "Сарсеновы"
+   ]
+  },
+  {
+   "institution": "Энергоинститут",
+   "kind": "вуз",
+   "named_in_registry": 1,
+   "ranking_2026": 0,
+   "ever_forbes": 1,
+   "held_office": 1,
+   "officials_2017": "не указано",
+   "names": [
+    "Е. Досаев"
+   ]
   },
   {
    "institution": "РФМШ",
+   "kind": "школа",
+   "named_in_registry": 19,
    "ranking_2026": 3,
    "ever_forbes": 6,
-   "in_registry": 16,
+   "held_office": 8,
    "officials_2017": "не указано",
-   "graduates_known": 12000,
    "names": [
     "Абдрахманов",
     "Абулгазины",
     "Ахсамбиев",
     "Волож",
     "Вяч. Ким",
+    "Джакишев",
     "Е. Досаев",
     "Еренчинов",
     "Жунусов",
@@ -42,93 +124,102 @@
     "Масимов",
     "Н. Каппаров",
     "Сагадиев",
+    "Сегалович",
+    "Солодченко",
     "Султанов",
     "Т. Кулибаев"
-   ],
-   "break_even_graduates": null
+   ]
+  }
+ ],
+ "rfmsh_by_year": [
+  {
+   "year": "1980",
+   "names": [
+    "Джакишев"
+   ]
   },
   {
-   "institution": "МГУ",
-   "ranking_2026": 2,
-   "ever_forbes": 3,
-   "in_registry": 3,
-   "officials_2017": "7",
-   "graduates_known": null,
+   "year": "1981",
    "names": [
-    "Д. Назарбаева",
-    "Субханбердин",
+    "Волож",
+    "Сегалович"
+   ]
+  },
+  {
+   "year": "1982",
+   "names": [
+    "Масимов",
+    "Солодченко"
+   ]
+  },
+  {
+   "year": "1983",
+   "names": [
+    "Кожамжаров",
     "Т. Кулибаев"
-   ],
-   "break_even_graduates": 8000
+   ]
   },
   {
-   "institution": "Нархоз",
-   "ranking_2026": 2,
-   "ever_forbes": 3,
-   "in_registry": 4,
-   "officials_2017": "35",
-   "graduates_known": null,
+   "year": "1986",
    "names": [
-    "Б. Утемуратов",
-    "Жамаубаев",
-    "Нуриева",
-    "Ракишев"
-   ],
-   "break_even_graduates": 8000
+    "Абулгазины",
+    "Вяч. Ким",
+    "Келимбетов"
+   ]
   },
   {
-   "institution": "ЦИСИ",
-   "ranking_2026": 3,
-   "ever_forbes": 3,
-   "in_registry": 3,
-   "officials_2017": "не указано",
-   "graduates_known": null,
+   "year": "1987",
    "names": [
-    "Исабаев",
-    "Омаров",
-    "Рахимбаев"
-   ],
-   "break_even_graduates": 12000
+    "Е. Досаев",
+    "Каниев",
+    "Н. Каппаров"
+   ]
   },
   {
-   "institution": "ААСИ",
-   "ranking_2026": 1,
-   "ever_forbes": 1,
-   "in_registry": 1,
-   "officials_2017": "не указано",
-   "graduates_known": null,
+   "year": "1988",
    "names": [
-    "Вл. Ким"
-   ],
-   "break_even_graduates": 4000
+    "Султанов"
+   ]
   },
   {
-   "institution": "КазПТИ",
-   "ranking_2026": 1,
-   "ever_forbes": 1,
-   "in_registry": 2,
-   "officials_2017": "11",
-   "graduates_known": null,
+   "year": "год неизвестен",
    "names": [
     "Абдрахманов",
-    "Сарсеновы"
-   ],
-   "break_even_graduates": 4000
+    "Ахсамбиев",
+    "Еренчинов",
+    "Жунусов",
+    "Сагадиев"
+   ]
+  }
+ ],
+ "graduates_claims": [
+  {
+   "institution": "РФМШ",
+   "count": "более 6 000",
+   "as_of": "2006, 34 года школе",
+   "source": "FMU"
   },
   {
-   "institution": "Энергоинститут",
-   "ranking_2026": 0,
-   "ever_forbes": 1,
-   "in_registry": 1,
-   "officials_2017": "не указано",
-   "graduates_known": null,
-   "names": [
-    "Е. Досаев"
-   ],
-   "break_even_graduates": null
+   "institution": "РФМШ",
+   "count": "около 6 000 в базе",
+   "as_of": "2011",
+   "source": "AZT11"
+  },
+  {
+   "institution": "РФМШ",
+   "count": "свыше 7 000",
+   "as_of": "2016, 44 года школе",
+   "source": "EH16"
+  },
+  {
+   "institution": "РФМШ",
+   "count": "более 12 000",
+   "as_of": "2026",
+   "source": "BBK29"
   }
  ],
  "ranking_nodes_with_known_education": 20,
  "ranking_nodes": 93,
- "rfmsh_rate_per_10000_lower_bound": 2.5
+ "rate": null,
+ "rate_note": "Доля не вычисляется: неизвестны полный числитель (образование известно не у всех) и выпуск по годам, а общие числа источников расходятся по темпу роста."
 }

@@ -9,12 +9,16 @@ PEOPLE = RANK+[n for n in EXTRA if EXTRA[n][0]=="person"]
 E_ = [EDGES[i] for i in USABLE]
 # --- 1. смена состава рейтинга
 def turnover():
-    Y = sorted(PANEL); top = {y: list(PANEL[y])[:50] for y in Y}; can = lambda s: {SUCCESSOR.get(n,n) for n in s}; rows = []
-    for a,b in combinations(Y,2):
-        A,B = can(top[a]),can(top[b]); Bf = can(PANEL[b]); wa = {SUCCESSOR.get(k,k):v[0] for k,v in PANEL[a].items()}; wb = {SUCCESSOR.get(k,k):v[0] for k,v in PANEL[b].items()}; S = sorted(A&Bf)
-        rows.append(dict(start=a,end=b,years=b-a,stayed_top50=len(A&B),stayed_any=len(S),left=len(A-Bf),new_in_top50=len(B-A),annual_exit_rate=round(1-(len(S)/len(A))**(1/(b-a)),4),top10_stayed_top10=len(can(top[a][:10])&can(top[b][:10])),spearman=round(spear([wa[n] for n in S],[wb[n] for n in S]),3),
-            capital_start_of_stayers=round(sum(wa[n] for n in S)/sum(wa[n] for n in A),3),capital_end_of_stayers=round(sum(wb[n] for n in S if n in B)/sum(wb[n] for n in B),3)))
+    """Одинаковая глубина с обеих сторон. Попадание первых N одного года в первые N другого."""
+    Y = sorted(PANEL); rows = []; can = lambda s: [SUCCESSOR.get(n,n) for n in s]
+    for k in (10,20,30,50):
+        for a,b in combinations(Y,2):
+            A,B = can(list(PANEL[a])[:k]),can(list(PANEL[b])[:k]); S = sorted(set(A)&set(B)); wa = {SUCCESSOR.get(x,x):v[0] for x,v in PANEL[a].items()}; wb = {SUCCESSOR.get(x,x):v[0] for x,v in PANEL[b].items()}
+            rows.append(dict(depth=k,start=a,end=b,years=b-a,stayed=len(S),left=k-len(S),stayed_share=round(len(S)/k,3),annual_exit_rate=round(1-(len(S)/k)**(1/(b-a)),4),spearman=round(spear([wa[n] for n in S],[wb[n] for n in S]),3) if len(S)>3 else None,capital_start_of_stayers=round(sum(wa[n] for n in S)/sum(wa[n] for n in A),3),capital_end_of_stayers=round(sum(wb[n] for n in S)/sum(wb[n] for n in B),3)))
     return rows
+def extended_presence():
+    """Отдельно: кто из первых 50 прежнего года есть в расширенном списке 2026 года (75 строк)."""
+    can = lambda s: {SUCCESSOR.get(n,n) for n in s}; return [dict(start=y,in_top50_2026=len(can(list(PANEL[y])[:50])&can(list(PANEL[2026])[:50])),in_extended_75_2026=len(can(list(PANEL[y])[:50])&can(PANEL[2026])),note="разная глубина, для сравнения темпа обновления не подходит") for y in (2013,2020,2021)]
 def ranks(v):
     o = sorted(range(len(v)), key=lambda i:v[i]); r=[0]*len(v); i=0
     while i<len(v):
@@ -26,7 +30,7 @@ def ranks(v):
 def spear(a,b): return float(np.corrcoef(ranks(a),ranks(b))[0,1])
 def exit_tests(reps=100_000):
     """Связано ли сохранение в рейтинге 2013→2026 с размером состояния, возрастом, отраслью. Перестановочный тест."""
-    rng = np.random.default_rng(3); out = []; names = list(PANEL[2013]); fin = {SUCCESSOR.get(n,n) for n in PANEL[2026]}; st = np.array([SUCCESSOR.get(n,n) in fin for n in names])
+    rng = np.random.default_rng(3); out = []; names = list(PANEL[2013]); fin = {SUCCESSOR.get(n,n) for n in list(PANEL[2026])[:50]}; st = np.array([SUCCESSOR.get(n,n) in fin for n in names])
     for nm,v in (("log состояния 2013", [math.log(PANEL[2013][n][0]) for n in names]),("возраст в 2013", [PANEL[2013][n][1] for n in names])):
         ok = np.array([x is not None for x in v]); x = np.array([q for q in v if q is not None],float); s = st[ok]; d = x[s].mean()-x[~s].mean(); o = np.array([x[p[:s.sum()]].mean()-x[p[s.sum():]].mean() for p in (rng.permutation(len(x)) for _ in range(reps//5))])
         out.append(dict(factor=nm,n=int(ok.sum()),stayed=int(s.sum()),mean_stayed=round(float(x[s].mean()),2),mean_left=round(float(x[~s].mean()),2),difference=round(float(d),3),p_two_sided=round(float((np.sum(np.abs(o)>=abs(d)-1e-12)+1)/(len(o)+1)),4)))
@@ -59,7 +63,7 @@ def generations():
 # --- 3. четыре вида ресурсов, без общей суммы
 RK = {"Президент":5,"Премьер-министр":4,"Вице-премьер":4,"Руководитель":2}
 def admin(n):
-    L = [e for e in E_ if e["source"]==n and e["layer"]=="office"]; yrs=set()
+    L = [e for e in E_ if e["source"]==n and e["layer"]=="office" and e["role"]!="excluded"]; yrs=set()
     for e in L:
         if e["role"]!="past": yrs |= set(range(e["start"],(e["end"] or e["last_confirmed"])+1))
     def lv(e):
@@ -76,7 +80,7 @@ def resources():
         pr = [e for e in mine if e["layer"]=="priv"]; tr = [t for t in TRANSFERS if n in (t[1],t[2]) and ({t[1],t[2]}&{"Минфин","Самрук-Қазына","КазМунайГаз"})]
         via = [e for e in E_ if e["layer"]=="aid" and e["source"] in own]
         out.append(dict(node=n,in_2026=n in W,econ_usd_m_2026=W.get(n),econ_peak_listed=max([PANEL[y][n][0] for y in PANEL if n in PANEL[y]],default=None),econ_assets=len(own),
-            social_kin=len({x for e in mine if e["layer"] in ("kin","marriage") for x in (e["source"],e["target"])}-{n}),social_friends=len({x for e in mine if e["layer"] in ("classmate","friend") for x in (e["source"],e["target"])}-{n}),social_groups=len({e["target"] for e in mine if e["layer"] in ("alumni","edu")}),
+            social_kin=len({x for e in mine if e["layer"] in ("kin","marriage") for x in (e["source"],e["target"])}-{n}),social_friends=len({x for e in mine if e["layer"] in ("klass","group","friend") for x in (e["source"],e["target"])}-{n}),social_groups=len({e["target"] for e in mine if e["layer"] in ("alumni","school","univ","faculty")}),
             admin_years=a["years"],admin_orgs=a["organisations"],admin_level=a["top_level"],state_privatisation=len(pr),state_transfers=len(tr),state_orders=sum(e["layer"]=="procure" for e in mine),state_aid_direct=sum(e["layer"]=="aid" for e in mine),state_aid_to_own_assets=len(via)))
     return out
 def resource_overlap(R):
@@ -103,34 +107,43 @@ def min_cuts(mode, y=2026, k=12, scen="econ"):
         if G.has_edge(a,b) or not nx.has_path(G,a,b): rows.append(dict(a=a,b=b,mode=mode,size=None,cut=["прямая связь"] if G.has_edge(a,b) else [],connected=G.has_edge(a,b))); continue
         c = nx.minimum_node_cut(G,a,b); rows.append(dict(a=a,b=b,mode=mode,size=len(c),cut=sorted(c),connected=True))
     return rows
+def removal(pr, n):
+    """Сравнение на одном наборе: состояния всех, кроме n. До удаления n ещё соединяет, но его деньги не считаются."""
+    own = W.get(n,0); T = TOTAL-own; w = dict(W); w[n] = 0 if n in W else w.get(n,0); w = {k:v for k,v in w.items() if k in W}
+    sb,cb = comps(pr,w); pa = [p for p in pr if n not in p]; sa,ca = comps(pa,w)
+    def ordered(pp): G = nx.Graph(); G.add_nodes_from(RANK); G.add_edges_from(pp); return sum((k:=sum(x in W and x!=n for x in c))*(k-1) for c in nx.connected_components(G))
+    return dict(node=n,in_2026=n in W,excluded_usd_m=own,remaining_usd_m=T,share_before=round(max(sb.values())/T,4),share_after=round(max(sa.values())/T,4),connectivity_loss=round((max(sb.values())-max(sa.values()))/T,4),pairs_before=ordered(pr),pairs_after=ordered(pa))
 def person_removal(mode, y, scen="econ", k=12):
-    """По одному и последовательно: сколько доли теряют остальные (состояние самого человека вычтено)."""
-    pr = pairs(select(y,mode,SCEN[scen][1])); base = top_share(pr); one=[]
-    for n in PEOPLE:
-        if any(n in p for p in pr):
-            s,_ = comps([p for p in pr if n not in p]); own = W.get(n,0); one.append(dict(node=n,in_2026=n in W,share_after=round(max(v for v in s.values())/TOTAL,4),loss=round(base-max(s.values())/TOTAL,4),own_share=round(own/TOTAL,4)))
-    one.sort(key=lambda x:-(x["loss"]-min(x["own_share"],x["loss"]))); G = nx.Graph(); G.add_edges_from(pr); seq=[dict(removed=0,node=None,share=round(base,4))]
+    pr = pairs(select(y,mode,SCEN[scen][1])); P_ = [n for n in PEOPLE if any(n in p for p in pr)]; one = sorted((removal(pr,n) for n in P_),key=lambda x:(-x["connectivity_loss"],-(x["pairs_before"]-x["pairs_after"])))
+    G = nx.Graph(); G.add_edges_from(pr); seq=[]; gone=[]
     for j in range(1,k+1):
-        b = nx.betweenness_centrality(G); c = [n for n in G if n in PEOPLE]
+        c = [n for n in G if n in PEOPLE]
         if not c: break
-        n = max(c,key=lambda x:(b[x],x)); G.remove_node(n); seq.append(dict(removed=j,node=n,in_2026=n in W,share=round(top_share(list(G.edges())),4)))
-    return dict(year=y,mode=mode,base=round(base,4),single=[dict(x,loss_of_others=round(x["loss"]-min(x["own_share"],x["loss"]),4)) for x in one[:15]],sequence=seq)
+        b = nx.betweenness_centrality(G); n = max(c,key=lambda x:(b[x],x)); gone.append(n); G.remove_node(n); T = TOTAL-sum(W.get(x,0) for x in gone); w = {x:(0 if x in gone else v) for x,v in W.items()}
+        seq.append(dict(removed=j,node=n,in_2026=n in W,excluded_total_usd_m=TOTAL-T,share_before=round(max(comps(pr,w)[0].values())/T,4),share_after=round(max(comps(list(G.edges()),w)[0].values())/T,4)))
+    return dict(year=y,mode=mode,base=round(top_share(pr),4),single=one[:15],sequence=seq)
 # --- 5. сценарии пропущенных связей
+def universe(y): return [n for n in PEOPLE if LO[IX[n]]<=y<=HI[IX[n]]]
 def missing_pools(y):
-    live = [n for n in PEOPLE if LO[IX[n]]<=y<=HI[IX[n]]]; S = {k:set() for k in ("образование","отрасль","работодатель","деловое сообщество")}; add = lambda k,g: S[k].update(tuple(sorted(p)) for p in combinations(sorted(set(g)&set(live)),2))
-    for t in {e["target"] for e in E_ if e["layer"]=="edu"}: add("образование",[e["source"] for e in E_ if e["layer"]=="edu" and e["target"]==t])
+    """Все сценарии — подмножества одного множества пар живых людей реестра."""
+    live = set(universe(y)); S = {k:set() for k in ("школа","вуз","отрасль","работодатель","деловое сообщество")}; add = lambda k,g: S[k].update(tuple(sorted(p)) for p in combinations(sorted(set(g)&live),2))
+    for t,es in INST().items(): add("школа" if t=="РФМШ" else "вуз",[EDGES[i]["source"] for i in es])
     for s in set(SECTOR.values())-{"div"}: add("отрасль",[n for n in SECTOR if SECTOR[n]==s])
     for t in {e["target"] for e in E_ if e["layer"] in ("office","mgmt","career")}: add("работодатель",[e["source"] for e in E_ if e["layer"] in ("office","mgmt","career") and e["target"]==t and e["start"]<=y])
     G = nx.Graph(); G.add_edges_from(pairs([i for i in USABLE if EDGES[i]["layer"] in SCEN["econ"][1] and EDGES[i]["start"]<=y]))
     for n in live:
-        if n in G:
-            d = nx.single_source_shortest_path_length(G,n,4); S["деловое сообщество"].update(tuple(sorted((n,m))) for m,k in d.items() if m!=n and m in live)
-    S["случайно"] = {tuple(sorted(p)) for p in combinations([n for n in live if n in W],2)}; return S
+        if n in G: S["деловое сообщество"].update(tuple(sorted((n,m))) for m,k in nx.single_source_shortest_path_length(G,n,4).items() if m!=n and m in live)
+    S["без условия"] = {tuple(sorted(p)) for p in combinations(sorted(live),2)}; return S
 def missing_scenarios(y, mode, reps=100_000):
-    pr = pairs(select(y,mode,SCEN["econ"][1])); have = {tuple(sorted(p)) for p in pr}; a = I([IX[p[0]] for p in pr]); b = I([IX[p[1]] for p in pr]); out=[]
-    for s,(k,pool) in enumerate(sorted(missing_pools(y).items())):
-        pool = sorted(pool-have); u = I([IX[p[0]] for p in pool]); v = I([IX[p[1]] for p in pool]); full = round(top_share(pr+pool),4)
-        for h in (5,10,20,40): x = np.zeros(reps); C.seed(ctypes.c_uint64(61+s*10+h)); C.add_pairs(NN,P(WV),TT,len(a),P(a),P(b),h,len(pool),P(u),P(v),reps,P(x)); out.append(dict(year=y,mode=mode,scenario=k,possible_pairs=len(pool),added=min(h,len(pool)),base=round(top_share(pr),4),mean=round(float(x.mean()),4),lo=round(float(np.quantile(x,.025)),4),hi=round(float(np.quantile(x,.975)),4),above_half=round(float((x>.5).mean()),4),if_all_true=full))
+    pr = pairs(select(y,mode,SCEN["econ"][1])); have = {tuple(sorted(p)) for p in pr}; a = I([IX[p[0]] for p in pr]); b = I([IX[p[1]] for p in pr]); out=[]; kinds = {"все пары":lambda p:True,"оба в рейтинге 2026":lambda p:p[0] in W and p[1] in W,"через человека вне рейтинга":lambda p:(p[0] in W)!=(p[1] in W)}
+    for s,(k,full) in enumerate(sorted(missing_pools(y).items())):
+        for r,(kn,f) in enumerate(kinds.items()):
+            pool = sorted(p for p in full-have if f(p))
+            if not pool: continue
+            u = I([IX[p[0]] for p in pool]); v = I([IX[p[1]] for p in pool]); al = round(top_share(pr+pool),4)
+            for h in (5,10,20,40):
+                if len(pool)<h: continue
+                x = np.zeros(reps); C.seed(ctypes.c_uint64(61+s*100+r*10+h)); C.add_pairs(NN,P(WV),TT,len(a),P(a),P(b),h,len(pool),P(u),P(v),reps,P(x)); out.append(dict(year=y,mode=mode,scenario=k,endpoints=kn,possible_pairs=len(pool),added=h,base=round(top_share(pr),4),mean=round(float(x.mean()),4),lo=round(float(np.quantile(x,.025)),4),hi=round(float(np.quantile(x,.975)),4),above_half=round(float((x>.5).mean()),4),if_all_true=al))
     return out
 def publisher_dropout(y=2026):
     """Замена оценки Чао: что будет, если исключить целого издателя."""
@@ -140,22 +153,22 @@ def publisher_dropout(y=2026):
     out=[]
     for p,ids in pub.items():
         lost = {i for i in ids if {SRC[s][1] for s in EDGES[i]["sources"]}=={p}}
-        if lost: out.append(dict(publisher=p,links_only_here=len(lost),**{m: round(top_share(pairs([i for i in select(y,m,SCEN["econ"][1]) if i not in lost])),4) for m in ("attested","possible","cumulative")}))
+        if lost: out.append(dict(publisher=p,links_only_here=len(lost),**{m: round(top_share(pairs([i for i in select(y,m,SCEN["econ"][1]) if i not in lost])),4) for m in ("documented","possible","cumulative")}))
     return sorted(out,key=lambda x:-x["links_only_here"])
-# --- 6. образование и мобильность
+# --- 6. образование
 def education():
-    ever = {SUCCESSOR.get(n,n) for y in PANEL for n in PANEL[y]}|set(W); kn = {e["source"] for e in E_ if e["layer"]=="edu"}|{x[0] for x in EDU_OTHER}; rows=[]
-    pol = {"КазГУ":(100,"свыше 100"),"Нархоз":(35,"35"),"КазПТИ":(11,"11"),"МГУ":(7,"7")}
-    for t in sorted({e["target"] for e in E_ if e["layer"]=="edu"}-{"Биофак КазГУ"}):
-        m = sorted({e["source"] for e in E_ if e["layer"]=="edu" and (e["target"]==t or (t=="КазГУ" and e["target"]=="Биофак КазГУ"))}); w26=[n for n in m if n in W]
-        rows.append(dict(institution=t,ranking_2026=len(w26),ever_forbes=len([n for n in m if any(n in PANEL[y] for y in PANEL) or n in W]),in_registry=len(m),officials_2017=pol.get(t,(None,"не указано"))[1],graduates_known=12000 if t=="РФМШ" else None,names=m))
-    r = next(x for x in rows if x["institution"]=="РФМШ"); rate = r["ranking_2026"]/12000
-    for x in rows: x["break_even_graduates"] = round(x["ranking_2026"]/rate) if x["institution"]!="РФМШ" and x["ranking_2026"] else None
-    return dict(rows=sorted(rows,key=lambda x:-x["ever_forbes"]),ranking_nodes_with_known_education=len([n for n in W if n in kn]),ranking_nodes=len(W),rfmsh_rate_per_10000_lower_bound=round(rate*1e4,2))
+    ever = {n for y in PANEL for n in PANEL[y]}|set(W); kn = {e["source"] for e in E_ if e["layer"] in STUDY_LAYERS}|{x[0] for x in EDU_OTHER}; rows=[]; off = {e["source"] for e in E_ if e["layer"]=="office"}
+    pol = {"КазГУ":"свыше 100","Нархоз":"35","КазПТИ":"11","МГУ":"7"}
+    for t,es in sorted(INST().items()):
+        m = sorted({EDGES[i]["source"] for i in es}); rows.append(dict(institution=t,kind="школа" if t=="РФМШ" else "вуз",named_in_registry=len(m),ranking_2026=len([n for n in m if n in W]),ever_forbes=len([n for n in m if n in ever]),held_office=len([n for n in m if n in off]),officials_2017=pol.get(t,"не указано"),names=m))
+    cls = {}
+    for i in INST()["РФМШ"]:
+        e = EDGES[i]; cls.setdefault(str(e["study_to"]) if e["study_to"] else "год неизвестен",[]).append(e["source"])
+    return dict(rows=sorted(rows,key=lambda x:(x["kind"],-x["ever_forbes"])),rfmsh_by_year=[dict(year=k,names=sorted(v)) for k,v in sorted(cls.items())],graduates_claims=[dict(institution="РФМШ",count="более 6 000",as_of="2006, 34 года школе",source="FMU"),dict(institution="РФМШ",count="около 6 000 в базе",as_of="2011",source="AZT11"),dict(institution="РФМШ",count="свыше 7 000",as_of="2016, 44 года школе",source="EH16"),dict(institution="РФМШ",count="более 12 000",as_of="2026",source="BBK29")],ranking_nodes_with_known_education=len([n for n in W if n in kn]),ranking_nodes=len(W),rate=None,rate_note="Доля не вычисляется: неизвестны полный числитель (образование известно не у всех) и выпуск по годам, а общие числа источников расходятся по темпу роста.")
 DATA_NEEDS = [
  ("Происхождение родителей","не найдено","Нет ни для одного списка. Биографии называют место рождения, но не профессию и доход родителей."),
  ("Образование участников рейтинга","частично","Известно у 20 из 93 узлов, и чаще у тех, о ком больше пишут."),
- ("Число выпускников по учреждению и году","почти нет","Для РФМШ известен только общий итог: более 12 000 человек."),
+ ("Число выпускников по учреждению и году","почти нет","Для РФМШ есть четыре общих числа за разные годы, выпуска по годам нет."),
  ("Сравнимая группа людей вне элиты","нет","В реестре только элита и посредники. Без остальных людей вероятность попасть в элиту вычислить нельзя."),
  ("Связи людей вне элиты","нет","По той же причине эффект связей на шанс войти в элиту не оценивается."),
  ("Мобильность населения по образованию","существует, не загружено","Всемирный банк использует для Казахстана опрос LiTS 2016 года; есть раунды 2010 и 2022–2023 годов. Микроданные и значения по Казахстану получить не удалось."),

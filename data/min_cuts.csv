@@ -1,70 +1,70 @@
 ﻿a,b,mode,size,cut,connected
-Вяч. Ким,Вл. Ким,attested,,,False
-Вяч. Ким,Т. Кулибаев,attested,,,False
-Вяч. Ким,Д. Кулибаева,attested,,,False
-Вяч. Ким,Б. Утемуратов,attested,,,False
-Вяч. Ким,Турлов,attested,,,False
-Вяч. Ким,Ибрагимовы,attested,,,False
-Вяч. Ким,Смагулов,attested,,,False
-Вяч. Ким,Рахимбаев,attested,,,False
-Вяч. Ким,Сарсеновы,attested,,,False
-Вяч. Ким,Лаврентьев,attested,,,False
-Вяч. Ким,Томский,attested,,,False
-Вл. Ким,Т. Кулибаев,attested,,,False
-Вл. Ким,Д. Кулибаева,attested,,,False
-Вл. Ким,Б. Утемуратов,attested,,,False
-Вл. Ким,Турлов,attested,,,False
-Вл. Ким,Ибрагимовы,attested,,,False
-Вл. Ким,Смагулов,attested,,,False
-Вл. Ким,Рахимбаев,attested,,,False
-Вл. Ким,Сарсеновы,attested,,,False
-Вл. Ким,Лаврентьев,attested,,,False
-Вл. Ким,Томский,attested,,,False
-Т. Кулибаев,Д. Кулибаева,attested,,прямая связь,True
-Т. Кулибаев,Б. Утемуратов,attested,,,False
-Т. Кулибаев,Турлов,attested,,,False
-Т. Кулибаев,Ибрагимовы,attested,,,False
-Т. Кулибаев,Смагулов,attested,,,False
-Т. Кулибаев,Рахимбаев,attested,,,False
-Т. Кулибаев,Сарсеновы,attested,,,False
-Т. Кулибаев,Лаврентьев,attested,,,False
-Т. Кулибаев,Томский,attested,,,False
-Д. Кулибаева,Б. Утемуратов,attested,,,False
-Д. Кулибаева,Турлов,attested,,,False
-Д. Кулибаева,Ибрагимовы,attested,,,False
-Д. Кулибаева,Смагулов,attested,,,False
-Д. Кулибаева,Рахимбаев,attested,,,False
-Д. Кулибаева,Сарсеновы,attested,,,False
-Д. Кулибаева,Лаврентьев,attested,,,False
-Д. Кулибаева,Томский,attested,,,False
-Б. Утемуратов,Турлов,attested,,,False
-Б. Утемуратов,Ибрагимовы,attested,,,False
-Б. Утемуратов,Смагулов,attested,,,False
-Б. Утемуратов,Рахимбаев,attested,,,False
-Б. Утемуратов,Сарсеновы,attested,,,False
-Б. Утемуратов,Лаврентьев,attested,,,False
-Б. Утемуратов,Томский,attested,,,False
-Турлов,Ибрагимовы,attested,,,False
-Турлов,Смагулов,attested,,,False
-Турлов,Рахимбаев,attested,,,False
-Турлов,Сарсеновы,attested,,,False
-Турлов,Лаврентьев,attested,,,False
-Турлов,Томский,attested,,,False
-Ибрагимовы,Смагулов,attested,,,False
-Ибрагимовы,Рахимбаев,attested,,,False
-Ибрагимовы,Сарсеновы,attested,,,False
-Ибрагимовы,Лаврентьев,attested,,,False
-Ибрагимовы,Томский,attested,,,False
-Смагулов,Рахимбаев,attested,,,False
-Смагулов,Сарсеновы,attested,,,False
-Смагулов,Лаврентьев,attested,,,False
-Смагулов,Томский,attested,,,False
-Рахимбаев,Сарсеновы,attested,,,False
-Рахимбаев,Лаврентьев,attested,,,False
-Рахимбаев,Томский,attested,,,False
-Сарсеновы,Лаврентьев,attested,,,False
-Сарсеновы,Томский,attested,,,False
-Лаврентьев,Томский,attested,,,False
+Вяч. Ким,Вл. Ким,documented,,,False
+Вяч. Ким,Т. Кулибаев,documented,,,False
+Вяч. Ким,Д. Кулибаева,documented,,,False
+Вяч. Ким,Б. Утемуратов,documented,,,False
+Вяч. Ким,Турлов,documented,,,False
+Вяч. Ким,Ибрагимовы,documented,,,False
+Вяч. Ким,Смагулов,documented,,,False
+Вяч. Ким,Рахимбаев,documented,,,False
+Вяч. Ким,Сарсеновы,documented,,,False
+Вяч. Ким,Лаврентьев,documented,,,False
+Вяч. Ким,Томский,documented,,,False
+Вл. Ким,Т. Кулибаев,documented,,,False
+Вл. Ким,Д. Кулибаева,documented,,,False
+Вл. Ким,Б. Утемуратов,documented,,,False
+Вл. Ким,Турлов,documented,,,False
+Вл. Ким,Ибрагимовы,documented,,,False
+Вл. Ким,Смагулов,documented,,,False
+Вл. Ким,Рахимбаев,documented,,,False
+Вл. Ким,Сарсеновы,documented,,,False
+Вл. Ким,Лаврентьев,documented,,,False
+Вл. Ким,Томский,documented,,,False
+Т. Кулибаев,Д. Кулибаева,documented,,прямая связь,True
+Т. Кулибаев,Б. Утемуратов,documented,,,False
+Т. Кулибаев,Турлов,documented,,,False
+Т. Кулибаев,Ибрагимовы,documented,,,False
+Т. Кулибаев,Смагулов,documented,,,False
+Т. Кулибаев,Рахимбаев,documented,,,False
+Т. Кулибаев,Сарсеновы,documented,,,False
+Т. Кулибаев,Лаврентьев,documented,,,False
+Т. Кулибаев,Томский,documented,,,False
+Д. Кулибаева,Б. Утемуратов,documented,,,False
+Д. Кулибаева,Турлов,documented,,,False
+Д. Кулибаева,Ибрагимовы,documented,,,False
+Д. Кулибаева,Смагулов,documented,,,False
+Д. Кулибаева,Рахимбаев,documented,,,False
+Д. Кулибаева,Сарсеновы,documented,,,False
+Д. Кулибаева,Лаврентьев,documented,,,False
+Д. Кулибаева,Томский,documented,,,False
+Б. Утемуратов,Турлов,documented,,,False
+Б. Утемуратов,Ибрагимовы,documented,,,False
+Б. Утемуратов,Смагулов,documented,,,False
+Б. Утемуратов,Рахимбаев,documented,,,False
+Б. Утемуратов,Сарсеновы,documented,,,False
+Б. Утемуратов,Лаврентьев,documented,,,False
+Б. Утемуратов,Томский,documented,,,False
+Турлов,Ибрагимовы,documented,,,False
+Турлов,Смагулов,documented,,,False
+Турлов,Рахимбаев,documented,,,False
+Турлов,Сарсеновы,documented,,,False
+Турлов,Лаврентьев,documented,,,False
+Турлов,Томский,documented,,,False
+Ибрагимовы,Смагулов,documented,,,False
+Ибрагимовы,Рахимбаев,documented,,,False
+Ибрагимовы,Сарсеновы,documented,,,False
+Ибрагимовы,Лаврентьев,documented,,,False
+Ибрагимовы,Томский,documented,,,False
+Смагулов,Рахимбаев,documented,,,False
+Смагулов,Сарсеновы,documented,,,False
+Смагулов,Лаврентьев,documented,,,False
+Смагулов,Томский,documented,,,False
+Рахимбаев,Сарсеновы,documented,,,False
+Рахимбаев,Лаврентьев,documented,,,False
+Рахимбаев,Томский,documented,,,False
+Сарсеновы,Лаврентьев,documented,,,False
+Сарсеновы,Томский,documented,,,False
+Лаврентьев,Томский,documented,,,False
 Вяч. Ким,Вл. Ким,possible,,,False
 Вяч. Ким,Т. Кулибаев,possible,,,False
 Вяч. Ким,Д. Кулибаева,possible,,,False

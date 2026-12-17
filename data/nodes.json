@@ -2598,5 +2598,305 @@
   "wealth_year": null,
   "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
   "note": ""
+ },
+ {
+  "id": "N261",
+  "label": "Терещенко",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 1991–1994"
+ },
+ {
+  "id": "N262",
+  "label": "Кажегельдин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 1994–1997"
+ },
+ {
+  "id": "N263",
+  "label": "Балгимбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава «Казахойла», премьер-министр 1997–1999"
+ },
+ {
+  "id": "N264",
+  "label": "Токаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 1999–2002, президент с 2019"
+ },
+ {
+  "id": "N265",
+  "label": "Д. Ахметов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 2003–2007"
+ },
+ {
+  "id": "N266",
+  "label": "С. Ахметов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 2012–2014"
+ },
+ {
+  "id": "N267",
+  "label": "Сагинтаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 2016–2019"
+ },
+ {
+  "id": "N268",
+  "label": "Мамин",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 2019–2022"
+ },
+ {
+  "id": "N269",
+  "label": "Смаилов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр 2022–2024"
+ },
+ {
+  "id": "N270",
+  "label": "Бектенов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "премьер-министр с 2024"
+ },
+ {
+  "id": "N271",
+  "label": "Байназаров",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 1992–1993"
+ },
+ {
+  "id": "N272",
+  "label": "Дамитов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 1998–1999"
+ },
+ {
+  "id": "N273",
+  "label": "Марченко",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 1999–2004 и 2009–2013"
+ },
+ {
+  "id": "N274",
+  "label": "Сайденов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 2004–2009"
+ },
+ {
+  "id": "N275",
+  "label": "Акишев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 2015–2019"
+ },
+ {
+  "id": "N276",
+  "label": "Пирматов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка 2022–2023"
+ },
+ {
+  "id": "N277",
+  "label": "Т.М. Сулейменов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "глава Нацбанка с 2023"
+ },
+ {
+  "id": "N278",
+  "label": "Абдикадиров",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 1990–1992"
+ },
+ {
+  "id": "N279",
+  "label": "Дербисов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 1992–1994"
+ },
+ {
+  "id": "N280",
+  "label": "Есенбаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 1999–2002"
+ },
+ {
+  "id": "N281",
+  "label": "Дунаев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 2004–2006"
+ },
+ {
+  "id": "N282",
+  "label": "Коржова",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 2006–2007"
+ },
+ {
+  "id": "N283",
+  "label": "Жамишев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов 2007–2013"
+ },
+ {
+  "id": "N284",
+  "label": "Такиев",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "министр финансов с 2024"
+ },
+ {
+  "id": "N285",
+  "label": "Солодченко",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "бывший глава БТА Банка"
+ },
+ {
+  "id": "N286",
+  "label": "Сегалович",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "сооснователь Яндекса"
+ },
+ {
+  "id": "N287",
+  "label": "Нуркадилов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "аким Алматы 1992–1994"
+ },
+ {
+  "id": "N288",
+  "label": "Кулмаханов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "аким Алматы 1994–1997"
+ },
+ {
+  "id": "N289",
+  "label": "Храпунов",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "аким Алматы 1997–2004"
+ },
+ {
+  "id": "N290",
+  "label": "Д. Сатыбалды",
+  "type": "person",
+  "in_ranking": false,
+  "wealth_usd_m": null,
+  "wealth_year": null,
+  "wealth_basis": "состояние неизвестно или неприменимо, в суммы не входит",
+  "note": "аким Алматы с 2025"
  }
 ]

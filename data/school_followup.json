@@ -1,0 +1,1141 @@
+{
+ "summary": {
+  "РФМШ, одна параллель": {
+   "pairs": 9,
+   "with_business_or_service": 4,
+   "with_association": 4
+  },
+  "РФМШ, разные годы": {
+   "pairs": 82,
+   "with_business_or_service": 4,
+   "with_association": 20
+  },
+  "РФМШ, год неизвестен": {
+   "pairs": 80,
+   "with_business_or_service": 0,
+   "with_association": 31
+  },
+  "КазГУ, все пары": {
+   "pairs": 36,
+   "with_business_or_service": 2,
+   "with_association": 0
+  }
+ },
+ "pairs": [
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Абулгазины",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Ахсамбиев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Волож",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Вяч. Ким",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Е. Досаев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абдрахманов",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Ахсамбиев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Волож",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Вяч. Ким",
+   "same_year": true,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Е. Досаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Келимбетов",
+   "same_year": true,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 2010,
+     "what": "Самрук-Қазына: сроки пересекаются"
+    }
+   ],
+   "business_or_service": true,
+   "association": false
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Масимов",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2021,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Абулгазины",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 2004,
+     "what": "КазМунайГаз: сроки пересекаются"
+    },
+    {
+     "kind": "служба",
+     "year": 2010,
+     "what": "Самрук-Қазына: сроки пересекаются"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "совместный актив",
+     "year": 2018,
+     "what": "ADD Invest"
+    },
+    {
+     "kind": "объединение",
+     "year": 2021,
+     "what": "Попечительский совет РФМШ"
+    },
+    {
+     "kind": "совместный актив",
+     "year": 2026,
+     "what": "Viled"
+    }
+   ],
+   "business_or_service": true,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Волож",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Вяч. Ким",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Е. Досаев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Ахсамбиев",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Вяч. Ким",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Е. Досаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Волож",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Е. Досаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Масимов",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Вяч. Ким",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Е. Досаев",
+   "b": "Еренчинов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Е. Досаев",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Е. Досаев",
+   "b": "Каниев",
+   "same_year": true,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "совместный актив",
+     "year": 2006,
+     "what": "Lancaster Group"
+    },
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": true,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Е. Досаев",
+   "b": "Н. Каппаров",
+   "same_year": true,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 1994,
+     "what": "Акцепт: сроки пересекаются"
+    },
+    {
+     "kind": "совместный актив",
+     "year": 2006,
+     "what": "Lancaster Group"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": true,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Е. Досаев",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Еренчинов",
+   "b": "Жунусов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Еренчинов",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Еренчинов",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Жунусов",
+   "b": "Каниев",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Жунусов",
+   "b": "Н. Каппаров",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 1999,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Каниев",
+   "b": "Масимов",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Каниев",
+   "b": "Н. Каппаров",
+   "same_year": true,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "совместный актив",
+     "year": 2003,
+     "what": "Lancaster Group"
+    },
+    {
+     "kind": "объединение",
+     "year": 2025,
+     "what": "Фонд выпускников РФМШ"
+    }
+   ],
+   "business_or_service": true,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Каниев",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "объединение",
+     "year": 2017,
+     "what": "Эндаумент РФМШ"
+    },
+    {
+     "kind": "объединение",
+     "year": 2026,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": false,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Келимбетов",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 2008,
+     "what": "Самрук-Қазына: сроки пересекаются"
+    }
+   ],
+   "business_or_service": true,
+   "association": false
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Масимов",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 1995,
+     "what": "АТФ Банк: сроки пересекаются"
+    },
+    {
+     "kind": "объединение",
+     "year": 2016,
+     "what": "Попечительский совет РФМШ"
+    }
+   ],
+   "business_or_service": true,
+   "association": true
+  },
+  {
+   "institution": "РФМШ",
+   "a": "Н. Каппаров",
+   "b": "Т. Кулибаев",
+   "same_year": false,
+   "years_known": true,
+   "traces": [
+    {
+     "kind": "служба",
+     "year": 1998,
+     "what": "Казахойл: сроки пересекаются"
+    },
+    {
+     "kind": "служба",
+     "year": 2000,
+     "what": "КазТрансОйл: сроки пересекаются"
+    }
+   ],
+   "business_or_service": true,
+   "association": false
+  },
+  {
+   "institution": "КазГУ",
+   "a": "Д. Назарбаева",
+   "b": "Сарсеновы",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "совместный актив",
+     "year": 2016,
+     "what": "Нурбанк"
+    }
+   ],
+   "business_or_service": true,
+   "association": false
+  },
+  {
+   "institution": "КазГУ",
+   "a": "Ержан Татишев",
+   "b": "Смагулов",
+   "same_year": false,
+   "years_known": false,
+   "traces": [
+    {
+     "kind": "совместный актив",
+     "year": 1993,
+     "what": "Астана-Холдинг"
+    }
+   ],
+   "business_or_service": true,
+   "association": false
+  }
+ ]
+}

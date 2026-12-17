@@ -3,33 +3,43 @@
   "id": "E223",
   "a": "Т. Кулибаев",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Выпуск 1983 года",
+  "study_from": null,
+  "study_to": 1983,
+  "grad_lo": 1983,
+  "grad_hi": 1983,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2016
+   2006,
+   2015
   ],
   "source_ids": [
    "OLKUL",
-   "FSCH"
+   "YV15",
+   "FMU"
   ]
  },
  {
   "id": "E224",
   "a": "Вяч. Ким",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Выпуск 1986 года",
+  "study_from": null,
+  "study_to": 1986,
+  "grad_lo": 1986,
+  "grad_hi": 1986,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2016,
@@ -44,124 +54,148 @@
   "id": "E225",
   "a": "Абулгазины",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
-  "fact": "Данияр Абулгазин: выпуск 1986 года",
+  "nature": "исторический факт",
+  "fact": "Данияр Абулгазин: Выпуск 1986 года",
+  "study_from": null,
+  "study_to": 1986,
+  "grad_lo": 1986,
+  "grad_hi": 1986,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2013,
-   2014,
    2016
   ],
   "source_ids": [
    "INF13",
-   "FSCH",
-   "APG"
+   "FSCH"
   ]
  },
  {
   "id": "E226",
   "a": "Масимов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
-  "fact": "Выпускник, год не подтверждён",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1982 года",
+  "study_from": null,
+  "study_to": 1982,
+  "grad_lo": 1982,
+  "grad_hi": 1982,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2014,
+   2011,
+   2015,
    2016
   ],
   "source_ids": [
-   "FSCH",
-   "APG"
+   "AZT11",
+   "EH16",
+   "YV15"
   ]
  },
  {
   "id": "E227",
   "a": "Н. Каппаров",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Выпуск 1987 года",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": 1987,
+  "grad_hi": 1987,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2016,
-   2022
+   2006,
+   2015,
+   2016
   ],
   "source_ids": [
-   "FSCH",
-   "VLDO"
+   "YV15",
+   "FMU",
+   "FSCH"
   ]
  },
  {
   "id": "E228",
   "a": "Е. Досаев",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Выпуск 1987 года",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": 1987,
+  "grad_hi": 1987,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2015,
+   2006,
    2016,
    2025
   ],
   "source_ids": [
    "LANS",
-   "RATK",
-   "FSCH"
+   "EH16",
+   "FMU"
   ]
  },
  {
   "id": "E229",
   "a": "Каниев",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Выпуск 1987 года",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": 1987,
+  "grad_hi": 1987,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2015,
-   2016,
-   2025
+   2025,
+   2026
   ],
   "source_ids": [
    "LANS",
-   "RATK",
-   "FSCH"
+   "BBK29"
   ]
  },
  {
   "id": "E230",
   "a": "Абдрахманов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Поступил в 1978 году",
+  "study_from": 1978,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1980,
+  "study_basis": "раньше поступления в вуз, который окончен в 1985 году",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2014,
@@ -178,14 +212,18 @@
   "id": "E231",
   "a": "Н. Каппаров",
   "b": "Е. Досаев",
-  "type": "группа или класс, названы источником",
+  "type": "один класс, назван источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы одноклассниками",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2015
-  ],
-  "termination_date": "2015",
+  "observed_years": [],
+  "termination_date": null,
   "published": [
    2022
   ],
@@ -198,14 +236,18 @@
   "id": "E232",
   "a": "Н. Каппаров",
   "b": "Каниев",
-  "type": "группа или класс, названы источником",
+  "type": "один класс, назван источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы одноклассниками",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2015
-  ],
-  "termination_date": "2015",
+  "observed_years": [],
+  "termination_date": null,
   "published": [
    2022
   ],
@@ -218,13 +260,17 @@
   "id": "E233",
   "a": "Е. Досаев",
   "b": "Каниев",
-  "type": "группа или класс, названы источником",
+  "type": "один класс, назван источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы одноклассниками",
+  "study_from": null,
+  "study_to": 1987,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2022
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2022
@@ -240,12 +286,16 @@
   "b": "Пак",
   "type": "дружба, названа источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы школьными друзьями",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2015
-  ],
-  "termination_date": "2015",
+  "observed_years": [],
+  "termination_date": null,
   "published": [
    2024
   ],
@@ -260,11 +310,15 @@
   "b": "Пак",
   "type": "дружба, названа источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы школьными друзьями",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2024
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -280,11 +334,15 @@
   "b": "Пак",
   "type": "дружба, названа источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Названы школьными друзьями",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2024
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -298,13 +356,17 @@
   "id": "E237",
   "a": "Рахимбаев",
   "b": "Исабаев",
-  "type": "группа или класс, названы источником",
+  "type": "учебная группа или курс, названы источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Одна специальность, подружились на первом курсе",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2017
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -317,13 +379,17 @@
   "id": "E238",
   "a": "Рахимбаев",
   "b": "Омаров",
-  "type": "группа или класс, названы источником",
+  "type": "учебная группа или курс, названы источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Одна специальность, подружились на первом курсе",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2017
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -336,13 +402,17 @@
   "id": "E239",
   "a": "Исабаев",
   "b": "Омаров",
-  "type": "группа или класс, названы источником",
+  "type": "учебная группа или курс, названы источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Одна специальность, подружились на первом курсе",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2017
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -355,13 +425,17 @@
   "id": "E240",
   "a": "Рахимбаев",
   "b": "ЦИСИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Студент, специальность «инженер-механик»",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": 1993,
+  "grad_hi": 1998,
+  "study_basis": "начало по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -374,13 +448,17 @@
   "id": "E241",
   "a": "Исабаев",
   "b": "ЦИСИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Студент, специальность «инженер-механик»",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": 1994,
+  "grad_hi": 1999,
+  "study_basis": "начало по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -393,13 +471,17 @@
   "id": "E242",
   "a": "Омаров",
   "b": "ЦИСИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Студент, специальность «инженер-механик»",
+  "study_from": 1990,
+  "study_to": null,
+  "grad_lo": 1994,
+  "grad_hi": 1999,
+  "study_basis": "начало по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2017
@@ -412,13 +494,17 @@
   "id": "E243",
   "a": "Смагулов",
   "b": "Биофак КазГУ",
-  "type": "учебное заведение",
+  "type": "факультет, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Первые шаги в бизнесе на факультете",
+  "study_from": null,
+  "study_to": 1990,
+  "grad_lo": 1990,
+  "grad_hi": 1990,
+  "study_basis": "окончание по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -431,13 +517,17 @@
   "id": "E244",
   "a": "Ержан Татишев",
   "b": "Биофак КазГУ",
-  "type": "учебное заведение",
+  "type": "факультет, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Первые шаги в бизнесе на факультете",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1988,
+  "grad_hi": 1993,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -452,11 +542,15 @@
   "b": "Ержан Татишев",
   "type": "дружба, названа источником",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Совместное начало бизнеса на биофаке",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2004
-  ],
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2024
@@ -471,7 +565,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Создатель фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -493,7 +593,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Создатель фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999,
@@ -518,7 +624,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Приглашён создателями фонда; в других источниках назван сооснователем",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999,
@@ -542,7 +654,13 @@
   "b": "Попечительский совет РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Председатель",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2014",
   "observed_years": [
    2014,
@@ -562,7 +680,13 @@
   "b": "Попечительский совет РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Член совета",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2014",
   "observed_years": [
    2014
@@ -579,7 +703,13 @@
   "b": "Попечительский совет РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Данияр Абулгазин — член совета",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2016,
@@ -597,7 +727,13 @@
   "b": "Попечительский совет РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Помощь школе, член совета",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2016,
@@ -619,7 +755,13 @@
   "b": "Попечительский совет РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Участник, затем глава совета директоров школы",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2016,
@@ -641,7 +783,13 @@
   "b": "IQanat",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Сооснователь образовательного проекта",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2026
@@ -660,7 +808,13 @@
   "b": "IQanat",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Сооснователь образовательного проекта",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2026
@@ -679,7 +833,13 @@
   "b": "IQanat",
   "type": "объединение или фонд",
   "status": "слабое свидетельство",
+  "nature": "датированная связь",
   "fact": "Участник проекта",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2026
@@ -698,7 +858,13 @@
   "b": "IQanat",
   "type": "объединение или фонд",
   "status": "слабое свидетельство",
+  "nature": "датированная связь",
   "fact": "Участник проекта",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2026
@@ -717,7 +883,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -737,7 +909,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -757,7 +935,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -777,7 +961,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -797,7 +987,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -817,7 +1013,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -837,7 +1039,13 @@
   "b": "Фонд выпускников РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Назван среди примерно 15 выпускников, к которым обратились создатели фонда",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "1999",
   "observed_years": [
    1999
@@ -857,7 +1065,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -877,7 +1091,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -897,7 +1117,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -917,7 +1143,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -937,7 +1169,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -957,7 +1195,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -977,7 +1221,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -997,7 +1247,13 @@
   "b": "Эндаумент РФМШ",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Вкладчик целевого капитала",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2017",
   "observed_years": [
    2017
@@ -1015,32 +1271,40 @@
   "id": "E273",
   "a": "Волож",
   "b": "РФМШ",
-  "type": "учебное заведение",
-  "status": "подтверждённый факт",
-  "fact": "Назван выпускником, год не указан",
+  "type": "школа, факт учёбы",
+  "status": "слабое свидетельство",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1981 года",
+  "study_from": null,
+  "study_to": 1981,
+  "grad_lo": 1981,
+  "grad_hi": 1981,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2026
+   2015
   ],
   "source_ids": [
-   "FKAN"
+   "YV15"
   ]
  },
  {
   "id": "E274",
   "a": "Жунусов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Назван выпускником, год не указан",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1999,
+  "study_basis": "выпускник к созданию фонда в 1999 году",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2026
@@ -1053,13 +1317,17 @@
   "id": "E275",
   "a": "Еренчинов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Назван выпускником, год не указан",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1999,
+  "study_basis": "выпускник к созданию фонда в 1999 году",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2026
@@ -1072,13 +1340,17 @@
   "id": "E276",
   "a": "Ахсамбиев",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Назван выпускником, год не указан",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1999,
+  "study_basis": "выпускник к созданию фонда в 1999 году",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2026
@@ -1091,9 +1363,15 @@
   "id": "E277",
   "a": "Каниев",
   "b": "Рахимбаев",
-  "type": "группа или класс, названы источником",
+  "type": "учебная группа или курс, названы источником",
   "status": "подтверждённый факт",
-  "fact": "Учились на программе OPM в Гарварде, там возникла идея Quantum",
+  "nature": "датированная связь",
+  "fact": "Одна программа OPM в Гарварде, там возникла идея Quantum",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2019",
   "observed_years": [
    2019
@@ -1112,11 +1390,15 @@
   "b": "АТФ Банк",
   "type": "прежнее место работы",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Работал в банке до перехода в Народный банк",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2003
-  ],
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1131,11 +1413,15 @@
   "b": "АТФ Банк",
   "type": "прежнее место работы",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Работал в банке до перехода в Народный банк",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2003
-  ],
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1148,53 +1434,67 @@
   "id": "E343",
   "a": "Келимбетов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
-  "fact": "Назван выпускником, год не указан",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1986 года",
+  "study_from": null,
+  "study_to": 1986,
+  "grad_lo": 1986,
+  "grad_hi": 1986,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
+   2015,
    2016
   ],
   "source_ids": [
-   "FSCH"
+   "EH16",
+   "YV15"
   ]
  },
  {
   "id": "E344",
   "a": "Султанов",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
-  "fact": "Назван выпускником, год не указан",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1988 года",
+  "study_from": null,
+  "study_to": 1988,
+  "grad_lo": 1988,
+  "grad_hi": 1988,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2014,
+   2015,
    2016
   ],
   "source_ids": [
-   "FSCH",
-   "MATR"
+   "YV15",
+   "EH16"
   ]
  },
  {
   "id": "E345",
   "a": "Сагадиев",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Назван выпускником, год не указан",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1982,
+  "grad_hi": 1984,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2016
@@ -1207,34 +1507,42 @@
   "id": "E346",
   "a": "Кожамжаров",
   "b": "РФМШ",
-  "type": "учебное заведение",
+  "type": "школа, факт учёбы",
   "status": "подтверждённый факт",
-  "fact": "Назван выпускником, год не указан",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1983 года",
+  "study_from": null,
+  "study_to": 1983,
+  "grad_lo": 1983,
+  "grad_hi": 1983,
+  "study_basis": "год выпуска по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2014,
-   2016
+   2011,
+   2015
   ],
   "source_ids": [
-   "FSCH",
-   "MATR"
+   "AZT11",
+   "YV15"
   ]
  },
  {
   "id": "E347",
   "a": "Субханбердин",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1985,
+  "grad_hi": 1990,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1245,13 +1553,17 @@
   "id": "E348",
   "a": "Д. Назарбаева",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1984,
+  "grad_hi": 1989,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1262,13 +1574,17 @@
   "id": "E349",
   "a": "Бекшенов",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1994,
+  "grad_hi": 1999,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1279,13 +1595,17 @@
   "id": "E350",
   "a": "Смагулов",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": 1990,
+  "grad_lo": 1990,
+  "grad_hi": 1990,
+  "study_basis": "окончание по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -1298,13 +1618,17 @@
   "id": "E351",
   "a": "Новачук",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1992,
+  "grad_hi": 1997,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -1317,13 +1641,17 @@
   "id": "E352",
   "a": "Боранбаев",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1987,
+  "grad_hi": 1992,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1334,13 +1662,17 @@
   "id": "E353",
   "a": "Н. Каппаров",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1991,
+  "grad_hi": 1996,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1351,13 +1683,17 @@
   "id": "E354",
   "a": "Сарсеновы",
   "b": "КазГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Аспирантура",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1984,
+  "study_basis": "оценка по возрасту Рашита Сарсенова",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1368,13 +1704,17 @@
   "id": "E355",
   "a": "Б. Утемуратов",
   "b": "Нархоз",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1978,
+  "grad_hi": 1983,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1385,13 +1725,17 @@
   "id": "E356",
   "a": "Ракишев",
   "b": "Нархоз",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 2000,
+  "grad_hi": 2005,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1402,13 +1746,17 @@
   "id": "E357",
   "a": "Нуриева",
   "b": "Нархоз",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1995,
+  "grad_hi": 2000,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1419,13 +1767,17 @@
   "id": "E358",
   "a": "Жамаубаев",
   "b": "Нархоз",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1995,
+  "grad_hi": 2000,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1436,13 +1788,17 @@
   "id": "E359",
   "a": "Т. Кулибаев",
   "b": "МГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1987,
+  "grad_hi": 1992,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1453,13 +1809,17 @@
   "id": "E360",
   "a": "Субханбердин",
   "b": "МГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1985,
+  "grad_hi": 1990,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1470,13 +1830,17 @@
   "id": "E361",
   "a": "Д. Назарбаева",
   "b": "МГУ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Аспирантура",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1987,
+  "grad_hi": 1998,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1487,13 +1851,17 @@
   "id": "E362",
   "a": "Сарсеновы",
   "b": "КазПТИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": 1975,
+  "study_basis": "оценка по возрасту Рашита Сарсенова",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1504,13 +1872,17 @@
   "id": "E363",
   "a": "Абдрахманов",
   "b": "КазПТИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": 1985,
+  "grad_lo": 1985,
+  "grad_hi": 1985,
+  "study_basis": "окончание по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2022
@@ -1523,13 +1895,17 @@
   "id": "E364",
   "a": "Вл. Ким",
   "b": "ААСИ",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": 1982,
+  "grad_lo": 1982,
+  "grad_hi": 1982,
+  "study_basis": "окончание по источнику",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2024
@@ -1543,13 +1919,17 @@
   "id": "E365",
   "a": "Е. Досаев",
   "b": "Энергоинститут",
-  "type": "учебное заведение",
+  "type": "вуз, факт учёбы",
   "status": "подтверждённый факт",
+  "nature": "исторический факт",
   "fact": "Учёба, годы не указаны",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": 1991,
+  "grad_hi": 1996,
+  "study_basis": "оценка по году рождения",
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [],
   "source_ids": [
@@ -1563,7 +1943,13 @@
   "b": "KAZENERGY",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Глава ассоциации",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
   "observed_years": [
    2013
@@ -1580,7 +1966,13 @@
   "b": "Федерация бокса",
   "type": "объединение или фонд",
   "status": "подтверждённый факт",
+  "nature": "датированная связь",
   "fact": "Данияр Абулгазин — исполнительный директор, вице-президент",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": "2009",
   "observed_years": [
    2009,
@@ -1595,101 +1987,329 @@
   ]
  },
  {
+  "id": "E456",
+  "a": "Джакишев",
+  "b": "РФМШ",
+  "type": "школа, факт учёбы",
+  "status": "подтверждённый факт",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1980 года",
+  "study_from": null,
+  "study_to": 1980,
+  "grad_lo": 1980,
+  "grad_hi": 1980,
+  "study_basis": "год выпуска по источнику",
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2011,
+   2015
+  ],
+  "source_ids": [
+   "AZT11",
+   "YV15"
+  ]
+ },
+ {
+  "id": "E457",
+  "a": "Солодченко",
+  "b": "РФМШ",
+  "type": "школа, факт учёбы",
+  "status": "подтверждённый факт",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1982 года",
+  "study_from": null,
+  "study_to": 1982,
+  "grad_lo": 1982,
+  "grad_hi": 1982,
+  "study_basis": "год выпуска по источнику",
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2011
+  ],
+  "source_ids": [
+   "AZT11"
+  ]
+ },
+ {
+  "id": "E458",
+  "a": "Сегалович",
+  "b": "РФМШ",
+  "type": "школа, факт учёбы",
+  "status": "подтверждённый факт",
+  "nature": "исторический факт",
+  "fact": "Выпуск 1981 года",
+  "study_from": null,
+  "study_to": 1981,
+  "grad_lo": 1981,
+  "grad_hi": 1981,
+  "study_basis": "год выпуска по источнику",
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2014,
+   2015
+  ],
+  "source_ids": [
+   "YV15",
+   "MATR"
+  ]
+ },
+ {
+  "id": "E459",
+  "a": "Волож",
+  "b": "Сегалович",
+  "type": "один год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1981 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2014,
+   2015
+  ],
+  "source_ids": [
+   "MATR",
+   "YV15"
+  ]
+ },
+ {
+  "id": "E460",
+  "a": "Масимов",
+  "b": "Солодченко",
+  "type": "один год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1982 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2011,
+   2015,
+   2016
+  ],
+  "source_ids": [
+   "AZT11",
+   "EH16",
+   "YV15"
+  ]
+ },
+ {
+  "id": "E461",
+  "a": "Т. Кулибаев",
+  "b": "Кожамжаров",
+  "type": "один год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1983 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2006,
+   2011,
+   2015
+  ],
+  "source_ids": [
+   "AZT11",
+   "FMU",
+   "OLKUL",
+   "YV15"
+  ]
+ },
+ {
   "id": "E368",
   "a": "Вяч. Ким",
   "b": "Абулгазины",
-  "type": "год выпуска, совпадение",
+  "type": "один год выпуска, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "РФМШ: оба выпускники 1986 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2013,
-   2014,
    2016,
    2026
   ],
   "source_ids": [
-   "APG",
    "DBVK",
    "FSCH",
    "INF13"
   ]
  },
  {
-  "id": "E369",
-  "a": "Н. Каппаров",
-  "b": "Е. Досаев",
-  "type": "год выпуска, совпадение",
+  "id": "E462",
+  "a": "Вяч. Ким",
+  "b": "Келимбетов",
+  "type": "один год выпуска, совпадение",
   "status": "модель: совпадение",
-  "fact": "РФМШ: оба выпускники 1987 года",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1986 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
    2015,
    2016,
-   2022,
+   2026
+  ],
+  "source_ids": [
+   "DBVK",
+   "EH16",
+   "FSCH",
+   "YV15"
+  ]
+ },
+ {
+  "id": "E463",
+  "a": "Абулгазины",
+  "b": "Келимбетов",
+  "type": "один год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1986 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2013,
+   2015,
+   2016
+  ],
+  "source_ids": [
+   "EH16",
+   "FSCH",
+   "INF13",
+   "YV15"
+  ]
+ },
+ {
+  "id": "E369",
+  "a": "Н. Каппаров",
+  "b": "Е. Досаев",
+  "type": "один год выпуска, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "РФМШ: оба выпускники 1987 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": null,
+  "published": [
+   2006,
+   2015,
+   2016,
    2025
   ],
   "source_ids": [
+   "EH16",
+   "FMU",
    "FSCH",
    "LANS",
-   "RATK",
-   "VLDO"
+   "YV15"
   ]
  },
  {
   "id": "E370",
   "a": "Н. Каппаров",
   "b": "Каниев",
-  "type": "год выпуска, совпадение",
+  "type": "один год выпуска, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "РФМШ: оба выпускники 1987 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
+   2006,
    2015,
    2016,
-   2022,
-   2025
+   2025,
+   2026
   ],
   "source_ids": [
+   "BBK29",
+   "FMU",
    "FSCH",
    "LANS",
-   "RATK",
-   "VLDO"
+   "YV15"
   ]
  },
  {
   "id": "E371",
   "a": "Е. Досаев",
   "b": "Каниев",
-  "type": "год выпуска, совпадение",
+  "type": "один год выпуска, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "РФМШ: оба выпускники 1987 года",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
   "origin_date": null,
-  "observed_years": [
-   2026
-  ],
+  "observed_years": [],
   "termination_date": null,
   "published": [
-   2015,
+   2006,
    2016,
-   2025
+   2025,
+   2026
   ],
   "source_ids": [
-   "FSCH",
-   "LANS",
-   "RATK"
+   "BBK29",
+   "EH16",
+   "FMU",
+   "LANS"
   ]
  },
  {
@@ -1698,11 +2318,15 @@
   "b": "Масимов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "АТФ Банк: сроки пересекаются",
-  "origin_date": "1995",
-  "observed_years": [
-   1995
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1995",
   "published": [
    2013,
@@ -1719,11 +2343,15 @@
   "b": "Павлов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1738,11 +2366,15 @@
   "b": "Сыргабекова",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1757,11 +2389,15 @@
   "b": "Чукин",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -1778,11 +2414,15 @@
   "b": "Святов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1797,11 +2437,15 @@
   "b": "Мухамбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -1816,12 +2460,15 @@
   "b": "Карибжанов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Казкоммерцбанк: сроки пересекаются",
-  "origin_date": "1996",
-  "observed_years": [
-   1996,
-   1997
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1997",
   "published": [],
   "source_ids": [
@@ -1835,11 +2482,15 @@
   "b": "Татишев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "БТА Банк: сроки пересекаются",
-  "origin_date": "2008",
-  "observed_years": [
-   2008
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2008",
   "published": [
    2008,
@@ -1856,11 +2507,15 @@
   "b": "Гинатулин",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Мангистаумунайгаз: сроки пересекаются",
-  "origin_date": "1999",
-  "observed_years": [
-   1999
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1999",
   "published": [
    1999,
@@ -1882,12 +2537,15 @@
   "b": "Болат Назарбаев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Kazakhmys PLC: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004,
-   2008
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2008",
   "published": [
    2005,
@@ -1907,12 +2565,15 @@
   "b": "Е. Досаев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Акцепт: сроки пересекаются",
-  "origin_date": "1994",
-  "observed_years": [
-   1994,
-   1997
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1997",
   "published": [
    2015,
@@ -1929,11 +2590,15 @@
   "b": "Пак",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Акцепт: сроки пересекаются",
-  "origin_date": "1997",
-  "observed_years": [
-   1997
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1997",
   "published": [],
   "source_ids": [
@@ -1946,12 +2611,15 @@
   "b": "Вяч. Ким",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Allur: сроки пересекаются",
-  "origin_date": "2016",
-  "observed_years": [
-   2016,
-   2019
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2019",
   "published": [
    2016,
@@ -1969,12 +2637,15 @@
   "b": "Б. Утемуратов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Администрация президента: сроки пересекаются",
-  "origin_date": "1999",
-  "observed_years": [
-   1999,
-   2008
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2008",
   "published": [],
   "source_ids": [
@@ -1988,11 +2659,15 @@
   "b": "Джаксыбековы",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Администрация президента: сроки пересекаются",
-  "origin_date": "2017",
-  "observed_years": [
-   2017
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2017",
   "published": [
    2017
@@ -2008,12 +2683,15 @@
   "b": "Н. Каппаров",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "КазТрансОйл: сроки пересекаются",
-  "origin_date": "2000",
-  "observed_years": [
-   2000,
-   2001
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2001",
   "published": [
    2015
@@ -2029,12 +2707,15 @@
   "b": "Абулгазины",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "КазМунайГаз: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004,
-   2005
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2005",
   "published": [],
   "source_ids": [
@@ -2048,12 +2729,15 @@
   "b": "Карибжанов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "КазМунайГаз: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004,
-   2005
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2005",
   "published": [],
   "source_ids": [
@@ -2067,12 +2751,15 @@
   "b": "Абулгазины",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Самрук-Қазына: сроки пересекаются",
-  "origin_date": "2010",
-  "observed_years": [
-   2010,
-   2011
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2011",
   "published": [
    2013
@@ -2088,12 +2775,15 @@
   "b": "Келимбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Самрук-Қазына: сроки пересекаются",
-  "origin_date": "2008",
-  "observed_years": [
-   2008,
-   2011
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2011",
   "published": [
    2013,
@@ -2105,17 +2795,141 @@
   ]
  },
  {
+  "id": "E464",
+  "a": "Н. Каппаров",
+  "b": "Т. Кулибаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Казахойл: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1999",
+  "published": [
+   2015,
+   2026
+  ],
+  "source_ids": [
+   "RATK",
+   "WKMG"
+  ]
+ },
+ {
+  "id": "E465",
+  "a": "Абулгазины",
+  "b": "Павлов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Минфин: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1998",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "INABU",
+   "WMF"
+  ]
+ },
+ {
+  "id": "E466",
+  "a": "Абулгазины",
+  "b": "С. Мынбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Минфин: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1999",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "INABU",
+   "WMF"
+  ]
+ },
+ {
+  "id": "E467",
+  "a": "Абулгазины",
+  "b": "Жандосов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Минфин: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1999",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "INABU",
+   "WMF"
+  ]
+ },
+ {
+  "id": "E468",
+  "a": "Абулгазины",
+  "b": "Есенбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Минфин: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "2000",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "INABU",
+   "WMF"
+  ]
+ },
+ {
   "id": "E392",
   "a": "Абулгазины",
   "b": "Карибжанов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "КазМунайГаз: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004,
-   2005
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2005",
   "published": [],
   "source_ids": [
@@ -2129,12 +2943,15 @@
   "b": "Келимбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Самрук-Қазына: сроки пересекаются",
-  "origin_date": "2010",
-  "observed_years": [
-   2010,
-   2011
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2011",
   "published": [
    2026
@@ -2150,12 +2967,15 @@
   "b": "Шукеев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Самрук-Қазына: сроки пересекаются",
-  "origin_date": "2011",
-  "observed_years": [
-   2011,
-   2012
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2012",
   "published": [
    2026
@@ -2172,11 +2992,15 @@
   "b": "Смагулов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Аппарат премьера: сроки пересекаются",
-  "origin_date": "1998",
-  "observed_years": [
-   1998
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "1998",
   "published": [],
   "source_ids": [
@@ -2185,24 +3009,149 @@
   ]
  },
  {
+  "id": "E469",
+  "a": "Е. Досаев",
+  "b": "Балгимбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1998",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "INDO",
+   "WPM"
+  ]
+ },
+ {
+  "id": "E470",
+  "a": "Смагулов",
+  "b": "Кажегельдин",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1997",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "ASTGR",
+   "WPM"
+  ]
+ },
+ {
+  "id": "E471",
+  "a": "Смагулов",
+  "b": "Балгимбаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1999",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "ASTGR",
+   "WPM"
+  ]
+ },
+ {
+  "id": "E472",
+  "a": "Смагулов",
+  "b": "Токаев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "2000",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "ASTGR",
+   "WPM"
+  ]
+ },
+ {
+  "id": "E473",
+  "a": "Масимов",
+  "b": "Шукеев",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "2011",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "AIRM",
+   "WPM",
+   "WSHU"
+  ]
+ },
+ {
   "id": "E396",
   "a": "Масимов",
   "b": "Д. Назарбаева",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Аппарат премьера: сроки пересекаются",
-  "origin_date": "2015",
-  "observed_years": [
-   2015,
-   2016
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2016",
   "published": [
    2026
   ],
   "source_ids": [
    "AIRM",
-   "KAPDN"
+   "KAPDN",
+   "WPM"
   ]
  },
  {
@@ -2211,12 +3160,15 @@
   "b": "Исатаев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "АТФ Банк: сроки пересекаются",
-  "origin_date": "2006",
-  "observed_years": [
-   2006,
-   2007
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2007",
   "published": [
    2007
@@ -2231,11 +3183,15 @@
   "b": "Алшинбаев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Казкоммерцбанк: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2006,
@@ -2254,11 +3210,15 @@
   "b": "Сембаев",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Казкоммерцбанк: сроки пересекаются",
-  "origin_date": "2005",
-  "observed_years": [
-   2005
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2005",
   "published": [
    2006,
@@ -2277,11 +3237,15 @@
   "b": "Игорь Ким",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Банк Каспийский / Kaspi: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -2298,11 +3262,15 @@
   "b": "Сыргабекова",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -2317,11 +3285,15 @@
   "b": "Чукин",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -2338,11 +3310,15 @@
   "b": "Святов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -2357,11 +3333,15 @@
   "b": "Мухамбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -2371,16 +3351,44 @@
   ]
  },
  {
+  "id": "E474",
+  "a": "Сембаев",
+  "b": "Терещенко",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Аппарат премьера: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "1993",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "WPM",
+   "WSEM"
+  ]
+ },
+ {
   "id": "E405",
   "a": "Сыргабекова",
   "b": "Чукин",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -2397,11 +3405,15 @@
   "b": "Святов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -2416,11 +3428,15 @@
   "b": "Мухамбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
@@ -2435,11 +3451,15 @@
   "b": "Святов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -2456,11 +3476,15 @@
   "b": "Мухамбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004,
@@ -2477,17 +3501,45 @@
   "b": "Мухамбетов",
   "type": "одна организация в одни годы, совпадение",
   "status": "модель: совпадение",
+  "nature": "совпадение",
   "fact": "Halyk Bank: сроки пересекаются",
-  "origin_date": "2004",
-  "observed_years": [
-   2004
-  ],
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
   "termination_date": "2004",
   "published": [
    2004
   ],
   "source_ids": [
    "KH04"
+  ]
+ },
+ {
+  "id": "E475",
+  "a": "Жамаубаев",
+  "b": "Т.М. Сулейменов",
+  "type": "одна организация в одни годы, совпадение",
+  "status": "модель: совпадение",
+  "nature": "совпадение",
+  "fact": "Нацбанк: сроки пересекаются",
+  "study_from": null,
+  "study_to": null,
+  "grad_lo": null,
+  "grad_hi": null,
+  "study_basis": null,
+  "origin_date": null,
+  "observed_years": [],
+  "termination_date": "2026",
+  "published": [
+   2026
+  ],
+  "source_ids": [
+   "WJAM",
+   "WNB"
   ]
  }
 ]

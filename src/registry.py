@@ -576,25 +576,106 @@ CONTINUITY_TESTS = [
 ]
 from forbes_panel import BIRTH
 for _k,_v in BIRTH.items(): BORN.setdefault(_k,_v)
-# --- прекращение связей из-за смерти человека или исчезновения организации (родство сохраняется как факт)
-CEASED = {"Ержан Татишев":2004,"Н. Каппаров":2015,"Болат Назарбаев":2023,"Казкоммерцбанк":2018,"Kazakhmys PLC":2014,"Акцепт":2003,"АТФ Банк":2021}
+# ===================== ЭТАП 4 (17.12.2026): природа связи, годы учёбы, должности =====================
+SRC.update({
+"AZT11":("Царскосельским лицеем Казахстана стала физматшкола Алматы","Азаттык (перепечатка Eurasianet)","2011-03-25","secondary","https://www.azattyqasia.org/a/school_zhautykov_leaver_/2349403.html",""),
+"YV15":("10 влиятельных выпускников моей школы","Yvision, блог","2015-07","testimony","https://yvision.kz/post/10-vliyatelnyh-vypusknikov-moey-shkoly-523888","блог выпускника, слабый источник"),
+"EH16":("5 министров — выпускников школы имени О. Жаутыкова","e-history.kz","2016","secondary","https://e-history.kz/ru/seo-materials/show/30516","год установлен по тексту: «44 года школе»"),
+"FMU":("РСФМСШИ им. О. Жаутыкова: главная страница","сайт школы (ucoz)","2006","primary","https://fizmat.ucoz.kz/","год установлен по тексту: «за 34 года»"),
+"FMZ":("История школы","РФМШ","","primary","https://almaty.fizmat.kz/ru/o-shkole/istoriya/","постановление от 16.10.1972"),
+"WPM":("Prime Minister of Kazakhstan","Wikipedia","2026-11","secondary","https://en.wikipedia.org/wiki/Prime_Minister_of_Kazakhstan","таблица"),
+"WNB":("National Bank of Kazakhstan","Wikipedia","2026-11","secondary","https://en.wikipedia.org/wiki/National_Bank_of_Kazakhstan","таблица, только годы"),
+"WMF":("Ministry of Finance (Kazakhstan)","Wikipedia","2026-09","secondary","https://en.wikipedia.org/wiki/Ministry_of_Finance_(Kazakhstan)","таблица"),
+"WKMG":("KazMunayGas","Wikipedia","2026-12","secondary","https://en.wikipedia.org/wiki/KazMunayGas","раздел об истории"),
+"WSHU":("Umirzak Shukeyev","Wikipedia","","secondary","https://en.wikipedia.org/wiki/Umirzak_Shukeyev",""),
+"WMYN":("Sauat Mynbayev","Wikipedia","","secondary","https://en.wikipedia.org/wiki/Sauat_Mynbayev",""),
+"WAKA":("Главы Алма-Аты","Википедия","2025","secondary","https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D1%8B_%D0%90%D0%BB%D0%BC%D0%B0-%D0%90%D1%82%D1%8B","таблица"),
+"AIRA":("Аким Алматы в 2026 году","Airpress","2026-10","secondary","https://airpress.kz/regions/almaty/akim-almaty/",""),
+"FN24":("Новички в топ-75","Forbes Kazakhstan","2024-05","secondary","https://forbes.kz/articles/novichki_v_top-75_kto_vpervyie_voshel_v_spisok_bogateyshih_biznesmenov_forbes_kazakhstan",""),
+"FN25":("Новички рейтинга Forbes — кто они?","Forbes Kazakhstan","2025-05","secondary","https://forbes.kz/articles/novichki-reytinga-forbes-kto-oni-29d221",""),
+"FN26":("Какие новые имена появились в рейтинге","Forbes Kazakhstan","2026-05","secondary","https://forbes.kz/articles/kakie-novye-imena-poyavilis-v-reytinge-bogateyshih-kazahstantsev-125e87",""),
+"FV26":("Кто впервые вошёл в рейтинг самых влиятельных","Forbes Kazakhstan","2026-10","secondary","https://forbes.kz/articles/kto-vpervye-voshel-v-reyting-samyh-vliyatelnyh-biznesmenov-forbes-kazakhstan-7472cc",""),
+"WABA":("Askar Baitassov","Wikipedia","","secondary","https://en.wikipedia.org/wiki/Askar_Baitassov",""),
+"WRAH":("Aidyn Rakhimbaev","Wikipedia","","secondary","https://en.wikipedia.org/wiki/Aidyn_Rakhimbaev",""),
+})
+_n("person","Терещенко|премьер-министр 1991–1994; Кажегельдин|премьер-министр 1994–1997; Балгимбаев|глава «Казахойла», премьер-министр 1997–1999; Токаев|премьер-министр 1999–2002, президент с 2019; Д. Ахметов|премьер-министр 2003–2007; С. Ахметов|премьер-министр 2012–2014; Сагинтаев|премьер-министр 2016–2019; Мамин|премьер-министр 2019–2022; Смаилов|премьер-министр 2022–2024; Бектенов|премьер-министр с 2024; Байназаров|глава Нацбанка 1992–1993; Дамитов|глава Нацбанка 1998–1999; Марченко|глава Нацбанка 1999–2004 и 2009–2013; Сайденов|глава Нацбанка 2004–2009; Акишев|глава Нацбанка 2015–2019; Пирматов|глава Нацбанка 2022–2023; Т.М. Сулейменов|глава Нацбанка с 2023; Абдикадиров|министр финансов 1990–1992; Дербисов|министр финансов 1992–1994; Есенбаев|министр финансов 1999–2002; Дунаев|министр финансов 2004–2006; Коржова|министр финансов 2006–2007; Жамишев|министр финансов 2007–2013; Такиев|министр финансов с 2024; Солодченко|бывший глава БТА Банка; Сегалович|сооснователь Яндекса; Нуркадилов|аким Алматы 1992–1994; Кулмаханов|аким Алматы 1994–1997; Храпунов|аким Алматы 1997–2004; Байбек|аким Алматы; Д. Сатыбалды|аким Алматы с 2025")
+del EXTRA["Байбек"]   # годы в прочитанных источниках не найдены
+def drop(a,b,layer,start=None):
+    m=fix(a,b,layer,start); m.update(role="excluded",note=(m["note"]+". " if m["note"] else "")+"Заменено точной записью на этапе 4")
+def term(p,o,a,b,fact,src,da="",db="",rel="B"):
+    e(p,o,"office",a,fact,src,rel,end=b,last=b or 2026,sb=EV,date=da,prec="день" if len(da)==10 else "месяц" if len(da)==7 else "год"); EDGES[-1]["end_date"]=db; EDGES[-1]["derived"]=False
+PM="Аппарат премьера"; MF="Минфин"; NB="Нацбанк"
+for p,a,b,c,d in (("Терещенко",1991,1994,"1991-10-16","1994-10-12"),("Кажегельдин",1994,1997,"1994-10-12","1997-10-10"),("Балгимбаев",1997,1999,"1997-10-10","1999-10-01"),("Токаев",1999,2002,"1999-10-01","2002-01-28"),("Д. Ахметов",2003,2007,"2003-06-11","2007-01-10"),("С. Ахметов",2012,2014,"2012-09-24","2014-04-02"),("Сагинтаев",2016,2019,"2016-09-08","2019-02-21"),("Мамин",2019,2022,"2019-02-21","2022-01-05"),("Смаилов",2022,2024,"2022-01-05","2024-02-05"),("Бектенов",2024,None,"2024-02-06","")): term(p,PM,a,b,"Премьер-министр","WPM",c,d)
+drop("Тасмагамбетов",PM,"office"); term("Тасмагамбетов",PM,2002,2003,"Премьер-министр","WPM","2002-01-28","2003-06-11")
+fix("Масимов",PM,"office",2007,event_date="2007-01-10",end_date="2012-09-24",sources=["WPM","AIRM"]); fix("Масимов",PM,"office",2014,event_date="2014-04-02",end_date="2016-09-08",sources=["WPM","AIRM"])
+for p,a,b in (("Байназаров",1992,1993),("Дамитов",1998,1999),("Марченко",1999,2004),("Марченко",2009,2013),("Сайденов",2004,2009),("Келимбетов",2013,2015),("Акишев",2015,2019),("Пирматов",2022,2023),("Т.М. Сулейменов",2023,None)): term(p,NB,a,b,"Председатель","WNB")
+fix("Жандосов",NB,"office",end=1998,last_confirmed=1998,end_status="confirmed",sources=["WSEM","WNB"],note="")
+fix("Сембаев",NB,"office",end_date="1996-01-10",sources=["WSEM","WNB"])
+for p,a,b,c,d in (("Абдикадиров",1991,1992,"","1992-11"),("Дербисов",1992,1994,"1992-11","1994-10"),("Павлов",1994,1998,"1994-10","1998-02"),("С. Мынбаев",1998,1999,"",""),("Жандосов",1999,1999,"1999-01","1999-10"),("Есенбаев",1999,2002,"","2002-01"),("Павлов",2002,2003,"2002-01","2003-06"),("Дунаев",2004,2006,"2004-04","2006-01"),("Коржова",2006,2007,"2006-01","2007-11"),("Жамишев",2007,2013,"2007-11","2013-11"),("Смаилов",2018,2020,"2018-09","2020-05"),("Такиев",2024,None,"2024-02-06","")): term(p,MF,a,b,"Министр","WMF",c,d)
+drop("Павлов",MF,"office",2003); fix("Е. Досаев",MF,"office",end_date="2004-04",sources=["KAPDO","WMF"])
+drop("Султанов",MF,"office"); term("Султанов",MF,2013,2018,"Министр","WMF MATR","2013-11","2018-09")
+for p,a,b,c,d in (("Нуркадилов",1992,1994,"",""),("Кулмаханов",1994,1997,"1994-06","1997-06"),("Храпунов",1997,2004,"1997-06-16","2004-12-09"),("Тасмагамбетов",2004,2008,"",""),("А. Есимов",2008,2015,"2008-04-04","2015-08-09")): term(p,"Акимат Алматы",a,b,"Аким","WAKA",c,d)
+term("Д. Сатыбалды","Акимат Алматы",2025,None,"Аким","AIRA","2025-05-24","")
+term("Т. Кулибаев","Казахойл",1997,1999,"Вице-президент по экономике и финансам","WKMG","1997-05","1999-03")
+e("Балгимбаев","Казахойл","office",1997,"Первый президент компании","WKMG","B",end=1997,sb=EV)
+e("Сатыбалды","Казахойл","office",2000,"Вице-президент","WKMG","B",last=2000,sb=EV,date="2000")
+term("Шукеев",PM,2007,2011,"Вице-премьер, с 2009 года первый","WSHU")
+e("С. Мынбаев","Минэнерго","office",2010,"Министр нефти и газа","WMYN","B",end=2013,sb=EV,date="2010-03-12"); EDGES[-1]["end_date"]="2013-07-03"
+e("Солодченко","БТА Банк","mgmt",2011,"Бывший глава банка","AZT11","B",last=2011,undated=True,role="past",note="Годы в источнике не указаны, раньше марта 2011 года")
+# --- школа: подтверждённые годы выпуска; противоречие по Кулибаеву оставлено явным
+GRAD = {"Т. Кулибаев":(1983,"OLKUL YV15 FMU","Источники расходятся: 1983 (НОК, блог) и 1982 (сайт школы)"),"Вяч. Ким":(1986,"DBVK FSCH",""),"Абулгазины":(1986,"INF13 FSCH",""),"Масимов":(1982,"AZT11 EH16 YV15",""),"Н. Каппаров":(1987,"YV15 FMU FSCH",""),"Е. Досаев":(1987,"LANS EH16 FMU",""),"Каниев":(1987,"LANS BBK29",""),"Келимбетов":(1986,"EH16 YV15",""),"Кожамжаров":(1983,"AZT11 YV15",""),"Султанов":(1988,"YV15 EH16","Год только по блогу"),"Джакишев":(1980,"AZT11 YV15",""),"Волож":(1981,"YV15","Год только по блогу"),"Солодченко":(1982,"AZT11",""),"Сегалович":(1981,"YV15 MATR","Год только по блогу")}
+for p,(y,q,nt) in GRAD.items():
+    m=[x for x in EDGES if x["source"]==p and x["target"]=="РФМШ"]
+    if not m: e(p,"РФМШ","edu",1991,"","YV15","B",last=2026,sb=EV); m=[EDGES[-1]]
+    m[0].update(fact=("Данияр Абулгазин: " if p=="Абулгазины" else "")+f"Выпуск {y} года",sources=q.split(),role=f"cohort:{y}",note=nt,reliability="C" if q=="YV15" else m[0]["reliability"])
+BORN.update({"Масимов":1965,"Келимбетов":1969,"Султанов":1971,"Сагадиев":1966,"Е. Досаев":1970,"Терещенко":1951,"Кажегельдин":1952,"Балгимбаев":1947,"Токаев":1953,"Тасмагамбетов":1956,"Д. Ахметов":1954,"С. Ахметов":1958,"Сагинтаев":1963,"Мамин":1965,"Смаилов":1972,"Бектенов":1980,"Нуркадилов":1944,"А. Есимов":1950,"Сембаев":1935,"Жамаубаев":1974,"Ю. Цхай":1949})
+# --- годы учёбы: точные, если названы; иначе оценка по году рождения; иначе неизвестно
+STUDY = {("Рахимбаев","ЦИСИ"):(1990,None,"начало по источнику"),("Исабаев","ЦИСИ"):(1990,None,"начало по источнику"),("Омаров","ЦИСИ"):(1990,None,"начало по источнику"),("Абдрахманов","РФМШ"):(1978,None,"поступление по источнику"),("Абдрахманов","КазПТИ"):(None,1985,"окончание по источнику"),("Смагулов","КазГУ"):(None,1990,"окончание по источнику"),("Смагулов","Биофак КазГУ"):(None,1990,"окончание по источнику"),("Вл. Ким","ААСИ"):(None,1982,"окончание по источнику")}
+STUDY_HI = {("Абдрахманов","РФМШ"):(1980,"раньше поступления в вуз, который окончен в 1985 году"),("Жунусов","РФМШ"):(1999,"выпускник к созданию фонда в 1999 году"),("Еренчинов","РФМШ"):(1999,"выпускник к созданию фонда в 1999 году"),("Ахсамбиев","РФМШ"):(1999,"выпускник к созданию фонда в 1999 году"),("Сарсеновы","КазГУ"):(1984,"оценка по возрасту Рашита Сарсенова"),("Сарсеновы","КазПТИ"):(1975,"оценка по возрасту Рашита Сарсенова")}
+SCHOOLS={"РФМШ"}; FACULTY={"Биофак КазГУ"}
+for x in EDGES:
+    if x["layer"]!="edu": continue
+    s=x["target"] in SCHOOLS; b=BORN.get(x["source"]); a,z,bs=STUDY.get((x["source"],x["target"]),(None,None,""))
+    if x["role"].startswith("cohort:1"): z,bs=int(x["role"][7:]),"год выпуска по источнику"
+    est=(b+16,b+18) if s and b else (b+21,b+26) if b else (None,None)
+    if x["fact"]=="Аспирантура" and b: est=(b+24,b+35)
+    if (x["source"],x["target"]) in STUDY_HI: est=(None,STUDY_HI[(x["source"],x["target"])][0]); bs=STUDY_HI[(x["source"],x["target"])][1]
+    pub=[int(SRC[q][2][:4]) for q in x["sources"] if SRC[q][2][:4].isdigit()]
+    x.update(study_from=a,study_to=z,study_basis=bs or ("оценка по году рождения" if b else "годы неизвестны"),grad_lo=z or est[0],grad_hi=z or est[1],layer="school" if s else "faculty" if x["target"] in FACULTY else "univ",
+        start=max(1991,z or est[1] or (min(pub) if pub else 2026)),start_basis="fact",last_confirmed=2026,event_date="",end=None)
+for x in EDGES:
+    if x["layer"]=="classmate":
+        if {x["source"],x["target"]}=={"Каниев","Рахимбаев"}: x.update(layer="group",fact="Одна программа OPM в Гарварде, там возникла идея Quantum")
+        elif x["source"] in ("Рахимбаев","Исабаев"): x.update(layer="group",start_basis="fact",study_from=1990,note=x["note"]+". Прежний слой «одноклассники» уточнён: курс и специальность")
+        else: x.update(layer="klass",start_basis="fact",study_to=1987)
+    elif x["layer"]=="friend": x.update(start_basis="fact",note=(x["note"]+". " if x["note"] else "")+"Дружба названа ретроспективно, годы не указаны")
+# --- браки: первое датированное свидетельство вместо условного 1991 года
+_m=fix("Т. Кулибаев","Д. Кулибаева","marriage"); _m.update(start=2011,start_basis="first_evidence",event_date="",sources=["AZT11","F20","F26","FDK"],last_confirmed=2026,note="Дата брака неизвестна. 25.03.2011 Азаттык называет Кулибаева зятем Назарбаева, в 2020 и 2026 годах супругами их называет Forbes")
+_m=fix("Сарсеновы","Анжела Сарсенова","marriage"); _m.update(start=2023,last_confirmed=2023,start_basis="first_evidence")
+_m=fix("Каппарова","Н. Каппаров","marriage"); _m.update(start=2015,last_confirmed=2015,end=2015,start_basis="first_evidence",note="Дата брака неизвестна; брак существовал до смерти мужа в марте 2015 года")
+_m=fix("Досаева","Е. Досаев","marriage"); _m.update(start=2024,last_confirmed=2026,start_basis="first_evidence",sources=["KURTO","KURLG","BESLG"],note="Дата брака неизвестна")
+OBS.update({("Т. Кулибаев","Д. Кулибаева","marriage"):[2020],("Досаева","Е. Досаев","marriage"):[2025]})
+# --- прекращение из-за смерти или исчезновения организации
+PERSON_DEATH = {"Ержан Татишев":2004,"Н. Каппаров":2015,"Болат Назарбаев":2023,"Балгимбаев":2015,"Терещенко":2023,"Сембаев":2021,"Нуркадилов":2005}
+CEASED = dict(PERSON_DEATH, **{"Казкоммерцбанк":2018,"Kazakhmys PLC":2014,"Акцепт":2003,"АТФ Банк":2021,"Казахойл":2002})
+for _e in EDGES: _e.setdefault("end_date",""); _e.setdefault("derived",False)
 for _e in EDGES:
-    if _e["layer"] in ("kin","marriage","edu"): continue
+    if _e["layer"] in ("kin","marriage","school","univ","faculty","klass","group","friend"): continue
     for _n in (_e["source"], _e["target"]):
         if _n in CEASED and (_e["end"] is None or _e["end"] > CEASED[_n]):
-            _e["end"], _e["end_status"] = CEASED[_n], "confirmed"; _e["end_date"] = ""
+            _e["end"], _e["end_status"], _e["end_date"], _e["capped"] = CEASED[_n], "confirmed", "", True
             _e["last_confirmed"] = min(_e["last_confirmed"], CEASED[_n])
             _e["note"] = (_e["note"]+". " if _e["note"] else "") + f"Не позже {CEASED[_n]}: {_n} — смерть или прекращение организации"
-
-for _e in EDGES: _e.setdefault("end_date",""); _e.setdefault("derived",False)
-# --- производные слои: совпадения, а не доказанные отношения
+for _e in EDGES:
+    if _e["role"]=="past": _e["past_lo"]=max([1991]+[BORN[k]+21 for k in (_e["source"],) if k in BORN]+[FOUNDED[k] for k in (_e["target"],) if k in FOUNDED])
+# --- производные совпадения
 def _derive():
     out=[]; co={}
     for x in EDGES:
-        if x["layer"]=="edu" and x["role"].startswith("cohort:1"): co.setdefault((x["target"],x["role"][7:]),[]).append(x)
+        if x["layer"]=="school" and x["role"].startswith("cohort:1"): co.setdefault((x["target"],x["role"][7:]),[]).append(x)
     for (o,y),g in sorted(co.items()):
         for i,a in enumerate(g):
-            for b in g[i+1:]: out.append((a,b,"cohort",1991,2026,f"{o}: оба выпускники {y} года",f"Совпадение года. Один класс и общение этим не доказаны"))
+            for b in g[i+1:]: out.append((a,b,"parallel",1991,2026,f"{o}: оба выпускники {y} года","Одна параллель. Класс, знакомство и общение этим не доказаны"))
     L=[x for x in EDGES if x["layer"] in ("office","mgmt") and x["role"] not in ("excluded","past") and EXTRA.get(x["target"],("",))[0] in ("state","company")]
     for i,a in enumerate(L):
         for b in L[i+1:]:
@@ -602,5 +683,27 @@ def _derive():
                 lo,hi=max(a["start"],b["start"]),min(a["last_confirmed"],b["last_confirmed"])
                 if lo<=hi and not (lo==hi and (a["start"]==b["end"] or b["start"]==a["end"])): out.append((a,b,"coserv",lo,hi,f"{a['target']}: сроки пересекаются","Совпадение места и лет. Совместная работа не доказана"))
     for a,b,l,lo,hi,f,nt in out:
-        EDGES.append(dict(source=a["source"],target=b["source"],layer=l,start=lo,start_basis="event",precision="год",event_date="",end=None if l=="cohort" else hi,end_status="unknown" if l=="cohort" else "confirmed",last_confirmed=hi,fact=f,sources=sorted(set(a["sources"]+b["sources"])),reliability=max(a["reliability"],b["reliability"]),role="",undated=False,note=nt,end_date="",derived=True))
+        EDGES.append(dict(source=a["source"],target=b["source"],layer=l,start=lo,start_basis="derived",precision="год",event_date="",end=None if l=="parallel" else hi,end_status="unknown" if l=="parallel" else "confirmed",last_confirmed=hi,fact=f,sources=sorted(set(a["sources"]+b["sources"])),reliability=max(a["reliability"],b["reliability"]),role="",undated=False,note=nt,end_date="",derived=True))
+# природа связи определяет, в каких режимах времени она участвует
+def nature(x):
+    if x["derived"]: return "совпадение"
+    if x["layer"]=="kin": return "родство"
+    if x["layer"] in ("school","univ","faculty","klass") or x["start_basis"]=="fact": return "исторический факт"
+    return "датированная связь"
 _derive()
+
+# брак E016: единственный источник 2015 года, позже подтверждений нет
+for _e in EDGES:
+    if _e["source"]=="Ракишев" and _e["target"]=="Тасмагамбетов" and _e["layer"]=="marriage": _e["last_confirmed"] = 2015
+# --- постоянные номера: номера v3 сохраняются, новым записям даются следующие
+import json as _j, os as _o
+def _ids():
+    old=_j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),"..","versions","v3","edges.json"))); base=[x for x in old if not x["derived"]]; der={(x["source_label"],x["target_label"],x["fact"]):x["id"] for x in old if x["derived"]}; nxt=len(old); k=0
+    for x in EDGES:
+        if not x["derived"] and k<len(base):
+            assert (base[k]["source_label"],base[k]["target_label"])==(x["source"],x["target"]),(k,x["source"],x["target"]); x["id"]=base[k]["id"]; k+=1
+        else:
+            x["id"]=der.pop((x["source"],x["target"],x["fact"]),None) if x["derived"] else None
+            if not x["id"]: nxt+=1; x["id"]=f"E{nxt:03d}"
+    return sorted(der.values())
+RETIRED = _ids()

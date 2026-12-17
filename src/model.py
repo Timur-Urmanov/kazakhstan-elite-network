@@ -1,6 +1,6 @@
 """Временная модель и сетевые метрики. Чистые функции без ввода-вывода."""
 import random, networkx as nx
-from registry import EDGES, EXTRA, SRC, OBS
+from registry import EDGES, EXTRA, SRC, OBS, CEASED, PERSON_DEATH, BORN, nature
 import forbes2026 as F
 W = dict(F.V)                      # $ млн, оценка 2026 года после устранения двойного счёта
 TOTAL = sum(W.values())
@@ -8,39 +8,69 @@ RANK = list(W)
 YEARS = list(range(1991, 2027))
 WINDOW = 3                         # лет после разового события
 EVENTS = {"deal", "priv", "aid", "procure"}
+_E = {"kin","marriage","own","mgmt","deal","priv"}; _S = _E|{"klass","group","friend"}
 SCEN = {
  "family":  ("Родство и браки", {"kin","marriage"}),
- "control": ("Собственность", {"kin","marriage","own"}),
- "econ":    ("Собственность, управление, сделки", {"kin","marriage","own","mgmt","deal","priv"}),
- "social":  ("То же и личные связи", {"kin","marriage","own","mgmt","deal","priv","classmate","friend"}),
- "ties":    ("То же, совпадения: год выпуска, служба, прежнее место", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career"}),
- "school":  ("То же, школы и объединения", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career","edu","alumni"}),
- "state":   ("Все слои, включая государство", {"kin","marriage","own","mgmt","deal","priv","classmate","friend","cohort","coserv","career","edu","alumni","office","aid","procure"}),
+ "control": ("Родство и собственность", {"kin","marriage","own"}),
+ "econ":    ("Родство, собственность, управление, сделки", _E),
+ "social":  ("То же, дружба, класс и учебная группа", _S),
+ "alumni":  ("То же, объединения и фонды", _S|{"alumni"}),
+ "ties":    ("То же, совпадения: параллель, служба, прежнее место", _S|{"alumni","parallel","coserv","career"}),
+ "school":  ("То же, школа и вуз как общие узлы", _S|{"alumni","parallel","coserv","career","school","univ","faculty"}),
+ "state":   ("Все слои, включая государство", _S|{"alumni","parallel","coserv","career","school","univ","faculty","office","aid","procure"}),
 }
-PERMANENT = {"kin","edu","marriage","cohort"}
-MODES = {"attested":"Подтверждено источником на этот год","confirmed":"Интерполяция между свидетельствами","possible":"Верхняя граница: неизвестный конец считается продолжением","window":f"Интерполяция плюс сделки за {WINDOW} года","cumulative":"Накопленная история"}
+STUDY_LAYERS = {"school","univ","faculty"}
+# режимы от строгого к мягкому; факты и совпадения в первые три не входят
+MODES = {"events":"Только прямо датированные свидетельства","documented":"Плюс сроки, начало и конец которых названы источником, и родство живых","interpolated":"Плюс интерполяция между свидетельствами","window":f"Интерполяция плюс сделки за {WINDOW} года","possible":"Верхняя граница: неизвестный конец считается продолжением","cumulative":"Накопленная история: факты всех лет"}
 PROB = {"A":0.97,"B":0.85,"C":0.5}   # допущение для проверки чувствительности, не оценка
 USABLE = [i for i,e in enumerate(EDGES) if e["role"]!="excluded"]
 
 def observed(e):
-    """Годы, на которые есть прямое свидетельство. Год окончания входит, только если связь в нём ещё подтверждена."""
-    left = e["start_basis"]=="event" and e["start"]==1991
-    o = {y for y in (None if left else e["start"], e["last_confirmed"]) if y} | {y for y in OBS.get((e["source"],e["target"],e["layer"]),[]) if e["start"]<=y<=(e["end"] or 9999)}
-    return sorted(o) or [1991]
-for _e in EDGES: _e["observed"] = observed(_e)
+    """Годы, на которые есть датированное свидетельство. У родства, исторических фактов и совпадений таких лет нет."""
+    if nature(e)!="датированная связь": return []
+    if e["role"]=="past": return []
+    left = e["start_basis"]=="event" and e["start"]==1991 and not e["event_date"]
+    end = [e["end"]] if e["end"] and e["end_date"] and e["last_confirmed"]==e["end"] else []
+    o = {y for y in [None if left else e["start"], e["last_confirmed"]]+end if y} | {y for y in OBS.get((e["source"],e["target"],e["layer"]),[]) if e["start"]<=y<=(e["end"] or 9999)}
+    return sorted(o)
+def documented_term(e):
+    """Срок, начало и конец которого названы источником: должность, руководство, брак. Для собственности непрерывность не считается доказанной."""
+    if nature(e)!="датированная связь" or e["undated"] or e["start_basis"]!="event" or e["layer"] not in ("office","mgmt","marriage","coserv"): return False
+    return (e["end"] is not None and not e.get("capped")) or (e["layer"]=="office" and e["last_confirmed"]==2026)
+for _e in EDGES: _e["nature"] = nature(_e); _e["observed"] = observed(_e); _e["term"] = documented_term(_e)
+def alive(e, y):
+    """Оба конца существуют: люди родились и живы, организации не прекращены. Год смерти включается."""
+    return all(y <= CEASED.get(n, 9999) and y >= BORN.get(n, -9999) for n in (e["source"], e["target"]))
 def active(e, y, mode):
+    N = e["nature"]
+    if e["role"]=="past": return (mode=="cumulative" and y>=e["start"]) or (mode=="possible" and e["past_lo"]<=y<=e["start"] and alive(e,y))
+    if mode=="cumulative": return e["start"] <= y
+    if not alive(e, y): return False
+    if N=="родство": return mode!="events"
+    if N=="исторический факт": return mode=="possible" and e["layer"] not in STUDY_LAYERS and y>=e["start"]
+    if N=="совпадение": return mode=="possible" and e["start"]<=y<=e["last_confirmed"]
     if e["start"] > y: return False
-    if e["role"]=="past" and mode!="cumulative": return mode=="possible" and y<=e["start"]   # известно лишь, что связь была раньше
-    if mode == "attested": return y <= e["last_confirmed"] if e["layer"] in PERMANENT else y in e["observed"]
-    if mode == "cumulative": return True
-    if mode == "possible": return e["end"] is None or y <= e["end"]
+    if mode=="possible": return e["end"] is None or y <= e["end"]
+    if y in e["observed"]: return True
+    if mode=="events": return False
+    if e["term"] and y <= (e["end"] or 2026): return True
+    if mode=="documented": return False
     ok = y <= e["last_confirmed"]
-    if mode == "window" and e["layer"] in EVENTS: ok = ok or y < e["start"] + WINDOW
+    if mode=="window" and e["layer"] in EVENTS: ok = ok or y < e["start"] + WINDOW
     return ok
+def runs(e, mode):
+    """Отрезки лет, в которые связь действует. Единый источник для статических срезов, путей и страницы."""
+    out = []
+    for y in YEARS:
+        if active(e, y, mode):
+            if out and out[-1][1]==y-1: out[-1][1] = y
+            else: out.append([y, y])
+    return out
 def status(e, y):
+    if e["nature"]!="датированная связь": return e["nature"]
     if e["start"] > y: return "future"
     if e["end"] is not None and y > e["end"]: return "ended"
-    return "confirmed" if y <= e["last_confirmed"] else "unknown"
+    return "interpolated" if y <= e["last_confirmed"] else "unknown"
 def select(y, mode, layers, drop=()):
     return [i for i in USABLE if EDGES[i]["layer"] in layers and i not in drop and active(EDGES[i], y, mode)]
 def pairs(ids): return [(EDGES[i]["source"], EDGES[i]["target"]) for i in ids]
@@ -77,10 +107,10 @@ def metrics(y, mode, scen):
         max_core=max(core.values()), bridges=sum(1 for _ in nx.bridges(G)), articulation=sum(1 for _ in nx.articulation_points(G)),
         cycles=G.number_of_edges()-G.number_of_nodes()+len(C), richest_links=H.number_of_edges(), richest_cycles=H.number_of_edges()-H.number_of_nodes()+1)
 def impact(y, mode, scen):
-    """Потеря доли крупнейшей компоненты при удалении пары, узла или слоя."""
+    """Удаление человека из рейтинга здесь не считается: для него знаменатель другой, см. person_removal. Потеря доли крупнейшей компоненты при удалении пары, узла или слоя."""
     L = SCEN[scen][1]; ids = select(y, mode, L); base = top_share(pairs(ids)); out = {"base": base}
     G = graph(ids); out["edges"] = sorted(((round(base-top_share(pairs([i for i in ids if i not in d["ids"]])),4), a, b, d["ids"]) for a,b,d in G.edges(data=True)), key=lambda t:(-t[0],t[1],t[2]))[:15]
-    out["nodes"] = sorted(((round(base-top_share([p for p in pairs(ids) if n not in p]),4), n, n in W) for n in G if G.degree(n)), key=lambda t:(-t[0],t[1]))[:15]
+    out["nodes"] = sorted(((round(base-top_share([p for p in pairs(ids) if n not in p]),4), n, False) for n in G if G.degree(n) and n not in W), key=lambda t:(-t[0],t[1]))[:15]
     out["layers"] = {l: round(top_share(pairs([i for i in ids if EDGES[i]["layer"]!=l])),4) for l in sorted(L)}
     return out
 def q(v, p): v = sorted(v); return v[min(len(v)-1, int(p*len(v)))]
