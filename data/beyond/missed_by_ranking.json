@@ -1,0 +1,379 @@
+[
+ {
+  "person": "Абдрахманов М.А.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "KazTransCom"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Атамкулов Б.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Барманбеков Б.А.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Ким В.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "unsure": true,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Кошкинбаев Е.Ж.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "RG Brands Kazakhstan"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Куанышева А.А.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "unsure": true,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Мандиев Е.О.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Азия Авто"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Машкевич А.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Муханов М.С.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Транстелеком"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Нигматуллин Е.З.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Каражыра"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Попов В.О.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Азия Авто"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Рахимов Р.Г.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Садыков Т.М.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Баян Сулу"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Султанов Б.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Шодиев П.К.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Ыдырыс М.Ж.",
+  "frame": "налогоплательщики, 2020",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "person": "Абгужинов А.Т.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Заман-Банк"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "person": "Машкевич Алла А.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "person": "Машкевич Анна А.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "person": "Машкевич Лариса В.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "person": "Шодиев П.К.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "person": "Альжанов Ж.К.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Standard Life"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Альжанов М.К.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Standard Life"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Альжанов Т.К.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Standard Life",
+   "Нефтяная страховая компания"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Альжанова Т.М.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Нефтяная страховая компания"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Джундубаева С.О.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Интертич"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Искандиров А.М.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Amanat"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Касымова А.С.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "КМ Life",
+   "Страховая компания «Казахмыс»"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Сафин Мурат",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Tauran Insurance"
+  ],
+  "unsure": true,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Сафина М.М.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Tauran Insurance"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Сембеков А.К.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "АСКО"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Серікбай Д.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "Basel"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "person": "Юркин В.Б.",
+  "frame": "регулятор, 2026",
+  "companies": [
+   "АСКО"
+  ],
+  "unsure": false,
+  "source_ids": [
+   "ARI"
+  ]
+ }
+]

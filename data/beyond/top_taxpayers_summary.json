@@ -1,0 +1,34 @@
+{
+ "total_kzt_bn": 9500.2,
+ "by_owner": {
+  "государство": {
+   "companies": 13,
+   "tax_kzt_bn": 1325.8,
+   "share": 0.1396
+  },
+  "государство и иностранный партнёр": {
+   "companies": 16,
+   "tax_kzt_bn": 5930.4,
+   "share": 0.6242
+  },
+  "иностранный": {
+   "companies": 10,
+   "tax_kzt_bn": 988.0,
+   "share": 0.104
+  },
+  "частный казахстанский": {
+   "companies": 10,
+   "tax_kzt_bn": 1198.1,
+   "share": 0.1261
+  },
+  "не установлен": {
+   "companies": 1,
+   "tax_kzt_bn": 57.9,
+   "share": 0.0061
+  }
+ },
+ "private_companies": 10,
+ "private_with_listed_owner": 10,
+ "private_with_all_owners_ever_listed": 9,
+ "ownership_not_checked": 24
+}

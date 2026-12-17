@@ -1,0 +1,65 @@
+[
+ {
+  "id": "ARB",
+  "title": "Банки второго уровня: холдинги и крупные участники",
+  "publisher": "Агентство по регулированию и развитию финансового рынка",
+  "url": "https://www.gov.kz/memleket/entities/ardfm/financial-organizations/24?lang=ru",
+  "date": "2026, дата обновления не указана"
+ },
+ {
+  "id": "ARI",
+  "title": "Страховые организации: холдинги и крупные участники",
+  "publisher": "Агентство по регулированию и развитию финансового рынка",
+  "url": "https://www.gov.kz/org/ardfm/financial-organizations/25?lang=ru",
+  "date": "2026, копия от 15.12.2026"
+ },
+ {
+  "id": "MF50",
+  "title": "50 крупнейших налогоплательщиков за 2024 год",
+  "publisher": "Минфин РК, перепечатка Turantimes",
+  "url": "https://turantimes.kz/ekonomika/58396-kakie-kompanii-v-kazahstane-platjat-samye-bolshie-nalogi.html",
+  "date": "2025-03"
+ },
+ {
+  "id": "K300",
+  "title": "Казахстан-300: крупнейшие налогоплательщики",
+  "publisher": "LS, перепечатка Палаты налоговых консультантов",
+  "url": "https://nalogikz.kz/docs/kazahstan-300-krupneyshie-nalogoplatel.html",
+  "date": "I полугодие 2020 года"
+ },
+ {
+  "id": "V7",
+  "title": "Реестр версии 7",
+  "publisher": "Kazakhstan Elite Network",
+  "url": "https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/v7-elite-reproduction/data/elite",
+  "date": "2026-12-17"
+ },
+ {
+  "id": "UCH",
+  "title": "Карточка ТОО «Сенимди Курылыс»",
+  "publisher": "uchet.kz",
+  "url": "https://pk.uchet.kz/search/bin/001140001023",
+  "date": "2026"
+ },
+ {
+  "id": "ORKN",
+  "title": "Акции «Каспий нефти» исключат из биржи",
+  "publisher": "Orda.kz",
+  "url": "https://orda.kz/akcii-neftjanoj-kompanii-kaspij-neft-timura-kulibaeva-iskljuchat-iz-birzhi-379696/",
+  "date": "2023-12"
+ },
+ {
+  "id": "GZ",
+  "title": "ТОП-100 поставщиков госзакупок по сумме договоров",
+  "publisher": "goszakup.gov.kz",
+  "url": "https://old.goszakup.gov.kz/ru/top/suppliers?sort=sum&excel=Y",
+  "date": "страница не открылась, видны отдельные строки"
+ },
+ {
+  "id": "EITI22",
+  "title": "Отчёт ИПДО за 2022 год",
+  "publisher": "EITI Казахстан",
+  "url": "https://eiti.org/sites/default/files/Kazakhstan%202022%20EITI%20Report%20Russian.pdf",
+  "date": "имён бенефициаров в прочитанной части нет"
+ }
+]

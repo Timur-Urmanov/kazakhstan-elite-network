@@ -1,0 +1,707 @@
+[
+ {
+  "rank": 1,
+  "company": "Тенгизшевройл",
+  "tax_kzt_bn": 3055.959,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 2,
+  "company": "Карачаганак Петролиум Оперейтинг",
+  "tax_kzt_bn": 1145.615,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 3,
+  "company": "Мангистаумунайгаз",
+  "tax_kzt_bn": 304.53,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ },
+ {
+  "rank": 4,
+  "company": "Народный Банк Казахстана",
+  "tax_kzt_bn": 259.072,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Кулибаев Т.А.",
+   "Кулибаева Д.Н."
+  ],
+  "owners_listed_2024": 2,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "ARB"
+  ]
+ },
+ {
+  "rank": 5,
+  "company": "Азиатский Газопровод",
+  "tax_kzt_bn": 224.891,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 6,
+  "company": "KAZ Minerals Aktogay",
+  "tax_kzt_bn": 212.015,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ким В.С.",
+   "Новачук О."
+  ],
+  "owners_listed_2024": 2,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ },
+ {
+  "rank": 7,
+  "company": "НКОК, филиал",
+  "tax_kzt_bn": 210.781,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 8,
+  "company": "Озенмунайгаз",
+  "tax_kzt_bn": 182.509,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 9,
+  "company": "ПетроКазахстан Ойл Продактс",
+  "tax_kzt_bn": 178.785,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 10,
+  "company": "Филип Моррис Казахстан",
+  "tax_kzt_bn": 167.848,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 11,
+  "company": "Эмбамунайгаз",
+  "tax_kzt_bn": 167.427,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 12,
+  "company": "Каражанбасмунай",
+  "tax_kzt_bn": 163.47,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 13,
+  "company": "Джей Ти Ай Казахстан",
+  "tax_kzt_bn": 160.478,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 14,
+  "company": "Атырауский НПЗ",
+  "tax_kzt_bn": 154.576,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 15,
+  "company": "Павлодарский НХЗ",
+  "tax_kzt_bn": 142.644,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 16,
+  "company": "Корпорация Казахмыс",
+  "tax_kzt_bn": 132.211,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ким В.С.",
+   "Огай Э.В."
+  ],
+  "owners_listed_2024": 2,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ },
+ {
+  "rank": 17,
+  "company": "СНПС-Актобемунайгаз",
+  "tax_kzt_bn": 127.922,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 18,
+  "company": "Kaspi Магазин",
+  "tax_kzt_bn": 118.348,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ким В.К.",
+   "Ломтадзе М.Н."
+  ],
+  "owners_listed_2024": 1,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "ARB"
+  ]
+ },
+ {
+  "rank": 19,
+  "company": "KAZ Minerals Bozshakol",
+  "tax_kzt_bn": 117.471,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ким В.С.",
+   "Новачук О."
+  ],
+  "owners_listed_2024": 2,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ },
+ {
+  "rank": 20,
+  "company": "Би Джи Карачаганак, филиал",
+  "tax_kzt_bn": 114.349,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 21,
+  "company": "Казахтелеком",
+  "tax_kzt_bn": 114.169,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 22,
+  "company": "Kaspi Bank",
+  "tax_kzt_bn": 107.271,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ким В.К.",
+   "Ломтадзе М.Н."
+  ],
+  "owners_listed_2024": 1,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "ARB"
+  ]
+ },
+ {
+  "rank": 23,
+  "company": "PSA",
+  "tax_kzt_bn": 105.381,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 24,
+  "company": "Аджип Карачаганак, филиал",
+  "tax_kzt_bn": 105.027,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 25,
+  "company": "Altyntau Kokshetau",
+  "tax_kzt_bn": 96.521,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 26,
+  "company": "Каратау",
+  "tax_kzt_bn": 93.913,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 27,
+  "company": "Қазақстан темір жолы",
+  "tax_kzt_bn": 93.891,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 28,
+  "company": "СП Инкай",
+  "tax_kzt_bn": 91.119,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 29,
+  "company": "КазМунайГаз",
+  "tax_kzt_bn": 85.615,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 30,
+  "company": "Южная горно-химическая компания",
+  "tax_kzt_bn": 80.77,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 31,
+  "company": "Банк ЦентрКредит",
+  "tax_kzt_bn": 77.732,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Байсеитов Б.Р.",
+   "Ли В.С."
+  ],
+  "owners_listed_2024": 2,
+  "owners_ever_listed": 2,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "ARB"
+  ]
+ },
+ {
+  "rank": 32,
+  "company": "КаР-Тел",
+  "tax_kzt_bn": 71.01,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 33,
+  "company": "Каспий нефть",
+  "tax_kzt_bn": 70.544,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Кулибаев Т.А."
+  ],
+  "owners_listed_2024": 1,
+  "owners_ever_listed": 1,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "ORKN"
+  ]
+ },
+ {
+  "rank": 34,
+  "company": "Шеврон Интернэшнл Петролеум, филиал",
+  "tax_kzt_bn": 65.059,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 35,
+  "company": "Жасыл даму",
+  "tax_kzt_bn": 64.918,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 36,
+  "company": "Тойота Мотор Казахстан",
+  "tax_kzt_bn": 64.642,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 37,
+  "company": "СП Казгермунай",
+  "tax_kzt_bn": 64.415,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 38,
+  "company": "СП Акбастау",
+  "tax_kzt_bn": 63.88,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 39,
+  "company": "Самрук-Қазына",
+  "tax_kzt_bn": 60.696,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 40,
+  "company": "Бакырчикское ГДП",
+  "tax_kzt_bn": 59.664,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ },
+ {
+  "rank": 41,
+  "company": "Сенимди Курылыс",
+  "tax_kzt_bn": 57.902,
+  "owner_kind": "не установлен",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "UCH"
+  ]
+ },
+ {
+  "rank": 42,
+  "company": "RG Gold",
+  "tax_kzt_bn": 56.684,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Утемуратов Б.Ж."
+  ],
+  "owners_listed_2024": 1,
+  "owners_ever_listed": 1,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 43,
+  "company": "ЕНПФ",
+  "tax_kzt_bn": 53.735,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 44,
+  "company": "СП Хорасан-U",
+  "tax_kzt_bn": 53.499,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 45,
+  "company": "СП Катко",
+  "tax_kzt_bn": 52.013,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "K300"
+  ]
+ },
+ {
+  "rank": 46,
+  "company": "Лукойл Карачаганак, филиал",
+  "tax_kzt_bn": 51.962,
+  "owner_kind": "иностранный",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 47,
+  "company": "QazaqGaz",
+  "tax_kzt_bn": 50.979,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 48,
+  "company": "Орталық",
+  "tax_kzt_bn": 50.269,
+  "owner_kind": "государство и иностранный партнёр",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 49,
+  "company": "KEGOC",
+  "tax_kzt_bn": 49.216,
+  "owner_kind": "государство",
+  "owners": [],
+  "owners_listed_2024": 0,
+  "owners_ever_listed": 0,
+  "ownership_checked": false,
+  "source_ids": [
+   "MF50"
+  ]
+ },
+ {
+  "rank": 50,
+  "company": "Казхром",
+  "tax_kzt_bn": 46.763,
+  "owner_kind": "частный казахстанский",
+  "owners": [
+   "Ибрагимов А.",
+   "Машкевич А.",
+   "Шодиев П.К."
+  ],
+  "owners_listed_2024": 1,
+  "owners_ever_listed": 1,
+  "ownership_checked": true,
+  "source_ids": [
+   "MF50",
+   "V7"
+  ]
+ }
+]

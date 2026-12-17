@@ -1,0 +1,1168 @@
+[
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Абдрахманов М.А.",
+  "companies": [
+   "KazTransCom"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Аблазимов Б.Н.",
+  "companies": [
+   "КазАзот",
+   "Матен Петролеум"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Аблазимов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Атамкулов Б.",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Байсеитов Б.Р.",
+  "companies": [
+   "Банк ЦентрКредит"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Байсеитов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Балушкин А.М.",
+  "companies": [
+   "Азия Авто"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Балушкин",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Барманбеков Б.А.",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Джуманбаев В.В.",
+  "companies": [
+   "Каражыра"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Джуманбаев",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Достыбаев Е.Н.",
+  "companies": [
+   "КазАзот"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Достыбаев",
+  "in_list_that_year": false,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Жаксыбек Д.А.",
+  "companies": [
+   "Азия Авто"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Джаксыбековы",
+  "in_list_that_year": false,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Ибрагимов А.",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Ибрагимовы",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Идрисов Д.А.",
+  "companies": [
+   "КазАзот"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Идрисов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Ким В.",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": true,
+  "basis": "возможно совпадение, не доказано",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Кошкинбаев Е.Ж.",
+  "companies": [
+   "RG Brands Kazakhstan"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Куанышева А.А.",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Куанышевы",
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": true,
+  "basis": "возможно совпадение, не доказано",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Ли В.С.",
+  "companies": [
+   "Банк ЦентрКредит"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "В. Ли",
+  "in_list_that_year": false,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Мажибаев К.К.",
+  "companies": [
+   "RG Brands Kazakhstan"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Мажибаев",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Мандиев Е.О.",
+  "companies": [
+   "Азия Авто"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Машкевич А.",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Муханов М.С.",
+  "companies": [
+   "Транстелеком"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Нигматуллин Е.З.",
+  "companies": [
+   "Каражыра"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Огай В.Э.",
+  "companies": [
+   "Каражыра"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Огай",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Огай Э.В.",
+  "companies": [
+   "Казахалтын",
+   "Каражыра"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Огай",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Огай Э.Э.",
+  "companies": [
+   "Каражыра"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Огай",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Попов В.О.",
+  "companies": [
+   "Азия Авто"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Ракишев К.Х.",
+  "companies": [
+   "БТА Банк"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Ракишев",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Рахимов Р.Г.",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Садыков Т.М.",
+  "companies": [
+   "Баян Сулу"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Султанов Б.",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Утемуратов Б.Ж.",
+  "companies": [
+   "ForteBank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": "Б. Утемуратов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Шодиев П.К.",
+  "companies": [
+   "Евразийская Группа"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "налогоплательщики, 2020",
+  "person": "Ыдырыс М.Ж.",
+  "companies": [
+   "Tengri Bank"
+  ],
+  "kind": "компания",
+  "foreign": false,
+  "year": 2020,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "K300"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Абгужинов А.Т.",
+  "companies": [
+   "Заман-Банк"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Байсеитов Б.Р.",
+  "companies": [
+   "Банк ЦентрКредит"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Байсеитов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ибрагимов Шухрат Алиджанович",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Ибрагимовы",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ибрагимова М.Н.",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Ибрагимовы",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ким В.К.",
+  "companies": [
+   "Alatau City Bank",
+   "Kaspi Bank"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Вяч. Ким",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ким В.С.",
+  "companies": [
+   "Bank RBK"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Вл. Ким",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Кулибаев Т.А.",
+  "companies": [
+   "Народный Банк Казахстана",
+   "Халык, страхование"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Т. Кулибаев",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Кулибаева Д.Н.",
+  "companies": [
+   "Народный Банк Казахстана",
+   "Халык, страхование"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Д. Кулибаева",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ли В.С.",
+  "companies": [
+   "Банк ЦентрКредит",
+   "Standard Life"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "В. Ли",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Ломтадзе М.Н.",
+  "companies": [
+   "Kaspi Bank"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Ломтадзе",
+  "in_list_that_year": false,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Машкевич Алла А.",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Машкевич Анна А.",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Машкевич Лариса В.",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Сарсенов Э.Р.",
+  "companies": [
+   "Нурбанк"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Сарсеновы",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "член семьи из рейтинга: совпали фамилия и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Турлов Тимур Русланович",
+  "companies": [
+   "Фридом Банк Казахстан"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Турлов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Утемуратов Б.Ж.",
+  "companies": [
+   "ForteBank",
+   "Home Credit Bank"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Б. Утемуратов",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARB"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Шодиев П.К.",
+  "companies": [
+   "Евразийский банк",
+   "Евразия, страхование жизни",
+   "СК «Евразия»"
+  ],
+  "kind": "банк",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARB",
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Абдразаков Е.С.",
+  "companies": [
+   "Centras Life",
+   "Сентрас Иншуранс"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Абдразаков",
+  "in_list_that_year": false,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Альжанов Ж.К.",
+  "companies": [
+   "Standard Life"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Альжанов М.К.",
+  "companies": [
+   "Standard Life"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Альжанов Т.К.",
+  "companies": [
+   "Standard Life",
+   "Нефтяная страховая компания"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Альжанова Т.М.",
+  "companies": [
+   "Нефтяная страховая компания"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Джундубаева С.О.",
+  "companies": [
+   "Интертич"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Искандиров А.М.",
+  "companies": [
+   "Amanat"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Касымова А.С.",
+  "companies": [
+   "КМ Life",
+   "Страховая компания «Казахмыс»"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Мынбаев А.С.",
+  "companies": [
+   "Nomad Life",
+   "Номад Иншуранс"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Мынбаев",
+  "in_list_that_year": true,
+  "ever_in_list": true,
+  "unsure": false,
+  "basis": "совпали фамилия, инициалы и компания",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Рихард Бенишек",
+  "companies": [
+   "Европейская Страховая Компания"
+  ],
+  "kind": "страховая",
+  "foreign": true,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Сафин Мурат",
+  "companies": [
+   "Tauran Insurance"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": "Сафин",
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": true,
+  "basis": "возможно совпадение, не доказано",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Сафина М.М.",
+  "companies": [
+   "Tauran Insurance"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Сембеков А.К.",
+  "companies": [
+   "АСКО"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Серікбай Д.",
+  "companies": [
+   "Basel"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ },
+ {
+  "frame": "регулятор, 2026",
+  "person": "Юркин В.Б.",
+  "companies": [
+   "АСКО"
+  ],
+  "kind": "страховая",
+  "foreign": false,
+  "year": 2026,
+  "forbes_row": null,
+  "in_list_that_year": false,
+  "ever_in_list": false,
+  "unsure": false,
+  "basis": "строки в рейтинге не найдено",
+  "source_ids": [
+   "ARI"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "frame": "крупные участники банков",
+  "people": 17,
+  "in_list_that_year": 11,
+  "share_that_year": 0.6471,
+  "ever_in_list": 12,
+  "share_ever": 0.7059,
+  "ci_ever": [
+   0.4404,
+   0.8969
+  ],
+  "unsure": 0,
+  "share_ever_max": 0.7059
+ },
+ {
+  "frame": "только страховые компании",
+  "people": 14,
+  "in_list_that_year": 1,
+  "share_that_year": 0.0714,
+  "ever_in_list": 2,
+  "share_ever": 0.1429,
+  "ci_ever": [
+   0.0178,
+   0.4281
+  ],
+  "unsure": 1,
+  "share_ever_max": 0.2143
+ },
+ {
+  "frame": "регулятор, всего",
+  "people": 31,
+  "in_list_that_year": 12,
+  "share_that_year": 0.3871,
+  "ever_in_list": 14,
+  "share_ever": 0.4516,
+  "ci_ever": [
+   0.2732,
+   0.6397
+  ],
+  "unsure": 1,
+  "share_ever_max": 0.4839
+ },
+ {
+  "frame": "владельцы налогоплательщиков, 2020",
+  "people": 31,
+  "in_list_that_year": 12,
+  "share_that_year": 0.3871,
+  "ever_in_list": 15,
+  "share_ever": 0.4839,
+  "ci_ever": [
+   0.3015,
+   0.6694
+  ],
+  "unsure": 2,
+  "share_ever_max": 0.5484
+ }
+]
