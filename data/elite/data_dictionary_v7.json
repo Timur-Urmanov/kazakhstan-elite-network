@@ -1,0 +1,369 @@
+[
+ {
+  "table": "annual_panel",
+  "meaning": "Все строки рейтингов 2013–2026",
+  "rows": 775,
+  "fields": [
+   "name",
+   "position",
+   "printed_name",
+   "source_id",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "annual_list_sources",
+  "meaning": "Откуда взят каждый список",
+  "rows": 15,
+  "fields": [
+   "rows",
+   "source_id",
+   "status",
+   "url",
+   "year"
+  ]
+ },
+ {
+  "table": "trajectories",
+  "meaning": "Год, место и оценка по каждой строке",
+  "rows": 126,
+  "fields": [
+   "name",
+   "points"
+  ]
+ },
+ {
+  "table": "presence",
+  "meaning": "Первое и последнее появление, перерывы, возвраты: строка, семья, группа",
+  "rows": 341,
+  "fields": [
+   "best_position",
+   "first_confirmed",
+   "first_confirmed_note",
+   "first_usd_m",
+   "gaps",
+   "group",
+   "in_2026",
+   "last_confirmed",
+   "last_usd_m",
+   "name",
+   "peak_usd_m",
+   "re_entries",
+   "spells",
+   "unit",
+   "years_in_top50",
+   "years_listed"
+  ]
+ },
+ {
+  "table": "transitions",
+  "meaning": "Переходы между частями списка за год",
+  "rows": 404,
+  "fields": [
+   "count",
+   "from_state",
+   "period",
+   "share",
+   "to_state",
+   "unit"
+  ]
+ },
+ {
+  "table": "yearly_stability",
+  "meaning": "Кто остался через год, по глубине списка",
+  "rows": 156,
+  "fields": [
+   "capital_weighted",
+   "depth",
+   "end",
+   "size",
+   "start",
+   "stayed",
+   "stayed_share",
+   "unit"
+  ]
+ },
+ {
+  "table": "retention",
+  "meaning": "Доля первых 50 через k лет, возвраты засчитаны",
+  "rows": 315,
+  "fields": [
+   "after_years",
+   "cohort",
+   "present",
+   "share",
+   "size",
+   "unit",
+   "year"
+  ]
+ },
+ {
+  "table": "survival",
+  "meaning": "Кривые Каплана — Мейера и лог-ранг",
+  "rows": 3,
+  "fields": [
+   "curves",
+   "link_tests",
+   "note"
+  ]
+ },
+ {
+  "table": "exit_hazard",
+  "meaning": "Годовой риск выхода из первых 50",
+  "rows": 11,
+  "fields": [
+   "annual_exit",
+   "exits",
+   "factor",
+   "hi",
+   "level",
+   "lo",
+   "people",
+   "person_years"
+  ]
+ },
+ {
+  "table": "people_vs_groups",
+  "meaning": "Строки, семьи и группы списка 2013 года по годам",
+  "rows": 42,
+  "fields": [
+   "capital_share",
+   "present",
+   "present_share",
+   "top5_share",
+   "unit",
+   "units_2013",
+   "year"
+  ]
+ },
+ {
+  "table": "former_participants",
+  "meaning": "Кого нет в списке 2026 года и что известно о причине",
+  "rows": 51,
+  "fields": [
+   "capital_after_exit",
+   "distance_to_threshold",
+   "first_confirmed",
+   "group",
+   "group_usd_m_2026",
+   "last_confirmed",
+   "last_position",
+   "last_usd_m",
+   "name",
+   "peak_usd_m",
+   "reason",
+   "reason_detail",
+   "reason_source",
+   "reason_status",
+   "recorded_links",
+   "sales_near_exit",
+   "threshold_next_year",
+   "years_listed"
+  ]
+ },
+ {
+  "table": "former_summary",
+  "meaning": "Итоги по бывшим участникам",
+  "rows": 5,
+  "fields": [
+   "by_capital",
+   "by_reason",
+   "people",
+   "unknown_reason_near_threshold",
+   "unknown_reason_with_recorded_sale"
+  ]
+ },
+ {
+  "table": "order_of_events",
+  "meaning": "Что раньше: список или первая найденная связь",
+  "rows": 76,
+  "fields": [
+   "capital_level",
+   "first_listed",
+   "first_tie",
+   "first_tie_dated",
+   "first_tie_year",
+   "first_usd_m",
+   "in_2026",
+   "initial_capital",
+   "name",
+   "order",
+   "recorded_links",
+   "usd_m_2026"
+  ]
+ },
+ {
+  "table": "asset_moves",
+  "meaning": "Переходы собственности по периодам и видам",
+  "rows": 38,
+  "fields": [
+   "asset",
+   "buyer",
+   "date",
+   "financing",
+   "move",
+   "period",
+   "price",
+   "seller",
+   "source_ids",
+   "stake",
+   "state_involved",
+   "ultimate_beneficiary_confirmed"
+  ]
+ },
+ {
+  "table": "capital_registry",
+  "meaning": "Что известно о происхождении капитала; пусто — не найдено",
+  "rows": 127,
+  "fields": [
+   "fields_found",
+   "fields_total",
+   "first_business",
+   "first_confirmed",
+   "first_major_asset",
+   "inheritance",
+   "initial_capital",
+   "loans_and_guarantees",
+   "name",
+   "partners",
+   "privatisation",
+   "source_ids",
+   "source_level",
+   "soviet_career",
+   "state_aid",
+   "state_contracts"
+  ]
+ },
+ {
+  "table": "education_registry",
+  "meaning": "Восемь видов учебных и служебных связей",
+  "rows": 154,
+  "fields": [
+   "a",
+   "b",
+   "basis",
+   "institution",
+   "kind",
+   "note",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "education_order",
+  "meaning": "Учёба и первое общее дело",
+  "rows": 5,
+  "fields": [
+   "a",
+   "asset",
+   "b",
+   "cohort",
+   "community",
+   "first_joint_business",
+   "graduated",
+   "institution",
+   "order"
+  ]
+ },
+ {
+  "table": "admin_denominators",
+  "meaning": "Все занимавшие пост и найденные у них бизнес-роли",
+  "rows": 4,
+  "fields": [
+   "bank_names",
+   "bank_role_any_time",
+   "business_after",
+   "business_after_names",
+   "business_before",
+   "business_before_names",
+   "business_not_checked",
+   "cohort",
+   "ever_in_forbes",
+   "forbes_names",
+   "people"
+  ]
+ },
+ {
+  "table": "distance_to_power",
+  "meaning": "Кратчайшие пути до чиновников",
+  "rows": 36,
+  "fields": [
+   "1 шаг",
+   "2 шага",
+   "3–4 шага",
+   "5 и больше",
+   "layers",
+   "mode",
+   "officials",
+   "officials_in_registry",
+   "year",
+   "нет пути",
+   "сам"
+  ]
+ },
+ {
+  "table": "identifiability",
+  "meaning": "Что можно и чего нельзя оценить",
+  "rows": 9,
+  "fields": [
+   "needed",
+   "parameter",
+   "status",
+   "why"
+  ]
+ },
+ {
+  "table": "tie_timing_2013",
+  "meaning": "Связи участников 2013 года: до рейтинга, после или неизвестно",
+  "rows": 134,
+  "fields": [
+   "edge_id",
+   "first_published",
+   "found_later",
+   "layer",
+   "source",
+   "source_ids",
+   "start",
+   "start_basis",
+   "target",
+   "timing_2013"
+  ]
+ },
+ {
+  "table": "political_timing",
+  "meaning": "Связь с властью и удержание, пять вариантов",
+  "rows": 25,
+  "fields": [
+   "definition",
+   "linked_2013",
+   "linked_names",
+   "linked_share",
+   "linked_stayed",
+   "mean_years_linked",
+   "mean_years_unlinked",
+   "p_holm",
+   "p_holm_all_variants",
+   "p_two_sided",
+   "q_bh",
+   "q_bh_all_variants",
+   "unlinked_2013",
+   "unlinked_share",
+   "unlinked_stayed",
+   "variant"
+  ]
+ },
+ {
+  "table": "political_bounds",
+  "meaning": "Границы p при недоказанных датах",
+  "rows": 5,
+  "fields": [
+   "assignments",
+   "certain",
+   "definition",
+   "p_max",
+   "p_min",
+   "uncertain",
+   "uncertain_names"
+  ]
+ }
+]

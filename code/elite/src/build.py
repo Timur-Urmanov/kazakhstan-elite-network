@@ -155,9 +155,10 @@ CR,CS = capital_coverage(); save("initial_capital", CR); save("initial_capital_s
 save("cases", [dict(person=k,phase=a,date=b,event=c,source_ids=q.split()) for k,v in CASES.items() for a,b,c,q in v])
 save("claims", [dict(id=f"C{i+1:02d}",type=a,claim=b,quote=c,source_id=d,title=SRC[d][0],publisher=SRC[d][1],published=SRC[d][2],url=page_url(SRC[d]),place=SRC[d][5] or "не указано",accessed=ACCESSED,level=e,quote_basis=f,refuted_by=g) for i,(a,b,c,d,e,f,g) in enumerate(CLAIMS)])
 save("broker_sensitivity", broker_definitions()); save("political_sensitivity", political_definitions())
+from stage7_tables import TABLES as T7
 DD = [dict(table=a,field=b.strip(),meaning=c) for a,bs,c in DICT for b in bs.split(", ")]; have = {(x["table"],x["field"]) for x in DD}; auto = []
 for f in sorted(os.listdir(D)):
-    if f.endswith(".json") and f not in ("data_dictionary.json","layout.json","page_data.json"):
+    if f.endswith(".json") and f not in ("data_dictionary.json","layout.json","page_data.json",*(f"{t}.json" for t in T7)):
         v = json.load(open(f"{D}/{f}")); n = f[:-5]
         rows_ = v if isinstance(v,list) else [v]
         for k in dict.fromkeys(k for r in rows_ if isinstance(r,dict) for k in r):

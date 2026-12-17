@@ -196,7 +196,7 @@ def leavers():
         ctx=[dict(asset=t["asset"],buyer=t["buyer"],date=t["date"],stake=t["stake"],source_ids=t["source_ids"]) for t in TR if t["seller"] in (n,raw) and ly-2<=int(t["date"][:4])<=ly+2]
         g=grp(n); cap="семья в списке 2026 года" if fam(n) in fnow else "группа в списке 2026 года" if g in gnow and g!=n else "не прослежен"
         out.append(dict(name=n,first_confirmed=x["first_confirmed"],last_confirmed=ly,years_listed=x["years_listed"],peak_usd_m=x["peak_usd_m"],last_usd_m=last["usd"],last_position=last["pos"],threshold_next_year=thr,distance_to_threshold=round(last["usd"]/thr,2),reason=r[0],reason_detail=r[1],reason_status=r[2],reason_source=r[3],sales_near_exit=ctx,capital_after_exit=cap,group=g,group_usd_m_2026=round(gnow.get(g,0)) if g!=n else None,recorded_links=sum(n in (e["source_label"],e["target_label"]) for e in EDG)))
-    return sorted(out,key=lambda x:-x["peak_usd_m"])
+    return sorted(out,key=lambda x:(-x["peak_usd_m"],x["name"]))
 def leavers_summary(R):
     c=Counter(x["reason"] for x in R); k=Counter(x["capital_after_exit"] for x in R); near=sum(x["distance_to_threshold"]<=1.5 and x["reason"]=="неизвестно" for x in R)
     return dict(people=len(R),by_reason=dict(c),by_capital=dict(k),unknown_reason_near_threshold=near,unknown_reason_with_recorded_sale=sum(bool(x["sales_near_exit"]) and x["reason"]=="неизвестно" for x in R))
@@ -309,12 +309,13 @@ IDENT=[("Сохранение места в списке Forbes","измеряе
 def capital_registry():
     """Восемь полей для каждой строки панели. Пусто — не найдено; это не доказывает самостоятельное происхождение."""
     O={x["name"]:x for x in L("capital_origins")}; I={x["name"]:x for x in L("initial_capital")}; out=[]
-    for n in sorted({r["name"] for r in ROWS},key=lambda n:-max(ANNUAL[y].get(n,0) for y in YRS)):
+    for n in sorted({r["name"] for r in ROWS},key=lambda n:(-max(ANNUAL[y].get(n,0) for y in YRS),n)):
         o,i=O.get(n,{}),I.get(n,{}); E=[e for e in EDG if n in (e["source_label"],e["target_label"])]; own={e["target_label"] for e in E if e["layer"]=="own" and e["source_label"]==n}; t0=[t for t in TR if t["buyer"]==n and t["seller"] in STATE]; nf=lambda v:None if v in (None,"","не найдено","не установлено") else v
         f=dict(first_business=nf(o.get("first_business")),first_major_asset=nf(o.get("first_major_asset")),initial_capital=nf(i.get("initial_capital")),privatisation="; ".join(sorted({t["asset"] for t in t0}|{e["target_label"] for e in E if e["layer"]=="priv"})) or None,state_contracts="; ".join(sorted({f'{e["target_label"]}, {e["start"]}' for e in E if e["layer"]=="procure"})) or None,state_aid="; ".join(sorted({f'{e["source_label"]}, {e["start"]}' for e in EDG if e["layer"]=="aid" and (e["source_label"]==n or e["source_label"] in own)})) or None,partners="; ".join(sorted({q["source_label"] for q in EDG if q["layer"]=="own" and q["target_label"] in own and q["source_label"]!=n}))[:300] or None,inheritance="семья внесена в список после смерти Н. Каппарова" if n=="Каппарова" else None)
         k=sum(v is not None for v in f.values()); src=sorted(set(o.get("source_ids",[]))|set(i.get("source_ids",[]))|{s for e in E if e["layer"] in ("priv","procure","aid") for s in e["source_ids"]})
         out.append(dict(name=n,first_confirmed=FIRST.get(n),**f,soviet_career=None,loans_and_guarantees=None,source_level=i.get("level","нет сведений"),fields_found=k,fields_total=10,source_ids=src))
     return out
+from stage7_tables import TABLES
 def main():
     save("capital_registry",capital_registry())
     PT=political_timing(); save("political_timing",PT); save("political_bounds",political_bounds()); T=timing_register(); save("tie_timing_2013",T)
@@ -322,4 +323,5 @@ def main():
     save("presence",[r for u in UNIT for r in presence(u)]); save("transitions",[r for u in UNIT for p in (None,(2014,2019),(2020,2023),(2025,2026)) for r in transitions(u,p)]); save("yearly_stability",[r for u in UNIT for r in yearly(u)]); save("retention",[r for u in UNIT for r in retention(u)])
     save("survival",survival()); save("exit_hazard",hazard()); R=leavers(); save("former_participants",R); save("former_summary",leavers_summary(R)); save("people_vs_groups",people_vs_groups()); O=order_of_events(); save("order_of_events",O)
     M=asset_moves(); save("asset_moves",M); save("education_registry",education_registry()); save("education_order",education_order()); save("admin_denominators",admin_denominators()); save("distance_to_power",distances()); save("identifiability",[dict(parameter=a,status=b,why=c,needed=d) for a,b,c,d in IDENT])
+    save("data_dictionary_v7",[dict(table=t,meaning=m,rows=len(L(t)),fields=sorted({k for r in L(t) for k in r}) if isinstance(L(t),list) else sorted(L(t))) for t,m in TABLES.items() if t!="data_dictionary_v7"])
 if __name__=="__main__": main(); print("этап 7 готов")
