@@ -1,0 +1,394 @@
+[
+ {
+  "name": "Вяч. Ким",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Розничная сеть «Планета электроники»",
+  "kind": "торговля",
+  "loan": null,
+  "level": "деловая пресса",
+  "source_ids": [
+   "FBG20",
+   "FVK"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Вл. Ким",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Управление комбинатом, затем пакет «Казахмыса», переданный в управление Samsung",
+  "kind": "управление госкомбинатом, затем выкуп",
+  "loan": null,
+  "level": "спорные сведения",
+  "source_ids": [
+   "KZMH",
+   "RAT2",
+   "OCCR",
+   "ORDN"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Б. Утемуратов",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Перепродажа цинка и меди",
+  "kind": "торговля",
+  "loan": null,
+  "level": "со слов участника или его биографии",
+  "source_ids": [
+   "FUTE",
+   "FATF"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Турлов",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Брокерская компания, открытая с коллегами; вложено около $100 тыс.",
+  "kind": "брокерский бизнес",
+  "loan": null,
+  "level": "со слов участника или его биографии",
+  "source_ids": [
+   "ZKFH",
+   "KHAB",
+   "LNT26"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Ибрагимовы",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Экспорт металлов и управление комбинатами вместе с Машкевичем и Шодиевым",
+  "kind": "торговля",
+  "loan": null,
+  "level": "деловая пресса",
+  "source_ids": [
+   "ORDE",
+   "RAT1",
+   "WENRC"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Смагулов",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Предприятие при биофаке КазГУ, импорт автомобилей",
+  "kind": "торговля",
+  "loan": null,
+  "level": "со слов участника или его биографии",
+  "source_ids": [
+   "KNUSM"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Рахимбаев",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Торговая компания со студенческих лет",
+  "kind": "торговля",
+  "loan": null,
+  "level": "со слов участника или его биографии",
+  "source_ids": [
+   "FBI",
+   "WRAH"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Сарсеновы",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Торговля парфюмерией",
+  "kind": "торговля",
+  "loan": null,
+  "level": "деловая пресса",
+  "source_ids": [
+   "FHEL"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Томский",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Продажа портала Ykt.ru, около $5 млн вложено в inDrive",
+  "kind": "продажа прежнего бизнеса",
+  "loan": null,
+  "level": "деловая пресса",
+  "source_ids": [
+   "KRST25",
+   "ALLWEB"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Исабаев",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "Торговая компания с однокурсниками",
+  "kind": "торговля",
+  "loan": null,
+  "level": "со слов участника или его биографии",
+  "source_ids": [
+   "FBI"
+  ],
+  "added": "раньше"
+ },
+ {
+  "name": "Идрисов",
+  "before_business": "лаборант и ассистент автодорожного института, 1990–1996",
+  "first_business": "купля-продажа товаров и запчастей из России",
+  "first_year": "начало 1990-х",
+  "first_money": "торговля; поставка запчастей «Казахойлу», расчёт шёл бартером",
+  "kind": "торговля",
+  "loan": "позже для покупки взяли кредит и продали почти всю недвижимость",
+  "level": "слова участника",
+  "source_ids": [
+   "FORD",
+   "ELID"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Толбасы",
+  "before_business": "аспирантура строительного института в Москве, 1990–1992",
+  "first_business": "торговля товарами, затем группа TS",
+  "first_year": "1992",
+  "first_money": "торговля; в 1997 году совместная компания с AIG, более $20 млн вложений",
+  "kind": "торговля, затем иностранный инвестор",
+  "loan": null,
+  "level": "слова участника",
+  "source_ids": [
+   "TSPG",
+   "FTOL"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Э. Ким",
+  "before_business": "горный инженер, научная работа в конце 1980-х",
+  "first_business": "менеджер в магазине техники, затем совладелец",
+  "first_year": "1990-е",
+  "first_money": "магазины техники, с партнёром поделили две точки; сеть с 2002 года",
+  "kind": "торговля",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "DBEK"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Боранбаев",
+  "before_business": null,
+  "first_business": "торговля конфетами, зерном, машинами",
+  "first_year": "1990-е",
+  "first_money": "первый миллион — продажа серверов вместе с московским партнёром",
+  "kind": "торговля",
+  "loan": "первый кредит на два месяца под 50% в месяц",
+  "level": "слова участника",
+  "source_ids": [
+   "SPBO"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Балфанбаев",
+  "before_business": "политехнический институт, середина 1980-х",
+  "first_business": "компания Alina",
+  "first_year": "1991",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "WPBA"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Толукпаев",
+  "before_business": "сельскохозяйственный институт, 1992",
+  "first_business": "гостиничный бизнес, затем торговая компания Aitas",
+  "first_year": "1996",
+  "first_money": "торговля товарами повседневного спроса",
+  "kind": "торговля",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "ELTO",
+   "WKTO"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Итемгенов",
+  "before_business": null,
+  "first_business": "предпринимательство, вид не назван",
+  "first_year": "1996",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "WKIT"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Байсеитов",
+  "before_business": null,
+  "first_business": "нефтяной сервис Caspian Services, зарегистрирован в США",
+  "first_year": "1999",
+  "first_money": "не описаны; банк он возглавлял раньше",
+  "kind": "не описано",
+  "loan": null,
+  "level": "слабый источник",
+  "source_ids": [
+   "RNBA"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Каниев",
+  "before_business": null,
+  "first_business": "переработка и продажа нефти",
+  "first_year": "1994",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Н. Каппаров",
+  "before_business": null,
+  "first_business": "корпорация «Акцепт»",
+  "first_year": "1990",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Мажибаев",
+  "before_business": null,
+  "first_business": "RESMI",
+  "first_year": "1994",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Апсалямов",
+  "before_business": null,
+  "first_business": "директор ТОО «Шын»",
+  "first_year": "1993",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Даутов",
+  "before_business": null,
+  "first_business": "работа в фирме «Бутя», затем в Казкоммерцбанке",
+  "first_year": null,
+  "first_money": null,
+  "kind": "наёмная работа",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Бекшенов",
+  "before_business": null,
+  "first_business": "юридическая контора, затем Казкоммерцбанк",
+  "first_year": null,
+  "first_money": null,
+  "kind": "наёмная работа",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Арм. Байтасов",
+  "before_business": null,
+  "first_business": "телекомпания «31 канал»",
+  "first_year": "после вуза",
+  "first_money": null,
+  "kind": "не описано",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "И. Школьник",
+  "before_business": null,
+  "first_business": "наёмная работа в Coalco, «КазТрансГазе»",
+  "first_year": "2000-е",
+  "first_money": "не описаны; в 2011 году купил Орский НПЗ у «Русснефти»",
+  "kind": "наёмная работа",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F13A"
+  ],
+  "added": "в этой итерации"
+ },
+ {
+  "name": "Мукашевы",
+  "before_business": null,
+  "first_business": null,
+  "first_year": null,
+  "first_money": "79% Eurasia Gold в составе пакета, проданного «Казахмысу» за $270 млн в 2007 году",
+  "kind": "продажа крупного актива",
+  "loan": null,
+  "level": "пресса или справка",
+  "source_ids": [
+   "F14T"
+  ],
+  "added": "в этой итерации"
+ }
+]

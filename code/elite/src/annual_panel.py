@@ -1,8 +1,8 @@
 """Ежегодные рейтинги Forbes Kazakhstan 2013–2026, все 14 лет. Имена — как на странице, $ млн.
 Срезы 2013, 2020, 2021 и 2026 годов берутся из forbes_panel.py, остальные — со страниц, указанных в LIST_SOURCES.
-Список 2012 года прочитан только фрагментом и в расчёты не входит, поэтому присутствие в 2013 году цензурировано слева."""
+Список 2012 года обработан локально (code/tools/derive_local_list.py): строки не публикуются, производные показатели — в data/elite/derived_2012.json."""
 from forbes_panel import PANEL
-LIST_SOURCES = {2012:("F12W","не прочитан полностью","https://www.lada.kz/another_news/3198-top-50-bogateyshih-lyudey-kazahstana.html"),
+LIST_SOURCES = {2012:("F12W","прочитан, обрабатывается локально; опубликованы только производные показатели","https://www.lada.kz/another_news/3198-top-50-bogateyshih-lyudey-kazahstana.html"),
 2013:("F13","полный","https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2013"),2014:("F14R","полный","https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2014"),
 2015:("F15A","полный, из текста статьи","https://forbes.kz/leader/50_bogateyshih_biznesmenov_kazahstana_-_2015/"),2016:("F16R","полный","https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2016"),
 2017:("F17R","полный","https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2017"),2018:("F18A","полный, из текста статьи","https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_2018"),

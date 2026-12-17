@@ -10,7 +10,9 @@ python3 code/elite/src/layout.py   # координаты карты
 python3 code/elite/src/build.py    # таблицы в data/elite, около 3 минут
 python3 code/elite/src/stage7.py   # ежегодная панель, связи на дату прогноза
 python3 code/elite/src/page.py     # docs/index.html
+python3 code/elite/src/stage8.py   # концентрация, модели выхода, судьба активов
 python3 code/elite/src/docs7.py    # отчёты и страница версии 7
+python3 code/elite/src/docs8.py    # отчёт второй итерации, история ошибки
 python3 code/elite/src/docs.py     # отчёт, словарь, источники
 python3 -m pytest code/elite/tests
 python3 code/tools/check_rebuild.py   # сравнивает результат с опубликованными данными

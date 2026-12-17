@@ -106,13 +106,14 @@ def spells(ys):
         if out and out[-1][1]==y-1: out[-1][1]=y
         else: out.append([y,y])
     return out
+IN2012=set(json.load(open(f"{DATA}/derived_2012.json"))["listed_and_present_later"])
 def presence(unit):
     P = POS[unit]; N = {n for D in P.values() for n in D}; out=[]
     for n in sorted(N):
         ys = [y for y in YRS if n in P[y]]; sp = spells(ys); t50 = [y for y in ys if P[y][n]["pos"]<=50]
-        out.append(dict(unit=unit,name=n,first_confirmed=ys[0],first_confirmed_note="2013 или раньше: список 2012 года не прочитан" if ys[0]==2013 else "в списках 2013 года и позже не найден",last_confirmed=ys[-1],years_listed=len(ys),years_in_top50=len(t50),spells=[f"{a}–{b}" if a<b else str(a) for a,b in sp],gaps=[f"{a[1]+1}–{b[0]-1}" if a[1]+1<b[0]-1 else str(a[1]+1) for a,b in zip(sp,sp[1:])],re_entries=len(sp)-1,best_position=min(P[y][n]["pos"] for y in ys),first_usd_m=P[ys[0]][n]["usd"],last_usd_m=P[ys[-1]][n]["usd"],peak_usd_m=max(P[y][n]["usd"] for y in ys),in_2026=2026 in ys,group=grp(n) if unit=="строка" else None))
+        out.append(dict(unit=unit,name=n,first_confirmed=ys[0],in_2012=(n in IN2012) if unit=="строка" else None,first_confirmed_note=("есть и в списке 2012 года" if n in IN2012 else "в списке 2012 года нет") if unit=="строка" else "к 2012 году не проверялось",last_confirmed=ys[-1],years_listed=len(ys),years_in_top50=len(t50),spells=[f"{a}–{b}" if a<b else str(a) for a,b in sp],gaps=[f"{a[1]+1}–{b[0]-1}" if a[1]+1<b[0]-1 else str(a[1]+1) for a,b in zip(sp,sp[1:])],re_entries=len(sp)-1,best_position=min(P[y][n]["pos"] for y in ys),first_usd_m=P[ys[0]][n]["usd"],last_usd_m=P[ys[-1]][n]["usd"],peak_usd_m=max(P[y][n]["usd"] for y in ys),in_2026=2026 in ys,group=grp(n) if unit=="строка" else None))
     return out
-def trajectories(): return [dict(name=n,points=[[y,POS["строка"][y][n]["pos"],POS["строка"][y][n]["usd"]] if n in POS["строка"][y] else [y,None,None] for y in YRS]) for n in sorted({n for D in POS["строка"].values() for n in D},key=lambda n:(-sum(n in POS["строка"][y] for y in YRS),n))]
+def trajectories(): return [dict(name=n,in_2012=n in IN2012,points=[[y,POS["строка"][y][n]["pos"],POS["строка"][y][n]["usd"]] if n in POS["строка"][y] else [y,None,None] for y in YRS]) for n in sorted({n for D in POS["строка"].values() for n in D},key=lambda n:(-sum(n in POS["строка"][y] for y in YRS),n))]
 def transitions(unit, years=None):
     """Переходы соседних лет. В 2013–2023 годах список кончается на 50-м месте: «вне списка» тогда включает места 51–75."""
     P = POS[unit]; N = {n for D in P.values() for n in D}; C=Counter(); ys=[(a,a+1) for a in YRS[:-1] if years is None or years[0]<=a+1<=years[1]]
@@ -163,7 +164,7 @@ def survival():
     new=km(start=None,sub={n for n in {n for D in POS["строка"].values() for n in D} if min(y for y in YRS if n in POS["строка"][y] )>2013},label="вошедшие в 2014 году и позже"); C.append(new); V=variants(); K=V["существовали до рейтинга 2013 года"]; tests=[]
     for d in DEFS:
         S={can(n) for n in K[d]}; a=km(sub=S); b=km(sub={can(n) for n in B13}-S); s,p=logrank(a["obs"],b["obs"]); tests.append(dict(definition=d,linked=a["people"],linked_exits=a["exits"],unlinked=b["people"],unlinked_exits=b["exits"],observed_minus_expected=s,p_two_sided=p))
-    adjust(tests); [c.pop("obs") for c in C]; return dict(curves=C,link_tests=tests,note="Вход до 2013 года неизвестен: для первой кривой отсчёт идёт от 2013 года, а не от появления в списке.")
+    adjust(tests); [c.pop("obs") for c in C]; return dict(curves=C,link_tests=tests,note="Первая кривая отсчитывается от 2013 года, а не от появления в списке. Рейтингов Forbes Kazakhstan до 2012 года не было.")
 def hazard():
     """Годовой риск выхода из первых 50 по месту и стажу. Интервал Уилсона; наблюдения одного человека зависимы."""
     P=POS["строка"]; R=[]
@@ -298,7 +299,7 @@ def distances():
                     out.append(dict(year=y,mode=m,layers=ln,officials=who,officials_in_registry=len(S),**{k:c.get(k,0) for k in ("сам","1 шаг","2 шага","3–4 шага","5 и больше","нет пути")}))
     return out
 # ============ 10. что можно и чего нельзя оценить ============
-IDENT=[("Сохранение места в списке Forbes","измеряется","Сплошная панель 2013–2026. Список 2012 года не прочитан",""),("Риск выхода по месту и стажу","измеряется","Та же панель. Порог списка меняется, места 51–75 видны только с 2024 года",""),
+IDENT=[("Сохранение места в списке Forbes","измеряется","Сплошная панель 2012–2026",""),("Риск выхода по месту и стажу","измеряется","Та же панель. Порог списка меняется, места 51–75 видны только с 2024 года",""),
 ("Вероятность попасть в список для жителя, выпускника или предпринимателя","не идентифицируется","Числитель отобран по результату","Выпуски по годам, список средних компаний с владельцами, отслеживание обеих групп с одной даты"),
 ("Межпоколенческая мобильность внутри списка","не идентифицируется","Профессия и доход родителей неизвестны ни для кого","Анкеты или архивные сведения о родителях"),
 ("Межпоколенческая мобильность населения","частично","Обследования LiTS и база GDIM Всемирного банка: образование детей и родителей","Микроданные; самых богатых обследования не захватывают"),
@@ -323,5 +324,4 @@ def main():
     save("presence",[r for u in UNIT for r in presence(u)]); save("transitions",[r for u in UNIT for p in (None,(2014,2019),(2020,2023),(2025,2026)) for r in transitions(u,p)]); save("yearly_stability",[r for u in UNIT for r in yearly(u)]); save("retention",[r for u in UNIT for r in retention(u)])
     save("survival",survival()); save("exit_hazard",hazard()); R=leavers(); save("former_participants",R); save("former_summary",leavers_summary(R)); save("people_vs_groups",people_vs_groups()); O=order_of_events(); save("order_of_events",O)
     M=asset_moves(); save("asset_moves",M); save("education_registry",education_registry()); save("education_order",education_order()); save("admin_denominators",admin_denominators()); save("distance_to_power",distances()); save("identifiability",[dict(parameter=a,status=b,why=c,needed=d) for a,b,c,d in IDENT])
-    save("data_dictionary_v7",[dict(table=t,meaning=m,rows=len(L(t)),fields=sorted({k for r in L(t) for k in r}) if isinstance(L(t),list) else sorted(L(t))) for t,m in TABLES.items() if t!="data_dictionary_v7"])
 if __name__=="__main__": main(); print("этап 7 готов")

@@ -29,9 +29,11 @@ jobs:
           python code/elite/src/layout.py
           python code/elite/src/build.py
           python code/elite/src/stage7.py
+          python code/elite/src/stage8.py
           python code/elite/src/page.py
           python code/elite/src/docs.py
           python code/elite/src/docs7.py
+          python code/elite/src/docs8.py
       - name: Пересборка ветки о Турлове, если она есть
         run: |
           if [ -d code/turlov ]; then

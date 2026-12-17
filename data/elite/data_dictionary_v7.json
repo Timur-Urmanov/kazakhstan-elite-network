@@ -29,6 +29,7 @@
   "meaning": "Год, место и оценка по каждой строке",
   "rows": 126,
   "fields": [
+   "in_2012",
    "name",
    "points"
   ]
@@ -44,6 +45,7 @@
    "first_usd_m",
    "gaps",
    "group",
+   "in_2012",
    "in_2026",
    "last_confirmed",
    "last_usd_m",
@@ -364,6 +366,278 @@
    "p_min",
    "uncertain",
    "uncertain_names"
+  ]
+ },
+ {
+  "table": "derived_2012",
+  "meaning": "Производные показатели списка 2012 года; строки не публикуются",
+  "rows": 12,
+  "fields": [
+   "billionaires",
+   "concentration",
+   "listed_and_never_again",
+   "listed_and_present_later",
+   "retention",
+   "rows",
+   "sector_2026",
+   "sha256_of_normalised_rows",
+   "size_model_2026",
+   "survival",
+   "total_usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "listed_2012",
+  "meaning": "Кто из панели был и в 2012 году",
+  "rows": 5,
+  "fields": [
+   "earlier_than_panel",
+   "entered_2013",
+   "in_2012_not_2013",
+   "note",
+   "of_2013_in_2012"
+  ]
+ },
+ {
+  "table": "concentration_by_year",
+  "meaning": "Доли, HHI, Джини в первых 50 по годам",
+  "rows": 42,
+  "fields": [
+   "effective_number",
+   "gini",
+   "hhi",
+   "median_usd_m",
+   "threshold_usd_m",
+   "top1",
+   "top10",
+   "top5",
+   "total_usd_m",
+   "unit",
+   "units",
+   "year"
+  ]
+ },
+ {
+  "table": "turnover_by_year",
+  "meaning": "Входы, выходы, возвраты и сдвиг долей",
+  "rows": 39,
+  "fields": [
+   "end",
+   "entries",
+   "exits",
+   "first_entries",
+   "rank_correlation",
+   "returns",
+   "share_moved",
+   "start",
+   "turnover",
+   "unit"
+  ]
+ },
+ {
+  "table": "group_stability",
+  "meaning": "Доли групп 2013 года по годам",
+  "rows": 36,
+  "fields": [
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "change",
+   "group",
+   "years"
+  ]
+ },
+ {
+  "table": "exit_models",
+  "meaning": "Логистические модели выхода",
+  "rows": 8,
+  "fields": [
+   "auc",
+   "clusters",
+   "events",
+   "log_likelihood",
+   "mcfadden_r2",
+   "model",
+   "n",
+   "terms"
+  ]
+ },
+ {
+  "table": "exit_by_size",
+  "meaning": "Сколько выходов объяснил бы один размер",
+  "rows": 4,
+  "fields": [
+   "band",
+   "expected_by_size",
+   "expected_rate",
+   "observed",
+   "observed_rate",
+   "person_years"
+  ]
+ },
+ {
+  "table": "comparison",
+  "meaning": "Сравнение с Россией, Украиной и другими странами",
+  "rows": 6,
+  "fields": [
+   "fisher_p",
+   "kazakhstan_year_2021",
+   "privatisation",
+   "rows",
+   "treisman_table3",
+   "ukraine"
+  ]
+ },
+ {
+  "table": "akims",
+  "meaning": "Акимы четырёх областей с 1992 года",
+  "rows": 45,
+  "fields": [
+   "days",
+   "end",
+   "person",
+   "region",
+   "source_ids",
+   "start"
+  ]
+ },
+ {
+  "table": "akims_summary",
+  "meaning": "Итоги по акимам",
+  "rows": 9,
+  "fields": [
+   "forbes_possible",
+   "later_high_post",
+   "median_days",
+   "note",
+   "people",
+   "people_list",
+   "several_terms",
+   "terms",
+   "two_regions"
+  ]
+ },
+ {
+  "table": "capital_first_money",
+  "meaning": "Первый бизнес и первые деньги",
+  "rows": 27,
+  "fields": [
+   "added",
+   "before_business",
+   "first_business",
+   "first_money",
+   "first_year",
+   "kind",
+   "level",
+   "loan",
+   "name",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "capital_first_money_summary",
+  "meaning": "Итоги по первым деньгам",
+  "rows": 9,
+  "fields": [
+   "any_information",
+   "first_money_before_iteration",
+   "first_money_described",
+   "kinds",
+   "loans_mentioned",
+   "note",
+   "own_words",
+   "panel_names",
+   "primary_documents"
+  ]
+ },
+ {
+  "table": "former_assets",
+  "meaning": "Судьба активов бывших участников",
+  "rows": 18,
+  "fields": [
+   "asset",
+   "buyer_in_lists",
+   "date",
+   "event",
+   "explains_exit",
+   "name",
+   "source_ids",
+   "to"
+  ]
+ },
+ {
+  "table": "former_assets_summary",
+  "meaning": "Итоги и вероятные объяснения выхода",
+  "rows": 6,
+  "fields": [
+   "assets",
+   "explained",
+   "note",
+   "people",
+   "to_list_members",
+   "with_known_recipient"
+  ]
+ },
+ {
+  "table": "education_additions",
+  "meaning": "Новые сведения об учёбе",
+  "rows": 7,
+  "fields": [
+   "institution",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "global_forbes_fragments",
+  "meaning": "Отдельные оценки мирового Forbes до 2012 года",
+  "rows": 7,
+  "fields": [
+   "name",
+   "source_ids",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "sources_v7",
+  "meaning": "Источники второй итерации",
+  "rows": 37,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "forbes_manifest",
+  "meaning": "Ссылки и контрольные суммы исходных рейтингов",
+  "rows": 15,
+  "fields": [
+   "rows",
+   "rows_published",
+   "sha256",
+   "total_usd_m",
+   "url",
+   "year"
   ]
  }
 ]

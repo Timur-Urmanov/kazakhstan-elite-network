@@ -1,0 +1,415 @@
+{
+ "terms": 45,
+ "people": 40,
+ "median_days": 1045,
+ "several_terms": 5,
+ "two_regions": 3,
+ "later_high_post": 5,
+ "forbes_possible": 1,
+ "people_list": [
+  {
+   "person": "Сагат Тугельбаев",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "возможно",
+   "forbes_note": "Сагат Тугельбаев был в рейтинге 2024 года в возрасте 76 лет; имя и фамилия совпадают, тождество источником не подтверждено"
+  },
+  {
+   "person": "Равиль Чердабаев",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Имангали Тасмагамбетов",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": "премьер-министр, 2002–2003",
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Серикбек Даукеев",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Аслан Мусин",
+   "terms": 2,
+   "regions": [
+    "Актюбинская область",
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Бергей Рыскалиев",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Бактыкожа Измухамбетов",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Нурлан Ногаев",
+   "terms": 2,
+   "regions": [
+    "Атырауская область",
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Махамбет Досмухамбетов",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Серик Шапкенов",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Болат Акчулаков",
+   "terms": 1,
+   "regions": [
+    "Атырауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Фёдор Новиков",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Ляззат Киинов",
+   "terms": 2,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Вячеслав Левитин",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Николай Баев",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Болат Палымбетов",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Крымбек Кушербаев",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Бауржан Мухамеджанов",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Алик Айдарбаев",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Ералы Тугжанов",
+   "terms": 2,
+   "regions": [
+    "Актюбинская область",
+    "Мангистауская область"
+   ],
+   "later_post": "вице-премьер в 2021 году",
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Серикбай Трумов",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Нурдаулет Килыбай",
+   "terms": 1,
+   "regions": [
+    "Мангистауская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Асыгат Жабагин",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Даниал Ахметов",
+   "terms": 2,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": "премьер-министр, 2003–2007",
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Галымжан Жакиянов",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Кайрат Нурпеисов",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Бакытжан Сагинтаев",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": "премьер-министр, 2016–2019",
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Ерлан Арын",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Канат Бозумбаев",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": "министр энергетики с 2016 года",
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Булат Бакауов",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Абылкаир Скаков",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Асаин Байханов",
+   "terms": 1,
+   "regions": [
+    "Павлодарская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Шалбай Кулмаханов",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Савелий Пачин",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Ермек Имантаев",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Елеусин Сагындыков",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Архимед Мухамбетов",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Бердибек Сапарбаев",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Ондасын Уразалин",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  },
+  {
+   "person": "Асхат Шахаров",
+   "terms": 1,
+   "regions": [
+    "Актюбинская область"
+   ],
+   "later_post": null,
+   "forbes": "не найден",
+   "forbes_note": ""
+  }
+ ],
+ "note": "Карьера после должности проверялась только по реестру, поэтому числа — нижняя граница"
+}

@@ -2,7 +2,7 @@
 
 > **Вы в рабочей ветке `research/v7-elite-reproduction`.** Аудит не закончен, проверенной версии ещё нет. Публичная версия — в ветке `main`.
 >
-> [Краткий отчёт](reports/v7/SUMMARY.md) · [технический отчёт](reports/v7/TECHNICAL_REPORT.md) · [аудит временных утечек](reports/v7/LOOK_AHEAD_AUDIT.md) · [что не сделано](reports/v7/OPEN_QUESTIONS.md) · страница `docs/v7/index.html`
+> [Краткий отчёт](reports/v7/SUMMARY.md) · [технический отчёт](reports/v7/TECHNICAL_REPORT.md) · [вторая итерация](reports/v7/ITERATION_2.md) · [история ошибки](reports/v7/ERROR_HISTORY.md) · [архитектура данных Forbes](reports/v7/FORBES_DATA_ARCHITECTURE.md) · [аудит временных утечек](reports/v7/LOOK_AHEAD_AUDIT.md) · [что не сделано](reports/v7/OPEN_QUESTIONS.md) · страница `docs/v7/index.html`
 
 [![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [English](README.en.md) · [Интерактивная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Отчёт](reports/elite/REPORT.md)
 
