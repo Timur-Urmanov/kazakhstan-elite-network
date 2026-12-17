@@ -4,7 +4,7 @@ import numpy as np
 import stage9 as S
 from paths import DATA
 L=lambda n:json.load(open(f"{DATA}/{n}.json"))
-IDS={s["id"] for f in ("sources","sources_v7","sources_v7_3") for s in L(f)}|{"реестр"}
+IDS={s["id"] for f in ("sources","sources_v7","sources_v7_3","sources_v7_4") for s in L(f)}|{"реестр"}
 def test_every_name_has_origin_row():
     R=L("origin_registry");assert len(R)==127==len({x["name"] for x in R})==sum(L("origin_summary")["by_degree"].values());assert not any(x["primary_document"] for x in R)
     for x in R:

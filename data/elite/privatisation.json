@@ -1,9 +1,9 @@
 [
  {
   "object": "Соколовско-Сарбайский ГОК",
-  "year": "1995–1996",
+  "year": "1995",
   "first_year": 1995,
-  "method": "продажа",
+  "method": "управление; покупка документом не подтверждена",
   "first_recipient": "«Айведон», связан с TWG",
   "first_kind": "иностранная компания",
   "price": null,
@@ -113,13 +113,16 @@
   "first_recipient": "AES",
   "first_kind": "иностранная компания",
   "price": "100 млн ₸ при оценке 23,8 млрд ₸",
-  "later_owners": "частные владельцы, в прочитанных текстах не названы",
+  "later_owners": "Kazakhmys; с 2010 года половина у государства",
   "owner_now": "«Самрук-Энерго»",
   "owner_now_kind": "государство",
-  "listed_in_chain": [],
+  "listed_in_chain": [
+   "Вл. Ким"
+  ],
   "source_ids": [
    "ULPR",
-   "CM24"
+   "CM24",
+   "WGRES"
   ],
   "disagreement": null
  },
@@ -241,8 +244,8 @@
  },
  {
   "object": "Целинный горно-химический комбинат",
-  "year": "1990-е",
-  "first_year": 1990,
+  "year": "1996",
+  "first_year": 1996,
   "method": "управление",
   "first_recipient": "World Wide Minerals",
   "first_kind": "иностранная компания",

@@ -1,0 +1,49 @@
+[
+ {
+  "id": "PF1",
+  "funder": "Freedom Holding Corp.",
+  "person": "Турлов",
+  "programme": "ChatGPT Edu для 165 тысяч педагогов",
+  "state_bodies": [
+   "Минцифры и ИИ",
+   "Минпросвещения",
+   "Миннауки и высшего образования"
+  ],
+  "partners": [
+   "OpenAI",
+   "Bilim Group"
+  ],
+  "kind": "прямое финансирование",
+  "start": "2025-11-06",
+  "end": null,
+  "amount_usd_m": null,
+  "status": "действует",
+  "document": "пресс-релиз компании; текст соглашения не опубликован",
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "id": "PF2",
+  "funder": "Freedom Holding Corp.",
+  "person": "Турлов",
+  "programme": "Суверенный ИИ-хаб, около $2 млрд",
+  "state_bodies": [
+   "Минцифры и ИИ"
+  ],
+  "partners": [
+   "NVIDIA"
+  ],
+  "kind": "намерение финансировать",
+  "start": "2025-11",
+  "end": null,
+  "amount_usd_m": null,
+  "status": "необязывающая договорённость",
+  "document": "отчётность для SEC",
+  "source_ids": [
+   "FRQ26"
+  ]
+ }
+]

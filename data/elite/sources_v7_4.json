@@ -1,0 +1,442 @@
+[
+ {
+  "id": "KZMAR13",
+  "title": "Annual Report and Accounts 2013",
+  "publisher": "Kazakhmys PLC / HKEX",
+  "date": "2014-04",
+  "kind": "аудированная отчётность",
+  "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2014/0401/ltn201404012057.pdf",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KZMPR11",
+  "title": "Listing document: history and corporate structure",
+  "publisher": "Kazakhmys PLC / HKEX",
+  "date": "2011-06",
+  "kind": "проспект",
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0621/00847_1099895/e115.pdf",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KKBAR14",
+  "title": "Годовой отчёт за 2014 год",
+  "publisher": "Казкоммерцбанк / KASE",
+  "date": "2015-05",
+  "kind": "аудированная отчётность",
+  "url": "https://kase.kz/files/emitters/KKGB/kkgbp_2014_rus.pdf",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FRQ26",
+  "title": "Form 10-Q, 30.09.2026",
+  "publisher": "Freedom Holding Corp. / SEC",
+  "date": "2026-11",
+  "kind": "отчётность",
+  "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000063/frhc-20260930.htm",
+  "read_as": "начало документа через инструмент, 100 из 773 тыс. знаков, и фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FRPR",
+  "title": "OpenAI and Freedom Holding Corp. to Advance Digital Education in Kazakhstan",
+  "publisher": "Freedom Holding Corp.",
+  "date": "2025-11-07",
+  "kind": "заявление компании",
+  "url": "https://www.freedomholdingcorp.com/news-media/press-releases/detail/85/openai-and-freedom-holding-corp-to-advance-digital",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FBIL",
+  "title": "В какую сумму обошлась Турлову доля в Bilim Group",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2026-11",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/vkakuyu-summu-oboshlas-turlovu-dolya-vbilim-group",
+  "read_as": "фрагмент со ссылкой на отчётность для SEC",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "DBIL",
+  "title": "Freedom Holding Corp. стал основным владельцем Bilim Group",
+  "publisher": "Digital Business",
+  "date": "2026-08-06",
+  "kind": "пресса",
+  "url": "https://digitalbusiness.kz/2026-08-06/freedom-holding-corp-stal-osnovnim-vladeltsem-bilim-group/",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KAPB",
+  "title": "Тимур Турлов приобрел долю в Bilim Group",
+  "publisher": "Kapital.kz",
+  "date": "2026-08-06",
+  "kind": "пресса",
+  "url": "https://kapital.kz/business/151343/timur-turlov-priobrel-dolyu-v-bilim-group.html",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KZ24B",
+  "title": "Как BilimClass пережил ночную кибератаку",
+  "publisher": "24.kz",
+  "date": "2026-12-01",
+  "kind": "пресса",
+  "url": "https://24.kz/ru/news/social/809301-vosem-chasov-na-vosstanovlenie-kak-bilimclass-freedom-holding-timura-turlova-perezhil-nochnuyu-kiberataku",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "ROZM",
+  "title": "OpenAI предоставит Казахстану доступ к версии ChatGPT для образовательных учреждений",
+  "publisher": "Rozetked",
+  "date": "2025-11-07",
+  "kind": "пресса",
+  "url": "https://rozetked.me/news/42611-openai-predostavit-kazahstanu-dostup-k-versii-chatgpt-dlya-obrazovatel-nyh-uchrezhdeniy",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "TTCOM",
+  "title": "Проекты в области технологий",
+  "publisher": "Сайт Тимура Турлова",
+  "date": "2025-11",
+  "kind": "слова участника",
+  "url": "https://timurturlov.com/ru/project/proekty-v-oblasti-texnologij-i-mezhdunarodnogo-sotrudnichestva-ssha-freedom-holding-corp/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "REAL26",
+  "title": "Тимур Турлов о человеческом капитале",
+  "publisher": "Реальное время",
+  "date": "2026-08",
+  "kind": "пресса",
+  "url": "https://m.realnoevremya.ru/articles/404518-timur-turlov-o-chelovecheskom-kapitale",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "DB0415",
+  "title": "165 тысяч учителей получат бесплатный доступ к ChatGPT на год",
+  "publisher": "Digital Business",
+  "date": "2026-04-15",
+  "kind": "пресса",
+  "url": "https://digitalbusiness.kz/2026-04-15/kazahstan-obognal-polmira-zdes-uchitelya-pervimi-poluchat-chatgpt-edu-ot-openai/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "BILG",
+  "title": "В Казахстане запустился проект по внедрению ИИ",
+  "publisher": "Bilim Group",
+  "date": "2026-04",
+  "kind": "заявление компании",
+  "url": "https://bilim.group/article-10/ru",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KZAIF",
+  "title": "Как ChatGPT Edu влияет на учителей",
+  "publisher": "АиФ Казахстан",
+  "date": "2026-05",
+  "kind": "пресса",
+  "url": "https://kzaif.kz/edu/kak-chatgpt-edu-vliyaet-na-uchiteley-issledovanie-freedom-holding-corp-nbsp",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KURT",
+  "title": "Учителям Казахстана раздадут 200 тысяч лицензий ChatGPT",
+  "publisher": "Курсив",
+  "date": "2026-03-11",
+  "kind": "пресса",
+  "url": "https://kz.kursiv.media/2026-03-11/shlc-chatgpt-ychitel-minprosveshenia/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "CMVUZ",
+  "title": "Что известно о внедрении ChatGPT Edu в вузах",
+  "publisher": "CentralMedia24",
+  "date": "2026-02",
+  "kind": "пресса",
+  "url": "https://centralmedia24.kz/prepodavateli-poluchat-ii-assistenta-chto-izvestno-o-vnedrenii-chatgpt-edu-v-vuzah-kazahstana/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "BAQN",
+  "title": "Более 62 тысяч преподавателей вузов получат бесплатный доступ к ChatGPT",
+  "publisher": "BAQ.KZ, пресс-конференция министра",
+  "date": "2026-11-12",
+  "kind": "официальное заявление в пересказе",
+  "url": "https://rus.baq.kz/bolee-62-tysyach-prepodavateley-vuzov-kazahstana-poluchat-besplatnyy-dostup-k-chatgpt-320053829/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "BILD",
+  "title": "Внедрения искусственного интеллекта в образование",
+  "publisher": "Білімді Ел",
+  "date": "2026-12-15",
+  "kind": "официальное заявление в пересказе",
+  "url": "https://bilimdinews.kz/?p=301741",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AZHB",
+  "title": "Как образовательные технологии расширяют бизнес Freedom Holding",
+  "publisher": "Ак Жайык",
+  "date": "2026",
+  "kind": "пресса",
+  "url": "https://azh.kz/ru/news/view/133650",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "USGS97",
+  "title": "The Mineral Industry of Kazakhstan, 1997",
+  "publisher": "Геологическая служба США",
+  "date": "1998",
+  "kind": "официальный обзор",
+  "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "IMF98",
+  "title": "Republic of Kazakhstan: Recent Economic Developments, 98/84",
+  "publisher": "МВФ",
+  "date": "1998",
+  "kind": "официальный обзор",
+  "url": "https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml",
+  "read_as": "только фрагмент выдачи, сам документ не открылся",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "MTK",
+  "title": "Kazakhstan On The Up",
+  "publisher": "Mining Technology",
+  "date": "2008",
+  "kind": "пресса",
+  "url": "https://www.mining-technology.com/features/feature2095/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KDIT",
+  "title": "Foreign direct investment in Kazakhstan",
+  "publisher": "KDI School, диссертация",
+  "date": "2001",
+  "kind": "научная работа",
+  "url": "https://archives.kdischool.ac.kr/bitstream/11125/30037/1/Foreign%20direct%20investment%20in%20Kazakhstan.pdf",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "RATP2",
+  "title": "Как приватизировали Казахстан. Часть 2",
+  "publisher": "Ratel.kz",
+  "date": "2015",
+  "kind": "пресса",
+  "url": "https://ratel.kz/outlook/kak_privatizirovali_kazahstan_chast_2",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AD1241",
+  "title": "Постановление № 1241 от 08.10.1996 о приватизации Акбакайского ГОКа",
+  "publisher": "Әділет",
+  "date": "1996-10-08",
+  "kind": "постановление",
+  "url": "https://adilet.zan.kz/rus/docs/P960001241_",
+  "read_as": "текст в выдаче",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AD410",
+  "title": "Постановление № 410 от 24.03.1997 о «Казахойле»",
+  "publisher": "Әділет",
+  "date": "1997-03-24",
+  "kind": "постановление",
+  "url": "https://adilet.zan.kz/rus/docs/P970000410_",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AD65",
+  "title": "Постановление № 65 от 14.01.1997 о секторных программах приватизации",
+  "publisher": "BestProfi",
+  "date": "1997-01-14",
+  "kind": "постановление",
+  "url": "https://bestprofi.com/document/500242423;jsessionid=8725275BFD904A9D399F8914754FC544?0=",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AD499",
+  "title": "Постановление № 499 от 23.04.1996, перечень предприятий по индивидуальным проектам",
+  "publisher": "regnews.org",
+  "date": "1996-04-23",
+  "kind": "постановление",
+  "url": "http://kazakhstan.regnews.org/doc/vw/6f.htm",
+  "read_as": "заголовки; страница не открылась",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "WGRES",
+  "title": "Ekibastuz GRES-1",
+  "publisher": "Wikipedia",
+  "date": "2026",
+  "kind": "справка",
+  "url": "https://en.wikipedia.org/wiki/Ekibastuz_GRES-1",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "ZKMMG",
+  "title": "КазМунайГаз и Central Asia Petroleum подписали договор о ММГ",
+  "publisher": "Казинформ / zakon.kz",
+  "date": "2009-01-13",
+  "kind": "официальное сообщение",
+  "url": "https://online.zakon.kz/Document/?doc_id=30371274",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KURMMG",
+  "title": "Чей ММГ больше",
+  "publisher": "Курсив",
+  "date": "2009-04-23",
+  "kind": "пресса",
+  "url": "https://kz.kursiv.media/2009-04-23/chey-mmg-bolshe/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AZHMMG",
+  "title": "Аблязов раскрывает тайну продажи ММГ",
+  "publisher": "Ак Жайык",
+  "date": "2010",
+  "kind": "обвинение заинтересованного лица",
+  "url": "https://azh.kz/ru/news/view/4035",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FATF13",
+  "title": "Галимжан Есенов купил АТФ Банк",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2013-03-15",
+  "kind": "пресса",
+  "url": "https://forbes.kz/finances/markets/galimjan_esenov_kupil_atf_bank/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FATFR",
+  "title": "UniCredit может продать АТФ Банк за $500 млн",
+  "publisher": "Forbes Kazakhstan / Reuters",
+  "date": "2013-01",
+  "kind": "пресса",
+  "url": "https://forbes.kz/finances/markets/unicredit_mojet_prodat_atf_bank_zyatyu_esimova_za_500_mln",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FBTA14",
+  "title": "На спасение БТА государство потратило $14 млрд",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2014-02",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/na_spasenie_bta_gosudarstvo_potratilo_14_mlrd",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "KAPBTA",
+  "title": "В БТА Банке обозначили цену выкупа своих акций",
+  "publisher": "Kapital.kz",
+  "date": "2015",
+  "kind": "пресса",
+  "url": "https://kapital.kz/finance/37286/v-bta-banke-oboznachili-tsenu-vykupa-svoikh-aktsiy.html",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "AZKKB",
+  "title": "Казкоммерцбанк продают Народному за 2 тенге",
+  "publisher": "Азаттык",
+  "date": "2017-06",
+  "kind": "пресса",
+  "url": "https://rus.azattyq.org/a/28554621.html",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "INKKB",
+  "title": "Народный банк выкупает 96,8% акций ККБ",
+  "publisher": "inbusiness.kz",
+  "date": "2017-06",
+  "kind": "пресса",
+  "url": "https://inbusiness.kz/ru/news/narodnyj-bank-vykupaet-96-8-akcij-kkb-za-185-mlrd-tenge",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FKT25",
+  "title": "За сколько Артыкбаев купил долю в «Казахтелекоме»",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2025-05",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/zaskolko-vladelets-qazaq-stroy-nurlan-artykbaev-kupil-dolyu-vkazahtelekome-115ccf",
+  "read_as": "фрагмент со ссылкой на годовой отчёт банка",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FKT26",
+  "title": "Артыкбаев продал свою долю в «Казахтелекоме»",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2026-07",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/nurlan-artykbaev-prodal-svoyu-dolyu-v-kazahtelekome-159f74",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FKTS",
+  "title": "Артыкбаев перестал владеть Telecom Systems",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2026-10",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/nurlan-artykbaev-perestal-vladet-telecom-systems",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "NBSK",
+  "title": "Сколько «Самрук-Казына» отдала за долю Артыкбаева",
+  "publisher": "National Business",
+  "date": "2026-12-01",
+  "kind": "пресса",
+  "url": "https://nationalbusiness.kz/news/paket-za-48-milliardov/",
+  "read_as": "фрагмент",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "ULKZ",
+  "title": "Сколько Артыкбаев заплатил за «Казахмыс»",
+  "publisher": "Ulysmedia",
+  "date": "2026-09",
+  "kind": "пресса",
+  "url": "https://ulysmedia.kz/news/81017-stala-izvestna-realnaia-tsena-kazakhmysa-skolko-artykbaev-zaplatil-kimu-i-ogaiu/",
+  "read_as": "фрагмент со ссылкой на отчётность Kazakhmys Copper",
+  "accessed": "2026-12-17"
+ }
+]

@@ -12,9 +12,11 @@ python3 code/elite/src/stage7.py   # ежегодная панель, связи
 python3 code/elite/src/page.py     # docs/index.html
 python3 code/elite/src/stage8.py   # концентрация, модели выхода, судьба активов
 python3 code/elite/src/stage9.py   # происхождение, сделки, группы по датам, причинные модели
+python3 code/elite/src/stage10.py  # цены и контроль, действующая связь, покрытие
 python3 code/elite/src/docs7.py    # отчёты и страница версии 7
 python3 code/elite/src/docs8.py    # отчёт второй итерации, история ошибки
 python3 code/elite/src/docs9.py    # отчёты третьей итерации
+python3 code/elite/src/docs10.py   # отчёты четвёртой итерации
 python3 code/elite/src/docs.py     # отчёт, словарь, источники
 python3 -m pytest code/elite/tests
 python3 code/tools/check_rebuild.py   # сравнивает результат с опубликованными данными

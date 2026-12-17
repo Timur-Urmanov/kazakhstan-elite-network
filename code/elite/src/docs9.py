@@ -5,7 +5,7 @@ import json
 from paths import DATA,ROOT
 L=lambda n:json.load(open(f"{DATA}/{n}.json"));OUT=os.path.join(ROOT,"reports","v7");num=lambda x:str(x).replace(".",",");pc=lambda x,d=0:f"{100*x:.{d}f}%".replace(".",",");nf=lambda x:f"{x:,.0f}".replace(","," ")
 W=lambda n,t:open(f"{OUT}/{n}","w").write(t);tb=lambda H,R:"| "+" | ".join(H)+" |\n|"+"---|"*len(H)+"\n"+"".join("| "+" | ".join(str(c) for c in r)+" |\n" for r in R)
-SR={s["id"]:(s["publisher"],s["url"]) for f in ("sources","sources_v7","sources_v7_3") for s in L(f)};src=lambda q:", ".join(dict.fromkeys(f"[{SR[s][0]}]({SR[s][1]})" if s in SR else s for s in q))
+SR={s["id"]:(s["publisher"],s["url"]) for f in ("sources","sources_v7","sources_v7_3","sources_v7_4") for s in L(f)};src=lambda q:", ".join(dict.fromkeys(f"[{SR[s][0]}]({SR[s][1]})" if s in SR else s for s in q))
 OR,OS=L("origin_registry"),L("origin_summary");RS=L("recipient_shares");RD=L("recipient_detection");RR=L("recipient_replication");OP=L("ownership_periods");OT=L("ownership_tests");PV,PS=L("privatisation"),L("privatisation_summary");VS=L("office_verification_summary");OD=L("office_documents");WT=L("work_ties");GC=L("groups_by_date_comparison");GP=L("groups_by_date_pairs");GE=L("groups_by_date_events");CM,CT,ME,MN,LG,LC,PB,EV,CS=(L("causal_"+x) for x in ("models","testability","mediation","mediation_no_interaction","lagged","link_changes","placebo","confounding","selection_simulation"));DL=L("asset_deals");NR=L("not_read");g=lambda M,k:next(x for x in M if x["quantity"]==k);A,F,FR=RS[0],RS[1],next(x for x in RS if "обзорах" in x["sample"]);ci=lambda a,b,d=0:f"{pc(a,d)}–{pc(b,d)}"
 bd=OS["by_degree"];two=next(x for x in RD if x["sample"].startswith("все") and x["ratio"]==2);S0,S1=OT["to_state_after_2022"],OT["to_state_before_2022"];ep={t["term"]:t for t in OT["exit_by_period"]["terms"]};fs={x["year"]:x for x in OT["family_share"]}
 W("ITERATION_3.md",f'''# Версия 7, третья итерация
@@ -53,7 +53,7 @@ W("ITERATION_3.md",f'''# Версия 7, третья итерация
 В таблице {PS["objects"]} объектов, из них {PS["of_1990s"]} — 1990-х годов и 2001 года. Цена найдена у {PS["price_known"]}. Это самые известные объекты, а не выборка.
 
 '''+tb(["Объект","Год","Первый получатель","Цена","Дальше","Сейчас","Источники"],[[x["object"],x["year"],x["first_recipient"],x["price"] or "не найдена",x["later_owners"] or "—",x["owner_now"],src(x["source_ids"])] for x in PV])+f'''
-- Из этих {PS["of_1990s"]} объектов {PS["first_recipient"].get("иностранная компания",0)} сначала получила иностранная компания. У {PS["first_foreign_now_listed"]} из них сейчас есть владелец из рейтингов.
+- Из этих {PS["of_1990s"]} объектов {PS["first_recipient"].get("иностранная компания",0)} сначала получила иностранная компания, в собственность или в управление. У {PS["first_foreign_now_listed"]} из них сейчас есть владелец из рейтингов.
 - Значит, для этих объектов важен был не только первый аукцион, но и следующие переходы. Насколько это общее правило, по ним сказать нельзя.
 
 Источники расходятся: {"; ".join(f'{x["object"]} — {x["disagreement"][0].lower()+x["disagreement"][1:]}' for x in PV if x["disagreement"])}.

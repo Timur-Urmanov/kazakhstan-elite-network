@@ -1090,5 +1090,315 @@
    "source",
    "why"
   ]
+ },
+ {
+  "table": "deal_details",
+  "meaning": "Сделки: цена, доля, контроль, форма, владельцы до и после, деньги",
+  "rows": 96,
+  "fields": [
+   "asset",
+   "buyer_era",
+   "buyer_status",
+   "buyers",
+   "buyers_listed",
+   "channel",
+   "control_transferred",
+   "correction",
+   "currency",
+   "date",
+   "document_level",
+   "financing",
+   "form",
+   "form_documented",
+   "fx_basis",
+   "id",
+   "owner_after",
+   "owner_before",
+   "previous_date",
+   "price_kind",
+   "price_note",
+   "price_original",
+   "price_usd_m",
+   "recipient",
+   "seller_era",
+   "sellers",
+   "sellers_listed",
+   "source_ids",
+   "stake_pct",
+   "stake_text",
+   "stake_value_kzt_bn",
+   "stake_value_note",
+   "year"
+  ]
+ },
+ {
+  "table": "value_flows",
+  "meaning": "Кому достались активы: по числу сделок и по цене",
+  "rows": 18,
+  "fields": [
+   "deals",
+   "priced",
+   "prices",
+   "recipient",
+   "share_by_count",
+   "share_by_value",
+   "usd_m"
+  ]
+ },
+ {
+  "table": "value_sensitivity",
+  "meaning": "Устойчивость доли по цене к одной сделке",
+  "rows": 2,
+  "fields": [
+   "boot_hi",
+   "boot_lo",
+   "deals",
+   "highest_without_one",
+   "lowest_without_one",
+   "prices",
+   "share_to_listed",
+   "top3",
+   "top3_share",
+   "total_usd_m",
+   "without_highest",
+   "without_lowest"
+  ]
+ },
+ {
+  "table": "deal_channels",
+  "meaning": "Сделки между прежней элитой, новичками, государством и другими",
+  "rows": 17,
+  "fields": [
+   "channel",
+   "control_moved",
+   "deals",
+   "usd_m",
+   "with_price"
+  ]
+ },
+ {
+  "table": "buyer_status_at_deal",
+  "meaning": "Был ли покупатель в рейтинге на дату сделки",
+  "rows": 4,
+  "fields": [
+   "buyers",
+   "status"
+  ]
+ },
+ {
+  "table": "coverage",
+  "meaning": "Доля известных сведений по числу наблюдений и по капиталу",
+  "rows": 31,
+  "fields": [
+   "by_capital",
+   "by_count",
+   "field",
+   "known",
+   "table",
+   "total"
+  ]
+ },
+ {
+  "table": "privatisation_events",
+  "meaning": "Приватизация по событиям: управление, продажа, пакет, контроль",
+  "rows": 46,
+  "fields": [
+   "date",
+   "document_level",
+   "is_ownership",
+   "note",
+   "object",
+   "owner_kind",
+   "price_usd_m",
+   "source_ids",
+   "stage",
+   "stake_pct",
+   "who"
+  ]
+ },
+ {
+  "table": "privatisation_events_summary",
+  "meaning": "Итоги по событиям приватизации",
+  "rows": 10,
+  "fields": [
+   "events",
+   "foreign_stayed",
+   "foreign_to_kazakh",
+   "management_events",
+   "manager_later_bought",
+   "note",
+   "objects",
+   "objects_with_management",
+   "priced",
+   "with_primary"
+  ]
+ },
+ {
+  "table": "foreign_to_kazakh",
+  "meaning": "Переходы от иностранных инвесторов к казахстанским владельцам",
+  "rows": 7,
+  "fields": [
+   "foreign_holder",
+   "kazakh_control",
+   "known",
+   "missing",
+   "object",
+   "received",
+   "source_ids",
+   "when"
+  ]
+ },
+ {
+  "table": "programme_funding",
+  "meaning": "Государственные программы, которые финансируют частные компании",
+  "rows": 2,
+  "fields": [
+   "amount_usd_m",
+   "document",
+   "end",
+   "funder",
+   "id",
+   "kind",
+   "partners",
+   "person",
+   "programme",
+   "source_ids",
+   "start",
+   "state_bodies",
+   "status"
+  ]
+ },
+ {
+  "table": "programme_links",
+  "meaning": "Слой связей: финансирование государственных программ",
+  "rows": 10,
+  "fields": [
+   "end",
+   "layer",
+   "programme_id",
+   "role",
+   "source",
+   "source_ids",
+   "start",
+   "target",
+   "used_in_power_feature"
+  ]
+ },
+ {
+  "table": "case_openai_timeline",
+  "meaning": "Хронология: Freedom, OpenAI, Bilim Group",
+  "rows": 11,
+  "fields": [
+   "date",
+   "event",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "case_openai_facts",
+  "meaning": "Тот же случай: стороны, обязательства, интересы, непрерывность",
+  "rows": 10,
+  "fields": [
+   "finding",
+   "question",
+   "source_ids",
+   "status"
+  ]
+ },
+ {
+  "table": "active_link_models",
+  "meaning": "Модели выхода с действующей и прошедшей связью",
+  "rows": 20,
+  "fields": [
+   "active",
+   "adjusted",
+   "definition",
+   "former",
+   "never",
+   "terms",
+   "variant"
+  ]
+ },
+ {
+  "table": "link_losses",
+  "meaning": "Случаи потери связи",
+  "rows": 9,
+  "fields": [
+   "end_documented",
+   "ended",
+   "left_within_3",
+   "name",
+   "only_unconfirmed",
+   "size_at",
+   "size_before",
+   "size_plus_2",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "link_dates",
+  "meaning": "Начало, окончание и первое упоминание каждой связи",
+  "rows": 315,
+  "fields": [
+   "edge_id",
+   "end_status",
+   "ended",
+   "first_documented",
+   "layer",
+   "source",
+   "source_ids",
+   "start_not_later",
+   "started",
+   "target",
+   "years_to_document"
+  ]
+ },
+ {
+  "table": "groups_by_date_retention",
+  "meaning": "Группы 2013 года по датированным связям: сколько осталось по годам",
+  "rows": 14,
+  "fields": [
+   "capital_share",
+   "groups_2013",
+   "present",
+   "share",
+   "year"
+  ]
+ },
+ {
+  "table": "identity_register",
+  "meaning": "Однофамильцы: кто есть кто",
+  "rows": 32,
+  "fields": [
+   "basis",
+   "decision",
+   "people",
+   "stem"
+  ]
+ },
+ {
+  "table": "sources_v7_4",
+  "meaning": "Источники четвёртой итерации",
+  "rows": 44,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "not_read_4",
+  "meaning": "Что не удалось прочитать в четвёртой итерации",
+  "rows": 6,
+  "fields": [
+   "source",
+   "why"
+  ]
  }
 ]

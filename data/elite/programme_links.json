@@ -1,0 +1,144 @@
+[
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Freedom Holding Corp.",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "прямое финансирование",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Минцифры и ИИ",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "координирует",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Минпросвещения",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "координирует",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Миннауки и высшего образования",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "координирует",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "OpenAI",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "технологический партнёр",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Bilim Group",
+  "target": "ChatGPT Edu для 165 тысяч педагогов",
+  "role": "технологический партнёр",
+  "start": "2025-11-06",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRPR",
+   "DB0415",
+   "BILG"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF2",
+  "source": "Freedom Holding Corp.",
+  "target": "Суверенный ИИ-хаб, около $2 млрд",
+  "role": "намерение финансировать",
+  "start": "2025-11",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRQ26"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF2",
+  "source": "Минцифры и ИИ",
+  "target": "Суверенный ИИ-хаб, около $2 млрд",
+  "role": "координирует",
+  "start": "2025-11",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRQ26"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF2",
+  "source": "NVIDIA",
+  "target": "Суверенный ИИ-хаб, около $2 млрд",
+  "role": "технологический партнёр",
+  "start": "2025-11",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FRQ26"
+  ]
+ },
+ {
+  "layer": "финансирование государственных программ",
+  "programme_id": "PF1",
+  "source": "Freedom Holding Corp.",
+  "target": "Bilim Group",
+  "role": "владеет 60% компании, через чью платформу выдают доступ",
+  "start": "2026-09-09",
+  "end": null,
+  "used_in_power_feature": false,
+  "source_ids": [
+   "FBIL"
+  ]
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "name": "Вл. Ким",
+  "year": 2015,
+  "ended": [
+   "Вл. Ким — Kazakhmys PLC",
+   "Вл. Ким — Kazakhmys PLC"
+  ],
+  "end_documented": true,
+  "only_unconfirmed": false,
+  "size_before": 2.935,
+  "size_at": 2.996,
+  "size_plus_2": 3.576,
+  "left_within_3": false,
+  "source_ids": [
+   "HK11",
+   "KKZ06",
+   "KKZ13",
+   "KZMH",
+   "WKAZ"
+  ]
+ },
+ {
+  "name": "Новачук",
+  "year": 2015,
+  "ended": [
+   "Новачук — Kazakhmys PLC"
+  ],
+  "end_documented": true,
+  "only_unconfirmed": false,
+  "size_before": 1.386,
+  "size_at": 0.606,
+  "size_plus_2": 1.04,
+  "left_within_3": false,
+  "source_ids": [
+   "HK11",
+   "KKZ06",
+   "WKAZ"
+  ]
+ },
+ {
+  "name": "Каниев",
+  "year": 2016,
+  "ended": [
+   "связь через родню или партнёра"
+  ],
+  "end_documented": false,
+  "only_unconfirmed": false,
+  "size_before": 0.42,
+  "size_at": 0.524,
+  "size_plus_2": 0.73,
+  "left_within_3": false,
+  "source_ids": []
+ },
+ {
+  "name": "Пак",
+  "year": 2016,
+  "ended": [
+   "связь через родню или партнёра"
+  ],
+  "end_documented": false,
+  "only_unconfirmed": false,
+  "size_before": 0.405,
+  "size_at": 0.516,
+  "size_plus_2": 0.73,
+  "left_within_3": false,
+  "source_ids": []
+ },
+ {
+  "name": "Вяч. Ким",
+  "year": 2020,
+  "ended": [
+   "Вяч. Ким — Allur",
+   "Вяч. Ким — Magnum"
+  ],
+  "end_documented": true,
+  "only_unconfirmed": false,
+  "size_before": 1.528,
+  "size_at": 2.09,
+  "size_plus_2": 3.628,
+  "left_within_3": false,
+  "source_ids": [
+   "FALS",
+   "FVK",
+   "KAPAL"
+  ]
+ },
+ {
+  "name": "Д. Кулибаева",
+  "year": 2020,
+  "ended": [
+   "связь через родню или партнёра"
+  ],
+  "end_documented": false,
+  "only_unconfirmed": false,
+  "size_before": 3.539,
+  "size_at": 3.603,
+  "size_plus_2": 3.826,
+  "left_within_3": false,
+  "source_ids": []
+ },
+ {
+  "name": "Т. Кулибаев",
+  "year": 2020,
+  "ended": [
+   "связь через родню или партнёра"
+  ],
+  "end_documented": false,
+  "only_unconfirmed": false,
+  "size_before": 3.539,
+  "size_at": 3.603,
+  "size_plus_2": 3.826,
+  "left_within_3": false,
+  "source_ids": []
+ },
+ {
+  "name": "Есенов",
+  "year": 2021,
+  "ended": [
+   "Есенов — А. Есім",
+   "Есенов — АТФ Банк"
+  ],
+  "end_documented": true,
+  "only_unconfirmed": false,
+  "size_before": 1.283,
+  "size_at": 1.639,
+  "size_plus_2": 1.609,
+  "left_within_3": false,
+  "source_ids": [
+   "F13",
+   "F20",
+   "FATF",
+   "FESI"
+  ]
+ },
+ {
+  "name": "Н. Алиев",
+  "year": 2021,
+  "ended": [
+   "связь через родню или партнёра"
+  ],
+  "end_documented": false,
+  "only_unconfirmed": false,
+  "size_before": 1.225,
+  "size_at": 0.891,
+  "size_plus_2": 1.052,
+  "left_within_3": false,
+  "source_ids": []
+ }
+]
