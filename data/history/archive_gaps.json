@@ -1,0 +1,86 @@
+[
+ {
+  "document": "МВФ, отчёт 98/84, таблица 18",
+  "url": "https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml",
+  "reason": "сайт отказал и программе, и браузеру (403)",
+  "expected": "список крупных продаж 1994–1997 годов",
+  "next_step": "бесплатная библиотека МВФ вручную или запрос в библиотеку"
+ },
+ {
+  "document": "Country Commercial Guide, веб-версия, глава 7",
+  "url": "https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_07.html",
+  "reason": "сайт отвечает «forbidden»",
+  "expected": "сверка цитат",
+  "next_step": "PDF той же книги прочитан на три четверти"
+ },
+ {
+  "document": "Проспект Kazakhmys, октябрь 2005",
+  "url": null,
+  "reason": "не найден в открытом доступе",
+  "expected": "год и цена выкупа у Samsung",
+  "next_step": "Companies House, архив FCA; запрос вручную"
+ },
+ {
+  "document": "Проспект ENRC, декабрь 2007",
+  "url": null,
+  "reason": "не найден; есть только годовые отчёты",
+  "expected": "цены, тендеры, спор с Trans World",
+  "next_step": "Companies House, архив FCA"
+ },
+ {
+  "document": "Решение суда БВО 1999 года, продолжение",
+  "url": "https://vg.vlex.com/vid/tykaz-chrome-corporation-ltd-793214925",
+  "reason": "после пункта 15 текст платный",
+  "expected": "доводы о займах и правах управления",
+  "next_step": "сайт Восточно-Карибского верховного суда; дела в Лондоне, Роттердаме и Луизиане"
+ },
+ {
+  "document": "A. Peck, Economic Development in Kazakhstan, 2004",
+  "url": null,
+  "reason": "книга под авторским правом, бесплатной законной копии нет",
+  "expected": "таблицы по всем крупным предприятиям",
+  "next_step": "библиотека"
+ },
+ {
+  "document": "Всемирный банк 24708, главы 5–8",
+  "url": "https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf",
+  "reason": "доступен, не дочитан",
+  "expected": "управление и доли по предприятиям",
+  "next_step": "следующий проход"
+ },
+ {
+  "document": "ЕБРР, Transition Reports 1994–2005",
+  "url": null,
+  "reason": "не открывались: закончился лимит запросов",
+  "expected": "ход приватизации по годам",
+  "next_step": "следующий проход"
+ },
+ {
+  "document": "Миссия Всемирного банка, ЕБРР и USAID 1992–1993 годов",
+  "url": null,
+  "reason": "не открывалась",
+  "expected": "замысел приватизации",
+  "next_step": "следующий проход: архивы Всемирного банка и USAID DEC"
+ },
+ {
+  "document": "Национальные архивы США и Великобритании, TACIS",
+  "url": null,
+  "reason": "не открывались",
+  "expected": "донесения посольств",
+  "next_step": "каталоги онлайн, сами дела обычно только на месте или по запросу"
+ },
+ {
+  "document": "SEDAR: отчёты Hurricane 1996–2000",
+  "url": null,
+  "reason": "не открывались",
+  "expected": "договор о покупке Южнефтегаза",
+  "next_step": "следующий проход"
+ },
+ {
+  "document": "Документы 1985–1991 годов",
+  "url": null,
+  "reason": "в прочитанном ничего нет",
+  "expected": "кооперативы и советская карьера",
+  "next_step": "нужны другие источники: биографии, реестры, пресса"
+ }
+]

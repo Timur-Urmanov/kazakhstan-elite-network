@@ -1,0 +1,354 @@
+{
+ "sources": [
+  {
+   "id": "PKZ04",
+   "title": "Annual Information Form за 2003 год",
+   "publisher": "PetroKazakhstan Inc. / SEC EDGAR",
+   "published": "2004-05-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.sec.gov/Archives/edgar/data/1013746/000104746904020261/a2138461zex-1_2.htm",
+   "locator": "Definitions; Formative Transactions",
+   "depends_on": [
+    "SHNISS"
+   ]
+  },
+  {
+   "id": "BVI99",
+   "title": "Tykaz Chrome Corporation v Kazakhstan Mineral Resources Corporation, VG 1999 HC 5",
+   "publisher": "Высокий суд Британских Виргинских Островов",
+   "published": "1999-05-11",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://vg.vlex.com/vid/tykaz-chrome-corporation-ltd-793214925",
+   "locator": "пункты 5–13; дальше текст платный",
+   "depends_on": []
+  },
+  {
+   "id": "SHN01",
+   "title": "SHNOS OJSC: brief characteristics",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-03-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/129047/",
+   "locator": "по материалам листинговой комиссии и эмитента",
+   "depends_on": [
+    "SHNISS"
+   ]
+  },
+  {
+   "id": "KZM11",
+   "title": "Документ о листинге в Гонконге, история группы",
+   "publisher": "Kazakhmys PLC / HKEX",
+   "published": "2011-06-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0621/00847_1099895/e115.pdf",
+   "locator": "с. 172–175",
+   "depends_on": []
+  },
+  {
+   "id": "KZMH",
+   "title": "Group history",
+   "publisher": "KAZ Minerals",
+   "published": "дата не указана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kazminerals.com/about-us/who-we-are/group-history/",
+   "locator": "история группы",
+   "depends_on": []
+  },
+  {
+   "id": "CHAP98",
+   "title": "Форма 10-K за 1997 год",
+   "publisher": "Chaparral Resources / SEC EDGAR",
+   "published": "1998",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019252/000100009698000244/0001000096-98-000244.txt",
+   "locator": "Changes in Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "CHAP97",
+   "title": "Форма 10-K за 1996 год, приложение",
+   "publisher": "Chaparral Resources / SEC EDGAR",
+   "published": "1997",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019252/000102189097000116/0001021890-97-000116.txt",
+   "locator": "приложение 9, учредители",
+   "depends_on": []
+  },
+  {
+   "id": "ENRC07",
+   "title": "Annual Report 2007",
+   "publisher": "ENRC PLC",
+   "published": "2008",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wpstorage7ceb827ed5.blob.core.windows.net/wpblob7ceb827ed5/formidable/17/AnnualReport2007.pdf",
+   "locator": "история группы",
+   "depends_on": []
+  },
+  {
+   "id": "TAF05",
+   "title": "Offering Circular",
+   "publisher": "TuranAlem Finance B.V.",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "http://data.cbonds.info/emissions/2961/TuranalemFinanc15_Prospectus.pdf",
+   "locator": "History",
+   "depends_on": []
+  },
+  {
+   "id": "BTAK",
+   "title": "Bank TuranAlem: brief description",
+   "publisher": "KASE / ИРБИС",
+   "published": "дата не прочитана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/information/news/show/128769/",
+   "locator": "справка об эмитенте",
+   "depends_on": []
+  },
+  {
+   "id": "ICSBTA",
+   "title": "Документ по делу МЦУИС, CL-0173",
+   "publisher": "МЦУИС (ICSID)",
+   "published": "дата не прочитана",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0173.pdf",
+   "locator": "§ 9, пересказ показаний М. Аблязова",
+   "depends_on": [
+    "ABL"
+   ]
+  },
+  {
+   "id": "WB98",
+   "title": "Отчёт № 18013",
+   "publisher": "Всемирный банк",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/891381468272046760/pdf/multi-page.pdf",
+   "locator": "раздел о банках",
+   "depends_on": [
+    "MFDB"
+   ]
+  },
+  {
+   "id": "WB02",
+   "title": "Strategic Review of the Mining and Metallurgy Sector, № 24708-KA",
+   "publisher": "Всемирный банк",
+   "published": "2002-09",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf",
+   "locator": "с. 24–25; приложение B, с. 99–104",
+   "depends_on": []
+  },
+  {
+   "id": "CCG99",
+   "title": "Country Commercial Guide: Kazakhstan, FY 2000",
+   "publisher": "Посольство США / Госдепартамент",
+   "published": "1999-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf",
+   "locator": "главы об экономике и инвестициях",
+   "depends_on": []
+  },
+  {
+   "id": "USGS97",
+   "title": "The Mineral Industry of Kazakhstan — 1997",
+   "publisher": "Геологическая служба США",
+   "published": "1999",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf",
+   "locator": "весь раздел",
+   "depends_on": [
+    "DOE99",
+    "PECK98",
+    "USAID97"
+   ]
+  },
+  {
+   "id": "IMF98",
+   "title": "Recent Economic Developments, 98/84",
+   "publisher": "МВФ",
+   "published": "1998-09-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml",
+   "locator": "раздел о приватизации",
+   "depends_on": [
+    "MFDB"
+   ]
+  },
+  {
+   "id": "IMF96",
+   "title": "Recent Economic Developments, 96/22",
+   "publisher": "МВФ",
+   "published": "1996",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml",
+   "locator": "раздел о приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "OECD98",
+   "title": "Caspian Oil and Gas",
+   "publisher": "МЭА / ОЭСР",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/05/caspian-oil-and-gas_g1gh19d6/9789264180970-en.pdf",
+   "locator": "глава о Казахстане",
+   "depends_on": []
+  },
+  {
+   "id": "EURM98",
+   "title": "Kazakhstan builds its local markets",
+   "publisher": "Euromoney",
+   "published": "1998-04-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/",
+   "locator": "вводная часть",
+   "depends_on": []
+  },
+  {
+   "id": "JAM98",
+   "title": "Kazakhstan takes first steps toward blue chips sale",
+   "publisher": "Jamestown Foundation",
+   "published": "1998-04-28",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/",
+   "locator": "пересказ «Деловой недели» и «Панорамы»",
+   "depends_on": [
+    "DNED"
+   ]
+  },
+  {
+   "id": "LUND",
+   "title": "Internationalization of production in Kazakhstan, диссертация",
+   "publisher": "Лундский университет",
+   "published": "после 2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf",
+   "locator": "глава 4",
+   "depends_on": [
+    "DOE99",
+    "KALY98",
+    "MFDB",
+    "PECK04",
+    "PECK98",
+    "USAID97",
+    "USGS97"
+   ]
+  },
+  {
+   "id": "PECK04",
+   "title": "Economic Development in Kazakhstan",
+   "publisher": "A. E. Peck, Routledge",
+   "published": "2004",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html",
+   "locator": "только выдержка; книгу читать в библиотеке",
+   "depends_on": [
+    "PECK98"
+   ]
+  }
+ ],
+ "upstream": {
+  "PECK98": "A. Peck, исследование 1998 года",
+  "USAID97": "USAID, справки о ценных бумагах",
+  "DOE99": "Министерство энергетики США, 1999",
+  "KALY98": "Ю. Калюжнова, 1998",
+  "MFDB": "данные ведомств Казахстана",
+  "SHNISS": "материалы самой компании",
+  "DNED": "«Деловая неделя» и «Панорама»",
+  "ABL": "показания М. Аблязова"
+ },
+ "links": [
+  {
+   "source": "USGS97",
+   "depends_on": "PECK98",
+   "basis": "отчёт прямо ссылается на A. Peck, 1998"
+  },
+  {
+   "source": "USGS97",
+   "depends_on": "USAID97",
+   "basis": "справки USAID Securities Market Development Project"
+  },
+  {
+   "source": "USGS97",
+   "depends_on": "DOE99",
+   "basis": "Министерство энергетики США, 1999"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "PECK04",
+   "basis": "большинство сделок взято из книги Peck"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "KALY98",
+   "basis": "цены «Казхрома» и Павлодара по Ю. Калюжновой, 1998"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "USGS97",
+   "basis": "ссылки на обзоры Levine — это ежегодники USGS"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "MFDB",
+   "basis": "база Минфина Казахстана"
+  },
+  {
+   "source": "PECK04",
+   "depends_on": "PECK98",
+   "basis": "та же исследовательница, более поздняя книга"
+  },
+  {
+   "source": "SHN01",
+   "depends_on": "SHNISS",
+   "basis": "сведения дал сам эмитент"
+  },
+  {
+   "source": "PKZ04",
+   "depends_on": "SHNISS",
+   "basis": "та же компания и её владелец"
+  },
+  {
+   "source": "IMF98",
+   "depends_on": "MFDB",
+   "basis": "вероятно, данные ведомств Казахстана; подпись под таблицей не прочитана"
+  },
+  {
+   "source": "WB98",
+   "depends_on": "MFDB",
+   "basis": "вероятно, данные ведомств Казахстана; не проверено"
+  },
+  {
+   "source": "JAM98",
+   "depends_on": "DNED",
+   "basis": "казахстанские газеты"
+  },
+  {
+   "source": "ICSBTA",
+   "depends_on": "ABL",
+   "basis": "слова самого М. Аблязова"
+  }
+ ]
+}

@@ -9,6 +9,8 @@
 > **Что значит «элита» в этом проекте.** Это публично видимая экономическая элита по версии Forbes Kazakhstan. Владельцы, которых редакция не нашла или не смогла оценить, сюда не входят. Выводы относятся к рейтингу, а не ко всем крупным собственникам страны.
 
 > **Ветка версии 8.** Здесь начата [выборка крупных собственников без опоры на Forbes](reports/v8/BEYOND_FORBES.md) и [пробное сравнение с контрольной группой](reports/v8/CONTROL_GROUP.md). Данные — в `data/beyond`, код — в `code/beyond`. Отдельно идёт [аудит данных о госзакупках](reports/v8/procurement/PROCUREMENT_DATA_AUDIT.md).
+>
+> **Ветка зарубежных архивов.** [Приватизация 1991–2012](reports/history/PRIVATIZATION_1991_2012.md), [первые капиталы](reports/history/CAPITAL_ORIGINS_HISTORICAL.md), [источники](reports/history/HISTORICAL_ARCHIVES.md), [пробелы](reports/history/ARCHIVE_GAPS.md), [сравнение с версиями 7 и 8](reports/history/COMPARISON_WITH_V8.md). Данные — в `data/history`, лента и граф — `docs/history/index.html`. Предварительно.
 
 ## Что получилось
 Вопрос: обновляется ли элита или воспроизводятся прежние сети?

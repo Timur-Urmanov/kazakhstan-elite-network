@@ -1,0 +1,91 @@
+{
+ "assets": 40,
+ "claims": 100,
+ "sources": 22,
+ "conflicts": 11,
+ "claims_undated": 12,
+ "claims_by_reading": {
+  "автоматическая выписка": 74,
+  "выдержка в поиске": 15,
+  "текст оригинала": 11
+ },
+ "assets_two_independent": 19,
+ "first_holder_assets": 34,
+ "first_holder_kind": {
+  "иностранный": 24,
+  "совместный": 6,
+  "казахстанский": 4
+ },
+ "first_holder_later_in_ranking": {
+  "нет": 15,
+  "да": 4,
+  "не установлено": 15
+ },
+ "kept": {
+  "нет": 9,
+  "да": 4,
+  "частично": 4
+ },
+ "kept_known": 17,
+ "later_in_ranking": 8,
+ "later_not_first": 5,
+ "started_with_management": 15,
+ "priced_assets": [
+  "aktobe",
+  "atyrau",
+  "bogat",
+  "karmet",
+  "kazchrome",
+  "paz",
+  "shnos",
+  "turan",
+  "ung",
+  "uzen",
+  "zhez"
+ ],
+ "v7_objects": 21,
+ "v7_overlap": 16,
+ "new_assets": [
+  "achi",
+  "akch",
+  "almen",
+  "atyrau",
+  "balkh",
+  "borly",
+  "gold",
+  "karag",
+  "karazh",
+  "karcoal",
+  "kkm",
+  "ktk",
+  "lead",
+  "maik",
+  "phos",
+  "sever",
+  "shnos",
+  "step",
+  "tco",
+  "tobac",
+  "uktmp",
+  "uzen",
+  "vost",
+  "zhairem"
+ ],
+ "v7_not_covered": [
+  "Акбакайский ГОК",
+  "Атасуруда",
+  "Кентауский трансформаторный завод",
+  "Павлодарские ТЭЦ-2 и ТЭЦ-3",
+  "Целинный горно-химический комбинат"
+ ],
+ "priced_new_to_v7": [
+  "aktobe",
+  "atyrau",
+  "bogat",
+  "kazchrome",
+  "paz",
+  "shnos",
+  "ung",
+  "uzen"
+ ]
+}

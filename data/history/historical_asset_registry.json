@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "zhez",
+  "name": "Жезказганцветмет → «Казахмыс»",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H001",
+   "H002",
+   "H003",
+   "H004",
+   "H005",
+   "H006",
+   "H007",
+   "H008",
+   "H009",
+   "H010",
+   "H011"
+  ],
+  "sources": [
+   "CCG99",
+   "KZM11",
+   "KZMH",
+   "LUND"
+  ],
+  "independent_sources": 4,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": "Вл. Ким; Новачук",
+  "later_owner_sources": "KZM11",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995.4,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Samsung",
+    "kind": "иностранный",
+    "start": 1995.4,
+    "last_confirmed": 1996.4,
+    "mode": "управление"
+   },
+   {
+    "holder": "Samsung, 40%",
+    "kind": "иностранный",
+    "start": 1996.4,
+    "last_confirmed": 2000,
+    "mode": "доля"
+   },
+   {
+    "holder": "Ким, Новачук, Ча",
+    "kind": "казахстанский",
+    "start": 2002,
+    "last_confirmed": 2011.5,
+    "mode": "контроль; год начала взят из версии 7"
+   }
+  ]
+ },
+ {
+  "id": "balkh",
+  "name": "Балхашский медный комбинат",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H012",
+   "H013",
+   "H014"
+  ],
+  "sources": [
+   "LUND",
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": "Вл. Ким; Новачук",
+  "later_owner_sources": "KZM11",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995,
+    "mode": "контроль"
+   },
+   {
+    "holder": "CAM Finance",
+    "kind": "иностранный",
+    "start": 1995,
+    "last_confirmed": 1996,
+    "mode": "управление"
+   },
+   {
+    "holder": "Samsung",
+    "kind": "иностранный",
+    "start": 1997.3,
+    "last_confirmed": 2000,
+    "mode": "контроль"
+   },
+   {
+    "holder": "в составе «Казахмыса»",
+    "kind": "казахстанский",
+    "start": 2002,
+    "last_confirmed": 2011.5,
+    "mode": "контроль; год начала взят из версии 7"
+   }
+  ]
+ },
+ {
+  "id": "karmet",
+  "name": "Карагандинский меткомбинат",
+  "sector": "сталь",
+  "original_owner": "Государство",
+  "claims": [
+   "H015",
+   "H016",
+   "H017",
+   "H018"
+  ],
+  "sources": [
+   "CCG99",
+   "USGS97",
+   "WB02"
+  ],
+  "independent_sources": 3,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "да",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Ispat",
+    "kind": "иностранный",
+    "start": 1995.9,
+    "last_confirmed": 2002.7,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "kazchrome",
+  "name": "«Казхром»: Донской ГОК и ферросплавы",
+  "sector": "ферросплавы",
+  "original_owner": "Государство",
+  "claims": [
+   "H019",
+   "H020",
+   "H021",
+   "H022",
+   "H023",
+   "H024",
+   "H025"
+  ],
+  "sources": [
+   "BVI99",
+   "CCG99",
+   "ENRC07",
+   "LUND",
+   "WB02"
+  ],
+  "independent_sources": 5,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "да",
+  "first_holder_kept": "частично",
+  "later_owner_in_ranking": "Ибрагимовы",
+  "later_owner_sources": "BVI99; ENRC07",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995.8,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Trans World + группа Шодиева",
+    "kind": "совместный",
+    "start": 1995.8,
+    "last_confirmed": 1998,
+    "mode": "контроль"
+   },
+   {
+    "holder": "группа Шодиева, ENRC",
+    "kind": "казахстанский",
+    "start": 1999,
+    "last_confirmed": 2007.9,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "ssgpo",
+  "name": "Соколовско-Сарбайский ГОК",
+  "sector": "железная руда",
+  "original_owner": "Государство",
+  "claims": [
+   "H026",
+   "H027",
+   "H028",
+   "H029"
+  ],
+  "sources": [
+   "ENRC07",
+   "LUND",
+   "WB02"
+  ],
+  "independent_sources": 3,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "да",
+  "first_holder_kept": "частично",
+  "later_owner_in_ranking": "Ибрагимовы",
+  "later_owner_sources": "BVI99; ENRC07",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Trans World + группа Шодиева",
+    "kind": "совместный",
+    "start": 1995,
+    "last_confirmed": 1998,
+    "mode": "управление"
+   },
+   {
+    "holder": "группа Шодиева, ENRC",
+    "kind": "казахстанский",
+    "start": 1999,
+    "last_confirmed": 2007.9,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "paz",
+  "name": "Павлодарский алюминиевый завод",
+  "sector": "алюминий",
+  "original_owner": "Государство",
+  "claims": [
+   "H030",
+   "H031",
+   "H032",
+   "H033"
+  ],
+  "sources": [
+   "LUND",
+   "USGS97",
+   "WB02"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "да",
+  "first_holder_kept": "частично",
+  "later_owner_in_ranking": "Ибрагимовы",
+  "later_owner_sources": "BVI99; ENRC07",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1994,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Trans World + группа Шодиева",
+    "kind": "совместный",
+    "start": 1994,
+    "last_confirmed": 1998,
+    "mode": "контроль"
+   },
+   {
+    "holder": "группа Шодиева, ENRC",
+    "kind": "казахстанский",
+    "start": 1999,
+    "last_confirmed": 2007.9,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "kazzinc",
+  "name": "«Казцинк»: свинец и цинк Востока",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H034",
+   "H035",
+   "H036",
+   "H037",
+   "H038"
+  ],
+  "sources": [
+   "LUND",
+   "USGS97",
+   "WB02"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "казахстанский",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Metalou, Ridder-Invest",
+    "kind": "казахстанский",
+    "start": 1995,
+    "last_confirmed": 1996.5,
+    "mode": "управление"
+   },
+   {
+    "holder": "Glencore и Asturiana",
+    "kind": "иностранный",
+    "start": 1997,
+    "last_confirmed": 2002.7,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "uktmp",
+  "name": "Усть-Каменогорский титано-магниевый",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H039",
+   "H040"
+  ],
+  "sources": [
+   "USGS97",
+   "WB02"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "да",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Specialty Metals",
+    "kind": "иностранный",
+    "start": 1998,
+    "last_confirmed": 2002.7,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "zhairem",
+  "name": "Жайремский ГОК",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H041",
+   "H042",
+   "H043"
+  ],
+  "sources": [
+   "ENRC07",
+   "LUND"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": "Ибрагимовы",
+  "later_owner_sources": "ENRC07",
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1995,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Nakosta",
+    "kind": "иностранный",
+    "start": 1995,
+    "last_confirmed": 1997,
+    "mode": "управление"
+   },
+   {
+    "holder": "группа Шодиева, ENRC",
+    "kind": "казахстанский",
+    "start": 2007,
+    "last_confirmed": 2007.9,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "lisak",
+  "name": "Лисаковский ГОК",
+  "sector": "железная руда",
+  "original_owner": "Государство",
+  "claims": [
+   "H044"
+  ],
+  "sources": [
+   "WB02"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "karag",
+  "name": "Карагайлинские рудники",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H045",
+   "H046"
+  ],
+  "sources": [
+   "LUND"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "казахстанский",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": "Вл. Ким; Новачук",
+  "later_owner_sources": "KZM11",
+  "periods": []
+ },
+ {
+  "id": "lead",
+  "name": "Шымкентский свинцовый завод",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H047"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "achi",
+  "name": "Ачисай",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H048"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "akch",
+  "name": "Акчатау",
+  "sector": "цветные металлы",
+  "original_owner": "Государство",
+  "claims": [
+   "H049"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "gold",
+  "name": "Васильковское месторождение",
+  "sector": "золото",
+  "original_owner": "Государство",
+  "claims": [
+   "H050",
+   "H051"
+  ],
+  "sources": [
+   "PECK04",
+   "WB02"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "спорно",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "phos",
+  "name": "Каратау, фосфориты",
+  "sector": "химия",
+  "original_owner": "Государство",
+  "claims": [
+   "H052"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "ung",
+  "name": "Южнефтегаз",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H053",
+   "H054",
+   "H055"
+  ],
+  "sources": [
+   "CCG99",
+   "PKZ04"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "да",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996.9,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Hurricane / PetroKazakhstan",
+    "kind": "иностранный",
+    "start": 1996.9,
+    "last_confirmed": 2004,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "shnos",
+  "name": "Шымкентский НПЗ",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H056",
+   "H057",
+   "H058",
+   "H059",
+   "H060",
+   "H061"
+  ],
+  "sources": [
+   "OECD98",
+   "PKZ04",
+   "SHN01"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "казахстанский",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996.5,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Kazvit, затем CAIH",
+    "kind": "казахстанский",
+    "start": 1996.5,
+    "last_confirmed": 2000.25,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Hurricane / PetroKazakhstan",
+    "kind": "иностранный",
+    "start": 2000.25,
+    "last_confirmed": 2004,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "mmg",
+  "name": "Мангистаумунайгаз",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H062",
+   "H063",
+   "H064",
+   "H065"
+  ],
+  "sources": [
+   "CCG99",
+   "EURM98",
+   "IMF98",
+   "USGS97"
+  ],
+  "independent_sources": 4,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1997.3,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Central Asia Petroleum",
+    "kind": "иностранный",
+    "start": 1997.3,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "aktobe",
+  "name": "Актобемунайгаз",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H066",
+   "H067"
+  ],
+  "sources": [
+   "CCG99",
+   "JAM98"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1997.5,
+    "mode": "контроль"
+   },
+   {
+    "holder": "CNPC",
+    "kind": "иностранный",
+    "start": 1997.5,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "uzen",
+  "name": "Узеньмунайгаз",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H068",
+   "H069"
+  ],
+  "sources": [
+   "CCG99",
+   "USGS97"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "karazh",
+  "name": "Каражанбасмунай",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H070"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "tco",
+  "name": "Тенгизшевройл",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H071",
+   "H072",
+   "H073"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "да",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "kkm",
+  "name": "Каракудукмунай",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H074",
+   "H075"
+  ],
+  "sources": [
+   "CHAP97",
+   "CHAP98"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "частично",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Мунайгаз, «Жаркын», Central Asian Oil",
+    "kind": "совместный",
+    "start": 1995,
+    "last_confirmed": 1997.5,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Central Asian Oil и Казахойл",
+    "kind": "совместный",
+    "start": 1997.5,
+    "last_confirmed": 1998.2,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "atyrau",
+  "name": "Атырауский НПЗ",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H076",
+   "H077"
+  ],
+  "sources": [
+   "CCG99",
+   "SHN01"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Казахойл",
+    "kind": "государство",
+    "start": 1999.4,
+    "last_confirmed": 2001.2,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "pnhz",
+  "name": "Павлодарский НПЗ",
+  "sector": "нефть",
+  "original_owner": "Государство",
+  "claims": [
+   "H078",
+   "H079"
+  ],
+  "sources": [
+   "CCG99",
+   "SHN01"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996,
+    "mode": "контроль"
+   },
+   {
+    "holder": "CCL Oil",
+    "kind": "иностранный",
+    "start": 1996,
+    "last_confirmed": 2000,
+    "mode": "управление"
+   },
+   {
+    "holder": "Мангистаумунайгаз, 51%",
+    "kind": "не установлен",
+    "start": 2000.9,
+    "last_confirmed": 2001.2,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "bogat",
+  "name": "Разрез «Богатырь»",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H080"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996.8,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Access Industries",
+    "kind": "иностранный",
+    "start": 1996.8,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "step",
+  "name": "Разрез «Степной»",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H081",
+   "H082",
+   "H083"
+  ],
+  "sources": [
+   "CCG99",
+   "USGS97"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "vost",
+  "name": "Разрез «Восточный»",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H084"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "совместный",
+  "first_holder_later_in_ranking": "да",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "sever",
+  "name": "Разрез «Северный»",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H085"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "shub",
+  "name": "Шубарколь",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H086",
+   "H087"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "maik",
+  "name": "Майкубен",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H088"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "borly",
+  "name": "Борлы",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H089"
+  ],
+  "sources": [
+   "USGS97"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "нет",
+  "later_owner_in_ranking": "Вл. Ким; Новачук",
+  "later_owner_sources": "KZM11",
+  "periods": []
+ },
+ {
+  "id": "karcoal",
+  "name": "15 шахт Караганды",
+  "sector": "уголь",
+  "original_owner": "Государство",
+  "claims": [
+   "H090"
+  ],
+  "sources": [
+   "LUND"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "gres1",
+  "name": "Экибастузская ГРЭС-1",
+  "sector": "энергетика",
+  "original_owner": "Государство",
+  "claims": [
+   "H091"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1996.6,
+    "mode": "контроль"
+   },
+   {
+    "holder": "AES",
+    "kind": "иностранный",
+    "start": 1996.6,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "almen",
+  "name": "Алматыэнерго",
+  "sector": "энергетика",
+  "original_owner": "Государство",
+  "claims": [
+   "H092"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "ktk",
+  "name": "Казахтелеком",
+  "sector": "связь",
+  "original_owner": "Государство",
+  "claims": [
+   "H093",
+   "H094"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "turan",
+  "name": "Банк ТуранАлем",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H095",
+   "H096",
+   "H097",
+   "H098"
+  ],
+  "sources": [
+   "BTAK",
+   "ICSBTA",
+   "TAF05",
+   "WB98"
+  ],
+  "independent_sources": 4,
+  "first_holder_kind": "казахстанский",
+  "first_holder_later_in_ranking": "не установлено",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1998.2,
+    "mode": "контроль"
+   },
+   {
+    "holder": "казахстанский консорциум",
+    "kind": "казахстанский",
+    "start": 1998.2,
+    "last_confirmed": 2005,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "halyk",
+  "name": "Народный банк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H099"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ },
+ {
+  "id": "tobac",
+  "name": "Алматинская табачная фабрика",
+  "sector": "потребительские товары",
+  "original_owner": "Государство",
+  "claims": [
+   "H100"
+  ],
+  "sources": [
+   "CCG99"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": "иностранный",
+  "first_holder_later_in_ranking": "нет",
+  "first_holder_kept": "не установлено",
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": [
+   {
+    "holder": "Государство",
+    "kind": "государство",
+    "start": 1991,
+    "last_confirmed": 1993,
+    "mode": "контроль"
+   },
+   {
+    "holder": "Philip Morris",
+    "kind": "иностранный",
+    "start": 1993,
+    "last_confirmed": 1999.5,
+    "mode": "контроль"
+   }
+  ]
+ }
+]
