@@ -63,6 +63,34 @@
   "date": "выгрузка от 17.12.2026, передана владельцем репозитория; целиком не публикуется, потому что содержит ИИН частных лиц"
  },
  {
+  "id": "GZY",
+  "title": "ТОП-100 поставщиков с наибольшей суммой договоров, по годам 2016–2026",
+  "publisher": "goszakup.gov.kz",
+  "url": "https://old.goszakup.gov.kz/ru/top/suppliers?sort=sum",
+  "date": "11 выгрузок от 18.12.2026, переданы владельцем репозитория"
+ },
+ {
+  "id": "GZC",
+  "title": "Карточка дополнительного соглашения № 160440026702/200192/12",
+  "publisher": "goszakup.gov.kz",
+  "url": "https://goszakup.gov.kz/ru/egzcontract/cpublic/show/21853540",
+  "date": "2025-12-03"
+ },
+ {
+  "id": "GZW",
+  "title": "Просмотр консорциального соглашения в договоре",
+  "publisher": "Справка портала госзакупок",
+  "url": "https://wiki.goszakup.gov.kz/pages/viewpage.action?pageId=12615830",
+  "date": "дата не указана"
+ },
+ {
+  "id": "NB",
+  "title": "Миллиарды из бюджета: кому достались крупнейшие госконтракты Казахстана",
+  "publisher": "National Business",
+  "url": "https://nationalbusiness.kz/news/milliardi-iz-byudzheta-komu-dostalis-krupneyshie-goskontrakti-kazahstana/",
+  "date": "2026-08"
+ },
+ {
   "id": "ZAI",
   "title": "Рейтинг поставщиков за 2024–2026 годы",
   "publisher": "Zakup AI, независимый сервис",

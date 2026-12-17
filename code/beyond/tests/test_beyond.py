@@ -55,3 +55,12 @@ def test_periods_consistent_and_no_personal_ids():
     assert all(r["contracts_rest"] >= 0 and r["sum_rest_bn"] >= 0 for r in P)
     # в БИН пятая цифра 4, 5 или 6; в ИИН это день рождения, то есть 0-3
     assert all(r["bin"][4] in "456" for n in ("suppliers_periods", "suppliers_top100") for r in L(n) if r["bin"])
+def test_unnamed_row_fully_decomposed_by_year():
+    U = [r for r in L("suppliers_unnamed_by_year") if r["unnamed_contracts"]]; u = L("suppliers_top100")[0]
+    assert [r["year"] for r in U] == [2022, 2023, 2024, 2025, 2026]
+    assert sum(r["unnamed_contracts"] for r in U) == u["contracts"] and abs(sum(r["unnamed_kzt_bn"] for r in U)-u["sum_kzt_bn"]) < .005
+def test_yearly_input_complete_without_personal_ids():
+    import csv
+    Q = list(csv.DictReader(open(R/"code/beyond/input/top_suppliers_by_year.csv", encoding="utf-8")))
+    assert len(Q) == 1100 and all(r["bin"][4] in "456" for r in Q if r["bin"]) and sum("ИИН скрыты" in r["supplier"] for r in Q) == 2
+def test_missing_year_is_not_zero(): assert all(r["sum_kzt_bn"] is None or r["sum_kzt_bn"] > 0 for r in L("suppliers_groups_by_year"))

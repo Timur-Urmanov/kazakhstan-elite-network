@@ -1,0 +1,134 @@
+[
+ {
+  "year": 2016,
+  "top100_kzt_bn": 294.4,
+  "threshold_kzt_bn": 1.26,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2017,
+  "top100_kzt_bn": 466.6,
+  "threshold_kzt_bn": 1.76,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2018,
+  "top100_kzt_bn": 544.0,
+  "threshold_kzt_bn": 2.17,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2019,
+  "top100_kzt_bn": 641.4,
+  "threshold_kzt_bn": 2.48,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2020,
+  "top100_kzt_bn": 743.0,
+  "threshold_kzt_bn": 3.3,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2021,
+  "top100_kzt_bn": 865.7,
+  "threshold_kzt_bn": 3.58,
+  "unnamed_rank": null,
+  "unnamed_contracts": null,
+  "unnamed_kzt_bn": null,
+  "unnamed_share": null,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2022,
+  "top100_kzt_bn": 1043.2,
+  "threshold_kzt_bn": 4.05,
+  "unnamed_rank": 3,
+  "unnamed_contracts": 2,
+  "unnamed_kzt_bn": 43.512,
+  "unnamed_share": 0.0417,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2023,
+  "top100_kzt_bn": 1472.7,
+  "threshold_kzt_bn": 5.67,
+  "unnamed_rank": 1,
+  "unnamed_contracts": 4,
+  "unnamed_kzt_bn": 141.006,
+  "unnamed_share": 0.0957,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2024,
+  "top100_kzt_bn": 1591.4,
+  "threshold_kzt_bn": 6.16,
+  "unnamed_rank": 4,
+  "unnamed_contracts": 5,
+  "unnamed_kzt_bn": 58.227,
+  "unnamed_share": 0.0366,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2025,
+  "top100_kzt_bn": 3183.8,
+  "threshold_kzt_bn": 9.42,
+  "unnamed_rank": 1,
+  "unnamed_contracts": 51,
+  "unnamed_kzt_bn": 743.507,
+  "unnamed_share": 0.2335,
+  "source_ids": [
+   "GZY"
+  ]
+ },
+ {
+  "year": 2026,
+  "top100_kzt_bn": 8034.8,
+  "threshold_kzt_bn": 26.17,
+  "unnamed_rank": 4,
+  "unnamed_contracts": 75,
+  "unnamed_kzt_bn": 346.755,
+  "unnamed_share": 0.0432,
+  "source_ids": [
+   "GZY"
+  ]
+ }
+]
