@@ -8,7 +8,7 @@ import stage7 as S7,stage8 as S8,stage9 as S9
 from stage7 import ANNUAL,POS,YRS,FIRST,EDG,TR,L,save,can,IN2012,fisher
 from stage9 import U,G,I,O,M,N,FMLY,TOP50
 from sources10 import *
-PRIM={"проспект","аудированная отчётность","отчётность","указ","постановление","официальный обзор"}
+PRIM={"официальное сообщение покупателя","проспект","аудированная отчётность","отчётность","указ","постановление","официальный обзор"}
 def src_level(q):
     K={x["id"]:x.get("type") for x in L("sources")};k=[K.get(s) or SRC10.get(s,{}).get("kind") for s in q];return "первичный документ или отчётность" if any(x=="primary" or x in PRIM for x in k) else "пресса или справка"
 # ---------- 1. сделки: цена, доля, контроль, форма
@@ -47,8 +47,8 @@ def deal_table():
         ss=[(n,era(n)) for n in x["sellers_listed"]];bs=[(n,era(n)) for n in x["buyers_listed"]];se="прежняя элита" if any(e=="прежняя элита" for _,e in ss) else "новичок" if ss else "вне рейтингов";be="прежняя элита" if any(e=="прежняя элита" for _,e in bs) else "новичок" if bs else None
         ch=("внутри семьи" if x["recipient"]==FMLY else f"{se} → "+{U:be,G:"государство",I:"иностранная компания",M:"публичный рынок",O:"другой частный",N:"получатель не установлен"}.get(x["recipient"],""))
         src=sorted(set(x["source_ids"])|set((p[4] if p else "").split())|set((v[2] if v else "").split())|set(FINANCE.get(k,("",""))[1].split()));named=lambda q:[n for n in q if n in FIRST]
-        out.append(dict(id=x["id"],date=x["date"],year=int(re.search(r"\d{4}",x["date"]).group()) if re.search(r"\d{4}",x["date"] or "") else None,asset=x["asset"],stake_text=x["stake"],stake_pct=st,sellers=x["sellers"],buyers=x["buyers"],sellers_listed=x["sellers_listed"],buyers_listed=x["buyers_listed"],recipient=x["recipient"],channel=ch,
-            price_kind=p[2] if p else "не раскрыта",price_original=(p[0] if p and p[2]!=NM else None),currency=p[1]+(" млрд" if p and p[1]=="KZT" else " млн") if p and p[1] and p[2]!=NM else None,price_usd_m=round(usd,2) if usd is not None else None,price_note=p[3] or None if p else None,fx_basis=fx,
+        out.append(dict(id=x["id"],date=x["date"],year=int(re.search(r"\d{4}",x["date"]).group()) if re.search(r"\d{4}",x["date"] or "") else None,asset=x["asset"],stake_text="91,8% банка у всех продавцов вместе" if k==("АТФ Банк","2007") else x["stake"],stake_pct=st,sellers=x["sellers"],buyers=x["buyers"],sellers_listed=x["sellers_listed"],buyers_listed=x["buyers_listed"],recipient=x["recipient"],channel=ch,
+            price_kind=p[2] if p else "не раскрыта",price_original=(p[0] if p and p[2]!=NM else None),currency=p[1]+(" млрд" if p and p[1]=="KZT" else " млн") if p and p[1] and p[2]!=NM else None,price_usd_m=round(usd,2) if usd is not None else None,price_note=p[3] or None if p else None,fx_basis=fx,price_covers_pct=SCOPE[k][0] if k in SCOPE else None,price_scope=SCOPE[k][1] or "вся проданная доля" if k in SCOPE else None,price_check=SCOPE[k][2] if k in SCOPE else None,implied_100_usd_m=round(usd/SCOPE[k][0]*100,1) if usd is not None and k in SCOPE and SCOPE[k][0] else None,closing=OPEN_DEALS.get(k,"возражений в источниках нет"),
             stake_value_kzt_bn=v[0] if v else None,stake_value_note=v[1] if v else None,control_transferred=c or "не установлено",form=FORM.get(k,"продажа, форма по прессе"),form_documented=k in FORM,
             owner_before="назван" if named(x["sellers"]) or x["sellers"][:1] and x["sellers"][0] in S9.STATE_T|{"государство"} else "не установлен",owner_after="назван" if x["buyers_listed"] or x["recipient"] in (G,M) else "компания без раскрытого владельца" if x["recipient"] in (I,N) and "не " not in " ".join(x["buyers"]) else "назван прессой" if x["recipient"]==O else "не установлен",
             financing=FINANCE[k][0] if k in FINANCE else None,buyer_status={n:listed_status(n,x["date"]) for n in x["buyers_listed"]},seller_era=se,buyer_era=be,document_level=src_level(src),previous_date=x["previous_date"],correction=x["correction"],source_ids=src))
@@ -67,6 +67,31 @@ def value_sensitivity(D):
     for nm,ok in (("точные цены",{EX}),("все, включая оценки",{EX,LB,ES})):
         P=[x for x in D if x["sellers_listed"] and x["recipient"] not in (FMLY,N) and x["price_kind"] in ok];f=lambda Q:sum(x["price_usd_m"] for x in Q if x["recipient"]==U)/sum(x["price_usd_m"] for x in Q);T=sum(x["price_usd_m"] for x in P);big=sorted(P,key=lambda x:-x["price_usd_m"]);dr=[(f([y for y in P if y is not x]),x) for x in big];lo,hi=min(dr,key=lambda t:t[0]),max(dr,key=lambda t:t[0]);rng=np.random.default_rng(17);b=[f([P[i] for i in rng.integers(0,len(P),len(P))]) for _ in range(4000)]
         out.append(dict(prices=nm,deals=len(P),total_usd_m=round(T,1),share_to_listed=round(f(P),4),boot_lo=round(float(np.quantile(b,.025)),4),boot_hi=round(float(np.quantile(b,.975)),4),lowest_without_one=round(lo[0],4),without_lowest=lo[1]["asset"],highest_without_one=round(hi[0],4),without_highest=hi[1]["asset"],top3_share=round(sum(x["price_usd_m"] for x in big[:3])/T,4),top3=[x["asset"] for x in big[:3]]))
+    return out
+def price_audit(D):
+    """Каждая известная цена: за какую долю она заплачена и сходится ли с долей в сделке."""
+    out=[]
+    for x in D:
+        k=(x["asset"],x["date"])
+        if k not in SCOPE: continue
+        s,c=x["stake_pct"],x["price_covers_pct"];out.append(dict(id=x["id"],date=x["date"],asset=x["asset"],stake_pct=s,price_usd_m=x["price_usd_m"],price_original=x["price_original"],currency=x["currency"],price_kind=x["price_kind"],price_covers_pct=c,scope=x["price_scope"],result=x["price_check"],implied_100_usd_m=x["implied_100_usd_m"],before_audit=WAS.get(k),closing=x["closing"],source_ids=x["source_ids"]))
+    return out
+def value_checks(D):
+    """Как меняется доля участников по цене при других допущениях."""
+    P=[x for x in D if x["sellers_listed"] and x["recipient"] not in (FMLY,N) and x["price_kind"]==EX];out=[]
+    def row(nm,w): v=[(x,w(x)) for x in P];T=sum(b for _,b in v);out.append(dict(assumption=nm,total_usd_m=round(T,1),share_to_listed=round(sum(b for x,b in v if x["recipient"]==U)/T,4)))
+    p=lambda x:x["price_usd_m"];ap=lambda x:bool(x["fx_basis"]) and ("приближ" in x["fx_basis"]);atf=lambda x:x["asset"]=="АТФ Банк"
+    row("основной расчёт",p);row("у АТФ Банка только доли Булата и Алидара Утемуратовых на 01.01.2007",lambda x:p(x)*(13.69+9.61)/91.8 if atf(x) else p(x));row("без сделок, закрытие которых не подтверждено",lambda x:0 if x["closing"]!="возражений в источниках нет" else p(x));row("приближённые курсы: тенге дороже на 10%",lambda x:p(x)*1.1 if ap(x) else p(x));row("приближённые курсы: тенге дешевле на 10%",lambda x:p(x)*.9 if ap(x) else p(x));return out
+FORBES_FIELDS={"usd_m","peak_usd_m","last_usd_m","first_usd_m","wealth_usd_m","position","rank","best_position","last_position","threshold_usd_m","threshold_next_year","usd_m_2026","points","econ_usd_m_2026","median_usd_m","total_usd_m","rank_2026","age","capital_usd_m"}
+def third_party_fields():
+    """Где в таблицах лежат чужие оценки. На эти поля CC BY не распространяется."""
+    out=[];skip={"value_sensitivity","value_checks","deal_channels","value_flows"}
+    for f in sorted(os.listdir(S7.DATA)):
+        if not f.endswith(".json") or f in ("third_party_fields.json","data_dictionary.json","data_dictionary_v7.json","page_data.json"): continue
+        n=f[:-5];d=L(n)
+        if n in skip or not isinstance(d,list) or not d or not isinstance(d[0],dict): continue
+        k=sorted({a for r in d for a in r}&FORBES_FIELDS)
+        if k: full=n in ("annual_panel","trajectories","forbes_panel","wealth_history");out.append(dict(table=n,fields=k,rows=len(d),content="строки рейтингов почти целиком" if full else "отдельные оценки или расчёты по ним",owner="Forbes Kazakhstan",license="не лицензируется этим проектом"))
     return out
 def channels(D):
     out=[];K=Counter(x["channel"] for x in D)
@@ -152,9 +177,10 @@ def groups_retention():
 def identity(): return [dict(stem=a,people=b,decision=c,basis=d) for a,b,c,d in IDENT10]
 from stage7_tables import TABLES
 def main():
-    D=deal_table();save("deal_details",D);save("value_flows",value_flows(D));save("value_sensitivity",value_sensitivity(D));save("deal_channels",channels(D));save("buyer_status_at_deal",buyers_at_date(D));save("coverage",coverage(D))
+    D=deal_table();save("deal_details",D);save("value_flows",value_flows(D));save("value_sensitivity",value_sensitivity(D));save("price_audit",price_audit(D));save("value_checks",value_checks(D));save("deal_channels",channels(D));save("buyer_status_at_deal",buyers_at_date(D));save("coverage",coverage(D))
     E=privatisation_events();save("privatisation_events",E);save("privatisation_events_summary",privatisation_summary(E));save("foreign_to_kazakh",[dict(object=a,foreign_holder=b,received=c,kazakh_control=d,when=e,known=f,missing=g,source_ids=h.split()) for a,b,c,d,e,f,g,h in F2K])
     save("programme_funding",PROG);save("programme_links",programme_layer());save("case_openai_timeline",[dict(date=a,event=b,source_ids=c.split()) for a,b,c in CASE_TIMELINE]);save("case_openai_facts",[dict(question=a,status=b,finding=c,source_ids=d.split()) for a,b,c,d in CASE_FACTS])
     save("active_link_models",active_models());save("link_losses",losses());save("link_dates",link_dates());save("groups_by_date_retention",groups_retention());save("identity_register",identity());save("sources_v7_4",[dict(id=k,**v) for k,v in SRC10.items()]);save("not_read_4",[dict(source=a,why=b) for a,b in NOT_READ10])
+    save("third_party_fields",third_party_fields())
     save("data_dictionary_v7",[dict(table=t,meaning=m,rows=len(L(t)),fields=sorted({k for r in L(t) for k in r}) if isinstance(L(t),list) else sorted(L(t))) for t,m in TABLES.items() if t!="data_dictionary_v7"])
 if __name__=="__main__": main();print("этап 10 готов")

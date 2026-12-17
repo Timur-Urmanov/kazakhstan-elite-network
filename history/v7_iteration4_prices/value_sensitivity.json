@@ -1,0 +1,38 @@
+[
+ {
+  "prices": "точные цены",
+  "deals": 11,
+  "total_usd_m": 6251.1,
+  "share_to_listed": 0.5088,
+  "boot_lo": 0.095,
+  "boot_hi": 0.9561,
+  "lowest_without_one": 0.3921,
+  "without_lowest": "Корпорация Казахмыс",
+  "highest_without_one": 0.7851,
+  "without_highest": "АТФ Банк",
+  "top3_share": 0.7349,
+  "top3": [
+   "АТФ Банк",
+   "Корпорация Казахмыс",
+   "ERG / ENRC"
+  ]
+ },
+ {
+  "prices": "все, включая оценки",
+  "deals": 17,
+  "total_usd_m": 10840.7,
+  "share_to_listed": 0.3443,
+  "boot_lo": 0.0915,
+  "boot_hi": 0.7788,
+  "lowest_without_one": 0.2627,
+  "without_lowest": "Корпорация Казахмыс",
+  "highest_without_one": 0.4613,
+  "without_highest": "Мангистаумунайгаз",
+  "top3_share": 0.5673,
+  "top3": [
+   "Мангистаумунайгаз",
+   "АТФ Банк",
+   "RG Gold"
+  ]
+ }
+]

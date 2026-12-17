@@ -1,22 +1,22 @@
 # Сеть элиты Казахстана, 1991–2026
 
-> **Вы в рабочей ветке `research/v7-elite-reproduction`.** Аудит не закончен, проверенной версии ещё нет. Публичная версия — в ветке `main`.
->
-> [Краткий отчёт](reports/v7/SUMMARY.md) · [технический отчёт](reports/v7/TECHNICAL_REPORT.md) · [вторая](reports/v7/ITERATION_2.md) и [третья](reports/v7/ITERATION_3.md), [четвёртая](reports/v7/ITERATION_4.md) итерации · [случай Freedom и OpenAI](reports/v7/CASE_FREEDOM_OPENAI.md) · [причинные модели](reports/v7/CAUSAL_MODELS.md) · [происхождение капитала](reports/v7/CAPITAL_ORIGINS.md) · [история ошибки](reports/v7/ERROR_HISTORY.md) · [архитектура данных Forbes](reports/v7/FORBES_DATA_ARCHITECTURE.md) · [аудит временных утечек](reports/v7/LOOK_AHEAD_AUDIT.md) · [что не сделано](reports/v7/OPEN_QUESTIONS.md) · страница `docs/v7/index.html`
+[![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [English](README.en.md) · [Интерактивная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Отчёт о сети](reports/elite/REPORT.md) · [Отчёт о динамике](reports/v7/SUMMARY.md)
 
-[![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [English](README.en.md) · [Интерактивная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Отчёт](reports/elite/REPORT.md)
-
-> **Предварительная версия 6.0.0-beta.1.** Независимой проверки ещё не было. Ошибки возможны, исправления с источником приветствуются: [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Предварительная версия 7.0.0-beta.1, открыта для независимой проверки.** Независимой проверки ещё не было. Ошибки возможны, исправления с источником приветствуются: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Открытый реестр связей между участниками рейтингов Forbes Kazakhstan, компаниями и государственными органами. 478 связей, 291 узел, у каждой связи есть источник. Все расчёты можно запустить заново.
 
 ## Что получилось
 Вопрос: обновляется ли элита или воспроизводятся прежние сети?
 
-- **Капитал в основном остался у прежних участников.** 73% капитала первых 50 строк 2026 года — у тех, кто был в списке 2013 года. Ещё 5,3% — у новых со связью до входа. В зависимости от определения группы доля прежних составляет от 73% до 91%.
-- **Имена меняются быстрее.** Из 50 участников 2013 года осталось 23.
-- **Единой группы данные не показывают.** В 2026 году крупнейшая связная часть сети держит 20% капитала, если считать только документированные сроки.
-- **Насколько новые участники независимы, неизвестно.** Без найденных связей до входа — от $0,9 до $8,3 млрд. Отсутствие найденной связи не доказывает, что её нет.
+- **Имена меняются, капитал — меньше.** Из 50 участников списка 2013 года в первых 50 осталось 23. У них 73% капитала.
+- **Верх устойчивее низа.** За год из первых 50 выпадают 1,5% участников первой пятёрки и 17% участников с мест 26–50.
+- **Группы почти не меняют картину.** По связям, известным к 2013 году, осталось 19 из 38 групп.
+- **Проданные активы остаются внутри круга примерно в половине случаев.** Участникам рейтингов достались 30 из 53 активов с известным получателем. По деньгам надёжного ответа нет: точных цен мало.
+- **Связь с властью и размер капитала не разделить.** Что было причиной, по нашим данным сказать нельзя.
+- **О начале капитала известно мало.** Первые деньги описаны у 16 из 127 участников, документов нет.
+
+Единой группы данные не показывают: в 2026 году крупнейшая связная часть сети держит 20% капитала по документированным срокам.
 
 ## Чего отсюда не следует
 Связь, родство, сделка или общая школа не доказывают коррупцию, сговор, общий контроль или зависимость. Forbes — не выборка населения. Подробнее: [LIMITATIONS.md](LIMITATIONS.md).
@@ -26,7 +26,9 @@
 |---|---|---|
 | [`code/`](code) | расчёты на Python, C и JavaScript, тесты | MIT |
 | [`data/`](data/elite) | реестр и результаты в JSON и CSV, [словарь](reports/elite/DATA_DICTIONARY.md) | CC BY 4.0 |
-| [`reports/`](reports/elite), [`docs/`](docs) | отчёт, источники, интерактивная страница | CC BY 4.0 |
+| [`reports/`](reports/elite), [`docs/`](docs) | отчёты, источники, страницы | CC BY 4.0 |
+
+**Чужие данные.** Имена, места и оценки состояний взяты из Forbes Kazakhstan. CC BY 4.0 на них не распространяется. Поля перечислены в [`third_party_fields`](data/elite/third_party_fields.csv), вопрос о правах открыт: [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Таблицы связей прежних версий лежат в [`history/`](history), полные версии — в ветках `archive/v1`–`archive/v5`. Что и почему менялось: [CHANGELOG.md](CHANGELOG.md).
 
@@ -36,11 +38,14 @@
 ## Запуск
 ```bash
 pip install -r requirements.txt
-python3 code/elite/src/layout.py && python3 code/elite/src/build.py
-python3 code/elite/src/page.py && python3 code/elite/src/docs.py
+python3 code/tools/rebuild.py          # все таблицы, страницы и отчёты, около 4 минут
 python3 -m pytest code/elite/tests
+python3 code/tools/audit_release.py    # финальный аудит
 ```
 Подробно: [REPRODUCE.md](REPRODUCE.md).
 
+## Отчёты версии 7
+[Краткий](reports/v7/SUMMARY.md) · [технический](reports/v7/TECHNICAL_REPORT.md) · [причинные модели](reports/v7/CAUSAL_MODELS.md) · [происхождение капитала](reports/v7/CAPITAL_ORIGINS.md) · [проверка цен](reports/v7/PRICE_AUDIT.md) · [Freedom, OpenAI и Bilim Group](reports/v7/CASE_FREEDOM_OPENAI.md) · [история ошибок](reports/v7/ERROR_HISTORY.md) · [финальный аудит](reports/v7/AUDIT.md) · итерации [2](reports/v7/ITERATION_2.md), [3](reports/v7/ITERATION_3.md), [4](reports/v7/ITERATION_4.md)
+
 ## Документы
-[Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Что проверить](KNOWN_ISSUES.md) · [Происхождение версий](PROVENANCE.md) · [Сторонние материалы](THIRD_PARTY.md) · [Как цитировать](CITATION.cff)
+[Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Что проверить](KNOWN_ISSUES.md) · [Происхождение версий](PROVENANCE.md) · [Сторонние материалы](THIRD_PARTY.md) · [Что нового](RELEASE_NOTES_V7.md) · [План версии 8](ROADMAP_V8.md) · [Как цитировать](CITATION.cff)

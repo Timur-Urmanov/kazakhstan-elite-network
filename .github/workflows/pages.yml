@@ -17,13 +17,13 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
-      - name: Страница ветки research/turlov
+      - name: Сборка сайта вместе со страницей ветки research/turlov
         run: |
           git fetch --depth 1 origin research/turlov
-          git archive FETCH_HEAD docs/turlov | tar -x
+          python3 code/tools/assemble_site.py _site FETCH_HEAD
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: _site
       - id: d
         uses: actions/deploy-pages@v4

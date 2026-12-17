@@ -49,3 +49,18 @@ def test_namesakes_are_resolved():
     P={r["printed_name"].split()[-1] for r in L("annual_panel") if r["printed_name"] and not r["printed_name"].startswith("Семья")};O={x["person"].split()[-1] for x in L("akims")}|{w[-1] if "." in w[0] or len(w)==1 else w[0] for w in (x["person"].split() for x in L("officials"))};st=lambda w:re.sub("(ова|ева|ов|ев)$","",w);I=" ".join(x["stem"] for x in L("identity_register"))
     for w in {st(x) for x in P}&{st(x) for x in O}:
         if len(w)>3: assert w in I,w
+def test_every_price_says_what_it_buys():
+    for x in D:
+        if x["price_usd_m"] is not None: assert x["price_check"] and x["price_scope"]
+        if x["price_check"]=="цена и доля соответствуют" and x["stake_pct"] and x["price_covers_pct"]: assert abs(x["stake_pct"]-x["price_covers_pct"])<.5
+def test_atf_bank_price_matches_unicredit():
+    x=next(x for x in D if x["asset"]=="АТФ Банк" and x["year"]==2007);assert (x["price_usd_m"],x["stake_pct"],x["price_covers_pct"])==(2117,91.8,91.8) and "UNI0154" in x["source_ids"]
+def test_fx_note_is_not_borrowed_from_another_deal():
+    for x in D:
+        if x["fx_basis"] and "млрд ₸ =" in x["fx_basis"]: assert str(x["price_original"]).replace(".",",") in x["fx_basis"],x["asset"]
+def test_memorandum_and_contract_are_separate():
+    f={x["question"]:x for x in L("case_openai_facts")};assert "Казахтелеком" in f["Меморандум"]["finding"] and "Bilim" in f["Основной договор"]["finding"] and f["Срок программы"]["finding"]!=f["Срок лицензий"]["finding"]
+def test_prices_before_audit_are_preserved():
+    import hashlib
+    H={'deal_details.json': 'e1dd9e597651d2d0ff503f7e26f3748a2d82e04712f3983c000a1b68c42fd499', 'value_flows.json': 'de1dd7ac58d928d6864a592ecebf95a5eb5106fc17d01445d257ae5c3b28204c', 'value_sensitivity.json': '2190b13d96349f30c1ebfbe26463e4995f7a05a9bc718350c8d95a98498ad632'}
+    for f,h in H.items(): assert hashlib.sha256(open(f"{ROOT}/history/v7_iteration4_prices/{f}","rb").read()).hexdigest()==h

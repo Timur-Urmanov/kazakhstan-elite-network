@@ -1,0 +1,734 @@
+[
+ {
+  "id": "T006",
+  "date": "2007",
+  "asset": "Eurasia Gold",
+  "stake_pct": 79.0,
+  "price_usd_m": 270.0,
+  "price_original": 270,
+  "currency": "USD млн",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": null,
+  "scope": "весь проданный пакет; доля Мукашевых в цене не выделена",
+  "result": "цена шире доли участников",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "F14T"
+  ]
+ },
+ {
+  "id": "T007",
+  "date": "2007",
+  "asset": "АТФ Банк",
+  "stake_pct": 91.8,
+  "price_usd_m": 2117.0,
+  "price_original": 2117,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 91.8,
+  "scope": "доля всех продавцов; на 01.01.2007 у Булата Утемуратова было 13,69%, у Алидара 9,61%",
+  "result": "исправлено",
+  "implied_100_usd_m": 2306.1,
+  "before_audit": "$2 200 млн рядом с долей 9,6%. Сумма относилась ко всему банку, а 9,6% — доля одного из акционеров",
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "FATF",
+   "KATF07",
+   "UNI0154",
+   "UNI0229"
+  ]
+ },
+ {
+  "id": "T008",
+  "date": "2009",
+  "asset": "Мангистаумунайгаз",
+  "stake_pct": 100,
+  "price_usd_m": 2750.0,
+  "price_original": 2750,
+  "currency": "USD млн",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": 100,
+  "scope": "оценка всей компании, не цена",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 2750.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "AZHMMG",
+   "FSAR",
+   "KURMMG",
+   "ZKMMG"
+  ]
+ },
+ {
+  "id": "T011",
+  "date": "2013-03-15",
+  "asset": "АТФ Банк",
+  "stake_pct": 99.69,
+  "price_usd_m": 493.0,
+  "price_original": 493,
+  "currency": "USD млн",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": 100,
+  "scope": "собственный капитал всего банка, продано 99,69%",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 493.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "F13",
+   "FATF",
+   "FATF13",
+   "FATFR"
+  ]
+ },
+ {
+  "id": "T012",
+  "date": "2013-11",
+  "asset": "ERG / ENRC",
+  "stake_pct": 26,
+  "price_usd_m": 1194.0,
+  "price_original": 1194,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 26,
+  "scope": "пакет Kazakhmys PLC, публичной компании",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 4592.3,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "KKZ13",
+   "KZMAR13"
+  ]
+ },
+ {
+  "id": "T013",
+  "date": "2014-07-04",
+  "asset": "БТА Банк",
+  "stake_pct": 93,
+  "price_usd_m": 465.0,
+  "price_original": 72.075,
+  "currency": "KZT млрд",
+  "price_kind": "не меньше",
+  "price_covers_pct": 46.5,
+  "scope": "доля Казкоммерцбанка; всего продано 93%",
+  "result": "цена только за часть пакета",
+  "implied_100_usd_m": 1000.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "FBTA14",
+   "FSUB",
+   "KAPBTA",
+   "KKBAR14"
+  ]
+ },
+ {
+  "id": "T019",
+  "date": "2017-07",
+  "asset": "Казкоммерцбанк",
+  "stake_pct": 96.81,
+  "price_usd_m": null,
+  "price_original": null,
+  "currency": null,
+  "price_kind": "номинальная цена",
+  "price_covers_pct": 96.81,
+  "scope": "номинальная цена за каждый из двух пакетов",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "AIRK",
+   "AZKKB",
+   "INKKB"
+  ]
+ },
+ {
+  "id": "T027",
+  "date": "2020-12",
+  "asset": "Участки Карабау и Балкудук",
+  "stake_pct": null,
+  "price_usd_m": 1.31,
+  "price_original": 0.5489,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "плата за право, а не за долю",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T028",
+  "date": "2020-12-28",
+  "asset": "Bank Kassa Nova",
+  "stake_pct": 100.0,
+  "price_usd_m": 52.9,
+  "price_original": 52.9,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 100,
+  "scope": "весь банк",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 52.9,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "KURKN",
+   "SEC8K20"
+  ]
+ },
+ {
+  "id": "T030",
+  "date": "2021-05-25",
+  "asset": "Казфосфат",
+  "stake_pct": null,
+  "price_usd_m": 611.2,
+  "price_original": 611.2,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 100,
+  "scope": "вся компания; доли супругов не названы",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 611.2,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "FESI"
+  ]
+ },
+ {
+  "id": "T031",
+  "date": "2021-06",
+  "asset": "ГК «Бенкала»",
+  "stake_pct": 43.27,
+  "price_usd_m": 14.97,
+  "price_original": 14.97,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 43.27,
+  "scope": "2,38 млн акций",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 34.6,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T034",
+  "date": "2021-10",
+  "asset": "ГК «Бенкала»",
+  "stake_pct": 26.73,
+  "price_usd_m": 9.46,
+  "price_original": 9.46,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 26.73,
+  "scope": "1,47 млн акций",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 35.4,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T038",
+  "date": "2022",
+  "asset": "PayBox Technologies",
+  "stake_pct": null,
+  "price_usd_m": 11.5,
+  "price_original": 11.5,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "компания",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "«купил или объявил о покупке»",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T039",
+  "date": "2022",
+  "asset": "Ticketon Events",
+  "stake_pct": null,
+  "price_usd_m": 3.0,
+  "price_original": 3,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "компания",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "«купил или объявил о покупке»",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T040",
+  "date": "2022",
+  "asset": "Лондон-Алматы",
+  "stake_pct": null,
+  "price_usd_m": 16.3,
+  "price_original": 16.3,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "компания",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "«купил или объявил о покупке»",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T042",
+  "date": "2022-03",
+  "asset": "Галаз и Компания",
+  "stake_pct": 99.9,
+  "price_usd_m": 47.3,
+  "price_original": 47.3,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 99.9,
+  "scope": "источник пишет «более 20,5 млрд ₸»",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 47.3,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T043",
+  "date": "2022-04",
+  "asset": "СП «Жетымшокы»",
+  "stake_pct": 60.0,
+  "price_usd_m": 5.17,
+  "price_original": 2.3,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 60,
+  "scope": "вся проданная доля",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 8.6,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T044",
+  "date": "2022-06",
+  "asset": "Petrosun",
+  "stake_pct": 49.0,
+  "price_usd_m": null,
+  "price_original": null,
+  "currency": null,
+  "price_kind": "номинальная цена",
+  "price_covers_pct": 49,
+  "scope": "номинальная цена",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T045",
+  "date": "2022-06",
+  "asset": "Люкс Сервис KZ",
+  "stake_pct": 50.0,
+  "price_usd_m": 2.95,
+  "price_original": 1.3,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 50,
+  "scope": "вся проданная доля",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 5.9,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T050",
+  "date": "2023",
+  "asset": "Российская часть Freedom Holding",
+  "stake_pct": null,
+  "price_usd_m": 33.0,
+  "price_original": 33,
+  "currency": "USD млн",
+  "price_kind": "не меньше",
+  "price_covers_pct": null,
+  "scope": "деньги; переданные обязательства не включены",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T052",
+  "date": "2023-04",
+  "asset": "Aviata и Chocotravel",
+  "stake_pct": null,
+  "price_usd_m": 32.3,
+  "price_original": 32.3,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "два сервиса",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "объявлена, закрыть планировали до конца 2023 года",
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T059",
+  "date": "2024",
+  "asset": "TNS+",
+  "stake_pct": 49.0,
+  "price_usd_m": 137.5,
+  "price_original": 137.5,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 49,
+  "scope": "вся проданная доля",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 280.6,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T061",
+  "date": "2024-01",
+  "asset": "Kaspi.kz",
+  "stake_pct": null,
+  "price_usd_m": 334.4,
+  "price_original": 334.4,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "все акции, проданные В. Кимом при размещении; доля не названа",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T063",
+  "date": "2024-04",
+  "asset": "Halyk Bank Кыргызстан",
+  "stake_pct": null,
+  "price_usd_m": 35.03,
+  "price_original": 15.66,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": null,
+  "scope": "дочерний банк; доля не названа",
+  "result": "доля в источнике не названа",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T067",
+  "date": "2024-12",
+  "asset": "Казахтелеком",
+  "stake_pct": 9.19,
+  "price_usd_m": 82.25,
+  "price_original": 42.77,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 9.19,
+  "scope": "983 350 акций по 43 497,82 ₸. Доля от обыкновенных акций, от всего капитала около 8%",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 895.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "FKT25",
+   "KURKT"
+  ]
+ },
+ {
+  "id": "T069",
+  "date": "2025",
+  "asset": "IL-TOV",
+  "stake_pct": 100.0,
+  "price_usd_m": 4.04,
+  "price_original": 2.1,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 100,
+  "scope": "вся проданная доля",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 4.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T070",
+  "date": "2025",
+  "asset": "RG Gold",
+  "stake_pct": null,
+  "price_usd_m": 1200.0,
+  "price_original": 1200,
+  "currency": "USD млн",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": null,
+  "scope": "предварительная оценка всей компании; доля группы не названа",
+  "result": "цена шире доли участников",
+  "implied_100_usd_m": null,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T074",
+  "date": "2025-02",
+  "asset": "Aitas KZ",
+  "stake_pct": 14.34,
+  "price_usd_m": 37.06,
+  "price_original": 18.9,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 14.34,
+  "scope": "выкуп самой компанией, а не лично Толукпаевым",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 258.4,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T081",
+  "date": "2025-07",
+  "asset": "Jusan / Alatau City Bank",
+  "stake_pct": 100.0,
+  "price_usd_m": 79.0,
+  "price_original": 79,
+  "currency": "USD млн",
+  "price_kind": "не меньше",
+  "price_covers_pct": 20.11,
+  "scope": "последний пакет; цена первого не раскрыта",
+  "result": "цена только за часть пакета",
+  "implied_100_usd_m": 392.8,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "BNK25",
+   "KAPAC",
+   "P26"
+  ]
+ },
+ {
+  "id": "T085",
+  "date": "2025-10",
+  "asset": "Tenge Bank, Узбекистан",
+  "stake_pct": 49.0,
+  "price_usd_m": 60.76,
+  "price_original": 60.76,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 49,
+  "scope": "встречная сделка: Народный банк одновременно покупает 49% Click за $176,4 млн",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 124.0,
+  "before_audit": null,
+  "closing": "есть одобрение регулятора, закрытие не названо",
+  "source_ids": [
+   "BNK25"
+  ]
+ },
+ {
+  "id": "T086",
+  "date": "2025-11",
+  "asset": "Halyk Bank",
+  "stake_pct": 7.5,
+  "price_usd_m": 475.4,
+  "price_original": 475.4,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 7.5,
+  "scope": "121,8 млн акций и 17,6 млн расписок по 40 акций",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 6338.7,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "BNK25",
+   "P26"
+  ]
+ },
+ {
+  "id": "T088",
+  "date": "2025-12",
+  "asset": "Home Credit Bank",
+  "stake_pct": 100.0,
+  "price_usd_m": 87.08,
+  "price_original": 46.152,
+  "currency": "KZT млрд",
+  "price_kind": "не меньше",
+  "price_covers_pct": 26.8,
+  "scope": "только первый пакет; всего куплено 100%",
+  "result": "цена только за часть пакета",
+  "implied_100_usd_m": 324.9,
+  "before_audit": "Цена была верной, но пояснение к курсу ссылалось на «Казахмыс» (595,3 млрд ₸). Курс теперь отдельный и помечен как приближённый",
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "BNK25"
+  ]
+ },
+ {
+  "id": "T089",
+  "date": "2025-12-05",
+  "asset": "Корпорация Казахмыс",
+  "stake_pct": 99.9,
+  "price_usd_m": 1160.43,
+  "price_original": 595.3,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 100,
+  "scope": "вся компания",
+  "result": "исправлено",
+  "implied_100_usd_m": 1160.4,
+  "before_audit": "$1 200 млн: округлённая цифра из заголовка статьи. По курсу той же статьи — $1,16 млрд",
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "KAPKC",
+   "P26",
+   "ULKZ"
+  ]
+ },
+ {
+  "id": "T090",
+  "date": "2026",
+  "asset": "ФК «Актобе»",
+  "stake_pct": 100.0,
+  "price_usd_m": 0.74,
+  "price_original": 0.364,
+  "currency": "KZT млрд",
+  "price_kind": "точная цена",
+  "price_covers_pct": 100,
+  "scope": "вся проданная доля",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 0.7,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T091",
+  "date": "2026-04",
+  "asset": "Kcell (KC Holding)",
+  "stake_pct": 14.87,
+  "price_usd_m": 202.84,
+  "price_original": 99.39,
+  "currency": "KZT млрд",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": 14.87,
+  "scope": "29,7 млн акций по биржевой цене",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 1364.1,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "F26",
+   "P26"
+  ]
+ },
+ {
+  "id": "T095",
+  "date": "2026-04",
+  "asset": "Казахтелеком",
+  "stake_pct": 9.2,
+  "price_usd_m": 87.76,
+  "price_original": 43,
+  "currency": "KZT млрд",
+  "price_kind": "оценка или расчёт",
+  "price_covers_pct": 9.2,
+  "scope": "расчёт по средней цене выкупа",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 953.9,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "FKT26",
+   "FKTS",
+   "NBKT",
+   "NBSK"
+  ]
+ },
+ {
+  "id": "T096",
+  "date": "2026-09-09",
+  "asset": "Bilim Group",
+  "stake_pct": 60.0,
+  "price_usd_m": 19.82,
+  "price_original": 19.815,
+  "currency": "USD млн",
+  "price_kind": "точная цена",
+  "price_covers_pct": 60,
+  "scope": "цена приобретения, а не выплаченная сумма",
+  "result": "цена и доля соответствуют",
+  "implied_100_usd_m": 33.0,
+  "before_audit": null,
+  "closing": "возражений в источниках нет",
+  "source_ids": [
+   "DBIL",
+   "FBIL",
+   "FRQ26",
+   "KZ24B"
+  ]
+ }
+]

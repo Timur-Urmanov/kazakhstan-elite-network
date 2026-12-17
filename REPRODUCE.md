@@ -6,23 +6,23 @@
 git clone https://github.com/Timur-Urmanov/kazakhstan-elite-network
 cd kazakhstan-elite-network
 pip install -r requirements.txt
-python3 code/elite/src/layout.py   # координаты карты
-python3 code/elite/src/build.py    # таблицы в data/elite, около 3 минут
-python3 code/elite/src/stage7.py   # ежегодная панель, связи на дату прогноза
-python3 code/elite/src/page.py     # docs/index.html
-python3 code/elite/src/stage8.py   # концентрация, модели выхода, судьба активов
-python3 code/elite/src/stage9.py   # происхождение, сделки, группы по датам, причинные модели
-python3 code/elite/src/stage10.py  # цены и контроль, действующая связь, покрытие
-python3 code/elite/src/docs7.py    # отчёты и страница версии 7
-python3 code/elite/src/docs8.py    # отчёт второй итерации, история ошибки
-python3 code/elite/src/docs9.py    # отчёты третьей итерации
-python3 code/elite/src/docs10.py   # отчёты четвёртой итерации
-python3 code/elite/src/docs.py     # отчёт, словарь, источники
+python3 code/tools/rebuild.py         # 12 шагов по порядку, около 4 минут
 python3 -m pytest code/elite/tests
-python3 code/tools/check_rebuild.py   # сравнивает результат с опубликованными данными
+python3 code/tools/check_rebuild.py   # сравнивает таблицы с опубликованными
+python3 code/tools/audit_release.py   # финальный аудит, отчёт в reports/v7/AUDIT.md
 ```
 
 Случайные числа имеют постоянное зерно, поэтому результаты должны совпасть. Координаты карты на другом процессоре могут немного отличаться, на расчёты они не влияют.
+
+## Шаги сборки
+`layout` → `build` → `stage7` → `stage8` → `stage9` → `stage10` → `page` → `docs` → `docs7` → `docs8` → `docs9` → `docs10`. Порядок важен: каждый этап читает таблицы предыдущих. Список рейтинга 2012 года для сборки не нужен, используются только производные показатели.
+
+## Сайт
+```bash
+git fetch origin research/turlov
+python3 code/tools/assemble_site.py _site
+```
+Команда складывает в `_site` обе страницы этой ветки и страницу о Турлове, добавляет общую навигацию и проверяет ссылки. Страницы берут шрифт с Google Fonts, без сети подставится системный.
 
 ## Прежние версии
 Каждый тег запускается отдельно, в исходной раскладке файлов:

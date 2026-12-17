@@ -4,7 +4,7 @@
   "deals": 17,
   "with_price": 10,
   "usd_m": 309.6,
-  "control_moved": 14
+  "control_moved": 10
  },
  {
   "channel": "прежняя элита → прежняя элита",
@@ -17,14 +17,14 @@
   "channel": "вне рейтингов → прежняя элита",
   "deals": 10,
   "with_price": 4,
-  "usd_m": 562.3,
+  "usd_m": 556.3,
   "control_moved": 5
  },
  {
   "channel": "прежняя элита → новичок",
   "deals": 9,
   "with_price": 4,
-  "usd_m": 1370.2,
+  "usd_m": 1330.6,
   "control_moved": 6
  },
  {
@@ -38,7 +38,7 @@
   "channel": "прежняя элита → иностранная компания",
   "deals": 5,
   "with_price": 2,
-  "usd_m": 2260.8,
+  "usd_m": 2177.8,
   "control_moved": 2
  },
  {

@@ -19,17 +19,17 @@
   "table": "сделки",
   "field": "размер доли",
   "total": 96,
-  "known": 78,
-  "by_count": 0.8125,
-  "by_capital": 0.8528
+  "known": 72,
+  "by_count": 0.75,
+  "by_capital": 0.7205
  },
  {
   "table": "сделки",
   "field": "переход контроля",
   "total": 96,
-  "known": 85,
-  "by_count": 0.8854,
-  "by_capital": 0.9512
+  "known": 81,
+  "by_count": 0.8438,
+  "by_capital": 0.8746
  },
  {
   "table": "сделки",
@@ -51,9 +51,9 @@
   "table": "сделки",
   "field": "источник денег",
   "total": 96,
-  "known": 9,
-  "by_count": 0.0938,
-  "by_capital": 0.1619
+  "known": 10,
+  "by_count": 0.1042,
+  "by_capital": 0.184
  },
  {
   "table": "сделки",

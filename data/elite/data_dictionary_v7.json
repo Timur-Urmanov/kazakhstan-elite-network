@@ -1102,6 +1102,7 @@
    "buyers",
    "buyers_listed",
    "channel",
+   "closing",
    "control_transferred",
    "correction",
    "currency",
@@ -1112,12 +1113,16 @@
    "form_documented",
    "fx_basis",
    "id",
+   "implied_100_usd_m",
    "owner_after",
    "owner_before",
    "previous_date",
+   "price_check",
+   "price_covers_pct",
    "price_kind",
    "price_note",
    "price_original",
+   "price_scope",
    "price_usd_m",
    "recipient",
    "seller_era",
@@ -1287,7 +1292,7 @@
  {
   "table": "case_openai_timeline",
   "meaning": "Хронология: Freedom, OpenAI, Bilim Group",
-  "rows": 11,
+  "rows": 14,
   "fields": [
    "date",
    "event",
@@ -1297,7 +1302,7 @@
  {
   "table": "case_openai_facts",
   "meaning": "Тот же случай: стороны, обязательства, интересы, непрерывность",
-  "rows": 10,
+  "rows": 13,
   "fields": [
    "finding",
    "question",
@@ -1380,7 +1385,7 @@
  {
   "table": "sources_v7_4",
   "meaning": "Источники четвёртой итерации",
-  "rows": 44,
+  "rows": 51,
   "fields": [
    "accessed",
    "date",
@@ -1395,10 +1400,55 @@
  {
   "table": "not_read_4",
   "meaning": "Что не удалось прочитать в четвёртой итерации",
-  "rows": 6,
+  "rows": 7,
   "fields": [
    "source",
    "why"
+  ]
+ },
+ {
+  "table": "price_audit",
+  "meaning": "Проверка каждой известной цены: за какую долю она заплачена",
+  "rows": 37,
+  "fields": [
+   "asset",
+   "before_audit",
+   "closing",
+   "currency",
+   "date",
+   "id",
+   "implied_100_usd_m",
+   "price_covers_pct",
+   "price_kind",
+   "price_original",
+   "price_usd_m",
+   "result",
+   "scope",
+   "source_ids",
+   "stake_pct"
+  ]
+ },
+ {
+  "table": "value_checks",
+  "meaning": "Доля участников по цене при других допущениях",
+  "rows": 5,
+  "fields": [
+   "assumption",
+   "share_to_listed",
+   "total_usd_m"
+  ]
+ },
+ {
+  "table": "third_party_fields",
+  "meaning": "Поля с чужими оценками, на которые CC BY не распространяется",
+  "rows": 24,
+  "fields": [
+   "content",
+   "fields",
+   "license",
+   "owner",
+   "rows",
+   "table"
   ]
  }
 ]

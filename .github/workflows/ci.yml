@@ -25,19 +25,7 @@ jobs:
       - name: Тесты опубликованных данных
         run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
       - name: Полная пересборка основной модели
-        run: |
-          python code/elite/src/layout.py
-          python code/elite/src/build.py
-          python code/elite/src/stage7.py
-          python code/elite/src/stage8.py
-          python code/elite/src/stage9.py
-          python code/elite/src/stage10.py
-          python code/elite/src/page.py
-          python code/elite/src/docs.py
-          python code/elite/src/docs7.py
-          python code/elite/src/docs8.py
-          python code/elite/src/docs9.py
-          python code/elite/src/docs10.py
+        run: python code/tools/rebuild.py
       - name: Пересборка ветки о Турлове, если она есть
         run: |
           if [ -d code/turlov ]; then
@@ -49,6 +37,12 @@ jobs:
         run: python code/tools/check_rebuild.py
       - name: Тесты после пересборки
         run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
+      - name: Финальный аудит
+        run: python code/tools/audit_release.py
+      - name: Сборка сайта и проверка ссылок
+        run: |
+          git fetch --depth 1 origin research/turlov
+          python code/tools/assemble_site.py _site FETCH_HEAD
       - uses: actions/upload-artifact@v4
         with:
           name: rebuilt-data-and-pages

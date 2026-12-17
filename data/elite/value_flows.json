@@ -5,8 +5,8 @@
   "deals": 30,
   "share_by_count": 0.566,
   "priced": 7,
-  "usd_m": 3180.6,
-  "share_by_value": 0.5088
+  "usd_m": 3141.0,
+  "share_by_value": 0.5125
  },
  {
   "prices": "точные цены",
@@ -23,8 +23,8 @@
   "deals": 7,
   "share_by_count": 0.1321,
   "priced": 2,
-  "usd_m": 2260.8,
-  "share_by_value": 0.3617
+  "usd_m": 2177.8,
+  "share_by_value": 0.3553
  },
  {
   "prices": "точные цены",
@@ -42,7 +42,7 @@
   "share_by_count": 0.0377,
   "priced": 2,
   "usd_m": 809.8,
-  "share_by_value": 0.1295
+  "share_by_value": 0.1321
  },
  {
   "prices": "точные цены",
@@ -59,8 +59,8 @@
   "deals": 30,
   "share_by_count": 0.566,
   "priced": 8,
-  "usd_m": 3259.6,
-  "share_by_value": 0.5149
+  "usd_m": 3220.0,
+  "share_by_value": 0.5187
  },
  {
   "prices": "точные цены и нижние границы",
@@ -77,8 +77,8 @@
   "deals": 7,
   "share_by_count": 0.1321,
   "priced": 2,
-  "usd_m": 2260.8,
-  "share_by_value": 0.3571
+  "usd_m": 2177.8,
+  "share_by_value": 0.3508
  },
  {
   "prices": "точные цены и нижние границы",
@@ -96,7 +96,7 @@
   "share_by_count": 0.0377,
   "priced": 2,
   "usd_m": 809.8,
-  "share_by_value": 0.1279
+  "share_by_value": 0.1305
  },
  {
   "prices": "точные цены и нижние границы",
@@ -113,8 +113,8 @@
   "deals": 30,
   "share_by_count": 0.566,
   "priced": 10,
-  "usd_m": 3732.4,
-  "share_by_value": 0.3443
+  "usd_m": 3692.8,
+  "share_by_value": 0.3445
  },
  {
   "prices": "все, включая оценки",
@@ -123,7 +123,7 @@
   "share_by_count": 0.1698,
   "priced": 2,
   "usd_m": 2837.8,
-  "share_by_value": 0.2618
+  "share_by_value": 0.2648
  },
  {
   "prices": "все, включая оценки",
@@ -131,8 +131,8 @@
   "deals": 7,
   "share_by_count": 0.1321,
   "priced": 3,
-  "usd_m": 3460.8,
-  "share_by_value": 0.3192
+  "usd_m": 3377.8,
+  "share_by_value": 0.3151
  },
  {
   "prices": "все, включая оценки",
@@ -150,7 +150,7 @@
   "share_by_count": 0.0377,
   "priced": 2,
   "usd_m": 809.8,
-  "share_by_value": 0.0747
+  "share_by_value": 0.0756
  },
  {
   "prices": "все, включая оценки",

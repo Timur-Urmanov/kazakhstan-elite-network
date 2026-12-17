@@ -36,7 +36,77 @@
   "date": "2026-11",
   "kind": "отчётность",
   "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000063/frhc-20260930.htm",
-  "read_as": "начало документа через инструмент, 100 из 773 тыс. знаков, и фрагмент",
+  "read_as": "около 600 из 773 тыс. знаков через инструмент, в том числе примечания 23 и 24",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "UNI0154",
+  "title": "BA-CA finalises acquisition of ATF Bank",
+  "publisher": "UniCredit",
+  "date": "2007-11-14",
+  "kind": "официальное сообщение покупателя",
+  "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0154.html",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "UNI0229",
+  "title": "Agreement to acquire a majority in ATF Bank",
+  "publisher": "UniCredit",
+  "date": "2007-06-21",
+  "kind": "официальное сообщение покупателя",
+  "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "GOVM",
+  "title": "Меморандум с OpenAI",
+  "publisher": "Министерство искусственного интеллекта и цифрового развития РК",
+  "date": "2025-11-07",
+  "kind": "официальное сообщение",
+  "url": "https://www.gov.kz/org/maidd/press/news/details/1100709?lang=ru",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "GOVS",
+  "title": "165 тысяч лицензий ChatGPT Edu",
+  "publisher": "Министерство науки и высшего образования РК",
+  "date": "2026-01-21",
+  "kind": "официальное сообщение",
+  "url": "https://www.gov.kz/org/sci/press/news/details/1145159?lang=ru",
+  "read_as": "пересказ инструментом",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "SECC",
+  "title": "SEC v. Freedom Holding Corp. and Timur Turlov, № 1:26-cv-10652",
+  "publisher": "SEC, Южный округ Нью-Йорка",
+  "date": "2026-12-04",
+  "kind": "иск: утверждения истца",
+  "url": "https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf",
+  "read_as": "прочитано в ветке research/turlov",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "SECP",
+  "title": "SEC Charges Freedom Holding Corp. and CEO, 2026-121",
+  "publisher": "SEC",
+  "date": "2026-12-04",
+  "kind": "утверждения истца",
+  "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+  "read_as": "прочитано в ветке research/turlov",
+  "accessed": "2026-12-17"
+ },
+ {
+  "id": "FRRESP",
+  "title": "Freedom Holding Corp. rejects SEC allegations",
+  "publisher": "Freedom Holding / GlobeNewswire",
+  "date": "2026-12-05",
+  "kind": "заявление ответчика",
+  "url": "https://www.globenewswire.com/news-release/2026/12/05/3415940/0/en/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court.html",
+  "read_as": "прочитано в ветке research/turlov",
   "accessed": "2026-12-17"
  },
  {
