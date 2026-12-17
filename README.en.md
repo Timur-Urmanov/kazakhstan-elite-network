@@ -6,6 +6,8 @@
 
 An open registry of ties among members of the Forbes Kazakhstan rankings, companies and state bodies: 478 ties, 291 nodes, a source for every tie. All calculations can be rerun.
 
+> **What “elite” means here.** The publicly visible economic elite as ranked by Forbes Kazakhstan. Owners the editors did not find or could not value are missing. The findings describe the ranking, not all major owners in the country.
+
 ## Findings
 The question: is the elite being renewed, or are earlier networks reproducing themselves?
 
