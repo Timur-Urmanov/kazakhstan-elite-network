@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 133, утверждений: 237.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 138, утверждений: 242.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -17,7 +17,7 @@
 ## Как прочитаны все утверждения
 - Текст оригинала: 33.
 - Автоматическая выписка: 137.
-- Выдержка в поиске: 67.
+- Выдержка в поиске: 72.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -155,6 +155,11 @@
 | `ATF09M` | [Инвестиционный меморандум АТФ Банка](https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf) | АТФ Банк / KASE | 2009 | первичный документ | выдержка в поиске |
 | `UC07` | [UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank](https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html) | UniCredit | 2007-06-21 | первичный документ | выдержка в поиске |
 | `SP07` | [S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase](https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html) | UniCredit / S&P | 2007-06-22 | аналитический пересказ | выдержка в поиске |
+| `BMK09` | [Baker & McKenzie Legal Alert: Kazakhstan Government acquires control of BTA Bank](https://www.bakermckenzie.co.jp/e/material/dl/supportingyourbusiness/newsletter/emi/Feb4.pdf) | Baker & McKenzie | 2009-02 | аналитический пересказ | выдержка в поиске |
+| `SP09` | [S&P placed four Kazakh banks on CreditWatch developing on government acquisition](https://kase.kz/en/news/show/1065946/) | KASE / S&P | 2009-02 | пресса | выдержка в поиске |
+| `TEB08` | [Temirbank (subsidiary of BTA Bank) provided to KASE the information on its shareholders as of October 1, 2008](https://kase.kz/en/news/show/1058222) | KASE | 2008-10-14 | пресса | выдержка в поиске |
+| `TENG14` | [Bulat Utemuratov finalizes Temirbank and Alliance Bank purchase](https://en.tengrinews.kz/companies/bulat-utemuratov-finalizes-temirbank-and-alliance-bank-253544/) | Tengrinews по пресс-службе «Самрук-Казыны» | 2014 | пресса | выдержка в поиске |
+| `KASE1065865` | [A shareholder of Alliance Bank, which sold a block of shares to the state, does not have the option for buyback](https://kase.kz/en/news/show/1065865) | KASE | 2009-02 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

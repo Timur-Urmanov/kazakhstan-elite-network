@@ -848,6 +848,22 @@
    "source": "ATF09M",
    "evidence": "A",
    "evidence_note": "иностранный капитал — выход казахстанских владельцев"
+  },
+  {
+   "id": "K56",
+   "lender": "Самрук-Казына",
+   "borrower": "БТА",
+   "amount": 212000,
+   "currency": "KZT",
+   "event_date": "2009-02",
+   "purpose": "покупка 78,14% новых простых акций по 8 401 ₸",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": "S&P: $2,07 млрд нового капитала",
+   "money_type": "государственные деньги",
+   "source": "BMK09",
+   "evidence": "D",
+   "evidence_note": "капитал; не суммировать с депозитами K42"
   }
  ],
  "balance_turanalem": [

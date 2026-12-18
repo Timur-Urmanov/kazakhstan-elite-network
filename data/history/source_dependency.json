@@ -1542,6 +1542,61 @@
    "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html",
    "locator": "приложение",
    "depends_on": []
+  },
+  {
+   "id": "BMK09",
+   "title": "Baker & McKenzie Legal Alert: Kazakhstan Government acquires control of BTA Bank",
+   "publisher": "Baker & McKenzie",
+   "published": "2009-02",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.bakermckenzie.co.jp/e/material/dl/supportingyourbusiness/newsletter/emi/Feb4.pdf",
+   "locator": "цена и порядок выпуска",
+   "depends_on": []
+  },
+  {
+   "id": "SP09",
+   "title": "S&P placed four Kazakh banks on CreditWatch developing on government acquisition",
+   "publisher": "KASE / S&P",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065946/",
+   "locator": "сообщение агентства",
+   "depends_on": []
+  },
+  {
+   "id": "TEB08",
+   "title": "Temirbank (subsidiary of BTA Bank) provided to KASE the information on its shareholders as of October 1, 2008",
+   "publisher": "KASE",
+   "published": "2008-10-14",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1058222",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "TENG14",
+   "title": "Bulat Utemuratov finalizes Temirbank and Alliance Bank purchase",
+   "publisher": "Tengrinews по пресс-службе «Самрук-Казыны»",
+   "published": "2014",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.tengrinews.kz/companies/bulat-utemuratov-finalizes-temirbank-and-alliance-bank-253544/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1065865",
+   "title": "A shareholder of Alliance Bank, which sold a block of shares to the state, does not have the option for buyback",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065865",
+   "locator": "заметка",
+   "depends_on": []
   }
  ],
  "upstream": {

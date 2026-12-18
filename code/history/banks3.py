@@ -613,3 +613,23 @@ SH.append(("atf","2007-11","Bank Austria Creditanstalt (UniCredit)",91.81,DIR,"A
 CF.append(("K55","Bank Austria Creditanstalt (UniCredit)","частные акционеры АТФ Банка",2117,"USD","2007-11","91,81% акций","","atf","продавцы поимённо не названы в прочитанном; энциклопедия называет контролирующим акционером Б. Утемуратова (D)",OWN,"ATF09M","иностранный капитал — выход казахстанских владельцев"))
 SRC3["SP07"] = SRC3["SP07"]
 NEW_C3.append(("atf","2007-06-22",ANN,"","",None,None,None,"SP07","S&P: цена высока — гудвил более $1,7 млрд в расчёте на 100% АТФ",PRESSR))
+
+# ── Двадцатый шаг: цена национализации БТА; Темирбанк — дочерний банк БТА; обратная продажа 2014 года ──
+SRC3.update({
+"BMK09": ("Baker & McKenzie Legal Alert: Kazakhstan Government acquires control of BTA Bank","Baker & McKenzie","2009-02",AN,SNIP,"https://www.bakermckenzie.co.jp/e/material/dl/supportingyourbusiness/newsletter/emi/Feb4.pdf","цена и порядок выпуска"),
+"SP09": ("S&P placed four Kazakh banks on CreditWatch developing on government acquisition","KASE / S&P","2009-02",PRESS,SNIP,"https://kase.kz/en/news/show/1065946/","сообщение агентства"),
+"TEB08": ("Temirbank (subsidiary of BTA Bank) provided to KASE the information on its shareholders as of October 1, 2008","KASE","2008-10-14",PRESS,SNIP,"https://kase.kz/en/news/show/1058222","заметка"),
+"TENG14": ("Bulat Utemuratov finalizes Temirbank and Alliance Bank purchase","Tengrinews по пресс-службе «Самрук-Казыны»","2014",PRESS,SNIP,"https://en.tengrinews.kz/companies/bulat-utemuratov-finalizes-temirbank-and-alliance-bank-253544/","заметка"),
+"KASE1065865": ("A shareholder of Alliance Bank, which sold a block of shares to the state, does not have the option for buyback","KASE","2009-02",PRESS,SNIP,"https://kase.kz/en/news/show/1065865","заметка"),
+})
+CLASS.update({"BMK09": "D", "SP09": "C", "TEB08": "C", "TENG14": "C", "KASE1065865": "C"})
+NEW_C3 += [
+("turan","2009-02-02",ISSUE,"","Самрук-Казына",78.14,None,None,"BMK09","Цена — 8 401 ₸ за акцию, цена открытия на бирже 2 февраля 2009 года, менее десятой части максимума начала 2008 года; фонд перечислил банку 212 млрд ₸ (около $1,7 млрд). S&P называл вливание $2,07 млрд нового капитала (C). Прежние акционеры размыты до 21,86%",FACT),
+("tem","2008-10-01",BAL,"","Банк ТуранАлем (БТА)",None,None,None,"TEB08","Темирбанк назван дочерним банком БТА; в 2008 году БТА рассматривал продажу контрольного пакета",PRESSR),
+("tem","2014",STK,"Самрук-Казына","Б. Утемуратов",79.88,196.1,None,"TENG14","Вне периода: фонд продал 79,88% простых акций Темирбанка за $196,1 млн и 16% Альянс Банка за $8,2 млн; у фонда остался 51% Альянс Банка",PRESSR),
+("all","2009-02",ANN,"Seimar Alliance Financial Corporation","Самрук-Казына",76,None,None,"KASE1065865","У продавца нет опциона обратного выкупа — в отличие от Народного банка и Казкоммерцбанка. Председатель правления банка в 2009 году — Е. Султанкулов (в 2003 году финансовый директор БТА)",PRESSR),
+]
+CAREER3.append(("Е. Султанкулов",2009,2009,"председатель правления Альянс Банка","банк","KASE1065865"))
+CF.append(("K56","Самрук-Казына","БТА",212000,"KZT","2009-02","покупка 78,14% новых простых акций по 8 401 ₸","","turan","S&P: $2,07 млрд нового капитала",STATE,"BMK09","капитал; не суммировать с депозитами K42"))
+NEW_C3.append(("turan","2009-02-03",ANN,"","Самрук-Казына",78,2070,None,"SP09","S&P: правительство решило получить 78% БТА вливанием $2,07 млрд нового капитала и 76% Альянс Банка покупкой у акционеров; фонд разместил в Альянс Банке депозит $200 млн",PRESSR))
+CONF3.append(("turan","сумма вливания в капитал БТА в 2009 году",["212 млрд ₸ (около $1,7 млрд)","$2,07 млрд нового капитала"],["BMK09","SP09"],"не разрешено","цена"))
