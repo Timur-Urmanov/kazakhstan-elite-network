@@ -5926,5 +5926,29 @@
   "check": "прочитано в оригинале",
   "check_source": "KASE125168",
   "is_ownership": false
+ },
+ {
+  "id": "H248",
+  "asset": "kazchrome",
+  "event_date": "2004-10-01",
+  "mechanism": "снимок долей",
+  "seller": null,
+  "buyer": "Комитет госимущества 31,37%; Perfetto Investments B.V. (Нидерланды) 26,37%; Dauphin Associates (Багамы) 17,5%; Hillford Investment (Багамы) 7%",
+  "stake_pct": 82.25,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "KZCR04",
+  "note": "Записанные держатели. Евразийский банк акционером не является. Конечные владельцы иностранных компаний в проспекте не названы — их связь с основателями ENRC здесь не утверждается. Perfetto — также крупнейший кредитор (33,1% кредиторской задолженности). Председатель совета директоров А. Ибрагимов с сентября 1998 года входит в совет Евразийского банка",
+  "claim_type": "факт по документу",
+  "date_precision": "день",
+  "published": "2004",
+  "doc_class": "первичный документ",
+  "read_as": "автоматическая выписка",
+  "evidence": "A",
+  "check": "не перепроверено",
+  "check_source": "KZCR04",
+  "is_ownership": false
  }
 ]

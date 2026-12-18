@@ -1639,7 +1639,7 @@
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2012.pdf",
-   "locator": "с. 94–95, примечание 1",
+   "locator": "с. 94–95 (прим. 1), 133 (прим. 22), 165–167 (прим. 35)",
    "depends_on": []
   },
   {
@@ -1651,6 +1651,17 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/en/information/news/show/125168",
    "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "KZCR04",
+   "title": "Проспект облигаций ТНК «Казхром» (данные на 01.10.2004)",
+   "publisher": "Казхром / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZCR/kzcrf9b1_2006.pdf",
+   "locator": "история; акционеры; аффилированные лица; кредиторы",
    "depends_on": []
   }
  ],

@@ -187,7 +187,8 @@
    "H025",
    "H104",
    "H105",
-   "H106"
+   "H106",
+   "H248"
   ],
   "snapshots": [
    "S03",
@@ -198,12 +199,13 @@
    "CCG99",
    "ENRC07",
    "KOM99",
+   "KZCR04",
    "LUND",
    "NUK",
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 7,
+  "independent_sources": 8,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",

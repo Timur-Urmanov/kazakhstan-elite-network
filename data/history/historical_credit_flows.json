@@ -896,6 +896,38 @@
    "source": "HALAR12",
    "evidence": "A",
    "evidence_note": "годовой отчёт 2012, примечание 1"
+  },
+  {
+   "id": "K59",
+   "lender": "«Алмэкс» (материнская компания)",
+   "borrower": "Народный банк",
+   "amount": 36457,
+   "currency": "KZT",
+   "event_date": "2012-12-31",
+   "purpose": "средства материнской компании на счетах банка; процентные расходы банка перед ней — 1 410 млн ₸ за 2012 год",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": "22 421 млн ₸ на конец 2011, 12 457 — на конец 2010",
+   "money_type": "депозиты",
+   "source": "HALAR12",
+   "evidence": "A",
+   "evidence_note": "остаток, не поток"
+  },
+  {
+   "id": "K60",
+   "lender": "Евразийский банк",
+   "borrower": "Казхром",
+   "amount": 800,
+   "currency": "KZT",
+   "event_date": "2004",
+   "purpose": "кредит под 6%, погашение в IV квартале 2004 года",
+   "collateral": "ферросплавы (залог товаров, а не акций)",
+   "asset": "kazchrome",
+   "repayment": null,
+   "money_type": "заём",
+   "source": "KZCR04",
+   "evidence": "A",
+   "evidence_note": "проспект Казхрома"
   }
  ],
  "balance_turanalem": [
