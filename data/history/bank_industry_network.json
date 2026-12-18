@@ -1,0 +1,685 @@
+{
+ "note": "Формы контроля не приравниваются друг к другу. Суммы — только задокументированные.",
+ "control_forms": [
+  "прямое владение",
+  "номинальное держание",
+  "доверительное управление",
+  "залог",
+  "право голоса",
+  "контроль через связанное лицо",
+  "обращение взыскания",
+  "форма не установлена"
+ ],
+ "edges": [
+  {
+   "source": "Казкоммерцбанк",
+   "target": "halyk",
+   "layer": "контроль",
+   "form": "залог",
+   "date": "2001-04",
+   "doc": "MAR01"
+  },
+  {
+   "source": "Samsung",
+   "target": "zhez",
+   "layer": "контроль",
+   "form": "доверительное управление",
+   "date": "1995-06",
+   "doc": "KZM11"
+  },
+  {
+   "source": "израильская компания",
+   "target": "gold",
+   "layer": "контроль",
+   "form": "доверительное управление",
+   "date": "2002",
+   "doc": "WB02"
+  },
+  {
+   "source": "Bank of New York",
+   "target": "kkb",
+   "layer": "контроль",
+   "form": "номинальное держание",
+   "date": "2000-10",
+   "doc": "KKB01"
+  },
+  {
+   "source": "Kazvit Holdings, Гибралтар",
+   "target": "shnos",
+   "layer": "контроль",
+   "form": "контроль через связанное лицо",
+   "date": "1996-07",
+   "doc": "SHN01"
+  },
+  {
+   "source": "Евразийский банк",
+   "target": "kazchrome",
+   "layer": "контроль",
+   "form": "форма не установлена",
+   "date": "2002",
+   "doc": "WB02"
+  },
+  {
+   "source": "Whiteswan Ltd. за Whiteswan Worldwide",
+   "target": "paz",
+   "layer": "контроль",
+   "form": "номинальное держание",
+   "date": "1994–1997",
+   "doc": "BVI99"
+  },
+  {
+   "source": "Japan Chrome и Ivedon",
+   "target": "kazchrome",
+   "layer": "контроль",
+   "form": "форма не установлена",
+   "date": "1998",
+   "doc": "BVI99"
+  },
+  {
+   "source": "алюминиевая компания",
+   "target": "paz",
+   "layer": "контроль",
+   "form": "обращение взыскания",
+   "date": "1998-07",
+   "doc": "PECK04"
+  },
+  {
+   "source": "World Wide Minerals",
+   "target": "tgk",
+   "layer": "контроль",
+   "form": "залог",
+   "date": "1996",
+   "doc": "EWHC25"
+  },
+  {
+   "source": "Central Asian Investment Company",
+   "target": "kkb",
+   "layer": "контроль",
+   "form": "контроль через связанное лицо",
+   "date": "2014",
+   "doc": "KKB14"
+  },
+  {
+   "source": "Информационно-учётный центр",
+   "target": "mmg",
+   "layer": "контроль",
+   "form": "номинальное держание",
+   "date": "2001-11",
+   "doc": "MOF01"
+  },
+  {
+   "source": "Cuprum Holding и Perry Partners",
+   "target": "zhez",
+   "layer": "контроль",
+   "form": "контроль через связанное лицо",
+   "date": "2011-06",
+   "doc": "KZM11"
+  },
+  {
+   "source": "ТОО «Мелькомбинат», «Аралтуз», «Кустанайасбест», «Шымкентская макаронная фабрика»",
+   "target": "turan",
+   "layer": "контроль",
+   "form": "доверительное управление",
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Центральный депозитарий",
+   "target": "tem",
+   "layer": "контроль",
+   "form": "номинальное держание",
+   "date": "2005-03",
+   "doc": "TEB05"
+  },
+  {
+   "source": "Казкоммерцбанк",
+   "target": "компании-заёмщики, имена не названы",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": null,
+   "currency": "KZT",
+   "date": "2000-11",
+   "doc": "MAR01"
+  },
+  {
+   "source": "покупатели пятого выпуска",
+   "target": "Народный банк",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": 2200,
+   "currency": "KZT",
+   "date": "2000-11",
+   "doc": "MAR01"
+  },
+  {
+   "source": "консорциум с Мангистаумунайгазом",
+   "target": "Государство",
+   "layer": "деньги",
+   "form": "источник не установлен",
+   "amount": 6900,
+   "currency": "KZT",
+   "date": "2001-11-20",
+   "doc": "MOF01"
+  },
+  {
+   "source": "«Алмекс»",
+   "target": "Народный банк",
+   "layer": "деньги",
+   "form": "источник не установлен",
+   "amount": null,
+   "currency": "KZT",
+   "date": "2004-09",
+   "doc": "HAL06"
+  },
+  {
+   "source": "группа ENRC",
+   "target": "Евразийский банк",
+   "layer": "деньги",
+   "form": "депозиты",
+   "amount": 279,
+   "currency": "USD",
+   "date": "2007-06-30",
+   "doc": "ENRCP"
+  },
+  {
+   "source": "Государство",
+   "target": "Банк ТуранАлем",
+   "layer": "деньги",
+   "form": "государственные деньги",
+   "amount": 90,
+   "currency": "USD",
+   "date": "1997",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Нацбанк",
+   "target": "Банк ТуранАлем",
+   "layer": "деньги",
+   "form": "государственные деньги",
+   "amount": 60,
+   "currency": "USD",
+   "date": "1997",
+   "doc": "WB98"
+  },
+  {
+   "source": "Реабилитационный банк",
+   "target": "кредиторы Алем Банка и Туран Банка",
+   "layer": "деньги",
+   "form": "государственные деньги",
+   "amount": 62,
+   "currency": "USD",
+   "date": "1997",
+   "doc": "BTAK"
+  },
+  {
+   "source": "«Консорциум казахстанских инвесторов»",
+   "target": "Государство",
+   "layer": "деньги",
+   "form": "источник не установлен",
+   "amount": 72,
+   "currency": "USD",
+   "date": "1998-03",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Hurricane Hydrocarbons",
+   "target": "Южнефтегаз",
+   "layer": "деньги",
+   "form": "прибыль самого предприятия",
+   "amount": 280,
+   "currency": "USD",
+   "date": "1996-08-26",
+   "doc": "SHN01"
+  },
+  {
+   "source": "Шымкентский НПЗ",
+   "target": "Шымкентский НПЗ",
+   "layer": "деньги",
+   "form": "прибыль самого предприятия",
+   "amount": 1800,
+   "currency": "KZT",
+   "date": "1998",
+   "doc": "SHN01"
+  },
+  {
+   "source": "Trans World Group",
+   "target": "Japan Chrome, Ivedon, Whiteswan Worldwide",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": null,
+   "currency": "USD",
+   "date": "1994–1997",
+   "doc": "BVI99"
+  },
+  {
+   "source": "Hurricane Hydrocarbons",
+   "target": "Central Asian Industrial Holdings",
+   "layer": "деньги",
+   "form": "собственные деньги",
+   "amount": 118,
+   "currency": "USD",
+   "date": "2000-03-31",
+   "doc": "PKZ04"
+  },
+  {
+   "source": "Темирбанк",
+   "target": "Инэксимбанк, Кыргызстан, 46% у Темирбанка",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": 5,
+   "currency": "USD",
+   "date": "2004",
+   "doc": "TEB05"
+  },
+  {
+   "source": "Народный банк",
+   "target": "одна связанная сторона, не названа",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": null,
+   "currency": "KZT",
+   "date": "2003",
+   "doc": "HAL06"
+  },
+  {
+   "source": "государство",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 100,
+   "date": "1993",
+   "doc": "HAL06"
+  },
+  {
+   "source": "покупатели новых акций, не названы",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 20,
+   "date": "1998",
+   "doc": "HAL06"
+  },
+  {
+   "source": "государство",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 80,
+   "date": "1999-07",
+   "doc": "CCG99W"
+  },
+  {
+   "source": "государство",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 66.7,
+   "date": "1999-11",
+   "doc": "HAL06"
+  },
+  {
+   "source": "Asia Invest, Комирбанк, АТФ Банк",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 16.7,
+   "date": "1999-12",
+   "doc": "HAL06"
+  },
+  {
+   "source": "государство",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 50,
+   "date": "1999-12",
+   "doc": "HAL06"
+  },
+  {
+   "source": "государство",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 33.3,
+   "date": "2000-11",
+   "doc": "MAR01"
+  },
+  {
+   "source": "заёмщики Казкоммерцбанка",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 32,
+   "date": "2001-04",
+   "doc": "MAR01"
+  },
+  {
+   "source": "Казкоммерцбанк",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "залог",
+   "share": 32,
+   "date": "2001-04",
+   "doc": "MAR01"
+  },
+  {
+   "source": "консорциум с Мангистаумунайгазом",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 33.33,
+   "date": "2001-11-20",
+   "doc": "MOF01"
+  },
+  {
+   "source": "Дакот",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 6.9,
+   "date": "2001-12",
+   "doc": "IRB01"
+  },
+  {
+   "source": "Карат 24",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 6.9,
+   "date": "2001-12",
+   "doc": "IRB01"
+  },
+  {
+   "source": "Аргыс Лтд",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 9.5,
+   "date": "2001-12",
+   "doc": "IRB01"
+  },
+  {
+   "source": "Холдинговая группа «Алмекс»",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 9.96,
+   "date": "2001-12",
+   "doc": "HAL06"
+  },
+  {
+   "source": "Холдинговая группа «Алмекс»",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 41.7,
+   "date": "2002",
+   "doc": "HAL06"
+  },
+  {
+   "source": "Холдинговая группа «Алмекс»",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 77.6,
+   "date": "2004-08",
+   "doc": "HAL06"
+  },
+  {
+   "source": "Холдинговая группа «Алмекс»",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 80.9,
+   "date": "2004-09",
+   "doc": "HAL06"
+  },
+  {
+   "source": "Холдинговая группа «Алмекс»",
+   "target": "halyk",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 82.13,
+   "date": "2006-03",
+   "doc": "HAL06"
+  },
+  {
+   "source": "держатели депозитарных расписок",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "номинальное держание",
+   "share": 28.27,
+   "date": "1997-07",
+   "doc": "KKB01"
+  },
+  {
+   "source": "Central Asian Investment Company",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 45.74,
+   "date": "2000-10",
+   "doc": "KKB01"
+  },
+  {
+   "source": "Bank of New York",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "номинальное держание",
+   "share": 32.09,
+   "date": "2000-10",
+   "doc": "KKB01"
+  },
+  {
+   "source": "Н. Субханбердин",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 17.75,
+   "date": "2000-10",
+   "doc": "KKB01"
+  },
+  {
+   "source": "Н. Субханбердин через Central Asian Investment Company",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "контроль через связанное лицо",
+   "share": 87.21,
+   "date": "2014",
+   "doc": "KKB14"
+  },
+  {
+   "source": "государство",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 100,
+   "date": "1997-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "«Консорциум казахстанских инвесторов»",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 100,
+   "date": "1998-03",
+   "doc": "BTAK"
+  },
+  {
+   "source": "компании группы «Астана-Холдинг»",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 30.73,
+   "date": "2000-10",
+   "doc": "BTAK"
+  },
+  {
+   "source": "ТОО «Мелькомбинат» за ОАО «Мелькомбинат»",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "доверительное управление",
+   "share": 8.8,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "ТОО «Аралтуз» за ОАО «Аралтуз»",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "доверительное управление",
+   "share": 6,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "ТОО «Кустанайасбест» за ОАО",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "доверительное управление",
+   "share": 6,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "ТОО «Шымкентская макаронная фабрика» за ОАО",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "доверительное управление",
+   "share": 6,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Семипалатинский мелькомбинат",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 12,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Ясы",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 11.2,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "Мактаарал",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 9,
+   "date": "2001-01",
+   "doc": "BTAK"
+  },
+  {
+   "source": "государство",
+   "target": "bcc",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 16.54,
+   "date": "2000-10",
+   "doc": "BCC00"
+  },
+  {
+   "source": "государство",
+   "target": "tem",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 18,
+   "date": "1995-01",
+   "doc": "TEB05"
+  },
+  {
+   "source": "Центральный депозитарий",
+   "target": "tem",
+   "layer": "акционер",
+   "form": "номинальное держание",
+   "share": 80.3,
+   "date": "2005-03",
+   "doc": "TEB05"
+  },
+  {
+   "source": "О. Кононенко",
+   "target": "tem",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 8.62,
+   "date": "2005-03",
+   "doc": "TEB05"
+  },
+  {
+   "source": "консорциум «Эксим-Инвест»",
+   "target": "exim",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 100,
+   "date": "2004-02",
+   "doc": "KUR23"
+  },
+  {
+   "source": "ЦАТЭК",
+   "target": "exim",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 72.77,
+   "date": "2005",
+   "doc": "KUR23"
+  }
+ ],
+ "nodes": [
+  "Bank of New York",
+  "Central Asian Industrial Holdings",
+  "Central Asian Investment Company",
+  "Cuprum Holding и Perry Partners",
+  "Hurricane Hydrocarbons",
+  "Japan Chrome и Ivedon",
+  "Japan Chrome, Ivedon, Whiteswan Worldwide",
+  "Kazvit Holdings, Гибралтар",
+  "Samsung",
+  "Trans World Group",
+  "Whiteswan Ltd. за Whiteswan Worldwide",
+  "World Wide Minerals",
+  "gold",
+  "halyk",
+  "kazchrome",
+  "kkb",
+  "mmg",
+  "paz",
+  "shnos",
+  "tem",
+  "tgk",
+  "turan",
+  "zhez",
+  "«Алмекс»",
+  "«Консорциум казахстанских инвесторов»",
+  "Банк ТуранАлем",
+  "Государство",
+  "Евразийский банк",
+  "Информационно-учётный центр",
+  "Инэксимбанк, Кыргызстан, 46% у Темирбанка",
+  "Казкоммерцбанк",
+  "Народный банк",
+  "Нацбанк",
+  "Реабилитационный банк",
+  "ТОО «Мелькомбинат», «Аралтуз», «Кустанайасбест», «Шымкентская макаронная фабрика»",
+  "Темирбанк",
+  "Центральный депозитарий",
+  "Шымкентский НПЗ",
+  "Южнефтегаз",
+  "алюминиевая компания",
+  "группа ENRC",
+  "израильская компания",
+  "компании-заёмщики, имена не названы",
+  "консорциум с Мангистаумунайгазом",
+  "кредиторы Алем Банка и Туран Банка",
+  "одна связанная сторона, не названа",
+  "покупатели пятого выпуска"
+ ]
+}

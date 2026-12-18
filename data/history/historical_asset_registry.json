@@ -232,17 +232,19 @@
    "H026",
    "H027",
    "H028",
-   "H029"
+   "H029",
+   "H152"
   ],
   "snapshots": [
    "S05"
   ],
   "sources": [
    "ENRC07",
+   "ERG16",
    "LUND",
    "WB02"
   ],
-  "independent_sources": 3,
+  "independent_sources": 4,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -284,7 +286,8 @@
    "H033",
    "H102",
    "H103",
-   "H107"
+   "H107",
+   "H153"
   ],
   "snapshots": [
    "S06",
@@ -292,13 +295,14 @@
    "S08"
   ],
   "sources": [
+   "ENRCP",
    "LUND",
    "PECK04",
    "USGS97",
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -1334,7 +1338,17 @@
    "H129",
    "H130",
    "H131",
-   "H132"
+   "H132",
+   "H142",
+   "H143",
+   "H144",
+   "H145",
+   "H146",
+   "H147",
+   "H148",
+   "H149",
+   "H150",
+   "H151"
   ],
   "snapshots": [
    "S32",
@@ -1343,13 +1357,22 @@
    "S35",
    "S36",
    "S37",
-   "S38"
+   "S38",
+   "S44",
+   "S45",
+   "S46"
   ],
   "sources": [
+   "BNE06",
    "CCG99",
-   "HAL06"
+   "HAL06",
+   "IRB01",
+   "KAB01",
+   "MAR01",
+   "MOF01",
+   "REU02"
   ],
-  "independent_sources": 2,
+  "independent_sources": 7,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1570,5 +1593,96 @@
     "mode": "контроль"
    }
   ]
+ },
+ {
+  "id": "tem",
+  "name": "Темирбанк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H154",
+   "H155",
+   "H156"
+  ],
+  "snapshots": [
+   "S47"
+  ],
+  "sources": [
+   "TEB05"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "all",
+  "name": "Альянс Банк, прежде Иртышбизнесбанк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H157",
+   "H158",
+   "H159"
+  ],
+  "snapshots": [],
+  "sources": [
+   "ASB16",
+   "WALL"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "agro",
+  "name": "Агропромбанк, затем Наурыз Банк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H160",
+   "H161"
+  ],
+  "snapshots": [],
+  "sources": [
+   "KUR23",
+   "WB98"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "exim",
+  "name": "Эксимбанк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H162",
+   "H163",
+   "H164"
+  ],
+  "snapshots": [],
+  "sources": [
+   "KUR23"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
  }
 ]

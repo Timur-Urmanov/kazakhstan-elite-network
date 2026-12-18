@@ -1,0 +1,392 @@
+[
+ {
+  "bank": "halyk",
+  "date": "1993",
+  "holder": "государство",
+  "share": 100,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "1998",
+  "holder": "покупатели новых акций, не названы",
+  "share": 20,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": "около 20%, открытый тендер"
+ },
+ {
+  "bank": "halyk",
+  "date": "1999-07",
+  "holder": "государство",
+  "share": 80,
+  "form": "прямое владение",
+  "source": "CCG99W",
+  "evidence": "B",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "1999-11",
+  "holder": "государство",
+  "share": 66.7,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "1999-12",
+  "holder": "Asia Invest, Комирбанк, АТФ Банк",
+  "share": 16.7,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": "закрытый тендер"
+ },
+ {
+  "bank": "halyk",
+  "date": "1999-12",
+  "holder": "государство",
+  "share": 50,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": "и одна акция"
+ },
+ {
+  "bank": "halyk",
+  "date": "2000-11",
+  "holder": "государство",
+  "share": 33.3,
+  "form": "прямое владение",
+  "source": "MAR01",
+  "evidence": "B",
+  "note": "и одна акция"
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-04",
+  "holder": "заёмщики Казкоммерцбанка",
+  "share": 32,
+  "form": "прямое владение",
+  "source": "MAR01",
+  "evidence": "B",
+  "note": "собственники — компании-заёмщики; акции у них"
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-04",
+  "holder": "Казкоммерцбанк",
+  "share": 32,
+  "form": "залог",
+  "source": "MAR01",
+  "evidence": "B",
+  "note": "тот же пакет в залоге; глава Нацбанка называет это фактическим контролем"
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-11-20",
+  "holder": "консорциум с Мангистаумунайгазом",
+  "share": 33.33,
+  "form": "прямое владение",
+  "source": "MOF01",
+  "evidence": "B",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-12",
+  "holder": "Дакот",
+  "share": 6.9,
+  "form": "прямое владение",
+  "source": "IRB01",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-12",
+  "holder": "Карат 24",
+  "share": 6.9,
+  "form": "прямое владение",
+  "source": "IRB01",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-12",
+  "holder": "Аргыс Лтд",
+  "share": 9.5,
+  "form": "прямое владение",
+  "source": "IRB01",
+  "evidence": "C",
+  "note": "в проспекте 2006 года — Agys Ltd."
+ },
+ {
+  "bank": "halyk",
+  "date": "2001-12",
+  "holder": "Холдинговая группа «Алмекс»",
+  "share": 9.96,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002",
+  "holder": "Холдинговая группа «Алмекс»",
+  "share": 41.7,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": "19,2% из новых акций, остальное на вторичном рынке"
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-08",
+  "holder": "Холдинговая группа «Алмекс»",
+  "share": 77.6,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-09",
+  "holder": "Холдинговая группа «Алмекс»",
+  "share": 80.9,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2006-03",
+  "holder": "Холдинговая группа «Алмекс»",
+  "share": 82.13,
+  "form": "прямое владение",
+  "source": "HAL06",
+  "evidence": "A",
+  "note": "100% «Алмекса» у Т. Кулибаева с семьёй"
+ },
+ {
+  "bank": "kkb",
+  "date": "1997-07",
+  "holder": "держатели депозитарных расписок",
+  "share": 28.27,
+  "form": "номинальное держание",
+  "source": "KKB01",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2000-10",
+  "holder": "Central Asian Investment Company",
+  "share": 45.74,
+  "form": "прямое владение",
+  "source": "KKB01",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2000-10",
+  "holder": "Bank of New York",
+  "share": 32.09,
+  "form": "номинальное держание",
+  "source": "KKB01",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2000-10",
+  "holder": "Н. Субханбердин",
+  "share": 17.75,
+  "form": "прямое владение",
+  "source": "KKB01",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2014",
+  "holder": "Н. Субханбердин через Central Asian Investment Company",
+  "share": 87.21,
+  "form": "контроль через связанное лицо",
+  "source": "KKB14",
+  "evidence": "A",
+  "note": "доля в самой CAIC; через неё руководство владеет акциями банка"
+ },
+ {
+  "bank": "turan",
+  "date": "1997-01",
+  "holder": "государство",
+  "share": 100,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "1998-03",
+  "holder": "«Консорциум казахстанских инвесторов»",
+  "share": 100,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2000-10",
+  "holder": "компании группы «Астана-Холдинг»",
+  "share": 30.73,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "ТОО «Мелькомбинат» за ОАО «Мелькомбинат»",
+  "share": 8.8,
+  "form": "доверительное управление",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": "доверительный управляющий"
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "ТОО «Аралтуз» за ОАО «Аралтуз»",
+  "share": 6,
+  "form": "доверительное управление",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": "доверительный управляющий"
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "ТОО «Кустанайасбест» за ОАО",
+  "share": 6,
+  "form": "доверительное управление",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": "доверительный управляющий"
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "ТОО «Шымкентская макаронная фабрика» за ОАО",
+  "share": 6,
+  "form": "доверительное управление",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": "доверительный управляющий"
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "Семипалатинский мелькомбинат",
+  "share": 12,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "Ясы",
+  "share": 11.2,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2001-01",
+  "holder": "Мактаарал",
+  "share": 9,
+  "form": "прямое владение",
+  "source": "BTAK",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "bcc",
+  "date": "2000-10",
+  "holder": "государство",
+  "share": 16.54,
+  "form": "прямое владение",
+  "source": "BCC00",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "tem",
+  "date": "1995-01",
+  "holder": "государство",
+  "share": 18,
+  "form": "прямое владение",
+  "source": "TEB05",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "tem",
+  "date": "2005-03",
+  "holder": "Центральный депозитарий",
+  "share": 80.3,
+  "form": "номинальное держание",
+  "source": "TEB05",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "tem",
+  "date": "2005-03",
+  "holder": "О. Кононенко",
+  "share": 8.62,
+  "form": "прямое владение",
+  "source": "TEB05",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "exim",
+  "date": "2004-02",
+  "holder": "консорциум «Эксим-Инвест»",
+  "share": 100,
+  "form": "прямое владение",
+  "source": "KUR23",
+  "evidence": "D",
+  "note": null
+ },
+ {
+  "bank": "exim",
+  "date": "2005",
+  "holder": "ЦАТЭК",
+  "share": 72.77,
+  "form": "прямое владение",
+  "source": "KUR23",
+  "evidence": "D",
+  "note": null
+ }
+]

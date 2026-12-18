@@ -18,7 +18,7 @@ def test_claims_and_flows_reference_registries():
         assert f["source"] in SRC and f["currency"] in ("USD", "KZT") and (f["amount"] is None or f["amount"] > 0) and all(a in ASSETS for a in f["assets"]), f["id"]
 def test_every_asset_and_source_used():
     Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
-    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]}
+    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]}
     assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
 def test_dates_valid():
     for c in L("historical_claims")+L("ownership_snapshots"):
@@ -69,3 +69,33 @@ def test_unknown_stays_unknown():
     assert any(f["amount"] is None for f in L("financing_claims"))
 def test_no_winner_hypothesis():
     H = L("accumulation_hypotheses"); assert "не выбран" in H["verdict"] and len(H["hypotheses"]) == 6
+
+import banks3 as B3
+def test_evidence_grades():
+    for c in L("historical_claims"): assert c["evidence"] in "ABCD", c["id"]
+    for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry"): assert x["evidence"] == B3.CLS(x["source"]) and x["source"] in SRC
+def test_control_forms_valid_and_distinct():
+    forms = L("bank_industry_network")["control_forms"]; assert len(set(forms)) == len(forms) == 8
+    for z in L("collateral_registry"): assert z["form"] in forms and z["asset"] in ASSETS, z["id"]
+    for x in L("historical_bank_shareholders"): assert x["form"] in forms and x["bank"] in ASSETS and (x["share"] is None or 0 < x["share"] <= 100)
+def test_bank_shares_not_over_100():
+    from collections import defaultdict
+    t = defaultdict(float)
+    for x in L("historical_bank_shareholders"):
+        if x["form"] != B3.PLG and x["share"]: t[(x["bank"], x["date"])] += x["share"]
+    assert all(v <= 100.0001 for v in t.values()), t
+def test_bta_support_not_summed():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K07"]["amount"] == 60 and F["K08"]["amount"] == 62 and F["K07"]["lender"] != F["K08"]["lender"]
+    t = "".join(p.read_text(encoding="utf-8") for p in (R/"reports/history").glob("*.md")); assert not re.search(r"\$122 млн|\$212 млн[^»]", t) and "212 млн»" in t
+    assert "не суммиру" in L("historical_credit_flows")["note"]
+def test_halyk_pledge_not_linked_to_almex():
+    t = (R/"reports/history/HALYK_PRIVATIZATION.md").read_text(encoding="utf-8"); assert "не задокументирована" in t
+    for z in L("collateral_registry"): assert "Алмекс" not in z["holder"]
+    assert all(f["source"] != "MAR01" or "Алмекс" not in f["borrower"] for f in L("historical_credit_flows")["flows"])
+def test_unknown_amounts_stay_none():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K04"]["amount"] is None
+def test_conflicts_classified():
+    for x in L("source_conflicts"): assert x["kind"] in ("дата", "доля", "цена", "механизм", "владелец", "название") and len(x["original_wording"]) == 2, x["id"]
+def test_page_has_bank_layer():
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert {f["id"] for f in d["BC"]} == {f["id"] for f in L("historical_credit_flows")["flows"]} and {z["id"] for z in d["BZ"]} == {z["id"] for z in L("collateral_registry")} and len(d["BS"]) == len(L("historical_bank_shareholders"))

@@ -21,10 +21,20 @@
 | Народный банк | 1999-11 | снимок долей |  | Государство | 66,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-12 | покупка доли | Государство | Asia Invest, Комирбанк и АТФ Банк | 16,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2000-11 | допэмиссия |  | покупатели не названы | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2000-11 | допэмиссия |  | узкий круг инвесторов, частное размещение | — | — | [KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко](https://kase.kz/en/information/news/show/129842/) |
+| Народный банк | 2001-04 | снимок долей |  | компании-заёмщики Казкоммерцбанка, имена не названы | 32 | — | [KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко](https://kase.kz/en/information/news/show/129842/) |
 | Народный банк | 2001-11 | покупка доли | Государство | Мангистаумунайгаз, Mercury, Raimbek Bottlers, Рахимжан, Алтын Тараз | 33,33 | 41 | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2001-11-16 | снимок долей |  | заёмщики Казкоммерцбанка | 32 | — | [KASE / ИРБИС по Reuters](https://kase.kz/en/information/news/show/133746/) |
+| Народный банк | 2001-11-20 | покупка доли | Государство | консорциум с Мангистаумунайгазом | 33,33 | 41 | [Reuters по пресс-релизу Минфина, на сайте KASE](https://kase.kz/en/information/news/show/133807/) |
 | Народный банк | 2001-12 | покупка доли | консорциум | группа компаний, в том числе Agys Ltd. и АТФ Банк | 33,33 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | Дакот, Карат 24, Аргыс Лтд | 23,3 | — | [KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001](https://kase.kz/en/information/news/show/134480/) |
+| Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2002 | снимок долей |  | Холдинговая группа «Алмекс» | 41,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2002-01-29 | снимок долей |  | владельцы 97,31% голосующих акций на собрании | — | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
+| Народный банк | 2004-08 | снимок долей |  | Холдинговая группа «Алмекс» | 77,6 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2004-09 | допэмиссия |  | Холдинговая группа «Алмекс» | 80,9 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2006-12 | покупка доли | Холдинговая группа «Алмекс» | держатели депозитарных расписок | 20 | — | [bne IntelliNews](https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne) |
 | Казкоммерцбанк | 1990-07-12 | создание |  | «Медеу банк» | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1991-10-21 | создание | «Медеу банк» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1994-04 | слияние | Банк «Астана-Холдинг» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |

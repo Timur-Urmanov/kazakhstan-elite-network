@@ -3,8 +3,11 @@ import json, pathlib, re, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN
+import finance as FN, banks3 as B3
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
+SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
+FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3)
+for _h, _f in B3.FIX3.items(): FN.FIX.setdefault(_h, {}).update(_f)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"
 V = lambda n: json.loads((R/f"data/elite/{n}.json").read_text(encoding="utf-8"))
 YR = lambda s: int(m.group()) if s and (m := re.search(r"(19|20)\d\d", s)) else None
@@ -20,11 +23,11 @@ def independent(a, b): return a != b and a not in roots(b) and b not in roots(a)
 PREC = {0: "не датировано", 4: "год", 7: "месяц", 10: "день"}
 def claims():
     out = []
-    for i, t in enumerate(C+FN.NEW_C, 1):
+    for i, t in enumerate(C+FN.NEW_C+B3.NEW_C3, 1):
         a, d, m, x, y, s, p, v, src, n = t[:10]; h = f"H{i:03d}"
         c = dict(id=h, asset=a, event_date=d or None, mechanism=m, seller=x or None, buyer=y, stake_pct=s, price_usd_m=p, pledged_usd_m=v, budget_usd_m=None, assumed_debt_usd_m=None, source=src, note=n or None, claim_type=t[10] if len(t) > 10 else FN.FACT)
         for k, val in FN.FIX.get(h, {}).items(): c[k] = val if val != "" else None
-        c["date_precision"] = PREC[len(c["event_date"] or "")]; c["published"] = SRC[src][2]; c["doc_class"] = SRC[src][3]; c["read_as"] = SRC[src][4]
+        c["date_precision"] = PREC[len(c["event_date"] or "")]; c["published"] = SRC[src][2]; c["doc_class"] = SRC[src][3]; c["read_as"] = SRC[src][4]; c["evidence"] = B3.CLS(src)
         st, via = FN.VER.get(h, ("прочитано в оригинале" if SRC[src][4] == ORIG else "не перепроверено", src)); c["check"] = st; c["check_source"] = via
         c["is_ownership"] = c["mechanism"] in (STK, CTL, FN.MERGE, BACK); out.append(c)
     return out
@@ -42,6 +45,11 @@ def conflicts(Q):
         x, y = (next(c for c in Q if c["asset"] == a and c["source"] == s) for s in (i, j)); out.append(dict(asset=a, field=f, claims=[x["id"], y["id"]], values=[f"{x['buyer']} ({x['mechanism']})", f"{y['buyer']} ({y['mechanism']})"], sources=[i, j]))
     for x in out: x["status"], x["resolution"] = FN.RESOLVE.get((x["asset"], x["field"]), ("не разрешено", "Обе версии сохранены"))
     for a, f, v, s, st, n in FN.CONF: out.append(dict(asset=a, field=f, claims=[], values=v, sources=s, status=st, resolution=n or "Обе версии сохранены"))
+    for a, f, v, s, st, k in B3.CONF3: out.append(dict(asset=a, field=f, claims=[], values=v, sources=s, status=st, resolution="Обе версии сохранены", kind=k))
+    for x in out:
+        if (x["asset"], x["field"]) in B3.RES3: x["status"], x["resolution"] = B3.RES3[(x["asset"], x["field"])]
+        x.setdefault("kind", B3.KIND.get(x["field"], "механизм"))
+        x["original_wording"] = [f"{s}: {v}" for s, v in zip(x["sources"], x["values"])]
     for i, x in enumerate(out, 1): x["id"] = f"X{i:02d}"
     return out
 def _indep(src):
@@ -82,6 +90,16 @@ def summary(Q, A, X, F):
         started_with_management=len(mm), manager_became_buyer=sorted(r["id"] for r in mm if any(c["mechanism"] in (STK, CTL) and c["buyer"].split(",")[0].split(":")[0] == m["buyer"].split(",")[0].split(":")[0] for m in Q if m["asset"] == r["id"] and m["mechanism"] in (MAN, CON) for c in Q if c["asset"] == r["id"] and c["check"] != FN.NOT)),
         flows=len(F), flows_with_amount=sum(f["amount"] is not None for f in F), flows_by_kind=dict(Counter(f["kind"] for f in F)), flows_by_mechanism=dict(Counter(f["mechanism"] for f in F)), banks=len(FN.BANKS),
         priced_assets=priced, v7_objects=len(obj), v7_overlap=len(own), new_assets=sorted(set(ASSETS)-own), v7_not_covered=[o for o in obj if o not in V7], priced_new_to_v7=sorted(set(priced)-pr7))
+def bank3(Q):
+    sh = [dict(bank=b, date=d, holder=h, share=v, form=f, source=s, evidence=B3.CLS(s), note=n or None) for b, d, h, v, f, s, n in B3.SH]
+    cf = [dict(id=i, lender=a, borrower=b, amount=m, currency=c, event_date=d, purpose=p, collateral=z or None, asset=s, repayment=r or None, money_type=t, source=src, evidence=B3.CLS(src), evidence_note=e or None) for i, a, b, m, c, d, p, z, s, r, t, src, e in B3.CF]
+    col = [dict(id=i, asset=a, holder=h, form=f, what=w, date=d, fate=r or None, source=s, evidence=B3.CLS(s)) for i, a, h, f, w, d, r, s in B3.COLL]
+    ch = [dict(id=i, actor=a, steps=[dict(when=w, what=t, money=m, source=s, evidence=B3.CLS(s)) for w, t, m, s in st], conclusion=c) for i, a, st, c in B3.CHAINS]
+    forms = [B3.DIR, B3.NOM, B3.TRU, B3.PLG, B3.VOT, B3.REL, B3.FOR, B3.UNC]
+    nodes = sorted({x["holder"] for x in col} | {x["asset"] for x in col} | {x["lender"] for x in cf} | {x["borrower"] for x in cf})
+    net = dict(note="Формы контроля не приравниваются друг к другу. Суммы — только задокументированные.", control_forms=forms, edges=[dict(source=x["holder"], target=x["asset"], layer="контроль", form=x["form"], date=x["date"], doc=x["source"]) for x in col] + [dict(source=x["lender"], target=x["borrower"], layer="деньги", form=x["money_type"], amount=x["amount"], currency=x["currency"], date=x["event_date"], doc=x["source"]) for x in cf] + [dict(source=x["holder"], target=x["bank"], layer="акционер", form=x["form"], share=x["share"], date=x["date"], doc=x["source"]) for x in sh], nodes=nodes)
+    bta = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_BTA]
+    return sh, cf, col, ch, net, bta
 def main():
     Q = claims(); SN = snapshots(); A = registry(Q, SN); X = conflicts(Q); F = flows()
     for p in D.glob("*.json"): p.unlink()
@@ -90,7 +108,9 @@ def main():
         ("careers_historical", [dict(person=p, start=a, end=b, role=r, sector=k, source=s) for p, a, b, r, k, s in FN.CAREER]), ("trans_world_dossier", [dict(date=d, statement=t, type=k, source=s) for d, t, k, s in FN.TWG]),
         ("information_asymmetry", [dict(case=a, finding=b, category=c, source=d, not_shown=e or None) for a, b, c, d, e in FN.INFO]), ("accumulation_hypotheses", hypotheses()),
         ("source_dependency", dict(sources=[dict(id=i, title=t, publisher=p, published=d, doc_class=c, read_as=r, url=u, locator=l, depends_on=sorted(roots(i))) for i, (t, p, d, c, r, u, l) in SRC.items()], upstream=UP, links=[dict(source=a, depends_on=b, basis=w) for a, b, w in DEP])),
-        ("capital_origins_historical", [dict(who=a, finding=b, event_date=c, source=d, strength=e, missing=f) for a, b, c, d, e, f in CAP]), ("archive_gaps", dict(not_accessible=[dict(document=a, url=b or None, reason=c, expected=d, next_step=e) for a, b, c, d, e in GAPS], missing_primary=[dict(document=a, where=b, would_show=c) for a, b, c in FN.GAPS2])), ("summary", summary(Q, A, X, F)))
+        ("capital_origins_historical", [dict(who=a, finding=b, event_date=c, source=d, strength=e, missing=f) for a, b, c, d, e, f in CAP]), ("archive_gaps", dict(not_accessible=[dict(document=a, url=b or None, reason=c, expected=d, next_step=e) for a, b, c, d, e in GAPS], missing_primary=[dict(document=a, where=b, would_show=c) for a, b, c in FN.GAPS2+B3.GAPS3])), ("summary", summary(Q, A, X, F)))
+    sh, cf, col, ch, net, bta = bank3(Q)
+    out += (("historical_bank_shareholders", sh), ("historical_credit_flows", dict(note="Займ Нацбанка $60 млн и выкуп долгов Реабилитационным банком $62 млн — разные задокументированные операции; не суммируются.", flows=cf, balance_turanalem=bta, reinvestment_chains=ch)), ("collateral_registry", col), ("bank_industry_network", net), ("evidence_grades", dict(grades=B3.WHY, sources={i: B3.CLS(i) for i in SRC})))
     for n, d in out: save(n, d)
     return summary(Q, A, X, F)
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))

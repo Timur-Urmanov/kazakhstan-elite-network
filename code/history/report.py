@@ -3,8 +3,8 @@ import json, pathlib, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN
-SRC.update(FN.NEW_SRC); ASSETS.update(FN.NEW_ASSETS); UP.update(FN.NEW_UP)
+import finance as FN, banks3 as B3, report3
+SRC.update(FN.NEW_SRC); ASSETS.update(FN.NEW_ASSETS); UP.update(FN.NEW_UP); SRC.update(B3.SRC3); ASSETS.update(B3.NEW_ASSETS3); UP.update(B3.UP3)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"; O = R/"reports/history"; L = lambda n: json.loads((D/f"{n}.json").read_text(encoding="utf-8"))
 num = lambda x: "—" if x is None else f"{x:,g}".replace(",", " ").replace(".", ","); lk = lambda s: f"[{SRC[s][1]}]({SRC[s][5].replace(' ', '%20')})" if s in SRC else s
 DT = lambda c: c["event_date"] or "не датировано"; AN_ = lambda a: ASSETS[a][0] if a in ASSETS else a
@@ -381,9 +381,13 @@ def page():
         SN=[dict(id=x["id"], a=x["asset"], d=x["date"], h=[[h["holder"], h["share"], h["kind"]] for h in x["holders"]], s=x["source"], t=x["note"]) for x in SN],
         F=[dict(id=f["id"], f=f["payer"], to=f["payee"], m=f["amount"], c=f["currency"], d=f["event_date"], k=f["kind"], p=f["purpose"], r=f["repayment"], mm=f["mechanism"], a=f["assets"], s=f["source"], ty=f["claim_type"]) for f in F],
         X=[dict(id=x["id"], a=x["asset"], f=x["field"], v=x["values"], s=x["sources"], st=x["status"]) for x in X], K=[[k["person"], k["start"], k["end"], k["role"], k["sector"], k["source"]] for k in K],
-        E=[[e["id"], e["name"], e["registered"], e["controlled_by"], e["source"]] for e in E], S={k: [v[0], v[1], v[2], v[5], v[4], v[3]] for k, v in SRC.items()}, SM=[FN.M1, FN.M6])
+        E=[[e["id"], e["name"], e["registered"], e["controlled_by"], e["source"]] for e in E], S={k: [v[0], v[1], v[2], v[5], v[4], v[3]] for k, v in SRC.items()}, SM=[FN.M1, FN.M6],
+        BS=[[x["bank"], x["date"], x["holder"], x["share"], x["form"], x["source"], x["evidence"], x["note"]] for x in L("historical_bank_shareholders")],
+        BC=[dict(id=f["id"], l=f["lender"], b=f["borrower"], m=f["amount"], c=f["currency"], d=f["event_date"], p=f["purpose"], z=f["collateral"], a=f["asset"], r=f["repayment"], t=f["money_type"], s=f["source"], e=f["evidence"], n=f["evidence_note"]) for f in L("historical_credit_flows")["flows"]],
+        BZ=[dict(id=z["id"], a=z["asset"], h=z["holder"], f=z["form"], w=z["what"], d=z["date"], r=z["fate"], s=z["source"], e=z["evidence"]) for z in L("collateral_registry")])
     return (pathlib.Path(__file__).parent/"page.html").read_text(encoding="utf-8").replace("/*DATA*/", json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 FILES = {O/"HISTORICAL_ARCHIVES.md": archives, O/"PRIVATIZATION_1991_2012.md": privatization, O/"CAPITAL_ORIGINS_HISTORICAL.md": capital, O/"ARCHIVE_GAPS.md": gaps, O/"COMPARISON_WITH_V8.md": comparison,
     O/"BANKING_HISTORY_1991_2012.md": banking, O/"BANK_PRIVATIZATION.md": bank_priv, O/"CAPITAL_FINANCING.md": financing, O/"STATE_SUPPORT_HISTORICAL.md": support, O/"FOREIGN_CAPITAL_FLOWS.md": foreign, O/"INFORMATION_ASYMMETRY.md": info, O/"ACCUMULATION_MODELS.md": models, R/"docs/history/index.html": page}
+report3.bind(globals()); FILES.update(report3.FILES3())
 if __name__ == "__main__":
     for p, f in FILES.items(): p.write_text(f(), encoding="utf-8"); print(p.name)

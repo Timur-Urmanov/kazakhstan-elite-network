@@ -279,7 +279,10 @@
    "read_as": "автоматическая выписка",
    "url": "https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf",
    "locator": "разделы о ТуранАлеме и банках",
-   "depends_on": []
+   "depends_on": [
+    "MFDB",
+    "WB98"
+   ]
   },
   {
    "id": "KKB01",
@@ -591,6 +594,176 @@
    "url": "https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/",
    "locator": "о банках 1988–1995",
    "depends_on": []
+  },
+  {
+   "id": "MAR01",
+   "title": "Kazkommertsbank controls 32% of Halyk Bank already",
+   "publisher": "KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко",
+   "published": "2001-04-19",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/129842/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "NBKCH"
+   ]
+  },
+  {
+   "id": "KAB01",
+   "title": "Kazkommertsbank still wishes to merge with Halyk Bank",
+   "publisher": "KASE / ИРБИС по Reuters",
+   "published": "2001-11-16",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/133746/",
+   "locator": "заметка",
+   "depends_on": [
+    "NBKCH"
+   ]
+  },
+  {
+   "id": "MOF01",
+   "title": "Consortium with the participation of Mangistaumunaigas bought 33.33% of state shares of Halyk Bank",
+   "publisher": "Reuters по пресс-релизу Минфина, на сайте KASE",
+   "published": "2001-11-20",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/133807/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "MOFPR"
+   ]
+  },
+  {
+   "id": "IRB01",
+   "title": "Three new large shareholders of Halyk Bank have appeared",
+   "publisher": "KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001",
+   "published": "2001-12-28",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/134480/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "HALDOC"
+   ]
+  },
+  {
+   "id": "REU02",
+   "title": "Halyk bank will issue privileged shares for 25% of capital",
+   "publisher": "KASE по Reuters",
+   "published": "2002-01-29",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/134988/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "ENRCP",
+   "title": "Проспект Eurasian Natural Resources Corporation PLC, 2007",
+   "publisher": "ENRC / копия на KASE",
+   "published": "2007-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/GB_ENRC/gbenrcf9_2008e.pdf",
+   "locator": "с. 1, 6, 12, 49–50",
+   "depends_on": [
+    "ENRCISS"
+   ]
+  },
+  {
+   "id": "KKB14",
+   "title": "Консолидированная отчётность Казкоммерцбанка за 2014 год",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/KKGB/kkgbf6_2014_cons_eng.pdf",
+   "locator": "сведения о крупных акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "TEB05",
+   "title": "Проспект облигационной программы Темирбанка",
+   "publisher": "Темирбанк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnf4_2005_01.pdf",
+   "locator": "история; разделы 15 и 19",
+   "depends_on": []
+  },
+  {
+   "id": "ASB16",
+   "title": "Проспект Альянс Банка",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2016",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnf7b29_2016.pdf",
+   "locator": "раздел 2.3",
+   "depends_on": []
+  },
+  {
+   "id": "BNE06",
+   "title": "Kazakhstan joins IPO wave sweeping Eastern Europe",
+   "publisher": "bne IntelliNews",
+   "published": "2006",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne",
+   "locator": "о размещении Halyk",
+   "depends_on": []
+  },
+  {
+   "id": "KUR23",
+   "title": "Каких банковских брендов лишился Казахстан",
+   "publisher": "Курсив",
+   "published": "2023",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kz.kursiv.media/2023-06-30/krkz-banking-2/",
+   "locator": "Эксимбанк; Наурыз Банк",
+   "depends_on": []
+  },
+  {
+   "id": "ERG16",
+   "title": "Introduction to ERG 2016",
+   "publisher": "Eurasian Resources Group",
+   "published": "2016",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://abmec.org.uk/wp-content/uploads/2019/10/Company-ERG.pdf",
+   "locator": "History of the Group",
+   "depends_on": [
+    "ENRCISS"
+   ]
+  },
+  {
+   "id": "WALL",
+   "title": "Альянс Банк",
+   "publisher": "Википедия, копия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "http://wp.wiki-wiki.ru/wp/index.php/%D0%90%D0%BB%D1%8C%D1%8F%D0%BD%D1%81_%D0%91%D0%B0%D0%BD%D0%BA",
+   "locator": "Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WTEM",
+   "title": "Темирбанк",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BC%D0%B8%D1%80%D0%B1%D0%B0%D0%BD%D0%BA",
+   "locator": "История",
+   "depends_on": [
+    "WIKI"
+   ]
   }
  ],
  "upstream": {
@@ -610,7 +783,11 @@
   "BTAISS": "материалы ТуранАлема",
   "EIU": "Economist Intelligence Unit",
   "PRESSREP": "сообщения прессы без названия",
-  "WIKI": "Википедия"
+  "WIKI": "Википедия",
+  "NBKCH": "председатель Нацбанка Г. Марченко",
+  "MOFPR": "пресс-релиз Минфина",
+  "HALDOC": "документы акционеров Народного банка",
+  "ENRCISS": "материалы ENRC и ERG"
  },
  "links": [
   {
@@ -752,6 +929,51 @@
    "source": "WDAM",
    "depends_on": "WIKI",
    "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "ICRR98",
+   "depends_on": "WB98",
+   "basis": "обзор отчёта № 18013"
+  },
+  {
+   "source": "MAR01",
+   "depends_on": "NBKCH",
+   "basis": "слова председателя Нацбанка"
+  },
+  {
+   "source": "KAB01",
+   "depends_on": "NBKCH",
+   "basis": "ссылка на данные Нацбанка"
+  },
+  {
+   "source": "MOF01",
+   "depends_on": "MOFPR",
+   "basis": "пресс-релиз Минфина; о 32% — ссылка на Нацбанк"
+  },
+  {
+   "source": "IRB01",
+   "depends_on": "HALDOC",
+   "basis": "документы, полученные биржей"
+  },
+  {
+   "source": "ENRCP",
+   "depends_on": "ENRCISS",
+   "basis": "материалы самой компании"
+  },
+  {
+   "source": "ERG16",
+   "depends_on": "ENRCISS",
+   "basis": "материалы самой компании"
+  },
+  {
+   "source": "WALL",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
+  },
+  {
+   "source": "WTEM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
   }
  ]
 }
