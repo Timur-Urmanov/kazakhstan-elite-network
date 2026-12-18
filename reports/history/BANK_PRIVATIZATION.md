@@ -29,8 +29,10 @@
 | Народный банк | 2001-12 | покупка доли | консорциум | группа компаний, в том числе Agys Ltd. и АТФ Банк | 33,33 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | Дакот, Карат 24, Аргыс Лтд | 23,3 | — | [KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001](https://kase.kz/en/information/news/show/134480/) |
 | Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа во главе с Алматинским торговым банком (АТФ): АТФ, зерновая «Агыс», Дакот, Карат 24, Тара-Инвест | 33,33 | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2002 | снимок долей |  | Холдинговая группа «Алмекс» | 41,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2002-01-29 | снимок долей |  | владельцы 97,31% голосующих акций на собрании | — | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
+| Народный банк | 2002-09 | допэмиссия |  | покупатели новых акций, в проспекте — «Алмекс» | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf) |
 | Народный банк | 2004-08 | снимок долей |  | Холдинговая группа «Алмекс» | 77,6 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2004-09 | допэмиссия |  | Холдинговая группа «Алмекс» | 80,9 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
@@ -40,6 +42,8 @@
 | Казкоммерцбанк | 1994-04 | слияние | Банк «Астана-Холдинг» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1997-07-21 | покупка доли | Казкоммерцбанк | иностранные инвесторы, депозитарные расписки | 28,27 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 2000-10 | снимок долей |  | Central Asian Investment Company, Астана | 45,74 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
+| Казкоммерцбанк | 2002-12-31 | снимок долей |  | номинальные держатели: Bank of New York, Казкоммерц Секьюритиз, ABN AMRO Банк Казахстан, Народный банк и другие | — | — | [Казкоммерцбанк / KASE](https://kase.kz/files/emitters/KKGB/kkgbf5_2002.pdf) |
+| Банк ТуранАлем | не датировано | вернулось государству | частные акционеры Туран Банка или Алем Банка | Государство | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) |
 | Банк ТуранАлем | 1997 | финансирование | Государство и Нацбанк | Банк ТуранАлем | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/891381468272046760/pdf/multi-page.pdf) |
 | Банк ТуранАлем | 1997-01-15 | слияние | Алем Банк и Туран Банк | Государство | 100 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/ru/information/news/show/128769/) |
 | Банк ТуранАлем | 1998 | покупка контроля | Государство | М. Аблязов и консорциум | — | 72 | [МЦУИС (ICSID)](https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0173.pdf) |

@@ -653,9 +653,9 @@
    "publisher": "KASE по Reuters",
    "published": "2002-01-29",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kase.kz/en/information/news/show/134988/",
-   "locator": "заметка",
+   "locator": "заметка целиком",
    "depends_on": []
   },
   {
@@ -764,6 +764,41 @@
    "depends_on": [
     "WIKI"
    ]
+  },
+  {
+   "id": "HAL02",
+   "title": "Аудированная отчётность Народного банка за 2002 и 2001 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2003-03-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf",
+   "locator": "примечания 9 и 16; итоги баланса",
+   "depends_on": []
+  },
+  {
+   "id": "KKB02",
+   "title": "Пояснительная записка к годовому отчёту Казкоммерцбанка за 2002 год",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KKGB/kkgbf5_2002.pdf",
+   "locator": "разделы 3 и 5; номинальные держатели",
+   "depends_on": []
+  },
+  {
+   "id": "QAZP",
+   "title": "Ablyazov Mukhtar: History of BTA Bank",
+   "publisher": "qazpolit.net",
+   "published": "дата не указана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://qazpolit.net/en/ablyazov-mukhtar",
+   "locator": "раздел об истории банка; сайт занимает сторону в споре с М. Аблязовым",
+   "depends_on": [
+    "QAZPUP"
+   ]
   }
  ],
  "upstream": {
@@ -787,7 +822,8 @@
   "NBKCH": "председатель Нацбанка Г. Марченко",
   "MOFPR": "пресс-релиз Минфина",
   "HALDOC": "документы акционеров Народного банка",
-  "ENRCISS": "материалы ENRC и ERG"
+  "ENRCISS": "материалы ENRC и ERG",
+  "QAZPUP": "qazpolit.net, первоисточник не указан"
  },
  "links": [
   {
@@ -974,6 +1010,11 @@
    "source": "WTEM",
    "depends_on": "WIKI",
    "basis": "энциклопедия"
+  },
+  {
+   "source": "QAZP",
+   "depends_on": "QAZPUP",
+   "basis": "сайт, критикующий М. Аблязова; первоисточник не назван"
   }
  ]
 }

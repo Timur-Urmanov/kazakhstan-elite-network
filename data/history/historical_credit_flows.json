@@ -240,6 +240,86 @@
    "source": "HAL06",
    "evidence": "A",
    "evidence_note": "проспект"
+  },
+  {
+   "id": "K16",
+   "lender": "группа ENRC",
+   "borrower": "Евразийский банк",
+   "amount": 183,
+   "currency": "USD",
+   "event_date": "2004",
+   "purpose": "займы и депозиты за год; ещё $15 млн субординированных облигаций",
+   "collateral": null,
+   "asset": "eub",
+   "repayment": null,
+   "money_type": "депозиты",
+   "source": "ENRCP",
+   "evidence": "A",
+   "evidence_note": "проспект, с. 112; движение за год, а не остаток"
+  },
+  {
+   "id": "K17",
+   "lender": "группа ENRC",
+   "borrower": "Евразийский банк",
+   "amount": 69,
+   "currency": "USD",
+   "event_date": "2005",
+   "purpose": "займы и депозиты за год",
+   "collateral": null,
+   "asset": "eub",
+   "repayment": null,
+   "money_type": "депозиты",
+   "source": "ENRCP",
+   "evidence": "A",
+   "evidence_note": "с. 112; движение за год"
+  },
+  {
+   "id": "K18",
+   "lender": "группа ENRC",
+   "borrower": "Евразийский банк",
+   "amount": 91,
+   "currency": "USD",
+   "event_date": "2006",
+   "purpose": "займы и депозиты за год",
+   "collateral": null,
+   "asset": "eub",
+   "repayment": null,
+   "money_type": "депозиты",
+   "source": "ENRCP",
+   "evidence": "A",
+   "evidence_note": "с. 111; движение за год"
+  },
+  {
+   "id": "K19",
+   "lender": "Народный банк",
+   "borrower": "акционеры и связанные стороны, включая сотрудников",
+   "amount": 5192,
+   "currency": "KZT",
+   "event_date": "2001-12-31",
+   "purpose": "остаток кредитов на конец года",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": null,
+   "money_type": "заём",
+   "source": "HAL02",
+   "evidence": "A",
+   "evidence_note": "примечание 9; получатели не названы"
+  },
+  {
+   "id": "K20",
+   "lender": "Народный банк",
+   "borrower": "акционеры и связанные стороны, включая сотрудников",
+   "amount": 6546,
+   "currency": "KZT",
+   "event_date": "2002-12-31",
+   "purpose": "остаток кредитов на конец года",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": null,
+   "money_type": "заём",
+   "source": "HAL02",
+   "evidence": "A",
+   "evidence_note": "примечание 9; получатели не названы"
   }
  ],
  "balance_turanalem": [
@@ -364,6 +444,56 @@
    "source": "—"
   }
  ],
+ "balance_halyk": [
+  {
+   "date": "2001-12-31",
+   "item": "все активы",
+   "value": 127.1,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "HAL02"
+  },
+  {
+   "date": "2001-12-31",
+   "item": "собственный капитал",
+   "value": 6.9,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "HAL02"
+  },
+  {
+   "date": "2001-12-31",
+   "item": "кредиты акционерам и связанным сторонам к капиталу",
+   "value": 75,
+   "unit": "%",
+   "kind": "расчёт: 5,19 / 6,90",
+   "source": "HAL02"
+  },
+  {
+   "date": "2002-12-31",
+   "item": "все активы",
+   "value": 189.3,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "HAL02"
+  },
+  {
+   "date": "2002-12-31",
+   "item": "собственный капитал",
+   "value": 14.2,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "HAL02"
+  },
+  {
+   "date": "2002-12-31",
+   "item": "кредиты акционерам и связанным сторонам к капиталу",
+   "value": 46,
+   "unit": "%",
+   "kind": "расчёт: 6,55 / 14,19",
+   "source": "HAL02"
+  }
+ ],
  "reinvestment_chains": [
   {
    "id": "R1",
@@ -405,14 +535,28 @@
      "evidence": "A"
     },
     {
+     "when": "2004–2006",
+     "what": "Группа даёт банку займы и депозиты: $183 млн, $69 млн, $91 млн по годам",
+     "money": "депозиты",
+     "source": "ENRCP",
+     "evidence": "A"
+    },
+    {
      "when": "2007",
      "what": "Деньги группы лежат в Евразийском банке: нетто $279 млн",
      "money": "депозиты",
      "source": "ENRCP",
      "evidence": "A"
+    },
+    {
+     "when": "2007-06",
+     "what": "Акционеры ENRC: три основателя по 18,8%, В. Ким 18,8% (с опционом Казахмыса), государство 24,87%",
+     "money": "источник не установлен",
+     "source": "ENRCP",
+     "evidence": "A"
     }
    ],
-   "conclusion": "Деньги шли от промышленной группы в её банк, а не от банка к покупкам. Чем оплачена покупка 2003 года, не сказано."
+   "conclusion": "Деньги шли от промышленной группы в её банк: займы, депозиты, облигации. Кредитов банка группе на покупки в прочитанном нет. Чем оплачена покупка 2003 года, не сказано."
   },
   {
    "id": "R2",

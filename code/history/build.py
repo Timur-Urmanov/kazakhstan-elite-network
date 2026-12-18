@@ -99,7 +99,8 @@ def bank3(Q):
     nodes = sorted({x["holder"] for x in col} | {x["asset"] for x in col} | {x["lender"] for x in cf} | {x["borrower"] for x in cf})
     net = dict(note="Формы контроля не приравниваются друг к другу. Суммы — только задокументированные.", control_forms=forms, edges=[dict(source=x["holder"], target=x["asset"], layer="контроль", form=x["form"], date=x["date"], doc=x["source"]) for x in col] + [dict(source=x["lender"], target=x["borrower"], layer="деньги", form=x["money_type"], amount=x["amount"], currency=x["currency"], date=x["event_date"], doc=x["source"]) for x in cf] + [dict(source=x["holder"], target=x["bank"], layer="акционер", form=x["form"], share=x["share"], date=x["date"], doc=x["source"]) for x in sh], nodes=nodes)
     bta = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_BTA]
-    return sh, cf, col, ch, net, bta
+    hal = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_HAL]
+    return sh, cf, col, ch, net, bta, hal
 def main():
     Q = claims(); SN = snapshots(); A = registry(Q, SN); X = conflicts(Q); F = flows()
     for p in D.glob("*.json"): p.unlink()
@@ -109,8 +110,8 @@ def main():
         ("information_asymmetry", [dict(case=a, finding=b, category=c, source=d, not_shown=e or None) for a, b, c, d, e in FN.INFO]), ("accumulation_hypotheses", hypotheses()),
         ("source_dependency", dict(sources=[dict(id=i, title=t, publisher=p, published=d, doc_class=c, read_as=r, url=u, locator=l, depends_on=sorted(roots(i))) for i, (t, p, d, c, r, u, l) in SRC.items()], upstream=UP, links=[dict(source=a, depends_on=b, basis=w) for a, b, w in DEP])),
         ("capital_origins_historical", [dict(who=a, finding=b, event_date=c, source=d, strength=e, missing=f) for a, b, c, d, e, f in CAP]), ("archive_gaps", dict(not_accessible=[dict(document=a, url=b or None, reason=c, expected=d, next_step=e) for a, b, c, d, e in GAPS], missing_primary=[dict(document=a, where=b, would_show=c) for a, b, c in FN.GAPS2+B3.GAPS3])), ("summary", summary(Q, A, X, F)))
-    sh, cf, col, ch, net, bta = bank3(Q)
-    out += (("historical_bank_shareholders", sh), ("historical_credit_flows", dict(note="Займ Нацбанка $60 млн и выкуп долгов Реабилитационным банком $62 млн — разные задокументированные операции; не суммируются.", flows=cf, balance_turanalem=bta, reinvestment_chains=ch)), ("collateral_registry", col), ("bank_industry_network", net), ("evidence_grades", dict(grades=B3.WHY, sources={i: B3.CLS(i) for i in SRC})))
+    sh, cf, col, ch, net, bta, hal = bank3(Q)
+    out += (("historical_bank_shareholders", sh), ("historical_credit_flows", dict(note="Займ Нацбанка $60 млн и выкуп долгов Реабилитационным банком $62 млн — разные задокументированные операции; не суммируются.", flows=cf, balance_turanalem=bta, balance_halyk=hal, reinvestment_chains=ch)), ("collateral_registry", col), ("bank_industry_network", net), ("evidence_grades", dict(grades=B3.WHY, sources={i: B3.CLS(i) for i in SRC})))
     for n, d in out: save(n, d)
     return summary(Q, A, X, F)
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))
