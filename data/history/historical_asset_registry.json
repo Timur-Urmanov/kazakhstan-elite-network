@@ -1311,7 +1311,8 @@
    "H204",
    "H209",
    "H212",
-   "H216"
+   "H216",
+   "H234"
   ],
   "snapshots": [
    "S39",
@@ -1326,6 +1327,7 @@
    "EWHC10",
    "EWHC11",
    "EWHC13",
+   "EWHC13B",
    "ICSBTA",
    "IFC01P",
    "IFC99",
@@ -1336,7 +1338,7 @@
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 16,
+  "independent_sources": 17,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",

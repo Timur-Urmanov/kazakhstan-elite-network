@@ -816,6 +816,22 @@
    "source": "ENRCP",
    "evidence": "A",
    "evidence_note": "выплата акционерам до размещения"
+  },
+  {
+   "id": "K54",
+   "lender": "БТА",
+   "borrower": "пять BVI-компаний М. Аблязова (по выводу суда)",
+   "amount": 300,
+   "currency": "USD",
+   "event_date": "2008-06/2009-01",
+   "purpose": "ценные бумаги AAA без встречного предоставления",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": "около $250,1 млн из выручки от продажи выданы «займами» через Trasta Komercbanka (Рига)",
+   "money_type": "источник не установлен",
+   "source": "EWHC13B",
+   "evidence": "B",
+   "evidence_note": "решение без защиты ответчика"
   }
  ],
  "balance_turanalem": [

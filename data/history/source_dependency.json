@@ -1498,6 +1498,17 @@
    "url": "https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc",
    "locator": "пресс-релиз",
    "depends_on": []
+  },
+  {
+   "id": "EWHC13B",
+   "title": "[2013] EWHC 3691 (Ch), JSC BTA Bank v Ablyazov and others (дело о ценных бумагах AAA)",
+   "publisher": "Высокий суд Англии, судья Хендерсон",
+   "published": "2013",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691",
+   "locator": "пп. 1, 13–15, 23, 35–42, 56–58, 68–69",
+   "depends_on": []
   }
  ],
  "upstream": {
