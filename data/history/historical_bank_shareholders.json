@@ -1178,5 +1178,15 @@
   "source": "EWHC13",
   "evidence": "B",
   "note": "бенефициар — М. Аблязов, что он признал; записанные владельцы Drey и Strident Energy — номинальные (пп. 249–250)"
+ },
+ {
+  "bank": "turan",
+  "date": "2009-02-02",
+  "holder": "Самрук-Казына",
+  "share": 75.1,
+  "form": "прямое владение",
+  "source": "EWHC10",
+  "evidence": "B",
+  "note": null
  }
 ]

@@ -1294,7 +1294,8 @@
    "H196",
    "H197",
    "H198",
-   "H199"
+   "H199",
+   "H200"
   ],
   "snapshots": [
    "S39",
@@ -1305,6 +1306,7 @@
    "BTA02L",
    "BTAK",
    "BTAP03",
+   "EWHC10",
    "EWHC13",
    "ICSBTA",
    "TAF05",
@@ -1312,7 +1314,7 @@
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 9,
+  "independent_sources": 10,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",

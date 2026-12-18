@@ -1614,6 +1614,15 @@
    "share": null,
    "date": "2008",
    "doc": "EWHC13"
+  },
+  {
+   "source": "Самрук-Казына",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 75.1,
+   "date": "2009-02-02",
+   "doc": "EWHC10"
   }
  ],
  "nodes": [

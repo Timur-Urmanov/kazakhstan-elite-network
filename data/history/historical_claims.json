@@ -4774,5 +4774,29 @@
   "check": "не перепроверено",
   "check_source": "EWHC13",
   "is_ownership": true
+ },
+ {
+  "id": "H200",
+  "asset": "turan",
+  "event_date": "2009-02-02",
+  "mechanism": "покупка доли",
+  "seller": "акционеры банка",
+  "buyer": "Самрук-Казына",
+  "stake_pct": 75.1,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "EWHC10",
+  "note": "Государство получило контроль 02.02.2009; 75,1% через фонд «Самрук-Казына» (п. 2 промежуточного решения)",
+  "claim_type": "решение суда",
+  "date_precision": "день",
+  "published": "2010-07-16",
+  "doc_class": "свидетельство участника",
+  "read_as": "выдержка в поиске",
+  "evidence": "B",
+  "check": "не перепроверено",
+  "check_source": "EWHC10",
+  "is_ownership": true
  }
 ]

@@ -1091,6 +1091,17 @@
    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2013/510",
    "locator": "пп. 9, 10, 15, 42, 49–50, 72, 135, 186, 190, 202, 245–265, 350",
    "depends_on": []
+  },
+  {
+   "id": "EWHC10",
+   "title": "[2010] EWHC 1779 (Comm), JSC BTA Bank v Ablyazov (назначение управляющих)",
+   "publisher": "Высокий суд Англии, судья Тир",
+   "published": "2010-07-16",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://vlex.co.uk/vid/jsc-bta-bank-v-793486369",
+   "locator": "пп. 1–10 (промежуточное решение; позиции сторон, а не выводы по существу)",
+   "depends_on": []
   }
  ],
  "upstream": {
