@@ -16,10 +16,11 @@ def _ops():
     return [
      ("1993", "Сбербанк СССР (казахстанское отделение)", "государство", "—", "—", "государство", "HAL06", "факт"),
      ("1998-07-06", "—", "этапы приватизации (постановление № 644)", "—", "—", "государство сохраняет контроль", "P644", "факт"),
-     ("1999-12", "государство", "Asia Invest, Комирбанк, АТФ Банк (16,7%)", "не установлен", "не названа", "не установлен", "HAL06", "факт"),
+     ("1995-07-04", "—", "государство — единственный акционер; помещения переданы банку как вклад в уставный фонд", "государство (переоценка помещений, прибыль 1994 года)", "+99 млн ₸ к уставному капиталу", "государство", "P916", "факт"),
+     ("1999-12-01", "государство (16,7%, закрытый тендер)", "консорциум «Азия-Инвест»: Комирбанк, Алматинский коммерческий банк, «Азия-Инвест»", "не установлен", "не названа; номинал 100 ₸", "не установлен; до тендера 10% — у ТОО «Дельта», 10% — у вкладчиков", "KASE121137", "сообщение"),
      ("2000-11", "банк (новые акции, частное размещение)", "узкий круг инвесторов", "по словам Нацбанка — кредиты Казкоммерцбанка под залог этих акций", "не названа", "не установлен", "MAR01", "сообщение регулятора"),
      ("2001-11-20", "государство (33,33%)", "консорциум с Мангистаумунайгазом", "не установлен", "$41 млн по проспекту 2006 года", "не установлен", "MOF01", "факт"),
-     ("2001-12", "консорциум", "Дакот, Карат 24, Аргыс (23,3%) и другие", "не установлен", "не названа", "не установлен", "IRB01", "сообщение"),
+     ("2001-12/2002-01", "консорциум", "Agys, Dakot, Karat 24, Tara-Invest поровну; АТФБ 0,4%", "не установлен", "не названа в документах; по воспоминаниям 2023 года — «по той же цене»", "не установлен", "KASE134653", "сообщение; причина — со слов и. о. председателя правления"),
      ("2001-12", "вторичный рынок", "«Алмэкс» (9,96%)", "не установлен", "не названа", "«Алмэкс»; владельцы «Алмэкса» в прочитанных документах 2001 года не названы", "HAL06", "факт"),
      ("2002", "банк и вторичный рынок", "«Алмэкс»: 13,02 млн новых и ≈12,46 млн существующих акций", "не установлен", "1 302 млн ₸ за новые (по номиналу); вторичные — не названа", "«Алмэкс»", "HALAR02", "факт"),
      ("2002", "банк", "пенсионный фонд банка: 16,5 млн привилегированных акций", "пенсионные деньги вкладчиков дочернего фонда", "1 650 млн ₸ (номинал)", "вкладчики фонда (экономически); контроль — банк", "HALAR02", "факт"),
@@ -33,10 +34,11 @@ def _ops_en():
     return [
      ("1993", "USSR Sberbank (Kazakh branch)", "state", "—", "—", "state", "HAL06", "fact"),
      ("1998-07-06", "—", "privatisation stages (Decree No. 644)", "—", "—", "state keeps control", "P644", "fact"),
-     ("1999-12", "state", "Asia Invest, Komirbank, ATF Bank (16.7%)", "not established", "not stated", "not established", "HAL06", "fact"),
+     ("1995-07-04", "—", "state as sole shareholder; premises transferred to the bank as a contribution to charter capital", "state (revaluation of premises, 1994 profit)", "+KZT 99m to charter capital", "state", "P916", "fact"),
+     ("1999-12-01", "state (16.7%, closed tender)", "Asia-Invest consortium: Komirbank, Almaty Commercial Bank, Asia-Invest", "not established", "not stated; par KZT 100", "not established; before the tender Delta LLP held 10%, depositors 10%", "KASE121137", "report"),
      ("2000-11", "bank (new shares, private placement)", "a narrow circle of investors", "per the National Bank: Kazkommertsbank loans secured on these shares", "not stated", "not established", "MAR01", "regulator's statement"),
      ("2001-11-20", "state (33.33%)", "consortium including Mangistaumunaigas", "not established", "$41m per the 2006 prospectus", "not established", "MOF01", "fact"),
-     ("2001-12", "consortium", "Dakot, Karat 24, Argys (23.3%) and others", "not established", "not stated", "not established", "IRB01", "report"),
+     ("2001-12/2002-01", "consortium", "Agys, Dakot, Karat 24, Tara-Invest equally; ATFB 0.4%", "not established", "not stated in documents; a 2023 memoir says 'at the same price'", "not established", "KASE134653", "report; reason as stated by the acting CEO"),
      ("2001-12", "secondary market", "Almex (9.96%)", "not established", "not stated", "Almex; its owners are not named in the 2001 documents read", "HAL06", "fact"),
      ("2002", "bank and secondary market", "Almex: 13.02m new and ~12.46m existing shares", "not established", "KZT 1,302m for new shares (par); secondary — not stated", "Almex", "HALAR02", "fact"),
      ("2002", "bank", "the bank's own pension fund: 16.5m preferred shares", "pension savings of the subsidiary fund's members", "KZT 1,650m (par)", "fund members (economically); control — the bank", "HALAR02", "fact"),
@@ -55,7 +57,7 @@ EN_LEDGER = {
 "G19": "early repayment of deposit G04", "G20": "repayment to Damu (exchange report)", "G21": "customer accounts of Samruk-Kazyna and subsidiaries — ordinary deposits of state companies, not support", "G22": "balances of Samruk subsidiaries as credit institutions (likely incl. Damu)",
 "G23": "bank's interest expense to the Samruk group for the year", "G24": "bank says it disbursed over KZT 154bn under government programmes in 2009 — gross lending, not state spending", "G25": "over KZT 140bn disbursed by June 2009 — interim figure of the same volume",
 "G26": "preferred dividend KZT 11.52 per share for 2009 × 196,232,499 Samruk shares (calculation)", "G27": "KZT 14.08 per share for 2010 × Samruk shares (calculation)", "G28": "KZT 13.44 per share for 2011 × Samruk shares (calculation)",
-"G29": "customer accounts of Samruk-Kazyna and subsidiaries at end-2010 (240,765 end-2011; 11,765 end-2012) — ordinary balances", "G30": "bank's interest expense to the Samruk group 2010–2012: 5,339 + 6,024 + 528", "G32": "bank buys back the remaining 6,232,399 Samruk preferred shares at KZT 200.28; 100 shares remain with Samruk", "G33": "mortgage refinancing programme: Halyk's line in the fund's table shows 24,000 and 20,500 (column labels not read)", "G31": "Damu deposit of 25.02.2009 (subsequent event in the 2008 statements); same money as balance G07"}
+"G29": "customer accounts of Samruk-Kazyna and subsidiaries at end-2010 (240,765 end-2011; 11,765 end-2012) — ordinary balances", "G30": "bank's interest expense to the Samruk group 2010–2012: 5,339 + 6,024 + 528", "G32": "bank buys back the remaining 6,232,399 Samruk preferred shares at KZT 200.28; 100 shares remain with Samruk", "G33": "mortgage refinancing programme: Halyk's line in the fund's table shows 24,000 and 20,500 (column labels not read)", "G34": "preferred dividend KZT 11.20 for 2012 × the 6,232,499 shares left with Samruk (calculation)", "G31": "Damu deposit of 25.02.2009 (subsequent event in the 2008 statements); same money as balance G07"}
 EN_CAT = dict(zip(HS.CATS, ["direct capitalisation", "state deposits", "corporate loan refinancing", "mortgage programmes", "SME funding", "guarantees", "distressed-asset operations", "options and derivatives", "dividends", "share buy-backs", "repayments to the state", "state-company balances (not support)", "gross programme volumes"]))
 EN_KIND = {"поток": "flow", "остаток": "balance"}
 EN_DIR = {"гос → банк": "state → bank", "банк → гос": "bank → state", "гос → «Алмэкс»": "state → Almex", "«Алмэкс» → гос": "Almex → state", "банк → «Алмэкс»": "bank → Almex", "банк → все владельцы привилегированных акций": "bank → all preferred holders"}
@@ -105,6 +107,13 @@ English version: [HALYK_CAPITAL_HISTORY_EN.md](HALYK_CAPITAL_HISTORY_EN.md). Р�
 - **В тексте нет:** {', '.join(d['not_in_text'])}.
 - **Связанные акты:** {'; '.join(d['related'])}.
 - {d['note']}
+
+### Ранняя история: от отделения Сбербанка к приватизации
+| Дата | Что | Источник | Вид |
+|---|---|---|---|
+{chr(10).join(f"| {x['date']} | {x['what']} | {ev(x['source'])} | {x['type']} |" for x in D['early_history'])}
+
+Воспоминания бывших руководителей банка (класс D) записаны отдельно и не заменяют документы. Аналитик биржи в 2001 году писал, что цена аукциона (≈337 ₸ за акцию) почти втрое выше цен, по которым частные покупатели приобретали акции раньше (100–120 ₸); это наблюдение, а не вывод о нарушении.
 
 ## 2. Операции с акциями: кто продал, кто купил, на чьи деньги
 
@@ -278,6 +287,14 @@ Russian version (primary, with full tables): [HALYK_CAPITAL_HISTORY.md](HALYK_CA
 - Stage 1: open joint-stock company; capitalisation of pre-1998 profit (KZT 1,010.7m); new issue of KZT 1,311.9m par, of which KZT 301.2m par sold to a domestic investor by tender; about 10% of the state stake sold on the exchange.
 - Stage 2: a new issue in 2000, preferably as one block to one investor; the remaining state stake sold in 2000–2001 on domestic and international markets, the method chosen to maximise proceeds.
 - Not in the text: composition of the tender commission, valuation method, buyer conditions beyond the tender, any pension-fund role.
+
+### Early history
+- 1994 (memoir of the 1994–1997 CEO, grade D): about 4,000 branches; KZT 5m on the correspondent account against assets of nearly KZT 8bn; about 60% of loans non-performing.
+- 4 July 1995, Cabinet Decree No. 916 (grade B): the government owns all shares; premises transferred to the bank with revaluation as a state contribution to charter capital; KZT 450m of provisions approved for doubtful 1992–1994 loans.
+- 1 December 1999: a closed tender sold 16.7% to the Asia-Invest consortium; before it the state held 80%, depositors 10%, Delta LLP 10%.
+- 20 November 2001: the 33.33% block (18,075,334 shares) sold at auction for $41m, ~KZT 337 per share, while earlier private buyers had paid KZT 100–120 (exchange analyst, grade C). Starting prices reported for the 2001 rounds differ (KZT 2.12bn; ~$17.5m; $35m) — kept as a conflict.
+- January 2002: the consortium resold the block to Agys, Dakot, Karat 24 and Tara-Invest (equal shares) and ATFB (0.4%); the stated reason was the bank's plan to raise KZT 3.5bn of capital in 2002. The resale price is not stated in any document; a 2023 memoir of the 2000–2002 CEO says "at the same price".
+- 2011–2012: related-party deals are for the board of directors (5 of 7 independent in 2011); no board decision on the option purchases was found. The 2012 press release states the preferred-share option ran until 2014.
 
 ## 2. Share transactions: seller, buyer, source of money
 

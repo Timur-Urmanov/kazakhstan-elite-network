@@ -18,6 +18,8 @@
 | Банк ЦентрКредит | 2009-08-07 | объявленное намерение |  | Kookmin Bank | 41 | — | [Investing.com по Reuters](https://investing.com/news/equities-news/interview-s.korea's-kookmin-cuts-planned-kazakh-bank-stake-77402) |
 | Банк ЦентрКредит | 2009-09-28 | объявленное намерение |  | IFC | — | — | [IFC](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=25540) |
 | Народный банк | 1993 | создание | Сбербанк СССР | Государство | 100 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 1994 | снимок долей |  | Народный банк (состояние) | — | — | [Kapital.kz](https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html) |
+| Народный банк | 1995-07-04 | объявленное намерение |  | Народный банк — государственное акционерное общество | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P950000916_) |
 | Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001051_) |
 | Народный банк | 1998 | допэмиссия |  | покупатели не названы | 20 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1998 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P980000559_) |
@@ -27,22 +29,28 @@
 | Народный банк | 1999 | допэмиссия |  | закрытое размещение, покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 1999-11 | снимок долей |  | Государство | 66,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-12 | покупка доли | Государство | Asia Invest, Комирбанк и АТФ Банк | 16,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 1999-12-01 | покупка доли | Государство | консорциум «Азия-Инвест» | 16,7 | — | [KASE / ИРБИС](https://kase.kz/en/news/show/121137) |
 | Народный банк | 2000 | допэмиссия |  | закрытое размещение «среди акционеров» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 2000-11 | допэмиссия |  | покупатели не названы | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2000-11 | допэмиссия |  | узкий круг инвесторов, частное размещение | — | — | [KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко](https://kase.kz/en/information/news/show/129842/) |
 | Народный банк | 2001-04 | снимок долей |  | компании-заёмщики Казкоммерцбанка, имена не названы | 32 | — | [KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко](https://kase.kz/en/information/news/show/129842/) |
+| Народный банк | 2001-06 | объявленное намерение |  | тендер на 33% плюс одну акцию | — | — | [Караван / Kz-today](https://www.caravan.kz/?p=167014) |
 | Народный банк | 2001-11 | покупка доли | Государство | Мангистаумунайгаз, Mercury, Raimbek Bottlers, Рахимжан, Алтын Тараз | 33,33 | 41 | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-11-16 | снимок долей |  | заёмщики Казкоммерцбанка | 32 | — | [KASE / ИРБИС по Reuters](https://kase.kz/en/information/news/show/133746/) |
 | Народный банк | 2001-11-20 | покупка доли | Государство | консорциум с Мангистаумунайгазом | 33,33 | 41 | [Reuters по пресс-релизу Минфина, на сайте KASE](https://kase.kz/en/information/news/show/133807/) |
+| Народный банк | 2001-11-20 | покупка доли | Государство | консорциум с Мангистаумунайгазом | 33,33 | 41 | [KASE / ИРБИС](https://kase.kz/en/news/show/133856) |
 | Народный банк | 2001-12 | покупка доли | консорциум | группа компаний, в том числе Agys Ltd. и АТФ Банк | 33,33 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | Дакот, Карат 24, Аргыс Лтд | 23,3 | — | [KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001](https://kase.kz/en/information/news/show/134480/) |
 | Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа во главе с Алматинским торговым банком (АТФ): АТФ, зерновая «Агыс», Дакот, Карат 24, Тара-Инвест | 33,33 | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
+| Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа компаний с участием АТФБанка | — | — | [Kapital.kz](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) |
 | Народный банк | 2002 | снимок долей |  | Холдинговая группа «Алмекс» | 41,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2002 | допэмиссия |  | национальные компании и пенсионный фонд банка (держатели на 2004 год) | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
 | Народный банк | 2002 | допэмиссия |  | «Алмэкс» 13 020 620 и АТФ Банк 6 979 380 простых акций седьмой эмиссии | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) |
 | Народный банк | 2002 | покупка доли | не названы | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) |
 | Народный банк | 2002-01 | снимок долей |  | Дельта 15,94%; Корпорация «Азия-Инвест» 13,28%; Фирма Алмэкс 9,96%; Агыс ЛТД (Астана) 9,50%; Карат-24 6,92%; DAKOT 6,92% | 62,52 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
+| Народный банк | 2002-01-04 | объявленное намерение |  | новое руководство банка | — | — | [KASE](https://kase.kz/ru/information/news/show/99545) |
+| Народный банк | 2002-01-10 | покупка доли | консорциум с Мангистаумунайгазом | Agys, Dakot, Karat 24, Tara-Invest, АТФБ | — | — | [KASE / Kazakhstan today](https://kase.kz/en/news/show/134653/) |
 | Народный банк | 2002-01-29 | снимок долей |  | владельцы 97,31% голосующих акций на собрании | — | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2002-09 | допэмиссия |  | покупатели новых акций, в проспекте — «Алмекс» | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf) |
 | Народный банк | 2003 | покупка доли | Дельта | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
@@ -68,6 +76,7 @@
 | Народный банк | 2011-03-10 | объявленное намерение | Самрук-Казына | Народный банк и «Алмэкс» | — | — | [Trend](https://www.trend.az/business/economy/1843050.html) |
 | Народный банк | 2011-03-10 | объявленное намерение | «Алмэкс» | Народный банк | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html) |
 | Народный банк | 2011-03-28 | договор отменён |  | «Алмэкс» | 69,3 | — | [Institutional Investor по Reuters](https://www.institutionalinvestor.com/article/2bsz1tmje9tfrj5ec4t1c/innovation/halyk-to-buy-back-226m-state-stake) |
+| Народный банк | 2011-03-28 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkp_2011_rus.pdf) |
 | Народный банк | 2011-03-30 | покупка доли | Самрук-Казына | Народный банк и «Алмэкс» | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/HSBK/completion-of-exercise-of-the-call-option-cy9md8jvn3xnq02.html) |
 | Народный банк | 2011-04-08 | покупка доли | Самрук-Казына | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1133062/) |
 | Народный банк | 2011-04-12 | объявленное намерение |  | Т. Кулибаев — председатель правления «Самрук-Казыны» | — | — | [Tengrinews](https://en.tengrinews.kz/news/825/) |
@@ -76,9 +85,12 @@
 | Народный банк | 2012-04-19 | соглашение о вложениях |  | собрание акционеров | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbk_resh_190412_.pdf) |
 | Народный банк | 2012-05 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк](https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2012.pdf) |
 | Народный банк | 2012-05-22 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1167425/) |
+| Народный банк | 2012-06-29 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbk_reliz_290612.pdf) |
 | Народный банк | 2012-07 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1169871/) |
 | Народный банк | 2012-07-05 | покупка доли | Самрук-Казына | Народный банк | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/HSBK/buy-back-of-preferred-shares-from-samruk-kazyna-utkeb9x78od3abn.html) |
 | Народный банк | 2012-09-30 | снимок долей |  | собственные акции банка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf) |
+| Народный банк | 2012-12-06 | соглашение о вложениях |  | совет директоров | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkp_2012_rus.pdf) |
+| Народный банк | 2013 | снимок долей |  | держатели привилегированных акций | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_eng.pdf) |
 | Народный банк | 2014-04-28 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf) |
 | Народный банк | 2015-06-09 | покупка доли | держатели привилегированных акций | Народный банк | — | — | [Народный банк / Лондонская биржа](https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html) |
 | Казкоммерцбанк | 1990-07-12 | создание |  | «Медеу банк» | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |

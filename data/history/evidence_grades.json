@@ -188,6 +188,20 @@
   "IFC09B": "B",
   "REU09B": "C",
   "MIGA09": "B",
-  "MDY10": "C"
+  "MDY10": "C",
+  "P916": "B",
+  "KAK23": "D",
+  "SAI23": "D",
+  "KASE121137": "C",
+  "KASE121263": "C",
+  "CAR01A": "C",
+  "CAR01B": "C",
+  "KASE133856": "C",
+  "KASE134653": "C",
+  "KASE99545": "C",
+  "HALAR11R": "A",
+  "HALAR12R": "A",
+  "HALPR120629": "A",
+  "HAL13FS": "A"
  }
 }

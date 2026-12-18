@@ -5,7 +5,7 @@ Fourth pass, 18 December 2026. Preliminary; open to independent review. Every li
 Russian version (primary, with full tables): [HALYK_CAPITAL_HISTORY.md](HALYK_CAPITAL_HISTORY.md). Data: `data/history/halyk_state_relations.json`, `capital_flow_graph.json`, `counterfactuals.json`, `bank_mechanism_matrix.json`.
 
 ## Key findings
-1. **The state got its money back with a return.** Samruk-Kazyna invested KZT 60,000m in shares and by 2014 received KZT 68,296m back (fact, sum of payments, excluding dividends); it retains 100 preferred shares. Calculated dividends add KZT 7,661m. On common shares the gain was KZT 5,898m, about 10.36% a year (calculation). Euromoney reported 15.75% a year; the gap is unexplained. If Troika Dialog's estimate (buy-back price 66% below market) is right, a market sale would have yielded more — a counterfactual, section 7.
+1. **The state got its money back with a return.** Samruk-Kazyna invested KZT 60,000m in shares and by 2014 received KZT 68,296m back (fact, sum of payments, excluding dividends); it retains 100 preferred shares. Calculated dividends add KZT 7,731m. On common shares the gain was KZT 5,898m, about 10.36% a year (calculation). Euromoney reported 15.75% a year; the gap is unexplained. If Troika Dialog's estimate (buy-back price 66% below market) is right, a market sale would have yielded more — a counterfactual, section 7.
 2. **The options belonged to the controlling shareholder, not to the bank.** Almex received them in January and April 2009 and sold them to the bank in 2011 and 2012 for KZT 12,867m and 7,114m — KZT 19,981m in total (fact). Whether Almex paid the state a premium is not stated in any document read.
 3. **Net cash, documented items only:** state +8,296, bank -22,436, Almex +14,140 KZT m (calculation). The bank paid out more than it received, but bought back its own shares below market — a gain to remaining shareholders, not a cash flow.
 4. **The gross KZT 154bn is not state spending.** It is the volume of loans the bank disbursed under programmes in 2009. The KZT 60bn deposit was repaid early in June 2010. Its rate is not disclosed, so the deposit subsidy is shown as a grid, not a number.
@@ -18,16 +18,25 @@ Russian version (primary, with full tables): [HALYK_CAPITAL_HISTORY.md](HALYK_CA
 - Stage 2: a new issue in 2000, preferably as one block to one investor; the remaining state stake sold in 2000–2001 on domestic and international markets, the method chosen to maximise proceeds.
 - Not in the text: composition of the tender commission, valuation method, buyer conditions beyond the tender, any pension-fund role.
 
+### Early history
+- 1994 (memoir of the 1994–1997 CEO, grade D): about 4,000 branches; KZT 5m on the correspondent account against assets of nearly KZT 8bn; about 60% of loans non-performing.
+- 4 July 1995, Cabinet Decree No. 916 (grade B): the government owns all shares; premises transferred to the bank with revaluation as a state contribution to charter capital; KZT 450m of provisions approved for doubtful 1992–1994 loans.
+- 1 December 1999: a closed tender sold 16.7% to the Asia-Invest consortium; before it the state held 80%, depositors 10%, Delta LLP 10%.
+- 20 November 2001: the 33.33% block (18,075,334 shares) sold at auction for $41m, ~KZT 337 per share, while earlier private buyers had paid KZT 100–120 (exchange analyst, grade C). Starting prices reported for the 2001 rounds differ (KZT 2.12bn; ~$17.5m; $35m) — kept as a conflict.
+- January 2002: the consortium resold the block to Agys, Dakot, Karat 24 and Tara-Invest (equal shares) and ATFB (0.4%); the stated reason was the bank's plan to raise KZT 3.5bn of capital in 2002. The resale price is not stated in any document; a 2023 memoir of the 2000–2002 CEO says "at the same price".
+- 2011–2012: related-party deals are for the board of directors (5 of 7 independent in 2011); no board decision on the option purchases was found. The 2012 press release states the preferred-share option ran until 2014.
+
 ## 2. Share transactions: seller, buyer, source of money
 
 | Date | Seller | Buyer | Source of money | Amount | Ultimate beneficiary | Source | Type |
 |---|---|---|---|---|---|---|---|
 | 1993 | USSR Sberbank (Kazakh branch) | state | — | — | state | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) (A) | fact |
 | 1998-07-06 | — | privatisation stages (Decree No. 644) | — | — | state keeps control | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1009957) (B) | fact |
-| 1999-12 | state | Asia Invest, Komirbank, ATF Bank (16.7%) | not established | not stated | not established | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) (A) | fact |
+| 1995-07-04 | — | state as sole shareholder; premises transferred to the bank as a contribution to charter capital | state (revaluation of premises, 1994 profit) | +KZT 99m to charter capital | state | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P950000916_) (B) | fact |
+| 1999-12-01 | state (16.7%, closed tender) | Asia-Invest consortium: Komirbank, Almaty Commercial Bank, Asia-Invest | not established | not stated; par KZT 100 | not established; before the tender Delta LLP held 10%, depositors 10% | [KASE / ИРБИС](https://kase.kz/en/news/show/121137) (C) | report |
 | 2000-11 | bank (new shares, private placement) | a narrow circle of investors | per the National Bank: Kazkommertsbank loans secured on these shares | not stated | not established | [KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко](https://kase.kz/en/information/news/show/129842/) (B) | regulator's statement |
 | 2001-11-20 | state (33.33%) | consortium including Mangistaumunaigas | not established | $41m per the 2006 prospectus | not established | [Reuters по пресс-релизу Минфина, на сайте KASE](https://kase.kz/en/information/news/show/133807/) (B) | fact |
-| 2001-12 | consortium | Dakot, Karat 24, Argys (23.3%) and others | not established | not stated | not established | [KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001](https://kase.kz/en/information/news/show/134480/) (C) | report |
+| 2001-12/2002-01 | consortium | Agys, Dakot, Karat 24, Tara-Invest equally; ATFB 0.4% | not established | not stated in documents; a 2023 memoir says 'at the same price' | not established | [KASE / Kazakhstan today](https://kase.kz/en/news/show/134653/) (C) | report; reason as stated by the acting CEO |
 | 2001-12 | secondary market | Almex (9.96%) | not established | not stated | Almex; its owners are not named in the 2001 documents read | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) (A) | fact |
 | 2002 | bank and secondary market | Almex: 13.02m new and ~12.46m existing shares | not established | KZT 1,302m for new shares (par); secondary — not stated | Almex | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) (A) | fact |
 | 2002 | bank | the bank's own pension fund: 16.5m preferred shares | pension savings of the subsidiary fund's members | KZT 1,650m (par) | fund members (economically); control — the bank | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) (A) | fact |
@@ -77,6 +86,7 @@ Flows (money moving on a date) and balances (amount on the balance sheet on a da
 | `G31` | SME funding | flow | state → bank | 11,700 | 2009-02-25 | Damu deposit of 25.02.2009 (subsequent event in the 2008 statements); same money as balance G07 | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf) (A) |
 | `G32` | share buy-backs | flow | bank → state | 1,248 | 2014-04-28 | bank buys back the remaining 6,232,399 Samruk preferred shares at KZT 200.28; 100 shares remain with Samruk | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf) (A) |
 | `G33` | mortgage programmes | flow | state → bank | 24,000 | 2009-06-24 | mortgage refinancing programme: Halyk's line in the fund's table shows 24,000 and 20,500 (column labels not read) | [KASE / ИРБИС](https://kase.kz/en/news/show/1077218) (C) |
+| `G34` | dividends | flow | bank → state | 70 | 2013 | preferred dividend KZT 11.20 for 2012 × the 6,232,499 shares left with Samruk (calculation) | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_eng.pdf) (A) |
 
 ## 4. The bank before and after support
 End-2008 (from comparative columns of the 2009 statements): Tier 1 9.9%, total capital 13.4%, impairment allowance 8.83% of gross loans, cash KZT 161,088m. End-2009: Tier 1 16.9%, total 20.6%, allowance 15.45%, loans 90+ days overdue 16.7% (1 Jan 2010).
@@ -92,7 +102,7 @@ End-2008 (from comparative columns of the 2009 statements): Tier 1 9.9%, total c
 **Exit prices.** Samruk bought preferred shares at KZT 168.4 (2009) and sold them to the bank at 179.94–180.21 (2012) and 200.28 (2014); the bank offered other preferred holders 140–145 (Nov 2011) and bought from them at 140 (2015). On preferred shares the state exited above the price offered to others; on common shares (126.8) below the market estimate. A single verdict that "the state sold cheaply" does not fit both deals.
 
 ## 6. Economic cost of support (calculation)
-Common-share IRR to the state: 10.36%. Preferred, excluding dividends: 2.11%; with dividends calculated from the per-share rates in note 22 (KZT 11.52, 14.08, 13.44; payment dates assumed 1 June) and the remaining 6.23m shares at KZT 180.21: 9.46% — consistent with the contractual 9.5%. This supports the dividend calculation but does not prove the payments. Calculated dividends to Samruk 2010–2012: KZT 7,661m (not included in net cash above).
+Common-share IRR to the state: 10.36%. Preferred, excluding dividends: 2.11%; with dividends calculated from the per-share rates in note 22 (KZT 11.52, 14.08, 13.44; payment dates assumed 1 June) and the remaining 6.23m shares at KZT 180.21: 9.51% — consistent with the contractual 9.5%. This supports the dividend calculation but does not prove the payments. Calculated dividends to Samruk 2010–2012: KZT 7,731m (not included in net cash above).
 
 | Opportunity cost | NPV common, KZT m | NPV preferred excl. dividends, KZT m |
 |---|---|---|
