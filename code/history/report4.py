@@ -293,7 +293,10 @@ Russian version (primary, with full tables): [HALYK_CAPITAL_HISTORY.md](HALYK_CA
 - 4 July 1995, Cabinet Decree No. 916 (grade B): the government owns all shares; premises transferred to the bank with revaluation as a state contribution to charter capital; KZT 450m of provisions approved for doubtful 1992–1994 loans.
 - 1 December 1999: a closed tender sold 16.7% to the Asia-Invest consortium; before it the state held 80%, depositors 10%, Delta LLP 10%.
 - 20 November 2001: the 33.33% block (18,075,334 shares) sold at auction for $41m, ~KZT 337 per share, while earlier private buyers had paid KZT 100–120 (exchange analyst, grade C). Starting prices reported for the 2001 rounds differ (KZT 2.12bn; ~$17.5m; $35m) — kept as a conflict.
+- November 2001: an exchange review attributes a drop in the currency market to banks' money being diverted to the auction (which banks and how much is not stated).
+- 1 January 2002 (share prospectus, grade A): a director of Delta LLP sat on the bank's board, and a deputy chairman's biography lists work as a financial expert at Almex. These are governance links, not proof of a common owner; the owners of the LLPs are not disclosed.
 - January 2002: the consortium resold the block to Agys, Dakot, Karat 24 and Tara-Invest (equal shares) and ATFB (0.4%); the stated reason was the bank's plan to raise KZT 3.5bn of capital in 2002. The resale price is not stated in any document; a 2023 memoir of the 2000–2002 CEO says "at the same price".
+- End-2003 (grade A): loans to related parties fell to KZT 1,841m from KZT 14,774m a year earlier; Almex held 43.71%. The 2004 statements give KZT 4,622m for end-2003 on a basis including KazMunayGas — kept as a conflict.
 - 2011–2012: related-party deals are for the board of directors (5 of 7 independent in 2011); no board decision on the option purchases was found. The 2012 press release states the preferred-share option ran until 2014.
 
 ## 2. Share transactions: seller, buyer, source of money

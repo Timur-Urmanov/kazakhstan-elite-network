@@ -1659,5 +1659,38 @@
   "source": "KASE121137",
   "evidence": "C",
   "note": "до тендера 1999 года; вкладчики — 10%, государство — 80%"
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-12-31",
+  "holder": "«Алмэкс»",
+  "share": 43.71,
+  "form": "прямое владение",
+  "category": "записанное владение",
+  "source": "HAL03FS",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-12-31",
+  "holder": "ТОО «Дельта»",
+  "share": 9.66,
+  "form": "прямое владение",
+  "category": "записанное владение",
+  "source": "HAL03FS",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-12-31",
+  "holder": "Корпорация «Азия-Инвест»",
+  "share": 9.72,
+  "form": "прямое владение",
+  "category": "записанное владение",
+  "source": "HAL03FS",
+  "evidence": "A",
+  "note": null
  }
 ]

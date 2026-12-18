@@ -1455,7 +1455,11 @@
    "H288",
    "H289",
    "H290",
-   "H291"
+   "H291",
+   "H292",
+   "H293",
+   "H294",
+   "H295"
   ],
   "snapshots": [
    "S32",
@@ -1475,6 +1479,8 @@
    "CCG99",
    "HAL02",
    "HAL02P",
+   "HAL02P6",
+   "HAL03FS",
    "HAL04E",
    "HAL04M",
    "HAL05P",
@@ -1508,6 +1514,8 @@
    "KASE133856",
    "KASE134653",
    "KASE99545",
+   "KWR011129",
+   "KWR020425",
    "MAR01",
    "MOF01",
    "P1051",
@@ -1526,7 +1534,7 @@
    "TNG11",
    "TRD11"
   ],
-  "independent_sources": 54,
+  "independent_sources": 58,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

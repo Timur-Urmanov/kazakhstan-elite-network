@@ -2246,6 +2246,50 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_eng.pdf",
    "locator": "прим. 22",
    "depends_on": []
+  },
+  {
+   "id": "HAL02P6",
+   "title": "Проспект шестого выпуска акций (привилегированных) Народного банка, 2002",
+   "publisher": "Народный банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf9p6_2002.pdf",
+   "locator": "акционеры на 01.01.2002; дочерние организации; условия выпуска; органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "KWR011129",
+   "title": "Неделя биржевого фондового рынка Казахстана, 29.11–05.12.2001",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-12",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2001/nbfr11291205.pdf",
+   "locator": "раздел о валютном рынке и репо",
+   "depends_on": []
+  },
+  {
+   "id": "KWR020425",
+   "title": "Неделя биржевого фондового рынка Казахстана, 25.04–01.05.2002",
+   "publisher": "KASE / ИРБИС",
+   "published": "2002-05",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2002/nbfr04250501.pdf",
+   "locator": "первичный рынок: размещение HSBKp 26.04.2002",
+   "depends_on": []
+  },
+  {
+   "id": "HAL03FS",
+   "title": "Consolidated financial statements of Halyk Bank, 2003 and 2002",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf",
+   "locator": "прим. 1 и 25",
+   "depends_on": []
   }
  ],
  "upstream": {
