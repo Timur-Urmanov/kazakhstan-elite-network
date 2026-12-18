@@ -71,6 +71,16 @@
   "WTEM": "D",
   "HAL02": "A",
   "KKB02": "A",
-  "QAZP": "D"
+  "QAZP": "D",
+  "HAL02P": "A",
+  "HAL04B": "A",
+  "HAL04M": "A",
+  "HAL05P": "A",
+  "KZIS04": "A",
+  "ATF03": "A",
+  "ATF07": "A",
+  "KAZB": "D",
+  "WHAL": "D",
+  "CONT": "D"
  }
 }

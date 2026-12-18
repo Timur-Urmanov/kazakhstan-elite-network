@@ -6,7 +6,7 @@ from data import *
 import finance as FN, banks3 as B3
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
-FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3)
+FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
 for _h, _f in B3.FIX3.items(): FN.FIX.setdefault(_h, {}).update(_f)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"
 V = lambda n: json.loads((R/f"data/elite/{n}.json").read_text(encoding="utf-8"))

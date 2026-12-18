@@ -799,6 +799,122 @@
    "depends_on": [
     "QAZPUP"
    ]
+  },
+  {
+   "id": "HAL02P",
+   "title": "Проспект шестой эмиссии акций Народного банка (привилегированные, 18 млн штук)",
+   "publisher": "Народный банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf",
+   "locator": "с. 1–6: акционеры от 5%, правление, совет директоров; прочитано по страницам",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04B",
+   "title": "Проспект облигационной программы Народного банка на 35 млрд ₸",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2004_01.pdf",
+   "locator": "акционеры на 01.03.2004; совет директоров",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04M",
+   "title": "Инвестиционный меморандум Народного банка",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf",
+   "locator": "сделки со связанными сторонами; акционеры на 01.04.2004; история",
+   "depends_on": []
+  },
+  {
+   "id": "HAL05P",
+   "title": "Проспект выпуска акций Народного банка",
+   "publisher": "Народный банк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf",
+   "locator": "список акционеров от 5%",
+   "depends_on": []
+  },
+  {
+   "id": "KZIS04",
+   "title": "Проспект эмиссии акций «Казахинстраха»",
+   "publisher": "Казахинстрах / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf",
+   "locator": "аффилированные лица",
+   "depends_on": []
+  },
+  {
+   "id": "ATF03",
+   "title": "Пояснительная записка к консолидированной отчётности АТФ Банка за 2003 год",
+   "publisher": "АТФ Банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf",
+   "locator": "инвестиции; кредиты связанным сторонам",
+   "depends_on": []
+  },
+  {
+   "id": "ATF07",
+   "title": "Инвестиционный меморандум АТФ Банка",
+   "publisher": "АТФ Банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf",
+   "locator": "история; акционеры на 01.01.2007",
+   "depends_on": []
+  },
+  {
+   "id": "KAZB",
+   "title": "История АО «АТФБанк»",
+   "publisher": "kaz-bank.kz",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://kaz-bank.kz/iatf.php",
+   "locator": "хронология",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WHAL",
+   "title": "Народный банк Казахстана",
+   "publisher": "Академик, копия Википедии",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://dic.academic.ru/dic.nsf/ruwiki/193470",
+   "locator": "Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "CONT",
+   "title": "Развитие финансово-промышленной ассоциации (со ссылкой на Д. Ашимбаева, «Континент»)",
+   "publisher": "bizzteams.ru",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://bizzteams.ru/25702-razvitie-finansovo-promyshlennoj-associacii.html",
+   "locator": "о Народном банке",
+   "depends_on": [
+    "CONTUP"
+   ]
   }
  ],
  "upstream": {
@@ -823,7 +939,8 @@
   "MOFPR": "пресс-релиз Минфина",
   "HALDOC": "документы акционеров Народного банка",
   "ENRCISS": "материалы ENRC и ERG",
-  "QAZPUP": "qazpolit.net, первоисточник не указан"
+  "QAZPUP": "qazpolit.net, первоисточник не указан",
+  "CONTUP": "журнал «Континент», статья Д. Ашимбаева, дата не установлена"
  },
  "links": [
   {
@@ -1015,6 +1132,21 @@
    "source": "QAZP",
    "depends_on": "QAZPUP",
    "basis": "сайт, критикующий М. Аблязова; первоисточник не назван"
+  },
+  {
+   "source": "KAZB",
+   "depends_on": "WIKI",
+   "basis": "справочный сайт"
+  },
+  {
+   "source": "WHAL",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
+  },
+  {
+   "source": "CONT",
+   "depends_on": "CONTUP",
+   "basis": "перепечатка журнальной статьи"
   }
  ]
 }

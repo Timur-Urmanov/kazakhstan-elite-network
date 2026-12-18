@@ -132,7 +132,7 @@
  {
   "bank": "halyk",
   "date": "2001-12",
-  "holder": "Холдинговая группа «Алмекс»",
+  "holder": "«Алмэкс»",
   "share": 9.96,
   "form": "прямое владение",
   "source": "HAL06",
@@ -142,7 +142,7 @@
  {
   "bank": "halyk",
   "date": "2002",
-  "holder": "Холдинговая группа «Алмекс»",
+  "holder": "«Алмэкс»",
   "share": 41.7,
   "form": "прямое владение",
   "source": "HAL06",
@@ -152,7 +152,7 @@
  {
   "bank": "halyk",
   "date": "2004-08",
-  "holder": "Холдинговая группа «Алмекс»",
+  "holder": "«Алмэкс»",
   "share": 77.6,
   "form": "прямое владение",
   "source": "HAL06",
@@ -162,7 +162,7 @@
  {
   "bank": "halyk",
   "date": "2004-09",
-  "holder": "Холдинговая группа «Алмекс»",
+  "holder": "«Алмэкс»",
   "share": 80.9,
   "form": "прямое владение",
   "source": "HAL06",
@@ -172,7 +172,7 @@
  {
   "bank": "halyk",
   "date": "2006-03",
-  "holder": "Холдинговая группа «Алмекс»",
+  "holder": "«Алмэкс»",
   "share": 82.13,
   "form": "прямое владение",
   "source": "HAL06",
@@ -387,6 +387,206 @@
   "form": "прямое владение",
   "source": "KUR23",
   "evidence": "D",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2000",
+  "holder": "Дельта",
+  "share": 25,
+  "form": "прямое владение",
+  "source": "CONT",
+  "evidence": "D",
+  "note": "по перепечатке статьи; в проспекте 2006 года Дельта среди покупателей не названа"
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "Дельта",
+  "share": 15.94,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": "директор с октября 1999 года — член совета директоров банка"
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "Корпорация «Азия-Инвест»",
+  "share": 13.28,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": "тот же юридический адрес, что у «Алмэкса»"
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "«Алмэкс»",
+  "share": 9.96,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "Агыс ЛТД",
+  "share": 9.5,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": "Астана"
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "Карат-24",
+  "share": 6.92,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01",
+  "holder": "DAKOT",
+  "share": 6.92,
+  "form": "прямое владение",
+  "source": "HAL02P",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-06-26",
+  "holder": "«Алмэкс»",
+  "share": 25.16,
+  "form": "прямое владение",
+  "source": "WHAL",
+  "evidence": "D",
+  "note": "энциклопедия"
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-12-31",
+  "holder": "АТФ Банк",
+  "share": null,
+  "form": "прямое владение",
+  "source": "ATF03",
+  "evidence": "A",
+  "note": "пакет на 415,7 млн ₸ переведён в «имеющиеся для продажи»; доля не названа"
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-04-01",
+  "holder": "«Алмэкс»",
+  "share": 32.77,
+  "form": "прямое владение",
+  "source": "HAL04M",
+  "evidence": "A",
+  "note": "43,71% голосующих акций"
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-04-01",
+  "holder": "НПФ Народного банка",
+  "share": 18.96,
+  "form": "контроль через связанное лицо",
+  "source": "HAL04M",
+  "evidence": "A",
+  "note": "пенсионный фонд — дочерняя компания самого банка"
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-04-01",
+  "holder": "Корпорация «Азия-Инвест»",
+  "share": 7.29,
+  "form": "прямое владение",
+  "source": "HAL04M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-04-01",
+  "holder": "Дельта",
+  "share": 7.24,
+  "form": "прямое владение",
+  "source": "HAL04M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-04-01",
+  "holder": "Агыс",
+  "share": 5.21,
+  "form": "прямое владение",
+  "source": "HAL04M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2005",
+  "holder": "«Алмэкс»",
+  "share": 63.03,
+  "form": "прямое владение",
+  "source": "HAL05P",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "atf",
+  "date": "2007-01-01",
+  "holder": "Bank of New York",
+  "share": 14.83,
+  "form": "номинальное держание",
+  "source": "ATF07",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "atf",
+  "date": "2007-01-01",
+  "holder": "Б. Утемуратов",
+  "share": 13.69,
+  "form": "прямое владение",
+  "source": "ATF07",
+  "evidence": "A",
+  "note": "часть акций в доверительном управлении"
+ },
+ {
+  "bank": "atf",
+  "date": "2007-01-01",
+  "holder": "АктауСтройИнвест",
+  "share": 12.5,
+  "form": "прямое владение",
+  "source": "ATF07",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "atf",
+  "date": "2007-01-01",
+  "holder": "два физлица",
+  "share": 19.21,
+  "form": "прямое владение",
+  "source": "ATF07",
+  "evidence": "A",
+  "note": "9,609% и 9,598%"
+ },
+ {
+  "bank": "atf",
+  "date": "2007-01-01",
+  "holder": "Verny Investments Holding",
+  "share": 5.14,
+  "form": "прямое владение",
+  "source": "ATF07",
+  "evidence": "A",
   "note": null
  }
 ]

@@ -31,10 +31,14 @@
 | Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа во главе с Алматинским торговым банком (АТФ): АТФ, зерновая «Агыс», Дакот, Карат 24, Тара-Инвест | 33,33 | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2002 | снимок долей |  | Холдинговая группа «Алмекс» | 41,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2002-01 | снимок долей |  | Дельта 15,94%; Корпорация «Азия-Инвест» 13,28%; Фирма Алмэкс 9,96%; Агыс ЛТД (Астана) 9,50%; Карат-24 6,92%; DAKOT 6,92% | 62,52 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 2002-01-29 | снимок долей |  | владельцы 97,31% голосующих акций на собрании | — | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2002-09 | допэмиссия |  | покупатели новых акций, в проспекте — «Алмекс» | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf) |
+| Народный банк | 2003-04-29 | допэмиссия |  | Фирма Алмэкс | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
+| Народный банк | 2004-04-01 | снимок долей |  | Фирма Алмэкс 32,77% (43,71% голосующих); НПФ Народного банка 18,96%; Азия-Инвест 7,29%; Дельта 7,24%; Агыс 5,21% | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2004-08 | снимок долей |  | Холдинговая группа «Алмекс» | 77,6 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2004-09 | допэмиссия |  | Холдинговая группа «Алмекс» | 80,9 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2005 | снимок долей |  | Фирма Алмэкс | 63,03 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-12 | покупка доли | Холдинговая группа «Алмекс» | держатели депозитарных расписок | 20 | — | [bne IntelliNews](https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne) |
 | Казкоммерцбанк | 1990-07-12 | создание |  | «Медеу банк» | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |

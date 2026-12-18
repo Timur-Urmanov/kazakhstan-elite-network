@@ -320,6 +320,38 @@
    "source": "HAL02",
    "evidence": "A",
    "evidence_note": "примечание 9; получатели не названы"
+  },
+  {
+   "id": "K21",
+   "lender": "Фирма Алмэкс",
+   "borrower": "Народный банк",
+   "amount": null,
+   "currency": "KZT",
+   "event_date": "2003-04-29",
+   "purpose": "13 020 620 акций седьмой эмиссии",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": "цена не указана",
+   "money_type": "источник не установлен",
+   "source": "HAL04M",
+   "evidence": "A",
+   "evidence_note": "сделка со связанной стороной, одобрена собранием"
+  },
+  {
+   "id": "K22",
+   "lender": "АТФ Банк",
+   "borrower": "связанные стороны, не названы",
+   "amount": 632.1,
+   "currency": "KZT",
+   "event_date": "2003",
+   "purpose": "кредиты, выданные за год",
+   "collateral": null,
+   "asset": "atf",
+   "repayment": "остаток на конец года не приведён",
+   "money_type": "заём",
+   "source": "ATF03",
+   "evidence": "A",
+   "evidence_note": "пояснительная записка"
   }
  ],
  "balance_turanalem": [

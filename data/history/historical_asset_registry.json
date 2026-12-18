@@ -1352,7 +1352,11 @@
    "H150",
    "H151",
    "H165",
-   "H166"
+   "H166",
+   "H169",
+   "H170",
+   "H171",
+   "H172"
   ],
   "snapshots": [
    "S32",
@@ -1370,6 +1374,9 @@
    "BNE06",
    "CCG99",
    "HAL02",
+   "HAL02P",
+   "HAL04M",
+   "HAL05P",
    "HAL06",
    "IRB01",
    "KAB01",
@@ -1377,7 +1384,7 @@
    "MOF01",
    "REU02"
   ],
-  "independent_sources": 8,
+  "independent_sources": 11,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1499,14 +1506,19 @@
   "original_owner": "Государство",
   "claims": [
    "H137",
-   "H138"
+   "H138",
+   "H173",
+   "H174",
+   "H175"
   ],
   "snapshots": [],
   "sources": [
+   "ATF07",
    "FKZ12",
+   "KAZB",
    "WATF"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
