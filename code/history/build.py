@@ -99,7 +99,7 @@ def bank3(Q):
     nodes = sorted({x["holder"] for x in col} | {x["asset"] for x in col} | {x["lender"] for x in cf} | {x["borrower"] for x in cf})
     net = dict(note="Формы контроля не приравниваются друг к другу. Суммы — только задокументированные.", control_forms=forms, edges=[dict(source=x["holder"], target=x["asset"], layer="контроль", form=x["form"], date=x["date"], doc=x["source"]) for x in col] + [dict(source=x["lender"], target=x["borrower"], layer="деньги", form=x["money_type"], amount=x["amount"], currency=x["currency"], date=x["event_date"], doc=x["source"]) for x in cf] + [dict(source=x["holder"], target=x["bank"], layer="акционер", form=x["form"], share=x["share"], date=x["date"], doc=x["source"]) for x in sh], nodes=nodes)
     bta = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_BTA]
-    hal = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_HAL] + [dict(date=d, item="кредиты связанным сторонам", value=v/1000, unit="млрд ₸", kind="факт: " + n, source=s) for d, v, s, n in B3.RPL]
+    hal = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_HAL] + [dict(date=d, item="кредиты связанным сторонам", value=v/1000, unit="млрд ₸", kind="факт: " + n, source=s) for d, v, s, n in B3.RPL] + [dict(date=d, item="средства связанных сторон в банке", value=v/1000, unit="млрд ₸", kind="факт: " + n, source=s) for d, v, s, n in B3.RPD]
     return sh, cf, col, ch, net, bta, hal
 def main():
     Q = claims(); SN = snapshots(); A = registry(Q, SN); X = conflicts(Q); F = flows()

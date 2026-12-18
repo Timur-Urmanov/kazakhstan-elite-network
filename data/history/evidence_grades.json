@@ -83,6 +83,10 @@
   "WHAL": "D",
   "CONT": "D",
   "HAL03": "A",
-  "HAL04E": "A"
+  "HAL04E": "A",
+  "HAL04F": "A",
+  "HALAR03": "A",
+  "KKB04E": "A",
+  "ASB05E": "A"
  }
 }

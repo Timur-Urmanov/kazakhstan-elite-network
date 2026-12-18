@@ -608,5 +608,175 @@
   "source": "HAL04E",
   "evidence": "A",
   "note": "аффилирована с «Алмэксом» по проспекту"
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "«Алмэкс»",
+  "share": 31.89,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": "доля в размещённых акциях вместе с привилегированными; в простых — около 41,6% (расчёт), что сходится с 41,7% проспекта 2006 года"
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "Дельта",
+  "share": 8.94,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "АТФ Банк",
+  "share": 7.43,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-01-01",
+  "holder": "«Алмэкс»",
+  "share": 32.72,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-01-01",
+  "holder": "Корпорация «Азия-Инвест»",
+  "share": 7.28,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-01-01",
+  "holder": "Дельта",
+  "share": 7.23,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-01-01",
+  "holder": "Агыс ЛТД",
+  "share": 5.2,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-01-01",
+  "holder": "АТФ Банк",
+  "share": 3.67,
+  "form": "прямое владение",
+  "source": "HALAR03",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-12-31",
+  "holder": "«Алмэкс»",
+  "share": 80.92,
+  "form": "прямое владение",
+  "source": "HAL04F",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2004-12-31",
+  "holder": "VISOR Investment Solutions",
+  "share": 12.94,
+  "form": "прямое владение",
+  "source": "HAL04F",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2004-06-30",
+  "holder": "Central Asian Investment Company",
+  "share": 52.1,
+  "form": "контроль через связанное лицо",
+  "source": "KKB04E",
+  "evidence": "A",
+  "note": "держит акции от имени директоров и старших менеджеров"
+ },
+ {
+  "bank": "kkb",
+  "date": "2004-06-30",
+  "holder": "ЕБРР",
+  "share": 15.0,
+  "form": "прямое владение",
+  "source": "KKB04E",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2001-10",
+  "holder": "консорциум: «Алматы Кус» (частично принадлежит Seimar), «Астык Астана 2030», «Корпорация Байт», «Жана Гасыр — НС»",
+  "share": 37,
+  "form": "прямое владение",
+  "source": "ASB05E",
+  "evidence": "A",
+  "note": "у кого куплено и на какие деньги, не сказано"
+ },
+ {
+  "bank": "all",
+  "date": "2004-12-31",
+  "holder": "Seimar Investment Group",
+  "share": 31.8,
+  "form": "прямое владение",
+  "source": "ASB05E",
+  "evidence": "A",
+  "note": "бенефициары — М. Сейсембаев и два брата"
+ },
+ {
+  "bank": "all",
+  "date": "2004-12-31",
+  "holder": "Центральный депозитарий",
+  "share": 17.6,
+  "form": "номинальное держание",
+  "source": "ASB05E",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2004-12-31",
+  "holder": "«Рахат»",
+  "share": 9.0,
+  "form": "прямое владение",
+  "source": "ASB05E",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2004-12-31",
+  "holder": "руководство банка",
+  "share": 9.7,
+  "form": "прямое владение",
+  "source": "ASB05E",
+  "evidence": "A",
+  "note": null
  }
 ]

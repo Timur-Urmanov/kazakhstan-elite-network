@@ -937,6 +937,50 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf",
    "locator": "с. 9, 20–21, 53, 58–59, 93–95",
    "depends_on": []
+  },
+  {
+   "id": "HAL04F",
+   "title": "Консолидированная отчётность Народного банка за 2004, 2003 и 2002 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2004.pdf",
+   "locator": "примечания 1 и 26; часть цифр за 2002 год обрезана в извлечении",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR03",
+   "title": "Ежегодный отчёт Народного банка за 2003 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf",
+   "locator": "раздел 2: акционеры на 01.01.2003 и 01.01.2004; размещение акций",
+   "depends_on": []
+  },
+  {
+   "id": "KKB04E",
+   "title": "Проспект нот Kazkommerts International B.V. на $350 млн, 2009",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2004-11-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/NL_KKGB/kkgbe5_1e.pdf",
+   "locator": "с. 52, 57, раздел об акционерах и связанных сторонах",
+   "depends_on": []
+  },
+  {
+   "id": "ASB05E",
+   "title": "Проспект нот Альянс Банка на $150 млн, 2008",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbne1_2005e.pdf",
+   "locator": "с. 45, 80–81, 83",
+   "depends_on": []
   }
  ],
  "upstream": {
