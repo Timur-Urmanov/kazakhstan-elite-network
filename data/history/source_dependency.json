@@ -2653,6 +2653,39 @@
    "url": "https://kase.kz/en/news/show/131506/",
    "locator": "заметка целиком",
    "depends_on": []
+  },
+  {
+   "id": "IMF95PR",
+   "title": "IMF Press Release 95/34: Kazakhstan stand-by arrangement (1995 program)",
+   "publisher": "МВФ",
+   "published": "1995",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.imf.org/external/np/sec/pr/1995/pr9534.htm",
+   "locator": "раздел Structural Reform Policies",
+   "depends_on": []
+  },
+  {
+   "id": "WB3649",
+   "title": "Loan Agreement (Rehabilitation Loan), Loan 3649 KZ",
+   "publisher": "Всемирный банк",
+   "published": "1993-10-15",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/784331468273290139/pdf/CD5E671B1C57D03085256F030009B885.pdf",
+   "locator": "разделы 2.01–3.03, приложения 1–4",
+   "depends_on": []
+  },
+  {
+   "id": "KASE149286",
+   "title": "EBRD gave credit of $25m to Kazkommertsbank and opened lines to TuranAlem and CenterCredit (Reuters)",
+   "publisher": "KASE",
+   "published": "2003-12-08",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/149286",
+   "locator": "заметка",
+   "depends_on": []
   }
  ],
  "upstream": {

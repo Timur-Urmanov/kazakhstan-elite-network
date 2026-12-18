@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 234, утверждений: 321.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 237, утверждений: 322.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -17,7 +17,7 @@
 ## Как прочитаны все утверждения
 - Текст оригинала: 45.
 - Автоматическая выписка: 160.
-- Выдержка в поиске: 116.
+- Выдержка в поиске: 117.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -256,6 +256,9 @@
 | `EWHC23E` | [[2023] EWHC 3280 (Comm), Eurasian Natural Resources Corporation Ltd v Dechert LLP and the Director of the SFO](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280) | Высокий суд Англии, судья Ваксман | 2023-12-21 | свидетельство участника | выдержка в поиске |
 | `EWHC22A` | [[2022] EWHC 1138 (Comm), ENRC v Dechert — Appendix 2, Dramatis Personae](https://www.judiciary.uk/wp-content/uploads/2022/05/ENRC-v-Dechert-Appendix-2-160521.pdf) | Высокий суд Англии | 2022-05-16 | свидетельство участника | выдержка в поиске |
 | `KASE131506` | [Shareholders of Bank TuranAlem OJSC: information published regarding TuranAlem Finance B.V.](https://kase.kz/en/news/show/131506/) | KASE / ИРБИС | 2001-07-18 | пресса | автоматическая выписка |
+| `IMF95PR` | [IMF Press Release 95/34: Kazakhstan stand-by arrangement (1995 program)](https://www.imf.org/external/np/sec/pr/1995/pr9534.htm) | МВФ | 1995 | обзор госоргана или международной организации | выдержка в поиске |
+| `WB3649` | [Loan Agreement (Rehabilitation Loan), Loan 3649 KZ](https://documents1.worldbank.org/curated/en/784331468273290139/pdf/CD5E671B1C57D03085256F030009B885.pdf) | Всемирный банк | 1993-10-15 | обзор госоргана или международной организации | автоматическая выписка |
+| `KASE149286` | [EBRD gave credit of $25m to Kazkommertsbank and opened lines to TuranAlem and CenterCredit (Reuters)](https://kase.kz/en/news/show/149286) | KASE | 2003-12-08 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

@@ -176,3 +176,17 @@ def family_of(sid, s):
     u = (s[5] or "").lower()
     if "sfo.gov.uk" in u or "gov.uk/government" in u: return "court"
     return _fam_old(sid, s)
+
+# ══ Третий шаг: МВФ 1995, Всемирный банк 1993, ЕБРР 2003 ══
+SRC11 = {
+"IMF95PR": ("IMF Press Release 95/34: Kazakhstan stand-by arrangement (1995 program)","МВФ","1995",OFF,SNIP,"https://www.imf.org/external/np/sec/pr/1995/pr9534.htm","раздел Structural Reform Policies"),
+"WB3649": ("Loan Agreement (Rehabilitation Loan), Loan 3649 KZ","Всемирный банк","1993-10-15",OFF,EXTR,"https://documents1.worldbank.org/curated/en/784331468273290139/pdf/CD5E671B1C57D03085256F030009B885.pdf","разделы 2.01–3.03, приложения 1–4"),
+"KASE149286": ("EBRD gave credit of $25m to Kazkommertsbank and opened lines to TuranAlem and CenterCredit (Reuters)","KASE","2003-12-08",PRESS,SNIP,"https://kase.kz/en/news/show/149286","заметка"),
+}
+CLASS11 = {"IMF95PR": "B", "WB3649": "B", "KASE149286": "C"}
+B3.SRC3.update(SRC11); B3.CLASS.update(CLASS11)
+B3.NEW_C3.extend([
+("kkb","2003-12-08",BAL,"","ЕБРР — миноритарный акционер",None,None,None,"KASE149286","По Reuters: ЕБРР — миноритарный акционер Казкоммерцбанка и ТуранАлема; кредит $25 млн Казкоммерцбанку и линии по $10 млн ТуранАлему и ЦентрКредиту; ставки не раскрыты",PRESSR),
+])
+MFI += [("IMF95PR", "МВФ (1995): ускорение приватизации — больше предприятий в программе, контракты на управление с руководством ряда предприятий, запуск Реабилитационного банка в середине 1995 года"),
+        ("WB3649", "Всемирный банк (1993): реабилитационный заём $180 млн на импорт ($86 млн — заранее определённый импорт, $94 млн — прочий); условий о приватизации и банках в договоре нет")]

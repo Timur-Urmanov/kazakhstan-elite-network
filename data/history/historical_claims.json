@@ -7702,5 +7702,29 @@
   "check": "не перепроверено",
   "check_source": "GOVUK25",
   "is_ownership": false
+ },
+ {
+  "id": "H322",
+  "asset": "kkb",
+  "event_date": "2003-12-08",
+  "mechanism": "снимок долей",
+  "seller": null,
+  "buyer": "ЕБРР — миноритарный акционер",
+  "stake_pct": null,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "KASE149286",
+  "note": "По Reuters: ЕБРР — миноритарный акционер Казкоммерцбанка и ТуранАлема; кредит $25 млн Казкоммерцбанку и линии по $10 млн ТуранАлему и ЦентрКредиту; ставки не раскрыты",
+  "claim_type": "сообщение",
+  "date_precision": "день",
+  "published": "2003-12-08",
+  "doc_class": "пресса",
+  "read_as": "выдержка в поиске",
+  "evidence": "C",
+  "check": "не перепроверено",
+  "check_source": "KASE149286",
+  "is_ownership": false
  }
 ]

@@ -1647,7 +1647,8 @@
    "H226",
    "H279",
    "H315",
-   "H316"
+   "H316",
+   "H322"
   ],
   "snapshots": [
    "S42"
@@ -1658,6 +1659,7 @@
    "EBRD14",
    "IFC99K",
    "IFCKRC",
+   "KASE149286",
    "KASEW06",
    "KKB01",
    "KKB02",
@@ -1669,7 +1671,7 @@
    "SK09B",
    "TREND14"
   ],
-  "independent_sources": 15,
+  "independent_sources": 16,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
