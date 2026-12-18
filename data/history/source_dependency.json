@@ -808,7 +808,7 @@
    "doc_class": "первичный документ",
    "read_as": "текст оригинала",
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf",
-   "locator": "с. 1–6: акционеры от 5%, правление, совет директоров; прочитано по страницам",
+   "locator": "с. 1–8 прочитаны по страницам; разделы I.17, II.1–9, III.1–18 — по извлечению",
    "depends_on": []
   },
   {
@@ -915,6 +915,28 @@
    "depends_on": [
     "CONTUP"
    ]
+  },
+  {
+   "id": "HAL03",
+   "title": "Консолидированная отчётность Народного банка за 2003 и 2002 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2004-02-09",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf",
+   "locator": "примечания 17 и 25",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04E",
+   "title": "Проспект еврооблигаций Народного банка на $200 млн, 2009",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-10",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf",
+   "locator": "с. 9, 20–21, 53, 58–59, 93–95",
+   "depends_on": []
   }
  ],
  "upstream": {

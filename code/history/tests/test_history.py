@@ -56,7 +56,7 @@ def test_entities_not_merged():
     E = {e["id"]: e for e in L("legal_entities")["entities"]}
     for p in L("legal_entities")["not_merged"]: assert p["a"] in E and p["b"] in E and E[p["a"]]["name"] != E[p["b"]]["name"]
 def test_conflicts_kept_with_status():
-    X = L("source_conflicts"); assert all(len(x["values"]) == 2 and x["status"] and all(s in SRC for s in x["sources"]) for x in X)
+    X = L("source_conflicts"); assert all(len(x["values"]) >= 2 and len(x["values"]) == len(x["sources"]) and x["status"] and all(s in SRC for s in x["sources"]) for x in X)
     k = {(x["asset"], x["field"]) for x in X}; assert {("mmg", "доля"), ("kazchrome", "цена"), ("shnos", "покупатель"), ("ktk", "размер пакета банка")} <= k
 def test_first_pass_audit():
     s = L("summary"); assert sum(s["first_pass_check"].values()) == 100
@@ -93,9 +93,9 @@ def test_halyk_pledge_not_linked_to_almex():
     for z in L("collateral_registry"): assert "Алмекс" not in z["holder"]
     assert all(f["source"] != "MAR01" or "Алмекс" not in f["borrower"] for f in L("historical_credit_flows")["flows"])
 def test_unknown_amounts_stay_none():
-    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K04"]["amount"] is None
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K21"]["amount"] is None
 def test_conflicts_classified():
-    for x in L("source_conflicts"): assert x["kind"] in ("дата", "доля", "цена", "механизм", "владелец", "название") and len(x["original_wording"]) == 2, x["id"]
+    for x in L("source_conflicts"): assert x["kind"] in ("дата", "доля", "цена", "механизм", "владелец", "название") and len(x["original_wording"]) >= 2, x["id"]
 def test_page_has_bank_layer():
     page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
     assert {f["id"] for f in d["BC"]} == {f["id"] for f in L("historical_credit_flows")["flows"]} and {z["id"] for z in d["BZ"]} == {z["id"] for z in L("collateral_registry")} and len(d["BS"]) == len(L("historical_bank_shareholders"))
