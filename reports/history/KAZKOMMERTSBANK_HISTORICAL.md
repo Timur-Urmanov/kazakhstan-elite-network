@@ -30,6 +30,8 @@
 | 2009-09-01 | Самрук-Казына | 21,26% | прямое владение | [KASE](https://kase.kz/en/news/show/1084682/) (A) |  |
 | 2009-09-01 | ЕБРР | 9,77% | прямое владение | [KASE](https://kase.kz/en/news/show/1084682/) (A) |  |
 | 2010-01-14 | Alnair Capital Holding | 28,565% | прямое владение | [Казкоммерцбанк / KASE](https://kase.kz/en/news/show/1093305) (A) |  |
+| 1999-03-11 | менеджмент банка | 62% | прямое владение | [IFC](https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line) (B) | по описанию IFC; лица не названы |
+| 1999-03-11 | инвестиционные фонды через ADR | 32% | номинальное держание | [IFC](https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line) (B) | депозитарные расписки 1997 года |
 
 ## Кредиты, залоги, связанные лица
 | № | Дата | Кто → кому | Сумма | Назначение | Залог | Возврат и судьба | Тип денег | Источник |

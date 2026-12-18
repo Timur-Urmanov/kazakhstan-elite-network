@@ -312,13 +312,13 @@
   },
   {
    "id": "HAL06",
-   "title": "Проспект Halyk Bank, 2006",
+   "title": "Проспект Halyk Bank, 2006 (облигации $300 млн, 7,75%)",
    "publisher": "Halyk Savings Bank / KASE",
    "published": "2006",
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf",
-   "locator": "с. 43–45; с. 17",
+   "locator": "с. 6–17, 43–45, 116–117; F-29–F-36",
    "depends_on": [
     "HALISS"
    ]
@@ -2553,6 +2553,105 @@
    "read_as": "выдержка в поиске",
    "url": "https://wikileaks.jcvignoli.com/cable_06ALMATY282",
    "locator": "фрагмент; утечка, не FOIA",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99K",
+   "title": "Summary of Proposed Investment: Kazakhstan — SEF Kazkommertsbank SME Loan (№ 8868)",
+   "publisher": "IFC",
+   "published": "1999-03-11",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line",
+   "locator": "Technical Partner and/or Major Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKRC",
+   "title": "Summary of Project Information: Kazakhstan — Kazak Registry Company (№ 7288)",
+   "publisher": "IFC",
+   "published": "1996-11-18",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7288/sef-abn-amro-registrars",
+   "locator": "акционеры и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKAR",
+   "title": "Summary of Project Information: Kazakhstan — Ispat Karmet (№ 7837)",
+   "publisher": "IFC",
+   "published": "1997-09-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7837/ispatkarmet-ltd",
+   "locator": "стоимость проекта и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKGM",
+   "title": "Summary of Project Information: Akshabulak Oil Field Development — Kazgermunai (№ 7416)",
+   "publisher": "IFC",
+   "published": "1996-02-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7416/eeg-akshabulak-oil-field-development",
+   "locator": "стоимость проекта и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "SFO23",
+   "title": "ENRC Ltd — case page",
+   "publisher": "Serious Fraud Office (Великобритания)",
+   "published": "2023-08-24",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sfo.gov.uk/?p=2058",
+   "locator": "страница дела",
+   "depends_on": []
+  },
+  {
+   "id": "GOVUK25",
+   "title": "ENRC litigation concluded",
+   "publisher": "Правительство Великобритании (SFO)",
+   "published": "2025",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.gov.uk/government/news/enrc-litigation-concluded",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC23E",
+   "title": "[2023] EWHC 3280 (Comm), Eurasian Natural Resources Corporation Ltd v Dechert LLP and the Director of the SFO",
+   "publisher": "Высокий суд Англии, судья Ваксман",
+   "published": "2023-12-21",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280",
+   "locator": "заголовок и краткое изложение",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC22A",
+   "title": "[2022] EWHC 1138 (Comm), ENRC v Dechert — Appendix 2, Dramatis Personae",
+   "publisher": "Высокий суд Англии",
+   "published": "2022-05-16",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2022/05/ENRC-v-Dechert-Appendix-2-160521.pdf",
+   "locator": "записи о компаниях",
+   "depends_on": []
+  },
+  {
+   "id": "KASE131506",
+   "title": "Shareholders of Bank TuranAlem OJSC: information published regarding TuranAlem Finance B.V.",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-07-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/131506/",
+   "locator": "заметка целиком",
    "depends_on": []
   }
  ],

@@ -57,7 +57,9 @@
 | Народный банк | 2002-04-26 | допэмиссия |  | покупатели не названы | — | — | [KASE / ИРБИС](https://KASE.KZ/files/weekly_reports/en/2002/nbfr04250501.pdf) |
 | Народный банк | 2002-09 | допэмиссия |  | покупатели новых акций, в проспекте — «Алмекс» | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf) |
 | Народный банк | 2003 | покупка доли | Дельта | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
+| Народный банк | 2003 | покупка доли | не названы | Народный банк | 59,3 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2003-01 | допэмиссия |  | покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
+| Народный банк | 2003-03 | снимок долей |  | одна связанная сторона (не названа) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2003-04-29 | допэмиссия |  | Фирма Алмэкс | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2003-07-07 | договор отменён |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
 | Народный банк | 2003-12-31 | снимок долей |  | «Алмэкс» 43,71% | 43,71 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf) |
@@ -68,6 +70,7 @@
 | Народный банк | 2004-09 | допэмиссия |  | «Алмэкс» | 80,92 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
 | Народный банк | 2005 | снимок долей |  | Фирма Алмэкс | 63,03 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2006-03-31 | снимок долей |  | Т. Кулибаев с семьёй — бенефициары 100% «Алмэкса» (по заявлению эмитента) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-12 | покупка доли | Холдинговая группа «Алмекс» | держатели депозитарных расписок | 20 | — | [bne IntelliNews](https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne) |
 | Народный банк | 2006-12-14 | покупка доли | Холдинговая группа «Алмэкс» | покупатели депозитарных расписок в Лондоне | — | 748 | [Народный банк / KASE](https://kase.kz/en/news/show/1013590) |
 | Народный банк | 2009-01-15 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf) |
@@ -101,7 +104,9 @@
 | Казкоммерцбанк | 1991-10-21 | создание | «Медеу банк» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1994 | покупка контроля |  | высшее руководство банка | — | — | [Казкоммерцбанк / KASE](https://kase.kz/files/emitters/NL_KKGB/kkgbe5_1e.pdf) |
 | Казкоммерцбанк | 1994-04 | слияние | Банк «Астана-Холдинг» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
+| Казкоммерцбанк | 1996-11-18 | снимок долей |  | Kazak Registry Company: ABN AMRO 51%, Global Kazkommerts Securities 29%, IFC 20% | — | — | [IFC](https://disclosures.ifc.org/project-detail/SPI/7288/sef-abn-amro-registrars) |
 | Казкоммерцбанк | 1997-07-21 | покупка доли | Казкоммерцбанк | иностранные инвесторы, депозитарные расписки | 28,27 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
+| Казкоммерцбанк | 1999-03-11 | снимок долей |  | менеджмент банка 62%; американские и европейские фонды через ADR 32%; прочие 6% | 94 | — | [IFC](https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line) |
 | Казкоммерцбанк | 2000-10 | снимок долей |  | Central Asian Investment Company, Астана | 45,74 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 2002-12-31 | снимок долей |  | номинальные держатели: Bank of New York, Казкоммерц Секьюритиз, ABN AMRO Банк Казахстан, Народный банк и другие | — | — | [Казкоммерцбанк / KASE](https://kase.kz/files/emitters/KKGB/kkgbf5_2002.pdf) |
 | Казкоммерцбанк | 2003-05-15 | договор отменён |  | ЕБРР | 15 | — | [KASE по Reuters](https://kase.kz/en/news/show/144439/) |
@@ -126,6 +131,7 @@
 | Банк ТуранАлем | 1999-04 | снимок долей |  | группа компаний вокруг «Астана Холдинга» | — | — | [IFC](https://disclosures.ifc.org/project-detail/SPI/8074/turanalem-bank) |
 | Банк ТуранАлем | 2001 | снимок долей |  | М. Аблязов, по его собственным показаниям | — | — | [Высокий суд Англии, коммерческий суд, судья Тир](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2013/510) |
 | Банк ТуранАлем | 2001-01 | снимок долей |  | компании группы «Астана-Холдинг» и другие | 59 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/ru/information/news/show/128769/) |
+| Банк ТуранАлем | 2001-01-01 | снимок долей |  | держатели 5% и более: семь компаний, из них четыре — через доверительных управляющих | 65 | — | [KASE / ИРБИС](https://kase.kz/en/news/show/131506/) |
 | Банк ТуранАлем | 2001-11 | допэмиссия |  | ЕБРР, IFC, Raiffeisen, FMO, DEG | — | — | [KASE](https://kase.kz/files/emitters/BTAS/btasb2_list.pdf) |
 | Банк ТуранАлем | 2001-11 | допэмиссия |  | IFC, ЕБРР, DEG, FMO (40% выпуска) и другие | — | 29 | [IFC, пресс-релиз](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=20553) |
 | Банк ТуранАлем | 2002-01-01 | снимок долей |  | пять компаний от 5,89% до 6,97% простых акций; Raiffeisen 9,46% привилегированных; прочие 57,74% | — | — | [KASE](https://kase.kz/files/emitters/BTAS/btasb2_list.pdf) |

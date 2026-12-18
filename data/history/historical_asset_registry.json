@@ -318,7 +318,11 @@
    "H233",
    "H262",
    "H269",
-   "H302"
+   "H302",
+   "H318",
+   "H319",
+   "H320",
+   "H321"
   ],
   "snapshots": [
    "S06",
@@ -328,14 +332,18 @@
   "sources": [
    "CHENRC",
    "ENRCP",
+   "EWHC22A",
+   "EWHC23E",
+   "GOVUK25",
    "KASE139585",
    "LUND",
    "PECK04",
+   "SFO23",
    "USGS97",
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 5,
+  "independent_sources": 9,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -1355,7 +1363,8 @@
    "H216",
    "H234",
    "H238",
-   "H242"
+   "H242",
+   "H317"
   ],
   "snapshots": [
    "S39",
@@ -1375,6 +1384,7 @@
    "ICSBTA",
    "IFC01P",
    "IFC99",
+   "KASE131506",
    "SK09A",
    "SK09M",
    "SP09",
@@ -1383,7 +1393,7 @@
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 19,
+  "independent_sources": 20,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1491,7 +1501,10 @@
    "H292",
    "H293",
    "H294",
-   "H295"
+   "H295",
+   "H312",
+   "H313",
+   "H314"
   ],
   "snapshots": [
    "S32",
@@ -1632,7 +1645,9 @@
    "H223",
    "H224",
    "H226",
-   "H279"
+   "H279",
+   "H315",
+   "H316"
   ],
   "snapshots": [
    "S42"
@@ -1641,6 +1656,8 @@
    "EBRD03",
    "EBRD03B",
    "EBRD14",
+   "IFC99K",
+   "IFCKRC",
    "KASEW06",
    "KKB01",
    "KKB02",
@@ -1652,7 +1669,7 @@
    "SK09B",
    "TREND14"
   ],
-  "independent_sources": 13,
+  "independent_sources": 15,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

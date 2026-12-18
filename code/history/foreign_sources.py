@@ -127,3 +127,52 @@ def output(SRC):
                 domestic_sources=len(fam["domestic"]), foreign_sources=sum(len(v) for k, v in fam.items() if k != "domestic"),
                 rules=RULES, leak_sources=sorted(LEAK_SRC), swiss_cases=SWISS, mfi_findings=[dict(source=s, finding=t) for s, t in MFI], foia=[dict(source=s, finding=t) for s, t in FOIA],
                 not_reached=[dict(jurisdiction=a, what=b, why=c) for a, b, c in NOT_REACHED])
+
+# ══ Второй шаг пятого прохода: проспекты, IFC 1996–1999, суды Англии по ENRC, ТуранАлем 2001 ══
+from banks3 import BEN, OWN, LOAN, NOM
+from finance import ISSUE
+SRC10 = {
+"IFC99K": ("Summary of Proposed Investment: Kazakhstan — SEF Kazkommertsbank SME Loan (№ 8868)","IFC","1999-03-11",OFF,ORIG,"https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line","Technical Partner and/or Major Shareholders"),
+"IFCKRC": ("Summary of Project Information: Kazakhstan — Kazak Registry Company (№ 7288)","IFC","1996-11-18",OFF,ORIG,"https://disclosures.ifc.org/project-detail/SPI/7288/sef-abn-amro-registrars","акционеры и вложение IFC"),
+"IFCKAR": ("Summary of Project Information: Kazakhstan — Ispat Karmet (№ 7837)","IFC","1997-09-03",OFF,SNIP,"https://disclosures.ifc.org/project-detail/SPI/7837/ispatkarmet-ltd","стоимость проекта и вложение IFC"),
+"IFCKGM": ("Summary of Project Information: Akshabulak Oil Field Development — Kazgermunai (№ 7416)","IFC","1996-02-28",OFF,SNIP,"https://disclosures.ifc.org/project-detail/SPI/7416/eeg-akshabulak-oil-field-development","стоимость проекта и вложение IFC"),
+"SFO23": ("ENRC Ltd — case page","Serious Fraud Office (Великобритания)","2023-08-24",OFF,SNIP,"https://www.sfo.gov.uk/?p=2058","страница дела"),
+"GOVUK25": ("ENRC litigation concluded","Правительство Великобритании (SFO)","2025",OFF,SNIP,"https://www.gov.uk/government/news/enrc-litigation-concluded","сообщение"),
+"EWHC23E": ("[2023] EWHC 3280 (Comm), Eurasian Natural Resources Corporation Ltd v Dechert LLP and the Director of the SFO","Высокий суд Англии, судья Ваксман","2023-12-21",WIT,SNIP,"https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280","заголовок и краткое изложение"),
+"EWHC22A": ("[2022] EWHC 1138 (Comm), ENRC v Dechert — Appendix 2, Dramatis Personae","Высокий суд Англии","2022-05-16",WIT,SNIP,"https://www.judiciary.uk/wp-content/uploads/2022/05/ENRC-v-Dechert-Appendix-2-160521.pdf","записи о компаниях"),
+"KASE131506": ("Shareholders of Bank TuranAlem OJSC: information published regarding TuranAlem Finance B.V.","KASE / ИРБИС","2001-07-18",PRESS,EXTR,"https://kase.kz/en/news/show/131506/","заметка целиком"),
+}
+CLASS10 = {**{s: "B" for s in "IFC99K IFCKRC IFCKAR IFCKGM SFO23 GOVUK25 EWHC23E EWHC22A".split()}, "KASE131506": "C"}
+B3.SRC3.update(SRC10); B3.CLASS.update(CLASS10)
+B3.SRC3["HAL06"] = ("Проспект Halyk Bank, 2006 (облигации $300 млн, 7,75%)","Halyk Savings Bank / KASE","2006",PRIM,EXTR,"https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf","с. 6–17, 43–45, 116–117; F-29–F-36")
+NEW_C10 = [
+("halyk","2006-03-31",BAL,"","Т. Кулибаев с семьёй — бенефициары 100% «Алмэкса» (по заявлению эмитента)",None,None,None,"HAL06","Проспект, раздел «Основные акционеры» (с. 116): «Алмэкс» — 736 122 100 простых акций (82,13%); Т. Кулибаев вместе с семьёй — бенефициарный владелец 100% «Алмэкса». У «Алмэкса» есть также доли в AON Kazakhstan, «Казахинстрахе» (33,09% у самого банка) и Caspian Financial Industrial Group",FACT),
+("halyk","2003-03",BAL,"","одна связанная сторона (не названа)",None,None,None,"HAL06","Проспект: в марте 2003 года банк превысил предел Нацбанка — 10% капитала на одну связанную сторону; нарушение устранено в 2004 году. Связанные стороны (с. 117): кредиты 4 265 / 5 970 / 753 млн ₸ и средства в банке 30 455 / 72 981 / 495 млн ₸ на конец 2003 / 2004 / 2005 годов",FACT),
+("halyk","2003",STK,"не названы","Народный банк",59.3,None,None,"HAL06","Банк докупил 266 768 акций своего пенсионного фонда (59,3% выпущенных) за 363,2 млн ₸; до этого ему принадлежало 20,77%, после — около 85%. Фонд в 2004 году держал 18,96% акций самого банка",FACT),
+("kkb","1999-03-11",BAL,"","менеджмент банка 62%; американские и европейские фонды через ADR 32%; прочие 6%",94,None,None,"IFC99K","IFC: руководство владеет 62% капитала; 32% у инвестиционных фондов через ADR после международного размещения 1997 года",FACT),
+("kkb","1996-11-18",BAL,"","Kazak Registry Company: ABN AMRO 51%, Global Kazkommerts Securities 29%, IFC 20%",None,None,None,"IFCKRC","IFC вкладывает $20 тыс. (20%) в регистратора ценных бумаг, где 29% у компании группы Казкоммерцбанка. Регистратор ведёт реестры акционеров — это отмечено как связь, а не как вывод о нарушении",FACT),
+("turan","2001-01-01",BAL,"","держатели 5% и более: семь компаний, из них четыре — через доверительных управляющих",65.0,None,None,"KASE131506","По изложению облигационного проспекта 2001 года: Семипалатинский мелькомбинат 12%, «Ясы» 11,2%, «Мактаарал» 9,0%; доверительные управляющие акциями «Мелькомбината» 8,8%, «Аралтуза» 6,0%, «Костанайасбеста» 6,0%, Шымкентской макаронной фабрики 6,0%; остальные — 41%. На 01.10.2000 компании группы «Астана Холдинг» держали 30,73%; в 1998 году консорциум купил 100% за $72,0 млн",PRESSR),
+("paz","2011-10",BAL,"","International Mineral Resources B.V. (Нидерланды)",None,None,None,"EWHC22A","Приложение к решению английского суда: нидерландская компания, бенефициарами которой были основатели ENRC примерно до октября 2011 года",FACT),
+("paz","2023-08-24",COURT,"","Serious Fraud Office",None,None,None,"SFO23","Расследование SFO в отношении ENRC (с 2013 года; Казахстан и Африка) закрыто: недостаточно допустимых доказательств для обвинения",RULE),
+("paz","2023-12-21",COURT,"","Высокий суд Англии",None,None,None,"EWHC23E","Решение по искам ENRC к бывшим юристам и SFO; в 2025 году стороны завершили спор на конфиденциальных условиях (сообщение правительства Великобритании). Существо обвинений против ENRC судом не рассматривалось",RULE),
+("paz","2025",AGR,"","ENRC, SFO, Dechert",None,None,None,"GOVUK25","Стороны завершили разбирательства на конфиденциальных условиях",FACT),
+]
+SH10 = [("halyk","2006-03-31","Т. Кулибаев с семьёй (бенефициары «Алмэкса»)",None,BEN,"HAL06","по заявлению эмитента: 100% «Алмэкса»; доля не суммируется с «Алмэксом»"),("halyk","2006-03-31","«Алмэкс»",82.13,DIR,"HAL06",""),
+ ("turan","2001-01-01","Семипалатинский мелькомбинат",12.0,DIR,"KASE131506",""),("turan","2001-01-01","«Ясы»",11.2,DIR,"KASE131506",""),("turan","2001-01-01","«Мактаарал»",9.0,DIR,"KASE131506",""),
+ ("turan","2001-01-01","доверительный управляющий акциями «Мелькомбината»",8.8,TRU,"KASE131506",""),("turan","2001-01-01","доверительный управляющий акциями «Аралтуза»",6.0,TRU,"KASE131506",""),
+ ("turan","2001-01-01","доверительный управляющий акциями «Костанайасбеста»",6.0,TRU,"KASE131506",""),("turan","2001-01-01","доверительный управляющий акциями Шымкентской макаронной фабрики",6.0,TRU,"KASE131506",""),
+ ("kkb","1999-03-11","менеджмент банка",62,DIR,"IFC99K","по описанию IFC; лица не названы"),("kkb","1999-03-11","инвестиционные фонды через ADR",32,NOM,"IFC99K","депозитарные расписки 1997 года")]
+from banks3 import NOM
+B3.NEW_C3.extend(NEW_C10); B3.SH.extend(SH10)
+B3.RPL.append(("2003-12-31",4265,"HAL06","проспект 2006 года, с. 117")); B3.RPL.append(("2004-12-31",5970,"HAL06","проспект 2006 года")); B3.RPL.append(("2005-12-31",753,"HAL06","проспект 2006 года"))
+B3.RPD.extend([("2003-12-31",30455,"HAL06","проспект 2006 года"),("2004-12-31",72981,"HAL06","проспект 2006 года"),("2005-12-31",495,"HAL06","проспект 2006 года")])
+B3.CONF3.append(("halyk","кредиты связанным сторонам на конец 2003 года (три версии)",["1 841 млн ₸ (отчётность 2003 года)","4 265 млн ₸ (проспект 2006 года)","4 622 млн ₸ (отчётность 2004 года, вместе с Казмунайгазом)"],["HAL03FS","HAL06","HAL04F"],"не разрешено","цена"))
+MFI += [("IFC99K", "IFC (1999): у руководства Казкоммерцбанка 62%, у американских и европейских фондов — 32% через ADR после размещения 1997 года"),
+        ("IFCKRC", "IFC (1996): регистратор Kazak Registry Company — ABN AMRO 51%, Global Kazkommerts Securities 29%, IFC 20%"),
+        ("IFCKAR", "IFC (1997): проект «Испат Кармет» стоимостью $831 млн, вложение IFC — $132 млн"),
+        ("IFCKGM", "IFC (1996): «Казгермунай» — до $62 млн за участие до 12,5%")]
+_fam_old = family_of
+def family_of(sid, s):
+    u = (s[5] or "").lower()
+    if "sfo.gov.uk" in u or "gov.uk/government" in u: return "court"
+    return _fam_old(sid, s)

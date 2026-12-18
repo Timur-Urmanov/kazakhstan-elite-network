@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 225, утверждений: 311.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 234, утверждений: 321.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 43.
-- Автоматическая выписка: 156.
-- Выдержка в поиске: 112.
+- Текст оригинала: 45.
+- Автоматическая выписка: 160.
+- Выдержка в поиске: 116.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -47,7 +47,7 @@
 | `ICRR98` | [ICR Review ICRR10161: Financial Sector Adjustment Loan](https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf) | Всемирный банк, отдел оценки | 1998-07-20 | обзор госоргана или международной организации | автоматическая выписка |
 | `KKB01` | [KAZKOMMERTSBANK OJSC: brief description](https://kase.kz/en/information/news/show/127911/) | KASE / ИРБИС, по материалам банка | 2001-01-09 | первичный документ | текст оригинала |
 | `BCC00` | [Bank CentreCredit OJSC: brief description](https://kase.kz/en/information/news/show/127586/) | KASE / ИРБИС, по материалам банка | 2000-12-18 | первичный документ | текст оригинала |
-| `HAL06` | [Проспект Halyk Bank, 2006](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) | Halyk Savings Bank / KASE | 2006 | первичный документ | автоматическая выписка |
+| `HAL06` | [Проспект Halyk Bank, 2006 (облигации $300 млн, 7,75%)](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) | Halyk Savings Bank / KASE | 2006 | первичный документ | автоматическая выписка |
 | `USGS98` | [The Mineral Industry of Kazakhstan in 1998](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) | Геологическая служба США | не ранее 1999 | обзор госоргана или международной организации | автоматическая выписка |
 | `KOM99` | [TWG попросили из Казахстана](https://www.kommersant.ru/doc/213598) | Коммерсантъ | 1999 | пресса | выдержка в поиске |
 | `NUK` | [Transnational corporations in private international law](https://www.jssidoi.org/jesi/uploads/articles/29/Nukusheva_Transnational_corporations_in_private_international_law_do_Kazakhstan_and_Russia_have_the_potential_to_take_the_lead.pdf) | Nukusheva и др., Entrepreneurship and Sustainability Issues | дата не прочитана | аналитический пересказ | выдержка в поиске |
@@ -247,6 +247,15 @@
 | `KASE1064278` | [KazMunaiGaz and Central Asia Petroleum signed an agreement on acquisition of 50% + 2 voting shares of Mangistaumunaigaz](https://kase.kz/en/news/show/1064278/) | KASE / Интерфакс-Казахстан | 2009-01-13 | пресса | выдержка в поиске |
 | `EIA02` | [Kazakhstan: Energy Market Privatization](https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html) | Управление энергетической информации США (EIA) | 2002-01 | обзор госоргана или международной организации | выдержка в поиске |
 | `WL06` | [Cable 06ALMATY282: 2006 Investment Climate Statement — Kazakhstan (несекретная депеша, опубликованная WikiLeaks)](https://wikileaks.jcvignoli.com/cable_06ALMATY282) | WikiLeaks, копия | 2006-01-25 | пресса | выдержка в поиске |
+| `IFC99K` | [Summary of Proposed Investment: Kazakhstan — SEF Kazkommertsbank SME Loan (№ 8868)](https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line) | IFC | 1999-03-11 | обзор госоргана или международной организации | текст оригинала |
+| `IFCKRC` | [Summary of Project Information: Kazakhstan — Kazak Registry Company (№ 7288)](https://disclosures.ifc.org/project-detail/SPI/7288/sef-abn-amro-registrars) | IFC | 1996-11-18 | обзор госоргана или международной организации | текст оригинала |
+| `IFCKAR` | [Summary of Project Information: Kazakhstan — Ispat Karmet (№ 7837)](https://disclosures.ifc.org/project-detail/SPI/7837/ispatkarmet-ltd) | IFC | 1997-09-03 | обзор госоргана или международной организации | выдержка в поиске |
+| `IFCKGM` | [Summary of Project Information: Akshabulak Oil Field Development — Kazgermunai (№ 7416)](https://disclosures.ifc.org/project-detail/SPI/7416/eeg-akshabulak-oil-field-development) | IFC | 1996-02-28 | обзор госоргана или международной организации | выдержка в поиске |
+| `SFO23` | [ENRC Ltd — case page](https://www.sfo.gov.uk/?p=2058) | Serious Fraud Office (Великобритания) | 2023-08-24 | обзор госоргана или международной организации | выдержка в поиске |
+| `GOVUK25` | [ENRC litigation concluded](https://www.gov.uk/government/news/enrc-litigation-concluded) | Правительство Великобритании (SFO) | 2025 | обзор госоргана или международной организации | выдержка в поиске |
+| `EWHC23E` | [[2023] EWHC 3280 (Comm), Eurasian Natural Resources Corporation Ltd v Dechert LLP and the Director of the SFO](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280) | Высокий суд Англии, судья Ваксман | 2023-12-21 | свидетельство участника | выдержка в поиске |
+| `EWHC22A` | [[2022] EWHC 1138 (Comm), ENRC v Dechert — Appendix 2, Dramatis Personae](https://www.judiciary.uk/wp-content/uploads/2022/05/ENRC-v-Dechert-Appendix-2-160521.pdf) | Высокий суд Англии | 2022-05-16 | свидетельство участника | выдержка в поиске |
+| `KASE131506` | [Shareholders of Bank TuranAlem OJSC: information published regarding TuranAlem Finance B.V.](https://kase.kz/en/news/show/131506/) | KASE / ИРБИС | 2001-07-18 | пресса | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
