@@ -1080,6 +1080,17 @@
    "url": "https://kase.kz/files/emitters/BTAS/btasp_2003.pdf",
    "locator": "акционеры; события 2003; участия; органы управления",
    "depends_on": []
+  },
+  {
+   "id": "EWHC13",
+   "title": "[2013] EWHC 510 (Comm), JSC BTA Bank v Ablyazov and others",
+   "publisher": "Высокий суд Англии, коммерческий суд, судья Тир",
+   "published": "2013-03-19",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2013/510",
+   "locator": "пп. 9, 10, 15, 42, 49–50, 72, 135, 186, 190, 202, 245–265, 350",
+   "depends_on": []
   }
  ],
  "upstream": {

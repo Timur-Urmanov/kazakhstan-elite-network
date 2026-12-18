@@ -1158,5 +1158,25 @@
   "source": "BTAP03",
   "evidence": "A",
   "note": "куплено на вторичном рынке в 2003 году"
+ },
+ {
+  "bank": "turan",
+  "date": "2008",
+  "holder": "InvestCapital",
+  "share": 8.86,
+  "form": "номинальное держание",
+  "source": "EWHC13",
+  "evidence": "B",
+  "note": "М. Аблязов значился бенефициаром 8,86% акций, записанных на InvestCapital (п. 250)"
+ },
+ {
+  "bank": "turan",
+  "date": "2008",
+  "holder": "Drey",
+  "share": null,
+  "form": "номинальное держание",
+  "source": "EWHC13",
+  "evidence": "B",
+  "note": "бенефициар — М. Аблязов, что он признал; записанные владельцы Drey и Strident Energy — номинальные (пп. 249–250)"
  }
 ]
