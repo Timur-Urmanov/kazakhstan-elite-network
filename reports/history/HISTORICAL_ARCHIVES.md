@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 168, утверждений: 263.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 172, утверждений: 268.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 37.
-- Автоматическая выписка: 144.
-- Выдержка в поиске: 82.
+- Текст оригинала: 38.
+- Автоматическая выписка: 146.
+- Выдержка в поиске: 84.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -186,10 +186,14 @@
 | `EUM11` | [Kazakhstan: Halyk Bank makes a clean break with the past](https://www.euromoney.com/article/b12kj4vcmsjx4z/kazakhstan-halyk-bank-makes-a-clean-break-with-the-past) | Euromoney | 2011 | пресса | выдержка в поиске |
 | `HAL12H` | [Промежуточная отчётность Народного банка за шесть месяцев 2012 года](https://kase.kz/files/emitters/HSBK/hsbkf6m6_2012_e.pdf) | Народный банк / KASE | 2012 | первичный документ | выдержка в поиске |
 | `HAL12Q3` | [Промежуточная отчётность Народного банка за девять месяцев 2012 года](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf) | Народный банк / KASE | 2012 | первичный документ | выдержка в поиске |
-| `HAL12FS` | [Консолидированная отчётность Народного банка за 2012, 2011 и 2010 годы (KASE)](https://KASE.KZ/files/emitters/HSBK/hsbkf6_2012_cons_eng.pdf) | Народный банк / KASE | 2013 | первичный документ | выдержка в поиске |
+| `HAL12FS` | [Консолидированная отчётность Народного банка за 2012, 2011 и 2010 годы (KASE)](https://KASE.KZ/files/emitters/HSBK/hsbkf6_2012_cons_eng.pdf) | Народный банк / KASE | 2013 | первичный документ | автоматическая выписка |
 | `KASE124385` | [Eurasian bank (Kazakhstan) is ready to buy state blocks of big companies (по Reuters)](https://kase.kz/en/news/show/124385) | KASE / ИРБИС | 2000-06-23 | пресса | текст оригинала |
 | `KASE139585` | [Kazakhstan exhibits for sale state blocks of shares of three largest metal producers (Reuters)](https://kase.kz/en/news/show/139585/) | KASE | 2002-10-04 | пресса | выдержка в поиске |
 | `EUB06` | [Eurasian bank JSC informed KASE about its big shareholders as of January 1, 2006](https://kase.kz/en/news/show/188433) | KASE | 2006-02-22 | пресса | текст оригинала |
+| `HAL08` | [Консолидированная финансовая отчётность Народного банка за 2008 год](https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf) | Народный банк / KASE | 2009 | первичный документ | автоматическая выписка |
+| `RNS110310` | [Intention to exercise option for common shares of JSC Halyk Bank](https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html) | Народный банк / Лондонская биржа (RNS) | 2011-03-10 | первичный документ | автоматическая выписка |
+| `TNG11` | [Timur Kulibayev to head Samruk Kazyna](https://en.tengrinews.kz/news/825/) | Tengrinews | 2011-04-12 | пресса | выдержка в поиске |
+| `KASE1158326` | [Umirzak Shukeev appointed as Chairman of the Board of Samruk-Kazyna](https://kase.kz/en/information/news/show/1158326) | KASE / ИРБИС | 2011-12-26 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

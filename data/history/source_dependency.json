@@ -1890,9 +1890,9 @@
    "publisher": "Народный банк / KASE",
    "published": "2013",
    "doc_class": "первичный документ",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf6_2012_cons_eng.pdf",
-   "locator": "фрагмент отчёта об изменениях капитала, с. 7",
+   "locator": "прим. 1, 13, 22 (капитал), 35 (связанные стороны), 36; отчёт об изменениях капитала",
    "depends_on": []
   },
   {
@@ -1926,6 +1926,50 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/en/news/show/188433",
    "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "HAL08",
+   "title": "Консолидированная финансовая отчётность Народного банка за 2008 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf",
+   "locator": "прим. 4, 5, 34, 37, 38; подтверждение руководства",
+   "depends_on": []
+  },
+  {
+   "id": "RNS110310",
+   "title": "Intention to exercise option for common shares of JSC Halyk Bank",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2011-03-10",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html",
+   "locator": "сообщение; копия на KASE: hsbk_reliz_100311_eng.pdf",
+   "depends_on": []
+  },
+  {
+   "id": "TNG11",
+   "title": "Timur Kulibayev to head Samruk Kazyna",
+   "publisher": "Tengrinews",
+   "published": "2011-04-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.tengrinews.kz/news/825/",
+   "locator": "заметка: назначение 12.04.2011; с октября 2008 — заместитель председателя правления фонда",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1158326",
+   "title": "Umirzak Shukeev appointed as Chairman of the Board of Samruk-Kazyna",
+   "publisher": "KASE / ИРБИС",
+   "published": "2011-12-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/1158326",
+   "locator": "заметка целиком: освобождение Т. Кулибаева 26.12.2011",
    "depends_on": []
   }
  ],

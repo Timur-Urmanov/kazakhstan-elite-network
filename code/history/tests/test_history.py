@@ -148,3 +148,13 @@ def test_halyk_reports_ru_en_agree():
 def test_page_has_capital_mode():
     page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
     assert '"cap","Капитал"' in page and len(d["CG"]["edges"]) == len(L("capital_flow_graph")["edges"])
+def test_pref_dividends_consistent_with_option_terms():
+    E = L("halyk_state_relations")["economics"]; assert abs(E["irr_pref_with_dividends"] - E["contractual_pref_return"]) < 0.3
+    assert E["irr_pref_without_dividends"] < E["irr_pref_with_dividends"]
+def test_interested_parties_dates_without_verdict():
+    I = L("halyk_state_relations")["interested_parties"]; assert "не доказывает" in I["conclusion"] and len(I["timeline"]) >= 8
+    assert [t["date"] for t in I["timeline"]] == sorted(t["date"] for t in I["timeline"])
+def test_pre_support_uses_contemporaneous_report():
+    P = L("halyk_state_relations")["before_support"]; assert sum(x["source"] == "HAL08" for x in P) >= 10
+def test_state_shares_in_private_trust_kept_as_trust():
+    z = [x for x in L("collateral_registry") if x["id"] == "Z32"][0]; assert z["form"] == B3.TRU and z["category"] == "доверительное управление"

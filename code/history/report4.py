@@ -53,7 +53,9 @@ EN_LEDGER = {
 "G11": "Almex option on 196,232,499 Samruk preferred shares (22.04.2009); price gives Samruk 9.5% p.a. incl. dividends; premium not stated", "G12": "bank buys part of option G10 from Almex", "G13": "bank buys option rights G11 from Almex", "G14": "preferred dividends for the year, to all holders; Samruk's share not shown",
 "G15": "bank buys back 213,000,000 Samruk common shares at KZT 126.8", "G16": "Almex buys 46,064,909 Samruk common shares (calculation at KZT 126.8)", "G17": "150,000,000 preferred at KZT 179.94", "G18": "40,000,000 preferred at KZT 180.21",
 "G19": "early repayment of deposit G04", "G20": "repayment to Damu (exchange report)", "G21": "customer accounts of Samruk-Kazyna and subsidiaries — ordinary deposits of state companies, not support", "G22": "balances of Samruk subsidiaries as credit institutions (likely incl. Damu)",
-"G23": "bank's interest expense to the Samruk group for the year", "G24": "bank says it disbursed over KZT 154bn under government programmes in 2009 — gross lending, not state spending", "G25": "over KZT 140bn disbursed by June 2009 — interim figure of the same volume"}
+"G23": "bank's interest expense to the Samruk group for the year", "G24": "bank says it disbursed over KZT 154bn under government programmes in 2009 — gross lending, not state spending", "G25": "over KZT 140bn disbursed by June 2009 — interim figure of the same volume",
+"G26": "preferred dividend KZT 11.52 per share for 2009 × 196,232,499 Samruk shares (calculation)", "G27": "KZT 14.08 per share for 2010 × Samruk shares (calculation)", "G28": "KZT 13.44 per share for 2011 × Samruk shares (calculation)",
+"G29": "customer accounts of Samruk-Kazyna and subsidiaries at end-2010 (240,765 end-2011; 11,765 end-2012) — ordinary balances", "G30": "bank's interest expense to the Samruk group 2010–2012: 5,339 + 6,024 + 528", "G31": "Damu deposit of 25.02.2009 (subsequent event in the 2008 statements); same money as balance G07"}
 EN_CAT = dict(zip(HS.CATS, ["direct capitalisation", "state deposits", "corporate loan refinancing", "mortgage programmes", "SME funding", "guarantees", "distressed-asset operations", "options and derivatives", "dividends", "share buy-backs", "repayments to the state", "state-company balances (not support)", "gross programme volumes"]))
 EN_KIND = {"поток": "flow", "остаток": "balance"}
 EN_DIR = {"гос → банк": "state → bank", "банк → гос": "bank → state", "гос → «Алмэкс»": "state → Almex", "«Алмэкс» → гос": "Almex → state", "банк → «Алмэкс»": "bank → Almex", "банк → все владельцы привилегированных акций": "bank → all preferred holders"}
@@ -64,7 +66,7 @@ def ledger_table(D, en=False):
 
 def ru():
     D = L("halyk_state_relations"); E = D["economics"]; C = L("counterfactuals"); P = D["participants"]; G = D["gap_259"]; M = L("bank_mechanism_matrix"); T = L("eurasian_bank_track"); F = L("capital_flow_graph")
-    d = D["decree_644"]; bs = C["buyback_split"]
+    d = D["decree_644"]; bs = C["buyback_split"]; I = D["interested_parties"]
     ops = "\n".join(f"| {a} | {b} | {c} | {d_} | {e} | {f} | {ev(s)} | {t} |" for a, b, c, d_, e, f, s, t in _ops())
     pre = "\n".join(f"| {x['indicator']} | {x['date']} | {n(x['value'])} {x['unit']} | {ev(x['source'])} | {x['note'] or ''} |" for x in D["before_support"])
     post = "\n".join(f"| {x['indicator']} | {x['date']} | {n(x['value'])} {x['unit']} | {ev(x['source'])} | {x['note'] or ''} |" for x in D["after_support"])
@@ -136,6 +138,15 @@ English version: [HALYK_CAPITAL_HISTORY_EN.md](HALYK_CAPITAL_HISTORY_EN.md). Р�
 ## 5. Опционы 2009–2012 годов
 {opt}
 
+### Должности и даты сделок
+{I['statement']} ({ev(I['source'])}).
+
+| Дата | Событие | Источник |
+|---|---|---|
+{chr(10).join(f"| {t['date']} | {t['what']} | {ev(t['source'])} |" for t in I['timeline'])}
+
+{I['conclusion']}
+
 **У других банков:** {'; '.join(f"{x['bank']} — {x['item']}: {x['status']}" for x in D['other_banks'])}.
 
 ### Расхождение {n(G['difference'])} млн ₸
@@ -157,7 +168,7 @@ English version: [HALYK_CAPITAL_HISTORY_EN.md](HALYK_CAPITAL_HISTORY_EN.md). Р�
 ## 7. Экономическая стоимость поддержки (расчёт)
 {E['note']}
 
-Доходность фонда по простым акциям: {n(E['irr_common'])}% годовых. По привилегированным без дивидендов — {n(E['irr_pref_without_dividends'])}%; по условиям опциона с дивидендами — {n(E['contractual_pref_return'])}%.
+Доходность фонда по простым акциям: {n(E['irr_common'])}% годовых. По привилегированным без дивидендов — {n(E['irr_pref_without_dividends'])}%; с рассчитанными дивидендами — {n(E['irr_pref_with_dividends'])}%; по условиям опциона — {n(E['contractual_pref_return'])}%. {E['pref_check']} Рассчитанные дивиденды фонду за 2009–2011 годы — {n(P[0]['calculated_dividends'])} млн ₸ (в чистый итог раздела 6 не включены: это расчёт, а не прочитанный платёж).
 
 **Чувствительность к альтернативной стоимости капитала** (чистая приведённая стоимость для фонда, млн ₸):
 
@@ -165,7 +176,7 @@ English version: [HALYK_CAPITAL_HISTORY_EN.md](HALYK_CAPITAL_HISTORY_EN.md). Р�
 |---|---|---|
 {sens}
 
-При ставке выше ≈10% вложение в простые акции не окупило альтернативную стоимость. По привилегированным результат занижен: дивиденды фонду не раскрыты.
+При ставке выше ≈10% вложение в простые акции не окупило альтернативную стоимость. С дивидендами по привилегированным акциям: {'; '.join(f"{int(r['rate']*100)}% — {n(r['npv'])}" for r in E['sensitivity_pref_with_dividends'])} млн ₸.
 
 **Депозит 60 млрд ₸ на {n(E['deposit']['years'])} года.** {E['deposit']['note']}
 
@@ -281,11 +292,12 @@ End-2008 (from comparative columns of the 2009 statements): Tier 1 {pre['кап�
 - **O1** — agreement of 15.01.2009 between Almex and Samruk-Kazyna on 259,064,909 common shares at a fixed KZT 126.8 (the state had paid ~KZT 104.03). Exercised on 30.03.2011: the bank bought 213m shares using the part of the option it had bought from Almex; Almex bought 46.1m.
 - **O2** — agreement of 22.04.2009 on 196,232,499 preferred shares; the price gives Samruk 9.5% a year over the holding period including dividends. The bank exercised it on 190m shares in June–July 2012; 6,232,499 remain with Samruk.
 - **Not established:** any premium paid to the state; how KZT 126.8 was set; who approved the bank's purchases of the options and whether interested parties voted; any independent valuation.
-- **Other banks:** a similar right of the main shareholders is documented only for Kazkommertsbank; none for BTA (nationalised) or Alliance (compulsory buy-out).
+- **Offices and transaction dates (fact; no finding of wrongdoing):** note 35 of the 2012 statements says the group's ultimate shareholder, T. Kulibayev, held positions at Samruk-Kazyna and its subsidiaries until late 2011 – early 2012. Contemporaneous reports: deputy chairman of the fund's management board from October 2008, chairman from 12 April 2011, dismissed on 26 December 2011. The option agreements (January and April 2009) and the first exercise (30 March 2011) fall within his tenure; the second exercise (June–July 2012) after it. The March 2011 announcement says the transfer required approval by the corporate bodies of Almex and the bank; who approved and whether interested parties voted is not established.
+- **Other banks:** a similar option is documented only for Kazkommertsbank, where Samruk also placed part of its shares in trust with voting rights with the major shareholders; in the 2014 buy-back the major shareholders did not take part. BTA: none (nationalised). Alliance: the seller of 76% expressly had no buy-back right.
 - **The KZT {n(G['difference'], 1)}m gap:** payments total KZT {n(G['paid']['total'], 1)}m against KZT {n(G['recorded_treasury_column'], 1)}m in the treasury-share column. The 2012 equity statement shows further amounts of (227) and (45) in share-capital columns; the half-year statement records KZT 32,404m against KZT 34,105m paid for the June leg. Candidate explanations (none chosen): a liability component of the preferred shares; unexercised rights on 6.23m shares (≈KZT 226m, close but not equal); transaction costs; a reclassification between equity columns.
 
 ## 6. Economic cost of support (calculation)
-Common-share IRR to the state: {E['irr_common']}%. Preferred, excluding undisclosed dividends: {E['irr_pref_without_dividends']}%; contractual including dividends: 9.5%.
+Common-share IRR to the state: {E['irr_common']}%. Preferred, excluding dividends: {E['irr_pref_without_dividends']}%; with dividends calculated from the per-share rates in note 22 (KZT 11.52, 14.08, 13.44; payment dates assumed 1 June) and the remaining 6.23m shares at KZT 180.21: {E['irr_pref_with_dividends']}% — consistent with the contractual 9.5%. This supports the dividend calculation but does not prove the payments. Calculated dividends to Samruk 2010–2012: KZT {n(P[0]['calculated_dividends'], 1)}m (not included in net cash above).
 
 | Opportunity cost | NPV common, KZT m | NPV preferred excl. dividends, KZT m |
 |---|---|---|

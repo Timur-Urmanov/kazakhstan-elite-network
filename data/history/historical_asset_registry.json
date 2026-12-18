@@ -1433,7 +1433,11 @@
    "H257",
    "H258",
    "H259",
-   "H260"
+   "H260",
+   "H264",
+   "H265",
+   "H266",
+   "H267"
   ],
   "snapshots": [
    "S32",
@@ -1457,6 +1461,7 @@
    "HAL05P",
    "HAL06",
    "HAL06P",
+   "HAL08",
    "HAL09F",
    "HAL09N",
    "HAL11F",
@@ -1471,6 +1476,7 @@
    "INF09",
    "IRB01",
    "KAB01",
+   "KASE1158326",
    "MAR01",
    "MOF01",
    "P1051",
@@ -1479,11 +1485,13 @@
    "P644",
    "REU02",
    "RNS100622",
+   "RNS110310",
    "RNS110407",
    "RNS120705",
+   "TNG11",
    "TRD11"
   ],
-  "independent_sources": 33,
+  "independent_sources": 37,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1799,7 +1807,8 @@
    "H217",
    "H218",
    "H241",
-   "H250"
+   "H250",
+   "H268"
   ],
   "snapshots": [],
   "sources": [
