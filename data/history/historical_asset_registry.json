@@ -24,7 +24,8 @@
    "H245",
    "H309",
    "H310",
-   "H311"
+   "H311",
+   "H354"
   ],
   "snapshots": [
    "S01",
@@ -43,9 +44,10 @@
    "KZMH2",
    "LUND",
    "MIN10",
+   "P951154",
    "WB02"
   ],
-  "independent_sources": 13,
+  "independent_sources": 14,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -386,7 +388,8 @@
    "H036",
    "H037",
    "H038",
-   "H329"
+   "H329",
+   "H357"
   ],
   "snapshots": [
    "S09",
@@ -396,10 +399,11 @@
   "sources": [
    "LUND",
    "P698",
+   "P951154",
    "USGS97",
    "WB02"
   ],
-  "independent_sources": 3,
+  "independent_sources": 4,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -520,15 +524,17 @@
   "sector": "железная руда",
   "original_owner": "Государство",
   "claims": [
-   "H044"
+   "H044",
+   "H355"
   ],
   "snapshots": [
    "S15"
   ],
   "sources": [
+   "P951154",
    "WB02"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -603,13 +609,15 @@
   "sector": "цветные металлы",
   "original_owner": "Государство",
   "claims": [
-   "H049"
+   "H049",
+   "H356"
   ],
   "snapshots": [],
   "sources": [
+   "P951154",
    "USGS97"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1666,7 +1674,8 @@
    "H343",
    "H346",
    "H349",
-   "H352"
+   "H352",
+   "H353"
   ],
   "snapshots": [],
   "sources": [
@@ -1681,11 +1690,12 @@
    "P656",
    "P668",
    "P698",
+   "P95106",
    "P951158",
    "P988",
    "WB18013T"
   ],
-  "independent_sources": 14,
+  "independent_sources": 15,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
