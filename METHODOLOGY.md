@@ -1,5 +1,9 @@
 # Методология
 
+## Версии
+
+Ниже описан граф, реализованный в main (v6). Для v7 используйте [методологию релиза](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/METHODOLOGY.md) и [аудит временной утечки](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/reports/v7/LOOK_AHEAD_AUDIT.md); для v8 — [метод сравнения выборок](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v8.0.0-beta.1/reports/v8/BEYOND_FORBES.md) и [протокол контрольной группы](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v8.0.0-beta.1/reports/v8/CONTROL_GROUP_PROTOCOL.md). Исторические архивы — отдельная рабочая ветка; собственность, управление, залог, контроль и финансирование рассматриваются раздельно.
+
 ## Что изучается
 Участники рейтингов Forbes Kazakhstan 2013–2026 годов, связанные с ними компании, чиновники и учреждения. Вопрос: обновляется ли элита за счёт новых групп или воспроизводятся прежние сети.
 

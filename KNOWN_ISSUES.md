@@ -1,5 +1,14 @@
 # Что просим проверить в первую очередь
 
+## По текущим исследованиям
+
+- v7: [история ошибок](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/reports/v7/ERROR_HISTORY.md), [открытые вопросы](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/reports/v7/OPEN_QUESTIONS.md).
+- v8: [контрольная группа](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v8.0.0-beta.1/reports/v8/CONTROL_GROUP.md), [аудит закупок](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v8.0.0-beta.1/reports/v8/procurement/PROCUREMENT_DATA_AUDIT.md).
+- Историческая ветка: [пробелы в архивах](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/privatization-archives/reports/history/ARCHIVE_GAPS.md).
+- Строки рейтингов Forbes остаются вопросом прав на сторонние материалы; публикация релиза не является разрешением правообладателя.
+
+Ниже сохранён список вопросов v6; часть могла быть уточнена последующей работой.
+
 1. **Независимая проверка связей не проводилась.** Полезнее всего сверить случайную выборку связей из `data/elite/edges.csv` с источниками.
 2. Спорные $291 млн двух участниц: итог может быть от $61 542 до $62 056 млн.
 3. Как Владимир Ким получил 35% «Казахмыса»: источники расходятся.

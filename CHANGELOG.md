@@ -1,5 +1,13 @@
 # Журнал изменений
 
+## Публикация версий (18.12.2026)
+
+- [v7.0.0](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases/tag/v7.0.0): ежегодная панель, исправление временной утечки, анализ сделок и ограничений. Подробности: [замороженные примечания](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/RELEASE_NOTES_V7.md) и [отчёт](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v7.0.0/reports/v7/SUMMARY.md).
+- [v8.0.0-beta.1](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases/tag/v8.0.0-beta.1): предварительное исследование охвата Forbes; [отчёт](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/v8.0.0-beta.1/reports/v8/BEYOND_FORBES.md).
+- `research/privatization-archives`: рабочее историческое исследование, отдельный бета-релиз ещё не опубликован.
+
+Ниже сохранён журнал содержимого main (v6 и более ранние версии).
+
 ## Версия 6.0.0-beta.1 (17.12.2026), предварительная
 
 **Добавлено**
