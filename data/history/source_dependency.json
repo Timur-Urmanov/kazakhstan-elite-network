@@ -2961,6 +2961,28 @@
    "url": "https://zakon.uchet.kz/rus/docs/P970001758_",
    "locator": "весь текст",
    "depends_on": []
+  },
+  {
+   "id": "KASEL00",
+   "title": "Заключение листинговой комиссии KASE по ОАО «Народный Сберегательный Банк Казахстана», 26.06.2000",
+   "publisher": "KASE",
+   "published": "2000-06-26",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb1_list.pdf",
+   "locator": "с. 3–4: сведения об акциях, табл. 1 (акционеры на 25.01.2000), табл. 2 (оплаченный капитал)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE990813",
+   "title": "Reuters / KASE, 13.08.1999: «Халыкбанк (Казахстан) настаивает на приватизации через эмиссию»",
+   "publisher": "KASE (перепечатка Reuters)",
+   "published": "1999-08-13",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/83765",
+   "locator": "весь текст",
+   "depends_on": []
   }
  ],
  "upstream": {
