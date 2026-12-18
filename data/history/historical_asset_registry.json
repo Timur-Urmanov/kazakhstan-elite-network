@@ -1557,7 +1557,9 @@
    "H371",
    "H372",
    "H373",
-   "H374"
+   "H374",
+   "H375",
+   "H376"
   ],
   "snapshots": [
    "S32",
@@ -1627,6 +1629,7 @@
    "P644",
    "P916",
    "P961716",
+   "P971758",
    "P97936",
    "REU02",
    "RNS100622",
@@ -1640,7 +1643,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 66,
+  "independent_sources": 67,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
