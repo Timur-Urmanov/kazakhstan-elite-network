@@ -1,8 +1,8 @@
 {
  "assets": 53,
- "claims": 357,
+ "claims": 370,
  "first_pass_claims": 100,
- "sources": 256,
+ "sources": 258,
  "conflicts": 55,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -20,7 +20,7 @@
  "claims_by_reading": {
   "автоматическая выписка": 174,
   "выдержка в поиске": 117,
-  "текст оригинала": 66
+  "текст оригинала": 79
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -30,7 +30,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 34,
+ "assets_two_independent": 36,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,

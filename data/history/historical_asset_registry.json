@@ -25,7 +25,8 @@
    "H309",
    "H310",
    "H311",
-   "H354"
+   "H354",
+   "H365"
   ],
   "snapshots": [
    "S01",
@@ -45,9 +46,10 @@
    "LUND",
    "MIN10",
    "P951154",
+   "P97936",
    "WB02"
   ],
-  "independent_sources": 14,
+  "independent_sources": 15,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -199,7 +201,8 @@
    "H248",
    "H296",
    "H297",
-   "H298"
+   "H298",
+   "H359"
   ],
   "snapshots": [
    "S03",
@@ -216,10 +219,11 @@
    "KZCR04",
    "LUND",
    "NUK",
+   "P97936",
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 11,
+  "independent_sources": 12,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -260,7 +264,8 @@
    "H028",
    "H029",
    "H152",
-   "H249"
+   "H249",
+   "H360"
   ],
   "snapshots": [
    "S05"
@@ -269,10 +274,11 @@
    "ENRC07",
    "ERG16",
    "LUND",
+   "P97936",
    "SSGP04",
    "WB02"
   ],
-  "independent_sources": 5,
+  "independent_sources": 6,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -325,7 +331,8 @@
    "H319",
    "H320",
    "H321",
-   "H324"
+   "H324",
+   "H358"
   ],
   "snapshots": [
    "S06",
@@ -341,13 +348,14 @@
    "ICIJ4",
    "KASE139585",
    "LUND",
+   "P97936",
    "PECK04",
    "SFO23",
    "USGS97",
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 10,
+  "independent_sources": 11,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -440,17 +448,19 @@
   "original_owner": "Государство",
   "claims": [
    "H039",
-   "H040"
+   "H040",
+   "H361"
   ],
   "snapshots": [
    "S12",
    "S13"
   ],
   "sources": [
+   "P97936",
    "USGS97",
    "WB02"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "да",
@@ -569,13 +579,15 @@
   "sector": "цветные металлы",
   "original_owner": "Государство",
   "claims": [
-   "H047"
+   "H047",
+   "H364"
   ],
   "snapshots": [],
   "sources": [
+   "P97936",
    "USGS97"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -777,7 +789,8 @@
    "H065",
    "H306",
    "H307",
-   "H308"
+   "H308",
+   "H366"
   ],
   "snapshots": [
    "S22"
@@ -789,9 +802,10 @@
    "IMF98",
    "KASE1064278",
    "KASE128059",
+   "P97936",
    "USGS97"
   ],
-  "independent_sources": 7,
+  "independent_sources": 8,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -821,16 +835,18 @@
   "original_owner": "Государство",
   "claims": [
    "H066",
-   "H067"
+   "H067",
+   "H368"
   ],
   "snapshots": [
    "S23"
   ],
   "sources": [
    "CCG99",
-   "JAM98"
+   "JAM98",
+   "P97936"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "не установлено",
@@ -1203,13 +1219,15 @@
   "sector": "уголь",
   "original_owner": "Государство",
   "claims": [
-   "H089"
+   "H089",
+   "H363"
   ],
   "snapshots": [],
   "sources": [
+   "P97936",
    "USGS97"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -1304,7 +1322,8 @@
    "H094",
    "H113",
    "H114",
-   "H115"
+   "H115",
+   "H367"
   ],
   "snapshots": [
    "S27",
@@ -1314,10 +1333,11 @@
   "sources": [
    "CCG99",
    "JAM98T",
+   "P97936",
    "PLD99",
    "TCP98"
   ],
-  "independent_sources": 4,
+  "independent_sources": 5,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1531,7 +1551,9 @@
    "H323",
    "H342",
    "H344",
-   "H347"
+   "H347",
+   "H362",
+   "H369"
   ],
   "snapshots": [
    "S32",
@@ -1597,6 +1619,8 @@
    "P559",
    "P644",
    "P916",
+   "P961716",
+   "P97936",
    "REU02",
    "RNS100622",
    "RNS110310",
@@ -1609,7 +1633,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 61,
+  "independent_sources": 63,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1675,7 +1699,8 @@
    "H346",
    "H349",
    "H352",
-   "H353"
+   "H353",
+   "H370"
   ],
   "snapshots": [],
   "sources": [
@@ -1692,10 +1717,11 @@
    "P698",
    "P95106",
    "P951158",
+   "P961716",
    "P988",
    "WB18013T"
   ],
-  "independent_sources": 15,
+  "independent_sources": 16,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
