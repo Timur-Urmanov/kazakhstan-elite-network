@@ -1597,6 +1597,39 @@
    "url": "https://kase.kz/en/news/show/1065865",
    "locator": "заметка",
    "depends_on": []
+  },
+  {
+   "id": "EUB01",
+   "title": "Пояснительная записка к годовому отчёту ЗАО «Евразийский банк» за 2001 год",
+   "publisher": "Евразийский банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/EUBN/eubnf5_2001.pdf",
+   "locator": "общие сведения; филиалы",
+   "depends_on": []
+  },
+  {
+   "id": "EUB04",
+   "title": "Проспект облигаций Евразийского банка",
+   "publisher": "Евразийский банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/EUBN/eubnf9b2_2004.pdf",
+   "locator": "пп. 2, 14–23; займы и кредиторы",
+   "depends_on": []
+  },
+  {
+   "id": "KASE104577",
+   "title": "Правительство намерено продать госпакеты на бирже (Reuters)",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/news/show/104577/",
+   "locator": "заметка",
+   "depends_on": []
   }
  ],
  "upstream": {

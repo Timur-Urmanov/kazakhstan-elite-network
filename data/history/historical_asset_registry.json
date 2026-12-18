@@ -20,7 +20,8 @@
    "H227",
    "H228",
    "H229",
-   "H230"
+   "H230",
+   "H245"
   ],
   "snapshots": [
    "S01",
@@ -29,6 +30,7 @@
   "sources": [
    "CCG99",
    "GW10",
+   "KASE104577",
    "KASE133873",
    "KZM11",
    "KZMH",
@@ -37,7 +39,7 @@
    "MIN10",
    "WB02"
   ],
-  "independent_sources": 9,
+  "independent_sources": 10,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -1576,14 +1578,18 @@
   "original_owner": "Государство",
   "claims": [
    "H136",
-   "H231"
+   "H231",
+   "H243",
+   "H244"
   ],
   "snapshots": [],
   "sources": [
    "ENRCP",
+   "EUB01",
+   "EUB04",
    "WEUB"
   ],
-  "independent_sources": 2,
+  "independent_sources": 4,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

@@ -864,6 +864,22 @@
    "source": "BMK09",
    "evidence": "D",
    "evidence_note": "капитал; не суммировать с депозитами K42"
+  },
+  {
+   "id": "K57",
+   "lender": "Казкоммерцбанк, Народный банк, Темирбанк",
+   "borrower": "Евразийский банк",
+   "amount": 751,
+   "currency": "KZT",
+   "event_date": "2004-09-01",
+   "purpose": "межбанковские займы банку: 400, 300 и 50,7 млн ₸",
+   "collateral": null,
+   "asset": "eub",
+   "repayment": null,
+   "money_type": "заём",
+   "source": "EUB04",
+   "evidence": "A",
+   "evidence_note": "остаток"
   }
  ],
  "balance_turanalem": [
