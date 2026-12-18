@@ -1,8 +1,8 @@
 {
- "assets": 51,
- "claims": 324,
+ "assets": 52,
+ "claims": 338,
  "first_pass_claims": 100,
- "sources": 239,
+ "sources": 249,
  "conflicts": 55,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -18,9 +18,9 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 161,
+  "автоматическая выписка": 163,
   "выдержка в поиске": 117,
-  "текст оригинала": 46
+  "текст оригинала": 58
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -30,7 +30,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 30,
+ "assets_two_independent": 32,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -124,6 +124,7 @@
   "maik",
   "nur",
   "phos",
+  "rehab",
   "sever",
   "shnos",
   "step",
