@@ -1373,7 +1373,9 @@
    "H317",
    "H328",
    "H341",
-   "H348"
+   "H348",
+   "H350",
+   "H351"
   ],
   "snapshots": [
    "S39",
@@ -1396,6 +1398,7 @@
    "IMFWP9896",
    "KASE131506",
    "P698",
+   "P98025",
    "SK09A",
    "SK09M",
    "SP09",
@@ -1405,7 +1408,7 @@
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 23,
+  "independent_sources": 24,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1662,7 +1665,8 @@
    "H340",
    "H343",
    "H346",
-   "H349"
+   "H349",
+   "H352"
   ],
   "snapshots": [],
   "sources": [
@@ -1677,10 +1681,11 @@
    "P656",
    "P668",
    "P698",
+   "P951158",
    "P988",
    "WB18013T"
   ],
-  "independent_sources": 13,
+  "independent_sources": 14,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
