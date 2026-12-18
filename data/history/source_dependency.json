@@ -1509,6 +1509,39 @@
    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691",
    "locator": "пп. 1, 13–15, 23, 35–42, 56–58, 68–69",
    "depends_on": []
+  },
+  {
+   "id": "ATF09M",
+   "title": "Инвестиционный меморандум АТФ Банка",
+   "publisher": "АТФ Банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf",
+   "locator": "история",
+   "depends_on": []
+  },
+  {
+   "id": "UC07",
+   "title": "UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank",
+   "publisher": "UniCredit",
+   "published": "2007-06-21",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "SP07",
+   "title": "S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase",
+   "publisher": "UniCredit / S&P",
+   "published": "2007-06-22",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html",
+   "locator": "приложение",
+   "depends_on": []
   }
  ],
  "upstream": {

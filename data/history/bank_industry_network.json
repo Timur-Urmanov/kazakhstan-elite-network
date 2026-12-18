@@ -756,6 +756,16 @@
    "doc": "EWHC13B"
   },
   {
+   "source": "Bank Austria Creditanstalt (UniCredit)",
+   "target": "частные акционеры АТФ Банка",
+   "layer": "деньги",
+   "form": "собственные деньги",
+   "amount": 2117,
+   "currency": "USD",
+   "date": "2007-11",
+   "doc": "ATF09M"
+  },
+  {
    "source": "государство",
    "target": "halyk",
    "layer": "акционер",
@@ -2005,10 +2015,20 @@
    "share": null,
    "date": "2007-06-30",
    "doc": "ENRCP"
+  },
+  {
+   "source": "Bank Austria Creditanstalt (UniCredit)",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 91.81,
+   "date": "2007-11",
+   "doc": "ATF09M"
   }
  ],
  "nodes": [
   "Alnair Capital Holding ← 6,448% акций фонда",
+  "Bank Austria Creditanstalt (UniCredit)",
   "Bank of New York",
   "CAIC, Alnair, Н. Субханбердин — опцион на акции фонда",
   "CAIC, Н. Субханбердин, ЕБРР",
@@ -2089,6 +2109,7 @@
   "связанные с банком особыми отношениями",
   "связанные стороны, включая работников",
   "связанные стороны, не названы",
-  "семнадцать офшорных компаний"
+  "семнадцать офшорных компаний",
+  "частные акционеры АТФ Банка"
  ]
 }

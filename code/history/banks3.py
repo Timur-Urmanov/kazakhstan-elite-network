@@ -597,3 +597,19 @@ CF += [("K53","группа ENRC","ENRC Kazakhstan Holding B.V. (основат�
 SRC3["EWHC13B"] = ("[2013] EWHC 3691 (Ch), JSC BTA Bank v Ablyazov and others (дело о ценных бумагах AAA)","Высокий суд Англии, судья Хендерсон","2013",WIT,EXTR,"https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691","пп. 1, 13–15, 23, 35–42, 56–58, 68–69"); CLASS["EWHC13B"] = "B"
 NEW_C3.append(("turan","2008-06",STK,"БТА","пять BVI-компаний (суд: конечный бенефициар — М. Аблязов)",None,300,None,"EWHC13B","Ценные бумаги AAA номиналом $292 млн (рыночная стоимость более $300 млн), купленные банком в мае 2008 года, переведены без оплаты; в январе 2009 года переданы BVI-компаниям «без учтённого встречного предоставления». Решение по существу без защиты: адвокаты М. Аблязова заявили, что он не будет дальше защищаться (п. 1); он отрицал участие (п. 23)",RULE))
 CF.append(("K54","БТА","пять BVI-компаний М. Аблязова (по выводу суда)",300,"USD","2008-06/2009-01","ценные бумаги AAA без встречного предоставления","","turan","около $250,1 млн из выручки от продажи выданы «займами» через Trasta Komercbanka (Рига)",UNK,"EWHC13B","решение без защиты ответчика"))
+
+# ── Девятнадцатый шаг: продажа АТФ Банка иностранному банку (2007) ──
+SRC3.update({
+"ATF09M": ("Инвестиционный меморандум АТФ Банка","АТФ Банк / KASE","2009",PRIM,SNIP,"https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf","история"),
+"UC07": ("UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank","UniCredit","2007-06-21",PRIM,SNIP,"https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html","сообщение"),
+"SP07": ("S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase","UniCredit / S&P","2007-06-22",AN,SNIP,"https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html","приложение"),
+})
+CLASS.update({"ATF09M": "A", "UC07": "A", "SP07": "C"})
+NEW_C3 += [
+("atf","2007-06-21",AGR,"частные акционеры АТФ Банка","Bank Austria Creditanstalt (UniCredit)",None,None,None,"UC07","Договор купли-продажи с частными акционерами о покупке контроля; цена корректируется на 50% чистой прибыли банка за 2007 год",FACT),
+("atf","2007-11",CTL,"частные акционеры","Bank Austria Creditanstalt (UniCredit)",91.81,2117,None,"ATF09M","Приблизительная цена — $2 117 млн. S&P при подписании: гудвил более $1,7 млрд в расчёте на 100% банка (C)",FACT),
+]
+SH.append(("atf","2007-11","Bank Austria Creditanstalt (UniCredit)",91.81,DIR,"ATF09M",""))
+CF.append(("K55","Bank Austria Creditanstalt (UniCredit)","частные акционеры АТФ Банка",2117,"USD","2007-11","91,81% акций","","atf","продавцы поимённо не названы в прочитанном; энциклопедия называет контролирующим акционером Б. Утемуратова (D)",OWN,"ATF09M","иностранный капитал — выход казахстанских владельцев"))
+SRC3["SP07"] = SRC3["SP07"]
+NEW_C3.append(("atf","2007-06-22",ANN,"","",None,None,None,"SP07","S&P: цена высока — гудвил более $1,7 млрд в расчёте на 100% АТФ",PRESSR))

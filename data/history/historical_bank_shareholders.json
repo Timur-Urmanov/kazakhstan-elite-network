@@ -1388,5 +1388,15 @@
   "source": "ENRCP",
   "evidence": "A",
   "note": "банк не вошёл в группу"
+ },
+ {
+  "bank": "atf",
+  "date": "2007-11",
+  "holder": "Bank Austria Creditanstalt (UniCredit)",
+  "share": 91.81,
+  "form": "прямое владение",
+  "source": "ATF09M",
+  "evidence": "A",
+  "note": null
  }
 ]

@@ -832,6 +832,22 @@
    "source": "EWHC13B",
    "evidence": "B",
    "evidence_note": "решение без защиты ответчика"
+  },
+  {
+   "id": "K55",
+   "lender": "Bank Austria Creditanstalt (UniCredit)",
+   "borrower": "частные акционеры АТФ Банка",
+   "amount": 2117,
+   "currency": "USD",
+   "event_date": "2007-11",
+   "purpose": "91,81% акций",
+   "collateral": null,
+   "asset": "atf",
+   "repayment": "продавцы поимённо не названы в прочитанном; энциклопедия называет контролирующим акционером Б. Утемуратова (D)",
+   "money_type": "собственные деньги",
+   "source": "ATF09M",
+   "evidence": "A",
+   "evidence_note": "иностранный капитал — выход казахстанских владельцев"
   }
  ],
  "balance_turanalem": [

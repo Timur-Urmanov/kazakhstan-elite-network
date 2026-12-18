@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 130, утверждений: 234.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 133, утверждений: 237.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -17,7 +17,7 @@
 ## Как прочитаны все утверждения
 - Текст оригинала: 33.
 - Автоматическая выписка: 137.
-- Выдержка в поиске: 64.
+- Выдержка в поиске: 67.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -152,6 +152,9 @@
 | `MIN10` | [Kazakhmys chairman offloads $1.3bn stake](https://www.mining.com/?p=7647) | Mining.com по Financial Times | 2010-10 | пресса | выдержка в поиске |
 | `GW10` | [Questions still remain over who controls Kazakhmys plc](https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc) | Global Witness | 2010 | аналитический пересказ | выдержка в поиске |
 | `EWHC13B` | [[2013] EWHC 3691 (Ch), JSC BTA Bank v Ablyazov and others (дело о ценных бумагах AAA)](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691) | Высокий суд Англии, судья Хендерсон | 2013 | свидетельство участника | автоматическая выписка |
+| `ATF09M` | [Инвестиционный меморандум АТФ Банка](https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf) | АТФ Банк / KASE | 2009 | первичный документ | выдержка в поиске |
+| `UC07` | [UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank](https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html) | UniCredit | 2007-06-21 | первичный документ | выдержка в поиске |
+| `SP07` | [S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase](https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html) | UniCredit / S&P | 2007-06-22 | аналитический пересказ | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
