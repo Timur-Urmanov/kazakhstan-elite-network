@@ -778,5 +778,215 @@
   "source": "ASB05E",
   "evidence": "A",
   "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01-01",
+  "holder": "«Алмэкс»",
+  "share": 9.96,
+  "form": "прямое владение",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": "5 400 000 акций"
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01-01",
+  "holder": "АТФ Банк",
+  "share": 0.41,
+  "form": "прямое владение",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2002-01-01",
+  "holder": "НПФ Народного банка",
+  "share": 0.18,
+  "form": "контроль через связанное лицо",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "Корпорация «Азия-Инвест»",
+  "share": 7.44,
+  "form": "прямое владение",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "Агыс ЛТД",
+  "share": 5.32,
+  "form": "прямое владение",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2003-01-01",
+  "holder": "НПФ Народного банка",
+  "share": 17.14,
+  "form": "контроль через связанное лицо",
+  "source": "HALAR02",
+  "evidence": "A",
+  "note": "привилегированные акции"
+ },
+ {
+  "bank": "tem",
+  "date": "2000",
+  "holder": "компании под косвенным контролем «Астана Холдинга»",
+  "share": 86,
+  "form": "контроль через связанное лицо",
+  "source": "TEB02L",
+  "evidence": "C",
+  "note": "до апреля 2002 года"
+ },
+ {
+  "bank": "tem",
+  "date": "2002-10-01",
+  "holder": "VISOR Новые Границы",
+  "share": 33.31,
+  "form": "прямое владение",
+  "source": "TEB02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "tem",
+  "date": "2002-10-01",
+  "holder": "физические лица",
+  "share": 41.12,
+  "form": "прямое владение",
+  "source": "TEB02L",
+  "evidence": "C",
+  "note": "имена не приводятся"
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "ФПГ «Семей»",
+  "share": 9.6,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Бумтранс",
+  "share": 9.7,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Жана Гасыр — НС",
+  "share": 8.35,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Коммерцэлит",
+  "share": 8.15,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Астык-Астана 2030",
+  "share": 8.15,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Идеал ЛТД",
+  "share": 7.46,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Алматы Кус",
+  "share": 7.41,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": "частично принадлежит Seimar (проспект 2005)"
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Тал Су Агро",
+  "share": 7.33,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Арлау",
+  "share": 6.55,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Корпорация «Байт»",
+  "share": 6.58,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": "её гендиректор — член совета директоров банка"
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Группа компаний «АНТ»",
+  "share": 6.3,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2002-10-01",
+  "holder": "Римекс",
+  "share": 5.93,
+  "form": "прямое владение",
+  "source": "ASB02M",
+  "evidence": "A",
+  "note": null
  }
 ]

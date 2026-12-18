@@ -981,6 +981,39 @@
    "url": "https://kase.kz/files/emitters/ASBN/asbne1_2005e.pdf",
    "locator": "с. 45, 80–81, 83",
    "depends_on": []
+  },
+  {
+   "id": "HALAR02",
+   "title": "Отчёт Народного банка за 2002 год для KASE",
+   "publisher": "Народный банк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf",
+   "locator": "акционеры на 01.01.2002 и 01.01.2003; размещение акций в 2002 году; органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "ASB02M",
+   "title": "Инвестиционный меморандум Альянс Банка",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnf7_2002.pdf",
+   "locator": "акционеры на 01.10.2002; органы управления; табл. 35",
+   "depends_on": []
+  },
+  {
+   "id": "TEB02L",
+   "title": "Заключение листинговой комиссии KASE по облигациям Темирбанка",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnb3_list.pdf",
+   "locator": "история; акционеры на 01.10.2002",
+   "depends_on": []
   }
  ],
  "upstream": {

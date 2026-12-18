@@ -306,22 +306,6 @@
    "evidence_note": "примечание 9; получатели не названы"
   },
   {
-   "id": "K21",
-   "lender": "Фирма Алмэкс",
-   "borrower": "Народный банк",
-   "amount": null,
-   "currency": "KZT",
-   "event_date": "2003-04-29",
-   "purpose": "13 020 620 акций седьмой эмиссии",
-   "collateral": null,
-   "asset": "halyk",
-   "repayment": "цена не указана",
-   "money_type": "источник не установлен",
-   "source": "HAL04M",
-   "evidence": "A",
-   "evidence_note": "сделка со связанной стороной, одобрена собранием"
-  },
-  {
    "id": "K22",
    "lender": "АТФ Банк",
    "borrower": "связанные стороны, не названы",
@@ -416,6 +400,38 @@
    "source": "ASB05E",
    "evidence": "A",
    "evidence_note": "из 55 914,5 млн ₸"
+  },
+  {
+   "id": "K28",
+   "lender": "«Алмэкс»",
+   "borrower": "Народный банк",
+   "amount": 1302.062,
+   "currency": "KZT",
+   "event_date": "2002",
+   "purpose": "13 020 620 новых простых акций — сумма по номиналу",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": "цена размещения не названа; источник денег не назван",
+   "money_type": "источник не установлен",
+   "source": "HALAR02",
+   "evidence": "A",
+   "evidence_note": "номинал, а не цена"
+  },
+  {
+   "id": "K29",
+   "lender": "НПФ Народного банка",
+   "borrower": "Народный банк",
+   "amount": 1650,
+   "currency": "KZT",
+   "event_date": "2002",
+   "purpose": "16 500 000 привилегированных акций — по номиналу",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": "пенсионные деньги вкладчиков фонда, дочерней компании банка",
+   "money_type": "источник не установлен",
+   "source": "HALAR02",
+   "evidence": "A",
+   "evidence_note": "номинал, а не цена"
   }
  ],
  "balance_turanalem": [

@@ -93,7 +93,7 @@ def test_halyk_pledge_not_linked_to_almex():
     for z in L("collateral_registry"): assert "Алмекс" not in z["holder"]
     assert all(f["source"] != "MAR01" or "Алмекс" not in f["borrower"] for f in L("historical_credit_flows")["flows"])
 def test_unknown_amounts_stay_none():
-    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K21"]["amount"] is None
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K03"]["amount"] == 6900 and "номинал" in F["K28"]["evidence_note"]
 def test_conflicts_classified():
     for x in L("source_conflicts"): assert x["kind"] in ("дата", "доля", "цена", "механизм", "владелец", "название") and len(x["original_wording"]) >= 2, x["id"]
 def test_page_has_bank_layer():
