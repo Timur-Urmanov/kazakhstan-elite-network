@@ -75,14 +75,14 @@ def test_evidence_grades():
     for c in L("historical_claims"): assert c["evidence"] in "ABCD", c["id"]
     for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry"): assert x["evidence"] == B3.CLS(x["source"]) and x["source"] in SRC
 def test_control_forms_valid_and_distinct():
-    forms = L("bank_industry_network")["control_forms"]; assert len(set(forms)) == len(forms) == 8
+    forms = L("bank_industry_network")["control_forms"]; assert len(set(forms)) == len(forms) == 9
     for z in L("collateral_registry"): assert z["form"] in forms and z["asset"] in ASSETS, z["id"]
     for x in L("historical_bank_shareholders"): assert x["form"] in forms and x["bank"] in ASSETS and (x["share"] is None or 0 < x["share"] <= 100)
 def test_bank_shares_not_over_100():
     from collections import defaultdict
     t = defaultdict(float)
     for x in L("historical_bank_shareholders"):
-        if x["form"] != B3.PLG and x["share"]: t[(x["bank"], x["date"])] += x["share"]
+        if x["form"] not in (B3.PLG, B3.BEN) and x["share"]: t[(x["bank"], x["date"])] += x["share"]
     assert all(v <= 100.0001 for v in t.values()), t
 def test_bta_support_not_summed():
     F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K07"]["amount"] == 60 and F["K08"]["amount"] == 62 and F["K07"]["lender"] != F["K08"]["lender"]
@@ -99,3 +99,17 @@ def test_conflicts_classified():
 def test_page_has_bank_layer():
     page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
     assert {f["id"] for f in d["BC"]} == {f["id"] for f in L("historical_credit_flows")["flows"]} and {z["id"] for z in d["BZ"]} == {z["id"] for z in L("collateral_registry")} and len(d["BS"]) == len(L("historical_bank_shareholders"))
+
+def test_ownership_pledge_and_beneficial_control_kept_apart():
+    cats = set(B3.CATEGORY.values()); assert len(cats) == len(B3.CATEGORY)
+    for x in L("historical_bank_shareholders") + L("collateral_registry"): assert x["category"] == B3.CATEGORY[x["form"]]
+    # залог не входит в сумму долей и не записан как владение того же держателя на ту же дату
+    sh = L("historical_bank_shareholders")
+    pl = {(x["bank"], x["date"], x["holder"]) for x in sh if x["form"] == B3.PLG}
+    own = {(x["bank"], x["date"], x["holder"]) for x in sh if x["form"] == B3.DIR}
+    assert not (pl & own)
+    # показания стороны о бенефициаре не превращаются в запись о владении
+    for c in L("historical_claims"):
+        if c["claim_type"] == B3.PARTY: assert c["stake_pct"] is None or c["mechanism"] in (B3.BAL, B3.ANN), c["id"]
+def test_halyk_option_payments_total():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K43"]["amount"] + F["K58"]["amount"] == 19981

@@ -91,11 +91,11 @@ def summary(Q, A, X, F):
         flows=len(F), flows_with_amount=sum(f["amount"] is not None for f in F), flows_by_kind=dict(Counter(f["kind"] for f in F)), flows_by_mechanism=dict(Counter(f["mechanism"] for f in F)), banks=len(FN.BANKS),
         priced_assets=priced, v7_objects=len(obj), v7_overlap=len(own), new_assets=sorted(set(ASSETS)-own), v7_not_covered=[o for o in obj if o not in V7], priced_new_to_v7=sorted(set(priced)-pr7))
 def bank3(Q):
-    sh = [dict(bank=b, date=d, holder=h, share=v, form=f, source=s, evidence=B3.CLS(s), note=n or None) for b, d, h, v, f, s, n in B3.SH]
+    sh = [dict(bank=b, date=d, holder=h, share=v, form=f, category=B3.CATEGORY[f], source=s, evidence=B3.CLS(s), note=n or None) for b, d, h, v, f, s, n in B3.SH]
     cf = [dict(id=i, lender=a, borrower=b, amount=m, currency=c, event_date=d, purpose=p, collateral=z or None, asset=s, repayment=r or None, money_type=t, source=src, evidence=B3.CLS(src), evidence_note=e or None) for i, a, b, m, c, d, p, z, s, r, t, src, e in B3.CF]
-    col = [dict(id=i, asset=a, holder=h, form=f, what=w, date=d, fate=r or None, source=s, evidence=B3.CLS(s)) for i, a, h, f, w, d, r, s in B3.COLL]
+    col = [dict(id=i, asset=a, holder=h, form=f, category=B3.CATEGORY[f], what=w, date=d, fate=r or None, source=s, evidence=B3.CLS(s)) for i, a, h, f, w, d, r, s in B3.COLL]
     ch = [dict(id=i, actor=a, steps=[dict(when=w, what=t, money=m, source=s, evidence=B3.CLS(s)) for w, t, m, s in st], conclusion=c) for i, a, st, c in B3.CHAINS]
-    forms = [B3.DIR, B3.NOM, B3.TRU, B3.PLG, B3.VOT, B3.REL, B3.FOR, B3.UNC]
+    forms = [B3.DIR, B3.NOM, B3.TRU, B3.PLG, B3.VOT, B3.REL, B3.FOR, B3.UNC, B3.BEN]
     nodes = sorted({x["holder"] for x in col} | {x["asset"] for x in col} | {x["lender"] for x in cf} | {x["borrower"] for x in cf})
     net = dict(note="Формы контроля не приравниваются друг к другу. Суммы — только задокументированные.", control_forms=forms, edges=[dict(source=x["holder"], target=x["asset"], layer="контроль", form=x["form"], date=x["date"], doc=x["source"]) for x in col] + [dict(source=x["lender"], target=x["borrower"], layer="деньги", form=x["money_type"], amount=x["amount"], currency=x["currency"], date=x["event_date"], doc=x["source"]) for x in cf] + [dict(source=x["holder"], target=x["bank"], layer="акционер", form=x["form"], share=x["share"], date=x["date"], doc=x["source"]) for x in sh], nodes=nodes)
     bta = [dict(date=d, item=i, value=v, unit=u, kind=k, source=s) for d, i, v, u, k, s in B3.BAL_BTA]

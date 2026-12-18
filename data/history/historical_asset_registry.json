@@ -1416,7 +1416,8 @@
    "H215",
    "H219",
    "H220",
-   "H225"
+   "H225",
+   "H246"
   ],
   "snapshots": [
    "S32",
@@ -1448,6 +1449,7 @@
    "HAL12N",
    "HALAR02",
    "HALAR03",
+   "HALAR12",
    "II11",
    "IRB01",
    "KAB01",
@@ -1455,7 +1457,7 @@
    "MOF01",
    "REU02"
   ],
-  "independent_sources": 22,
+  "independent_sources": 23,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1729,19 +1731,21 @@
    "H189",
    "H194",
    "H239",
-   "H240"
+   "H240",
+   "H247"
   ],
   "snapshots": [
    "S47"
   ],
   "sources": [
+   "KASE125168",
    "TEB02L",
    "TEB05",
    "TEB08",
    "TEBP02",
    "TENG14"
   ],
-  "independent_sources": 5,
+  "independent_sources": 6,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

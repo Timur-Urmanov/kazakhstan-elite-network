@@ -1630,6 +1630,28 @@
    "url": "https://kase.kz/ru/news/show/104577/",
    "locator": "заметка",
    "depends_on": []
+  },
+  {
+   "id": "HALAR12",
+   "title": "Годовой отчёт Народного банка за 2012 год (консолидированная отчётность, примечание 1)",
+   "publisher": "Народный банк",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2012.pdf",
+   "locator": "с. 94–95, примечание 1",
+   "depends_on": []
+  },
+  {
+   "id": "KASE125168",
+   "title": "TEMIRBANK OJSC: brief outline",
+   "publisher": "KASE / ИРБИС по заключению листинговой комиссии",
+   "published": "2000-08-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/125168",
+   "locator": "заметка целиком",
+   "depends_on": []
   }
  ],
  "upstream": {
