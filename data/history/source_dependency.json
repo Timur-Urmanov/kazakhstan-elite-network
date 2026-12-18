@@ -1014,6 +1014,61 @@
    "url": "https://kase.kz/files/emitters/TEBN/tebnb3_list.pdf",
    "locator": "история; акционеры на 01.10.2002",
    "depends_on": []
+  },
+  {
+   "id": "KASE107638",
+   "title": "ОАО «Альянс Банк» предоставило на KASE выписку из реестра акционеров на 17 февраля 2003 года",
+   "publisher": "KASE",
+   "published": "2003-02-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/107638",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "TEB02",
+   "title": "Пояснительная записка Темирбанка к годовому отчёту за 2002 год",
+   "publisher": "Темирбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnf5_2002.pdf",
+   "locator": "разделы 3.15 и 4.13; баланс",
+   "depends_on": []
+  },
+  {
+   "id": "BTA02L",
+   "title": "Заключение листинговой комиссии KASE по облигациям ТуранАлема (второй выпуск)",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasb2_list.pdf",
+   "locator": "табл. 1, 2, 8; история; дочерние",
+   "depends_on": []
+  },
+  {
+   "id": "BTA02F",
+   "title": "Консолидированная отчётность ТуранАлема за 2002 и 2001 годы",
+   "publisher": "Банк ТуранАлем / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasf6_2002.pdf",
+   "locator": "прим. 9, 12–15, 17, 21",
+   "depends_on": []
+  },
+  {
+   "id": "TEBP02",
+   "title": "Годовой отчёт Темирбанка за 2002 год",
+   "publisher": "Темирбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnp_2002.pdf",
+   "locator": "состав правления",
+   "depends_on": []
   }
  ],
  "upstream": {

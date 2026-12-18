@@ -432,6 +432,86 @@
    "source": "HALAR02",
    "evidence": "A",
    "evidence_note": "номинал, а не цена"
+  },
+  {
+   "id": "K30",
+   "lender": "Темирбанк",
+   "borrower": "связанные с банком особыми отношениями",
+   "amount": 605.355,
+   "currency": "KZT",
+   "event_date": "2003-01-01",
+   "purpose": "остаток займов, 3,88% портфеля",
+   "collateral": null,
+   "asset": "tem",
+   "repayment": "из них VISOR Investment Solutions — 319,5 млн ₸",
+   "money_type": "заём",
+   "source": "TEB02",
+   "evidence": "A",
+   "evidence_note": null
+  },
+  {
+   "id": "K31",
+   "lender": "Банк ТуранАлем",
+   "borrower": "связанные стороны, включая работников",
+   "amount": 2344,
+   "currency": "KZT",
+   "event_date": "2001-12-31",
+   "purpose": "остаток займов",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": "на 31.12.2002 — 143 млн ₸",
+   "money_type": "заём",
+   "source": "BTA02F",
+   "evidence": "A",
+   "evidence_note": null
+  },
+  {
+   "id": "K32",
+   "lender": "ЕБРР, IFC, Raiffeisen, FMO, DEG",
+   "borrower": "Банк ТуранАлем",
+   "amount": 4300,
+   "currency": "KZT",
+   "event_date": "2001-11",
+   "purpose": "привилегированные акции шестой эмиссии",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": null,
+   "money_type": "собственные деньги",
+   "source": "BTA02L",
+   "evidence": "C",
+   "evidence_note": "иностранный капитал в частном банке"
+  },
+  {
+   "id": "K33",
+   "lender": "Нацбанк",
+   "borrower": "Банк ТуранАлем",
+   "amount": 462,
+   "currency": "KZT",
+   "event_date": "2001-12-31",
+   "purpose": "остаток долга под 4,196%, погашение в августе 2003",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": "403 млн ₸ на 31.12.2002. Связь с займом 1997 года (~$60 млн) не установлена",
+   "money_type": "государственные деньги",
+   "source": "BTA02F",
+   "evidence": "A",
+   "evidence_note": "остаток, а не новый заём"
+  },
+  {
+   "id": "K34",
+   "lender": "Правительство",
+   "borrower": "Банк ТуранАлем",
+   "amount": 1971,
+   "currency": "KZT",
+   "event_date": "2001-12-31",
+   "purpose": "остаток долга: тенговые займы до 2003–2004, долларовый до 2011, евровый до 2010",
+   "collateral": null,
+   "asset": "turan",
+   "repayment": "2 272 млн ₸ на 31.12.2002; вероятно, кредитные линии; назначение не названо",
+   "money_type": "государственные деньги",
+   "source": "BTA02F",
+   "evidence": "A",
+   "evidence_note": "остаток"
   }
  ],
  "balance_turanalem": [
@@ -548,12 +628,36 @@
    "source": "BTAK"
   },
   {
-   "date": "2003",
-   "item": "через пять лет после продажи",
-   "value": "нет данных",
-   "unit": null,
-   "kind": "—",
-   "source": "—"
+   "date": "2001-12-31",
+   "item": "все активы",
+   "value": 157.3,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "BTA02F"
+  },
+  {
+   "date": "2001-12-31",
+   "item": "собственный капитал",
+   "value": 14.8,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "BTA02F"
+  },
+  {
+   "date": "2002-12-31",
+   "item": "все активы",
+   "value": 225.2,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "BTA02F"
+  },
+  {
+   "date": "2002-12-31",
+   "item": "собственный капитал",
+   "value": 19.8,
+   "unit": "млрд ₸",
+   "kind": "факт",
+   "source": "BTA02F"
   }
  ],
  "balance_halyk": [

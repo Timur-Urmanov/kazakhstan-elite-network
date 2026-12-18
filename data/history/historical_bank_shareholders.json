@@ -988,5 +988,165 @@
   "source": "ASB02M",
   "evidence": "A",
   "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Группа компаний «АНТ»",
+  "share": 9.95,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Легиста",
+  "share": 9.9,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Корпорация «Байт»",
+  "share": 9.89,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Ineko Investment Kazakhstan",
+  "share": 9.58,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Рахат-Шымкент",
+  "share": 9.0,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Алматы Кус",
+  "share": 7.71,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "ФПГ «Семей»",
+  "share": 6.48,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2003-02-17",
+  "holder": "Астык-Астана 2030",
+  "share": 5.5,
+  "form": "прямое владение",
+  "source": "KASE107638",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "tem",
+  "date": "2003-01-01",
+  "holder": "Карибжанов А. Т.",
+  "share": 11.63,
+  "form": "прямое владение",
+  "source": "TEB02",
+  "evidence": "A",
+  "note": "крупный участник; возможное совпадение с членом совета директоров Народного банка А. Карибжановым (январь 2002) — отчество там не указано, не объединено"
+ },
+ {
+  "bank": "tem",
+  "date": "2003-01-01",
+  "holder": "VISOR Investment Solutions",
+  "share": null,
+  "form": "прямое владение",
+  "source": "TEB02",
+  "evidence": "A",
+  "note": "акционер и крупный участник; доля не названа"
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "СТ-Актив",
+  "share": 6.97,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "Мактаарал",
+  "share": 6.76,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "Мелькомбинат",
+  "share": 6.64,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "Ясы",
+  "share": 6.55,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "Семипалатинский мукомольно-комбикормовый комбинат",
+  "share": 5.89,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2002-01-01",
+  "holder": "Raiffeisen Zentralbank",
+  "share": 9.46,
+  "form": "прямое владение",
+  "source": "BTA02L",
+  "evidence": "C",
+  "note": "привилегированные акции"
  }
 ]
