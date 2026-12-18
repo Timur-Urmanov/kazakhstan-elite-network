@@ -382,5 +382,17 @@
   "fate": "соглашение с Alnair о 6,448% расторгнуто в январе 2010 года",
   "source": "KKB09B",
   "evidence": "A"
+ },
+ {
+  "id": "Z33",
+  "asset": "zhez",
+  "holder": "Folin Universal Trust (Лихтенштейн) → Cuprum Holding B.V.",
+  "form": "доверительное управление",
+  "category": "доверительное управление",
+  "what": "Траст, который, по заявлению Kazakhmys в изложении Global Witness, в конечном счёте контролирует Cuprum Holding B.V. (25,4% Kazakhmys PLC); реестр Лихтенштейна не проверен",
+  "date": "2010",
+  "fate": null,
+  "source": "GW14",
+  "evidence": "C"
  }
 ]

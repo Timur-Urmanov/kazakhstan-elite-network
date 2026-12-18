@@ -21,7 +21,10 @@
    "H228",
    "H229",
    "H230",
-   "H245"
+   "H245",
+   "H309",
+   "H310",
+   "H311"
   ],
   "snapshots": [
    "S01",
@@ -29,9 +32,12 @@
   ],
   "sources": [
    "CCG99",
+   "CHKZM",
    "GW10",
+   "GW14",
    "KASE104577",
    "KASE133873",
+   "KZM06",
    "KZM11",
    "KZMH",
    "KZMH2",
@@ -39,7 +45,7 @@
    "MIN10",
    "WB02"
   ],
-  "independent_sources": 10,
+  "independent_sources": 13,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -188,7 +194,10 @@
    "H104",
    "H105",
    "H106",
-   "H248"
+   "H248",
+   "H296",
+   "H297",
+   "H298"
   ],
   "snapshots": [
    "S03",
@@ -198,6 +207,9 @@
    "BVI99",
    "CCG99",
    "ENRC07",
+   "ICIJ1",
+   "ICIJ2",
+   "ICIJ3",
    "KOM99",
    "KZCR04",
    "LUND",
@@ -205,7 +217,7 @@
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 8,
+  "independent_sources": 11,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -305,7 +317,8 @@
    "H232",
    "H233",
    "H262",
-   "H269"
+   "H269",
+   "H302"
   ],
   "snapshots": [
    "S06",
@@ -313,6 +326,7 @@
    "S08"
   ],
   "sources": [
+   "CHENRC",
    "ENRCP",
    "KASE139585",
    "LUND",
@@ -321,7 +335,7 @@
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 4,
+  "independent_sources": 5,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -740,18 +754,24 @@
    "H062",
    "H063",
    "H064",
-   "H065"
+   "H065",
+   "H306",
+   "H307",
+   "H308"
   ],
   "snapshots": [
    "S22"
   ],
   "sources": [
    "CCG99",
+   "EIA02",
    "EURM98",
    "IMF98",
+   "KASE1064278",
+   "KASE128059",
    "USGS97"
   ],
-  "independent_sources": 4,
+  "independent_sources": 7,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -863,16 +883,28 @@
   "claims": [
    "H071",
    "H072",
-   "H073"
+   "H073",
+   "H299",
+   "H300",
+   "H301",
+   "H303",
+   "H304",
+   "H305"
   ],
   "snapshots": [
    "S26"
   ],
   "sources": [
    "CCG99",
+   "DOJF15",
+   "DOJG03",
+   "DOJG04",
+   "DOJGP10",
+   "DOJPR10",
+   "DOJW03",
    "USGS97"
   ],
-  "independent_sources": 2,
+  "independent_sources": 8,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "да",

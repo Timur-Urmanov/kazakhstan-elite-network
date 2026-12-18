@@ -18,7 +18,7 @@ def test_claims_and_flows_reference_registries():
         assert f["source"] in SRC and f["currency"] in ("USD", "KZT") and (f["amount"] is None or f["amount"] > 0) and all(a in ASSETS for a in f["assets"]), f["id"]
 def test_every_asset_and_source_used():
     Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
-    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]} | {x["source"] for x in L("halyk_state_relations")["ledger"]+L("halyk_state_relations")["before_support"]+L("capital_flow_graph")["roles"]+L("eurasian_bank_track")["steps"]} | {s for o in L("halyk_state_relations")["options"] for s in o["sources"]} | {L("halyk_state_relations")["decree_644"]["source"]}
+    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]} | {x["source"] for x in L("halyk_state_relations")["ledger"]+L("halyk_state_relations")["before_support"]+L("capital_flow_graph")["roles"]+L("eurasian_bank_track")["steps"]} | {s for o in L("halyk_state_relations")["options"] for s in o["sources"]} | {L("halyk_state_relations")["decree_644"]["source"]} | {s for c in L("foreign_source_families")["swiss_cases"] for s in c["sources"]} | {x["source"] for x in L("foreign_source_families")["mfi_findings"]+L("foreign_source_families")["foia"]}
     assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
 def test_dates_valid():
     for c in L("historical_claims")+L("ownership_snapshots"):
@@ -161,3 +161,17 @@ def test_state_shares_in_private_trust_kept_as_trust():
 def test_remaining_preferred_shares_reconcile():
     L_ = {x["id"]: x for x in L("halyk_state_relations")["ledger"]}; assert L_["G32"]["amount_kzt_m"] == round(6232399 * 200.28 / 1e6)
     assert 196232499 - 150000000 - 40000000 - 6232399 == 100
+def test_foreign_families_cover_all_sources():
+    D = L("foreign_source_families"); ids = [s for f in D["families"] for s in f["sources"]]
+    assert len(ids) == len(set(ids)) and D["domestic_sources"] + D["foreign_sources"] == len(SRC)
+    assert all(f["sources"] for f in D["families"])
+def test_leaks_are_pointers_not_ownership():
+    import foreign_sources as FS
+    for c in L("historical_claims"):
+        if c["source"] in FS.LEAK_SRC:
+            assert c["stake_pct"] is None and c["claim_type"] != B3.PARTY and ("не установлен" in (c["note"] or "") or "не найдено" in (c["note"] or "")), c["id"]
+def test_indictments_are_party_positions():
+    for c in L("historical_claims"):
+        if c["source"] in ("DOJG03", "DOJG04"): assert c["claim_type"] == B3.PARTY and "позиция обвинения" in c["note"].lower()
+def test_closed_investigations_marked_closed():
+    for c in L("foreign_source_families")["swiss_cases"]: assert c["status"].startswith("закрыто")

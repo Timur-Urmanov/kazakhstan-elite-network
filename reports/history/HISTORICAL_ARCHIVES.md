@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 201, утверждений: 295.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 225, утверждений: 311.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 39.
+- Текст оригинала: 43.
 - Автоматическая выписка: 156.
-- Выдержка в поиске: 100.
+- Выдержка в поиске: 112.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -223,6 +223,30 @@
 | `KWR011129` | [Неделя биржевого фондового рынка Казахстана, 29.11–05.12.2001](https://KASE.KZ/files/weekly_reports/en/2001/nbfr11291205.pdf) | KASE / ИРБИС | 2001-12 | пресса | автоматическая выписка |
 | `KWR020425` | [Неделя биржевого фондового рынка Казахстана, 25.04–01.05.2002](https://KASE.KZ/files/weekly_reports/en/2002/nbfr04250501.pdf) | KASE / ИРБИС | 2002-05 | пресса | выдержка в поиске |
 | `HAL03FS` | [Consolidated financial statements of Halyk Bank, 2003 and 2002](https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf) | Народный банк / KASE | 2004 | первичный документ | автоматическая выписка |
+| `ICIJ1` | [Offshore Leaks Database: DAUPHIN ASSOCIATES LIMITED (Bahamas Leaks)](https://offshoreleaks.icij.org/nodes/20090547) | ICIJ | 2016 | аналитический пересказ | текст оригинала |
+| `ICIJ2` | [Offshore Leaks Database: HILLFORD INVESTMENT CORP. (Bahamas Leaks) и HILLFORD INVESTMENTS CORP. (Panama Papers)](https://offshoreleaks.icij.org/nodes/20090559) | ICIJ | 2016 | аналитический пересказ | текст оригинала |
+| `ICIJ3` | [Offshore Leaks Database: поиск «Perfetto»](https://offshoreleaks.icij.org/search?q=Perfetto) | ICIJ | 2026-12-18 | аналитический пересказ | текст оригинала |
+| `DOJG03` | [United States v. James H. Giffen, Indictment 03 Cr. 404 (S.D.N.Y.)](https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/04-02-03giffen-indict.pdf) | Министерство юстиции США | 2003-04-02 | свидетельство участника | выдержка в поиске |
+| `DOJG04` | [United States v. James H. Giffen, Second Superseding Indictment](https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/08-04-04giffen-second-superseding-indict.pdf) | Министерство юстиции США | 2004-08 | свидетельство участника | выдержка в поиске |
+| `DOJW03` | [United States v. J. Bryan Williams — обвинение в уклонении от налогов](https://www.justice.gov/file/511821/dl) | Министерство юстиции США | 2003 | свидетельство участника | выдержка в поиске |
+| `DOJGP10` | [United States v. Giffen, Plea Agreement, 6 August 2010](https://www.justice.gov/criminal/fraud/fcpa/cases/giffen/08-06-10giffen-plea-agree.pdf) | Министерство юстиции США | 2010-08-06 | свидетельство участника | выдержка в поиске |
+| `DOJPR10` | [Press release 10-crm-909: Mercator Corporation and Giffen plead guilty](https://www.justice.gov/opa/pr/2010/August/10-crm-909.html) | Министерство юстиции США | 2010-08-06 | обзор госоргана или международной организации | выдержка в поиске |
+| `DOJF15` | [United States v. Approximately $84 Million on Deposit in Account No. T-94025 (S.D.N.Y. 07 Civ. 3559) — ходатайство о прекращении](https://justice.gov/opa/file/798321/dl) | Министерство юстиции США | 2015 | свидетельство участника | выдержка в поиске |
+| `CHBOTA` | [Restitution of stolen assets to Kazakhstan successfully completed](https://admin.ch/gov/en/start/documentation/media-releases.msg-id-59867.html) | Федеральный совет Швейцарии | 2015 | обзор госоргана или международной организации | выдержка в поиске |
+| `BUSH41` | [FOIA 2004-0824-F: Records on Jim Giffen and Kazakhstan — опись](https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-jim-giffen-and-kazakhstan) | Президентская библиотека Дж. Буша-старшего | 2004 | обзор госоргана или международной организации | выдержка в поиске |
+| `WBCAE01` | [Kazakhstan Country Assistance Evaluation, Report No. 21862](https://ieg.worldbankgroup.org/node/2952) | Всемирный банк, OED/OEG/MIGA | 2001-02-20 | обзор госоргана или международной организации | автоматическая выписка |
+| `WBFSAL` | [Kazakhstan — Financial Sector Adjustment Loan (FSAL), IBRD 4051](https://projects.worldbank.org/en/projects-operations/project-detail/P035762) | Всемирный банк | 1996-06-25 | обзор госоргана или международной организации | выдержка в поиске |
+| `IMF98PN` | [IMF Public Information Notice 98/47: Kazakhstan](https://www.imf.org/external/np/sec/pn/1998/pn9847.htm) | МВФ | 1998 | обзор госоргана или международной организации | выдержка в поиске |
+| `CHKZM` | [Companies House: KAZ MINERALS LIMITED (05180783), прежние названия](https://find-and-update.company-information.service.gov.uk/company/05180783) | Companies House (Англия и Уэльс) | 2026 | первичный документ | текст оригинала |
+| `CHENRC` | [Companies House: EURASIAN NATURAL RESOURCES CORPORATION LIMITED (06023510), история подач](https://find-and-update.company-information.service.gov.uk/company/06023510/filing-history) | Companies House (Англия и Уэльс) | 2026 | первичный документ | выдержка в поиске |
+| `KZM06` | [Kazakhmys PLC — Share transfers amongst major shareholders](https://kase.kz/en/news/show/1013907/) | Kazakhmys PLC / KASE | 2006-12-21 | первичный документ | выдержка в поиске |
+| `GW14` | [Questions still remain over who controls Kazakhmys plc](https://www.globalwitness.org/library/questions-still-remain-over-who-controls-kazakhmys-plc) | Global Witness | 2014 | аналитический пересказ | выдержка в поиске |
+| `SWI10` | [Money probe into Kazakh leader's son-in-law](https://www.swissinfo.ch/eng/money-probe-into-kazakh-leader-s-son-in-law/28890258) | swissinfo.ch | 2010-11-26 | пресса | выдержка в поиске |
+| `LT13` | [Berne classe la plainte pénale visant le gendre du chef d'État kazakh (пересказ zakon.kz и Tengrinews)](https://www.letemps.ch/economie/berne-classe-plainte-penale-visant-gendre-chef-detat-kazakh) | Le Temps | 2013-06 | пресса | выдержка в поиске |
+| `KASE128059` | [Results of 1999 annual meeting of Mangistaumunaigas OJSC shareholders](https://kase.kz/en/news/show/128059/) | KASE / ИРБИС | 2001-01-16 | пресса | выдержка в поиске |
+| `KASE1064278` | [KazMunaiGaz and Central Asia Petroleum signed an agreement on acquisition of 50% + 2 voting shares of Mangistaumunaigaz](https://kase.kz/en/news/show/1064278/) | KASE / Интерфакс-Казахстан | 2009-01-13 | пресса | выдержка в поиске |
+| `EIA02` | [Kazakhstan: Energy Market Privatization](https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html) | Управление энергетической информации США (EIA) | 2002-01 | обзор госоргана или международной организации | выдержка в поиске |
+| `WL06` | [Cable 06ALMATY282: 2006 Investment Climate Statement — Kazakhstan (несекретная депеша, опубликованная WikiLeaks)](https://wikileaks.jcvignoli.com/cable_06ALMATY282) | WikiLeaks, копия | 2006-01-25 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

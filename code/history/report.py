@@ -3,7 +3,7 @@ import json, pathlib, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, report3
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, report3
 SRC.update(FN.NEW_SRC); ASSETS.update(FN.NEW_ASSETS); UP.update(FN.NEW_UP); SRC.update(B3.SRC3); ASSETS.update(B3.NEW_ASSETS3); UP.update(B3.UP3)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"; O = R/"reports/history"; L = lambda n: json.loads((D/f"{n}.json").read_text(encoding="utf-8"))
 num = lambda x: "—" if x is None else f"{x:,g}".replace(",", " ").replace(".", ","); lk = lambda s: f"[{SRC[s][1]}]({SRC[s][5].replace(' ', '%20')})" if s in SRC else s
@@ -391,5 +391,7 @@ FILES = {O/"HISTORICAL_ARCHIVES.md": archives, O/"PRIVATIZATION_1991_2012.md": p
 report3.bind(globals()); FILES.update(report3.FILES3())
 import report4
 report4.bind(globals()); FILES.update(report4.FILES4())
+import report5
+report5.bind(globals()); FILES.update(report5.FILES5())
 if __name__ == "__main__":
     for p, f in FILES.items(): p.write_text(f(), encoding="utf-8"); print(p.name)
