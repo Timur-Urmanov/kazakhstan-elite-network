@@ -1,8 +1,8 @@
 {
  "assets": 51,
- "claims": 200,
+ "claims": 206,
  "first_pass_claims": 100,
- "sources": 93,
+ "sources": 102,
  "conflicts": 36,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -18,9 +18,9 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 126,
-  "выдержка в поиске": 42,
-  "текст оригинала": 32
+  "автоматическая выписка": 127,
+  "выдержка в поиске": 46,
+  "текст оригинала": 33
  },
  "first_pass_check": {
   "сверено: повторная выписка": 32,
@@ -87,6 +87,7 @@
   "halyk",
   "karmet",
   "kazchrome",
+  "kkb",
   "paz",
   "shnos",
   "turan",
@@ -144,6 +145,7 @@
   "atyrau",
   "bogat",
   "kazchrome",
+  "kkb",
   "paz",
   "shnos",
   "ung"

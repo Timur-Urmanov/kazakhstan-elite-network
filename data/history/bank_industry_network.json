@@ -554,6 +554,36 @@
    "doc": "EWHC13"
   },
   {
+   "source": "IFC",
+   "target": "Банк ТуранАлем",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": 15,
+   "currency": "USD",
+   "date": "1999-10",
+   "doc": "IFC99P"
+  },
+  {
+   "source": "IFC",
+   "target": "Казкоммерцбанк",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": 10,
+   "currency": "USD",
+   "date": "1997-06-23",
+   "doc": "IFC96"
+  },
+  {
+   "source": "ЕБРР",
+   "target": "Казкоммерцбанк",
+   "layer": "деньги",
+   "form": "собственные деньги",
+   "amount": 30.6,
+   "currency": "USD",
+   "date": "2003-06",
+   "doc": "EBRD03"
+  },
+  {
    "source": "государство",
    "target": "halyk",
    "layer": "акционер",
@@ -1623,6 +1653,24 @@
    "share": 75.1,
    "date": "2009-02-02",
    "doc": "EWHC10"
+  },
+  {
+   "source": "IFC",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 3.2,
+   "date": "2004",
+   "doc": "IFC04"
+  },
+  {
+   "source": "частные казахстанские инвесторы",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 100,
+   "date": "1996",
+   "doc": "IFC96"
   }
  ],
  "nodes": [
@@ -1631,6 +1679,7 @@
   "Central Asian Investment Company",
   "Cuprum Holding и Perry Partners",
   "Hurricane Hydrocarbons",
+  "IFC",
   "Japan Chrome и Ivedon",
   "Japan Chrome, Ivedon, Whiteswan Worldwide",
   "Kazvit Holdings, Гибралтар",
@@ -1658,6 +1707,7 @@
   "Государство",
   "Дельта",
   "Дельта и «Алмэкс»",
+  "ЕБРР",
   "ЕБРР, IFC, Raiffeisen, FMO, DEG",
   "Евразийский банк",
   "Информационно-учётный центр",

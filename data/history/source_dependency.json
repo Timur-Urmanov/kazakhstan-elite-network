@@ -1102,6 +1102,105 @@
    "url": "https://vlex.co.uk/vid/jsc-bta-bank-v-793486369",
    "locator": "пп. 1–10 (промежуточное решение; позиции сторон, а не выводы по существу)",
    "depends_on": []
+  },
+  {
+   "id": "EWCA12",
+   "title": "[2012] EWCA Civ 1411, JSC BTA Bank v Ablyazov",
+   "publisher": "Апелляционный суд Англии",
+   "published": "2012-11-06",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1411",
+   "locator": "пп. 2, 75, 194, 200, 203",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99",
+   "title": "Summary of Project Information: Kazakhstan — Turanalem Bank (№ 8074)",
+   "publisher": "IFC",
+   "published": "1999-04-02",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/8074/turanalem-bank",
+   "locator": "Technical Partner and/or Major Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99P",
+   "title": "IFC: займы ТуранАлему и Казкоммерцбанку",
+   "publisher": "IFC, пресс-релиз",
+   "published": "1999-10-12",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=19059",
+   "locator": "текст релиза",
+   "depends_on": []
+  },
+  {
+   "id": "IFC01P",
+   "title": "IFC helped Bank TuranAlem raise US$29 million by a structured equity issue",
+   "publisher": "IFC, пресс-релиз",
+   "published": "2001-11-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=20553",
+   "locator": "текст релиза",
+   "depends_on": []
+  },
+  {
+   "id": "IFC04",
+   "title": "Summary of Proposed Investment: BTA Leasing (№ 11507)",
+   "publisher": "IFC",
+   "published": "2004-10-18",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/11507/bta-leasing",
+   "locator": "описание",
+   "depends_on": []
+  },
+  {
+   "id": "IFC96",
+   "title": "Summary of Project Information: Kazkommertsbank (№ 7287)",
+   "publisher": "IFC",
+   "published": "1996-08-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7287/kazkommertsbank",
+   "locator": "акционеры; условия займа",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD03",
+   "title": "EBRD buys 15% of common shares of Kazkommertsbank for $30.6 m",
+   "publisher": "KASE по Reuters",
+   "published": "2003-06-06",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/144979/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD03B",
+   "title": "Kazkommertsbank will sell up to 15% of shares to EBRD in two weeks",
+   "publisher": "KASE по Reuters",
+   "published": "2003-05-15",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/144439/",
+   "locator": "цена размещения",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD14",
+   "title": "EBRD exits equity stake in leading Kazakh lender, Kazkommertsbank",
+   "publisher": "ЕБРР",
+   "published": "2014-05-21",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2014/ebrd-exits-equity-stake-in-leading-kazakh-lender-kazkommertsbank.html",
+   "locator": "текст",
+   "depends_on": []
   }
  ],
  "upstream": {

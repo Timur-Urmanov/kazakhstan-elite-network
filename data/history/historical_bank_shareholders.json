@@ -1188,5 +1188,25 @@
   "source": "EWHC10",
   "evidence": "B",
   "note": null
+ },
+ {
+  "bank": "turan",
+  "date": "2004",
+  "holder": "IFC",
+  "share": 3.2,
+  "form": "прямое владение",
+  "source": "IFC04",
+  "evidence": "B",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "1996",
+  "holder": "частные казахстанские инвесторы",
+  "share": 100,
+  "form": "прямое владение",
+  "source": "IFC96",
+  "evidence": "B",
+  "note": "по описанию IFC"
  }
 ]

@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 93, утверждений: 200.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 102, утверждений: 206.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 32.
-- Автоматическая выписка: 126.
-- Выдержка в поиске: 42.
+- Текст оригинала: 33.
+- Автоматическая выписка: 127.
+- Выдержка в поиске: 46.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -115,6 +115,15 @@
 | `BTAP03` | [Годовой отчёт ТуранАлема за 2003 год](https://kase.kz/files/emitters/BTAS/btasp_2003.pdf) | Банк ТуранАлем / KASE | 2004 | первичный документ | автоматическая выписка |
 | `EWHC13` | [[2013] EWHC 510 (Comm), JSC BTA Bank v Ablyazov and others](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2013/510) | Высокий суд Англии, коммерческий суд, судья Тир | 2013-03-19 | свидетельство участника | автоматическая выписка |
 | `EWHC10` | [[2010] EWHC 1779 (Comm), JSC BTA Bank v Ablyazov (назначение управляющих)](https://vlex.co.uk/vid/jsc-bta-bank-v-793486369) | Высокий суд Англии, судья Тир | 2010-07-16 | свидетельство участника | выдержка в поиске |
+| `EWCA12` | [[2012] EWCA Civ 1411, JSC BTA Bank v Ablyazov](https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1411) | Апелляционный суд Англии | 2012-11-06 | свидетельство участника | автоматическая выписка |
+| `IFC99` | [Summary of Project Information: Kazakhstan — Turanalem Bank (№ 8074)](https://disclosures.ifc.org/project-detail/SPI/8074/turanalem-bank) | IFC | 1999-04-02 | обзор госоргана или международной организации | текст оригинала |
+| `IFC99P` | [IFC: займы ТуранАлему и Казкоммерцбанку](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=19059) | IFC, пресс-релиз | 1999-10-12 | обзор госоргана или международной организации | выдержка в поиске |
+| `IFC01P` | [IFC helped Bank TuranAlem raise US$29 million by a structured equity issue](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=20553) | IFC, пресс-релиз | 2001-11-06 | обзор госоргана или международной организации | выдержка в поиске |
+| `IFC04` | [Summary of Proposed Investment: BTA Leasing (№ 11507)](https://disclosures.ifc.org/project-detail/SPI/11507/bta-leasing) | IFC | 2004-10-18 | обзор госоргана или международной организации | выдержка в поиске |
+| `IFC96` | [Summary of Project Information: Kazkommertsbank (№ 7287)](https://disclosures.ifc.org/project-detail/SPI/7287/kazkommertsbank) | IFC | 1996-08-28 | обзор госоргана или международной организации | текст оригинала |
+| `EBRD03` | [EBRD buys 15% of common shares of Kazkommertsbank for $30.6 m](https://kase.kz/en/news/show/144979/) | KASE по Reuters | 2003-06-06 | пресса | выдержка в поиске |
+| `EBRD03B` | [Kazkommertsbank will sell up to 15% of shares to EBRD in two weeks](https://kase.kz/en/news/show/144439/) | KASE по Reuters | 2003-05-15 | пресса | выдержка в поиске |
+| `EBRD14` | [EBRD exits equity stake in leading Kazakh lender, Kazkommertsbank](https://www.ebrd.com/home/news-and-events/news/2014/ebrd-exits-equity-stake-in-leading-kazakh-lender-kazkommertsbank.html) | ЕБРР | 2014-05-21 | обзор госоргана или международной организации | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
