@@ -45,6 +45,7 @@
 | Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа во главе с Алматинским торговым банком (АТФ): АТФ, зерновая «Агыс», Дакот, Карат 24, Тара-Инвест | 33,33 | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | группа компаний с участием АТФБанка | — | — | [Kapital.kz](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) |
+| Народный банк | 2001-12 | снимок долей |  | АТФ Банк (бывший Алматинский торговый банк, АТФБ) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2002 | снимок долей |  | Холдинговая группа «Алмекс» | 41,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2002 | допэмиссия |  | национальные компании и пенсионный фонд банка (держатели на 2004 год) | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
 | Народный банк | 2002 | допэмиссия |  | «Алмэкс» 13 020 620 и АТФ Банк 6 979 380 простых акций седьмой эмиссии | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) |

@@ -322,7 +322,8 @@
    "H318",
    "H319",
    "H320",
-   "H321"
+   "H321",
+   "H324"
   ],
   "snapshots": [
    "S06",
@@ -335,6 +336,7 @@
    "EWHC22A",
    "EWHC23E",
    "GOVUK25",
+   "ICIJ4",
    "KASE139585",
    "LUND",
    "PECK04",
@@ -343,7 +345,7 @@
    "USGS98",
    "WB02"
   ],
-  "independent_sources": 9,
+  "independent_sources": 10,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -1504,7 +1506,8 @@
    "H295",
    "H312",
    "H313",
-   "H314"
+   "H314",
+   "H323"
   ],
   "snapshots": [
    "S32",

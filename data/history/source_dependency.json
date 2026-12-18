@@ -2686,6 +2686,28 @@
    "url": "https://kase.kz/en/news/show/149286",
    "locator": "заметка",
    "depends_on": []
+  },
+  {
+   "id": "YPFS21",
+   "title": "Nunn S. Kazakhstan's Rehabilitation Bank // Journal of Financial Crises, 2021, vol. 3, no. 2, pp. 290–300",
+   "publisher": "Йельская программа по финансовой стабильности",
+   "published": "2021",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=1188&context=journal-of-financial-crises",
+   "locator": "с. 290–298; опирается на отчёт Всемирного банка 13553-KZ (1995)",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ4",
+   "title": "Offshore Leaks Database: поиск «ENRC Kazakhstan Holding»",
+   "publisher": "ICIJ",
+   "published": "2026-12-18",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/search?q=ENRC+Kazakhstan+Holding",
+   "locator": "точного совпадения нет",
+   "depends_on": []
   }
  ],
  "upstream": {
