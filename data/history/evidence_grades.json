@@ -107,6 +107,13 @@
   "IFC96": "B",
   "EBRD03": "C",
   "EBRD03B": "C",
-  "EBRD14": "B"
+  "EBRD14": "B",
+  "HAL09N": "A",
+  "HAL09F": "A",
+  "HAL09A": "A",
+  "SK09": "C",
+  "SK09A": "C",
+  "SK09B": "C",
+  "SK09M": "C"
  }
 }

@@ -1201,6 +1201,83 @@
    "url": "https://www.ebrd.com/home/news-and-events/news/2014/ebrd-exits-equity-stake-in-leading-kazakh-lender-kazkommertsbank.html",
    "locator": "текст",
    "depends_on": []
+  },
+  {
+   "id": "HAL09N",
+   "title": "Halyk Savings Bank informed on completion of the government entry to its capital",
+   "publisher": "Народный банк / KASE",
+   "published": "2009-06-05",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1075774",
+   "locator": "пресс-релиз банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09F",
+   "title": "Промежуточная отчётность Народного банка на 30.09.2009",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf",
+   "locator": "примечание об акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09A",
+   "title": "Консолидированная отчётность Народного банка за 2009 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2009_cons_e.pdf",
+   "locator": "примечание об акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "SK09",
+   "title": "Сообщение «Самрук-Казыны» о средствах банкам",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1068001",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09A",
+   "title": "Сообщение о банках БТА и Альянс (Интерфакс-Казахстан)",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065760/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09B",
+   "title": "Итоги мер «Самрук-Казыны» по банкам",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1079191",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09M",
+   "title": "Samruk-Kazyna ready to provide $1 bn for four banks",
+   "publisher": "KASE / Интерфакс-Казахстан",
+   "published": "2009-01-14",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1064493",
+   "locator": "меморандум ноября 2008 года",
+   "depends_on": []
   }
  ],
  "upstream": {

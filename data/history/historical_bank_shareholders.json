@@ -1208,5 +1208,45 @@
   "source": "IFC96",
   "evidence": "B",
   "note": "по описанию IFC"
+ },
+ {
+  "bank": "halyk",
+  "date": "2009-06-05",
+  "holder": "«Алмэкс»",
+  "share": 54.1,
+  "form": "прямое владение",
+  "source": "HAL09N",
+  "evidence": "A",
+  "note": "право выкупить у фонда его акции в течение пяти лет"
+ },
+ {
+  "bank": "halyk",
+  "date": "2009-09-30",
+  "holder": "Самрук-Казына",
+  "share": 26.2,
+  "form": "прямое владение",
+  "source": "HAL09F",
+  "evidence": "A",
+  "note": "доля голосующих акций"
+ },
+ {
+  "bank": "kkb",
+  "date": "2009",
+  "holder": "Самрук-Казына",
+  "share": 21.2,
+  "form": "прямое владение",
+  "source": "SK09B",
+  "evidence": "C",
+  "note": null
+ },
+ {
+  "bank": "halyk",
+  "date": "2009-12-31",
+  "holder": "Самрук-Казына",
+  "share": 24.57,
+  "form": "прямое владение",
+  "source": "HAL09A",
+  "evidence": "A",
+  "note": "доля голосующих акций"
  }
 ]
