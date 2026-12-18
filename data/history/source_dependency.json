@@ -2917,6 +2917,39 @@
    "url": "https://adilet.zan.kz/rus/docs/P970000936_",
    "locator": "п. 1–3",
    "depends_on": []
+  },
+  {
+   "id": "KASE990916",
+   "title": "Reuters / KASE, 16.09.1999: «Казахстан продаст около 20% акций Халык банка на тендере до конца 99 г — глава банка»",
+   "publisher": "KASE (перепечатка Reuters)",
+   "published": "1999-09-16",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/84267",
+   "locator": "весь текст; парное сообщение — https://kase.kz/ru/news/show/84275",
+   "depends_on": []
+  },
+  {
+   "id": "JMT97",
+   "title": "Jamestown Foundation, Monitor, 12.01.1997 (американская запись даты — 1 декабря 1997): Kazakhstan offers more mixed signals on foreign investment",
+   "publisher": "Jamestown Foundation",
+   "published": "1997-12-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/kazakhstan-offers-more-mixed-signals-on-foreign-investment/",
+   "locator": "выдержка в поиске; со ссылкой на Reuters. Дата прочитана как 01.12.1997: текст говорит об отставке премьер-министра «в прошлом месяце» и о решении 21 ноября",
+   "depends_on": []
+  },
+  {
+   "id": "JMT98",
+   "title": "Jamestown Foundation, Monitor, vol. 4, no. 81 (1998): Kazakhstan takes first steps toward «blue chips» sale",
+   "publisher": "Jamestown Foundation",
+   "published": "1998",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/?p=52038",
+   "locator": "выдержка в поиске",
+   "depends_on": []
   }
  ],
  "upstream": {

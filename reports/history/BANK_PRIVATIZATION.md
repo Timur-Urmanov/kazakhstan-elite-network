@@ -25,13 +25,17 @@
 | Народный банк | 1997-06-06 | объявленное намерение | Государство | покупатели на бирже (не названы) | 10 | — | [Әділет](https://adilet.zan.kz/rus/docs/P970000936_) |
 | Народный банк | 1997-06-27 | объявленное намерение | Правительство | Народный банк (план приватизации) | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/891381468272046760/text/multi-page.txt) |
 | Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001051_) |
+| Народный банк | 1997-11-21 | объявленное намерение | Правительство | инвестиционные банки | — | — | [Jamestown Foundation](https://jamestown.org/kazakhstan-offers-more-mixed-signals-on-foreign-investment/) |
 | Народный банк | 1998 | допэмиссия |  | покупатели не названы | 20 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1998 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P980000559_) |
 | Народный банк | 1998 | снимок долей |  | Народный банк | — | — | [МВФ](https://www.elibrary.imf.org/view/journals/001/1998/096/article-A001-en.xml) |
+| Народный банк | 1998 | снимок долей | Правительство | управляющие продажей: Халык Сберегательный банк, Kazkommerts Securities, Credit Suisse First Boston, Global Securities, Greenwich Capital Markets, Santander | — | — | [Jamestown Foundation](https://jamestown.org/?p=52038) |
 | Народный банк | 1998-03 | покупка доли | Государство | покупатели не названы | 18 | — | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
 | Народный банк | 1998-05-06 | объявленное намерение | Государство | закрытый тендер | — | — | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1012773) |
 | Народный банк | 1998-07-06 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1009957) |
 | Народный банк | 1999 | допэмиссия |  | закрытое размещение, покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
+| Народный банк | 1999-09-16 | снимок долей |  | государство 80%; частные вкладчики-акционеры 10%; «Дельта» 10% | — | — | [KASE (перепечатка Reuters)](https://kase.kz/ru/news/show/84267) |
+| Народный банк | 1999-09-16 | объявленное намерение | Государство | покупатели не названы | — | — | [KASE (перепечатка Reuters)](https://kase.kz/ru/news/show/84267) |
 | Народный банк | 1999-11 | снимок долей |  | Государство | 66,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-12 | покупка доли | Государство | Asia Invest, Комирбанк и АТФ Банк | 16,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-12-01 | покупка доли | Государство | консорциум «Азия-Инвест» | 16,7 | — | [KASE / ИРБИС](https://kase.kz/en/news/show/121137) |
