@@ -1512,13 +1512,13 @@
   },
   {
    "id": "ATF09M",
-   "title": "Инвестиционный меморандум АТФ Банка",
-   "publisher": "АТФ Банк / KASE",
+   "title": "Samruk-Kazyna provided ATFBank with KZT1.3 bn in the second tranche to refinance mortgage loans",
+   "publisher": "KASE",
    "published": "2009",
-   "doc_class": "первичный документ",
+   "doc_class": "пресса",
    "read_as": "выдержка в поиске",
-   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf",
-   "locator": "история",
+   "url": "https://kase.kz/en/news/show/1080211",
+   "locator": "заметка; первый транш — 3 млрд ₸ (KASE 1073741)",
    "depends_on": []
   },
   {
@@ -1970,6 +1970,127 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/en/information/news/show/1158326",
    "locator": "заметка целиком: освобождение Т. Кулибаева 26.12.2011",
+   "depends_on": []
+  },
+  {
+   "id": "HAL14H",
+   "title": "Промежуточная отчётность Народного банка за шесть месяцев 2014 года",
+   "publisher": "Народный банк / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf",
+   "locator": "прим. 1 и 19; таблица акционеров на 30.06.2014",
+   "depends_on": []
+  },
+  {
+   "id": "HALAGM12",
+   "title": "Выписка из протокола № 30 годового общего собрания акционеров Народного банка, 19.04.2012",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-04-19",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbk_resh_190412_.pdf",
+   "locator": "вопросы 1–12, итоги голосования",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1152983",
+   "title": "Halyk Savings Bank of Kazakhstan set to buy back from own shareholders part of preferred shares",
+   "publisher": "Народный банк / KASE",
+   "published": "2011-11-22",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/news/show/1152983",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "RNS150609",
+   "title": "Buy-back of preferred shares by JSC Halyk Bank",
+   "publisher": "Народный банк / Лондонская биржа",
+   "published": "2015-06-09",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html",
+   "locator": "фрагмент: 193 852 253 акции по 140 ₸",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09D",
+   "title": "Kazkommertsbank receives KZT120 bn from Samruk-Kazyna (недельный обзор KASE)",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2009/nbfr01290204.pdf",
+   "locator": "фрагмент: 36 млрд на 6 месяцев и 84 млрд на 36 месяцев",
+   "depends_on": []
+  },
+  {
+   "id": "SKMORT09",
+   "title": "Samruk-Kazyna: extension of the mortgage refinancing programme to 1 October 2009 (таблица по банкам)",
+   "publisher": "KASE / ИРБИС",
+   "published": "2009-06-26",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1077218",
+   "locator": "фрагмент таблицы; подписи столбцов не прочитаны",
+   "depends_on": []
+  },
+  {
+   "id": "SK0907",
+   "title": "Kelimbetov: use of KZT 766.8bn of National Fund money (21.07.2009)",
+   "publisher": "KASE / ИРБИС",
+   "published": "2009-07-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1079191",
+   "locator": "фрагмент: 476 млрд — финансовый сектор, 120 — ипотека, 120 — МСБ",
+   "depends_on": []
+  },
+  {
+   "id": "IFC09B",
+   "title": "IFC to invest in JSC Bank CenterCredit",
+   "publisher": "IFC",
+   "published": "2009-09-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=25540",
+   "locator": "пресс-релиз",
+   "depends_on": []
+  },
+  {
+   "id": "REU09B",
+   "title": "S.Korea's Kookmin cuts planned Kazakh bank stake (Reuters)",
+   "publisher": "Investing.com по Reuters",
+   "published": "2009-08-07",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://investing.com/news/equities-news/interview-s.korea's-kookmin-cuts-planned-kazakh-bank-stake-77402",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MIGA09",
+   "title": "ATF Bank JSC — гарантия MIGA $190 млн по займу UniCredit Bank Austria $200 млн",
+   "publisher": "MIGA (группа Всемирного банка)",
+   "published": "2009",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.miga.org/project/atf-bank-jsc",
+   "locator": "карточка проекта",
+   "depends_on": []
+  },
+  {
+   "id": "MDY10",
+   "title": "Moody's downgrades ATF Bank's ratings (гарантия UniCredit по более чем 40% портфеля)",
+   "publisher": "KASE / Moody's",
+   "published": "2010",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/1112518",
+   "locator": "заметка",
    "depends_on": []
   }
  ],

@@ -15,6 +15,8 @@
 | Банк ЦентрКредит | 1988-09-19 | создание |  | Алма-Атинский центральный кооперативный банк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127586/) |
 | Банк ЦентрКредит | 1998-06-30 | слияние | Жилстройбанк | Банк ЦентрКредит | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127586/) |
 | Банк ЦентрКредит | 2000-10 | снимок долей |  | Государство | 16,54 | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127586/) |
+| Банк ЦентрКредит | 2009-08-07 | объявленное намерение |  | Kookmin Bank | 41 | — | [Investing.com по Reuters](https://investing.com/news/equities-news/interview-s.korea's-kookmin-cuts-planned-kazakh-bank-stake-77402) |
+| Банк ЦентрКредит | 2009-09-28 | объявленное намерение |  | IFC | — | — | [IFC](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=25540) |
 | Народный банк | 1993 | создание | Сбербанк СССР | Государство | 100 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001051_) |
 | Народный банк | 1998 | допэмиссия |  | покупатели не названы | 20 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
@@ -60,6 +62,7 @@
 | Народный банк | 2009-01-30 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Казинформ](https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395) |
 | Народный банк | 2009-03-27 | допэмиссия |  | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf) |
 | Народный банк | 2009-06-05 | снимок долей |  | Холдинговая группа «Алмэкс» | 54,1 | — | [Народный банк / KASE](https://kase.kz/en/news/show/1075774) |
+| Народный банк | 2009-07-21 | объявленное намерение | Национальный фонд | программы «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/news/show/1079191) |
 | Народный банк | 2010-06-18 | соглашение о вложениях | Народный банк | Самрук-Казына | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) |
 | Народный банк | 2011-03 | покупка доли | Самрук-Казына | Народный банк (собственные акции) и «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf) |
 | Народный банк | 2011-03-10 | объявленное намерение | Самрук-Казына | Народный банк и «Алмэкс» | — | — | [Trend](https://www.trend.az/business/economy/1843050.html) |
@@ -68,12 +71,16 @@
 | Народный банк | 2011-03-30 | покупка доли | Самрук-Казына | Народный банк и «Алмэкс» | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/HSBK/completion-of-exercise-of-the-call-option-cy9md8jvn3xnq02.html) |
 | Народный банк | 2011-04-08 | покупка доли | Самрук-Казына | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1133062/) |
 | Народный банк | 2011-04-12 | объявленное намерение |  | Т. Кулибаев — председатель правления «Самрук-Казыны» | — | — | [Tengrinews](https://en.tengrinews.kz/news/825/) |
+| Народный банк | 2011-11-22 | объявленное намерение | держатели привилегированных акций | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1152983) |
 | Народный банк | 2011-12-26 | объявленное намерение |  | У. Шукеев — председатель правления «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/information/news/show/1158326) |
+| Народный банк | 2012-04-19 | соглашение о вложениях |  | собрание акционеров | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbk_resh_190412_.pdf) |
 | Народный банк | 2012-05 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк](https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2012.pdf) |
 | Народный банк | 2012-05-22 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1167425/) |
 | Народный банк | 2012-07 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1169871/) |
 | Народный банк | 2012-07-05 | покупка доли | Самрук-Казына | Народный банк | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/HSBK/buy-back-of-preferred-shares-from-samruk-kazyna-utkeb9x78od3abn.html) |
 | Народный банк | 2012-09-30 | снимок долей |  | собственные акции банка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf) |
+| Народный банк | 2014-04-28 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf) |
+| Народный банк | 2015-06-09 | покупка доли | держатели привилегированных акций | Народный банк | — | — | [Народный банк / Лондонская биржа](https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html) |
 | Казкоммерцбанк | 1990-07-12 | создание |  | «Медеу банк» | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1991-10-21 | создание | «Медеу банк» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1994 | покупка контроля |  | высшее руководство банка | — | — | [Казкоммерцбанк / KASE](https://kase.kz/files/emitters/NL_KKGB/kkgbe5_1e.pdf) |
@@ -87,6 +94,7 @@
 | Казкоммерцбанк | 2006-11 | покупка доли | CAIC, Н. Субханбердин, ЕБРР | покупатели депозитарных расписок в Лондоне | — | 845 | [KASE](https://KASE.KZ/files/weekly_reports/en/2006/nbfr12280110.pdf) |
 | Казкоммерцбанк | 2009 | покупка доли |  | Самрук-Казына | 21,2 | — | [KASE](https://kase.kz/en/news/show/1079191) |
 | Казкоммерцбанк | 2009-01 | соглашение о вложениях | Самрук-Казына | Казкоммерцбанк и основные акционеры (CAIC, Alnair Capital Holding, Н. Субханбердин — вместе 69,89%) | — | — | [Казкоммерцбанк / KASE](https://kase.kz/en/news/show/1064543) |
+| Казкоммерцбанк | 2009-01-30 | соглашение о вложениях | Самрук-Казына | Казкоммерцбанк | — | — | [KASE](https://KASE.KZ/files/weekly_reports/en/2009/nbfr01290204.pdf) |
 | Казкоммерцбанк | 2009-05-15 | допэмиссия |  | Самрук-Казына | 21,2 | 240 | [Казкоммерцбанк / KASE](https://kase.kz/en/news/show/1073914) |
 | Казкоммерцбанк | 2010-01-14 | покупка доли | не назван | Alnair Capital Holding | 28,565 | — | [Казкоммерцбанк / KASE](https://kase.kz/en/news/show/1093305) |
 | Казкоммерцбанк | 2014-05-21 | покупка доли | ЕБРР | Н. Субханбердин | — | — | [ЕБРР](https://www.ebrd.com/home/news-and-events/news/2014/ebrd-exits-equity-stake-in-leading-kazakh-lender-kazkommertsbank.html) |

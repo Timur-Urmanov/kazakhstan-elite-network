@@ -125,7 +125,7 @@ def test_state_ledger_flows_and_balances_apart():
     assert "не государственный расход" in led["G24"]["note"]
 def test_documented_money_is_conserved():
     P = {p["party"].split(" ")[0]: p["net_equity_cash"] for p in L("halyk_state_relations")["participants"]}
-    assert P["государство"] == 7048 and P["банк"] == -21188 and P["«Алмэкс»"] == 14140
+    assert P["государство"] == 8296 and P["банк"] == -22436 and P["«Алмэкс»"] == 14140
     assert P["государство"] + P["банк"] + P["«Алмэкс»"] == 0
     assert P["миноритарные"] is None and P["заёмщики"] is None
 def test_unknown_terms_stay_none():
@@ -144,7 +144,7 @@ def test_capital_flow_graph_is_money_only():
     assert all(set(r) >= {"financier", "acquirer", "risk", "owner_after", "income", "returned_to_state"} for r in G["roles"])
 def test_halyk_reports_ru_en_agree():
     ru = (R/"reports/history/HALYK_CAPITAL_HISTORY.md").read_text(encoding="utf-8"); en = (R/"reports/history/HALYK_CAPITAL_HISTORY_EN.md").read_text(encoding="utf-8")
-    for a, b in (("19 981", "19,981"), ("7 048", "7,048"), ("67 048", "67,048"), ("14 140", "14,140")): assert a in ru and b in en, (a, b)
+    for a, b in (("19 981", "19,981"), ("8 296", "8,296"), ("68 296", "68,296"), ("14 140", "14,140")): assert a in ru and b in en, (a, b)
 def test_page_has_capital_mode():
     page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
     assert '"cap","Капитал"' in page and len(d["CG"]["edges"]) == len(L("capital_flow_graph")["edges"])
@@ -158,3 +158,6 @@ def test_pre_support_uses_contemporaneous_report():
     P = L("halyk_state_relations")["before_support"]; assert sum(x["source"] == "HAL08" for x in P) >= 10
 def test_state_shares_in_private_trust_kept_as_trust():
     z = [x for x in L("collateral_registry") if x["id"] == "Z32"][0]; assert z["form"] == B3.TRU and z["category"] == "доверительное управление"
+def test_remaining_preferred_shares_reconcile():
+    L_ = {x["id"]: x for x in L("halyk_state_relations")["ledger"]}; assert L_["G32"]["amount_kzt_m"] == round(6232399 * 200.28 / 1e6)
+    assert 196232499 - 150000000 - 40000000 - 6232399 == 100

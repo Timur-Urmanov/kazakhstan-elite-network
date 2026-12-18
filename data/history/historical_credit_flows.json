@@ -846,7 +846,7 @@
    "repayment": "продавцы поимённо не названы в прочитанном; энциклопедия называет контролирующим акционером Б. Утемуратова (D)",
    "money_type": "собственные деньги",
    "source": "ATF09M",
-   "evidence": "A",
+   "evidence": "C",
    "evidence_note": "иностранный капитал — выход казахстанских владельцев"
   },
   {
@@ -1008,6 +1008,22 @@
    "source": "TRD11",
    "evidence": "C",
    "evidence_note": "источник денег «Алмэкса» не установлен"
+  },
+  {
+   "id": "K66",
+   "lender": "Народный банк",
+   "borrower": "Самрук-Казына",
+   "amount": 1248,
+   "currency": "KZT",
+   "event_date": "2014-04-28",
+   "purpose": "выкуп 6 232 399 привилегированных акций по 200,28 ₸",
+   "collateral": null,
+   "asset": "halyk",
+   "repayment": "у фонда осталось 100 акций",
+   "money_type": "собственные деньги",
+   "source": "HAL14H",
+   "evidence": "A",
+   "evidence_note": null
   }
  ],
  "balance_turanalem": [

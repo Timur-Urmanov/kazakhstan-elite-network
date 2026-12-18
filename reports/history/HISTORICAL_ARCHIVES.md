@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 172, утверждений: 268.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 183, утверждений: 279.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 38.
-- Автоматическая выписка: 146.
-- Выдержка в поиске: 84.
+- Текст оригинала: 39.
+- Автоматическая выписка: 149.
+- Выдержка в поиске: 91.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -152,7 +152,7 @@
 | `MIN10` | [Kazakhmys chairman offloads $1.3bn stake](https://www.mining.com/?p=7647) | Mining.com по Financial Times | 2010-10 | пресса | выдержка в поиске |
 | `GW10` | [Questions still remain over who controls Kazakhmys plc](https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc) | Global Witness | 2010 | аналитический пересказ | выдержка в поиске |
 | `EWHC13B` | [[2013] EWHC 3691 (Ch), JSC BTA Bank v Ablyazov and others (дело о ценных бумагах AAA)](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691) | Высокий суд Англии, судья Хендерсон | 2013 | свидетельство участника | автоматическая выписка |
-| `ATF09M` | [Инвестиционный меморандум АТФ Банка](https://kase.kz/files/emitters/ATFB/atfbf7b7_2009.pdf) | АТФ Банк / KASE | 2009 | первичный документ | выдержка в поиске |
+| `ATF09M` | [Samruk-Kazyna provided ATFBank with KZT1.3 bn in the second tranche to refinance mortgage loans](https://kase.kz/en/news/show/1080211) | KASE | 2009 | пресса | выдержка в поиске |
 | `UC07` | [UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank](https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html) | UniCredit | 2007-06-21 | первичный документ | выдержка в поиске |
 | `SP07` | [S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase](https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html) | UniCredit / S&P | 2007-06-22 | аналитический пересказ | выдержка в поиске |
 | `BMK09` | [Baker & McKenzie Legal Alert: Kazakhstan Government acquires control of BTA Bank](https://www.bakermckenzie.co.jp/e/material/dl/supportingyourbusiness/newsletter/emi/Feb4.pdf) | Baker & McKenzie | 2009-02 | аналитический пересказ | выдержка в поиске |
@@ -194,6 +194,17 @@
 | `RNS110310` | [Intention to exercise option for common shares of JSC Halyk Bank](https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html) | Народный банк / Лондонская биржа (RNS) | 2011-03-10 | первичный документ | автоматическая выписка |
 | `TNG11` | [Timur Kulibayev to head Samruk Kazyna](https://en.tengrinews.kz/news/825/) | Tengrinews | 2011-04-12 | пресса | выдержка в поиске |
 | `KASE1158326` | [Umirzak Shukeev appointed as Chairman of the Board of Samruk-Kazyna](https://kase.kz/en/information/news/show/1158326) | KASE / ИРБИС | 2011-12-26 | пресса | текст оригинала |
+| `HAL14H` | [Промежуточная отчётность Народного банка за шесть месяцев 2014 года](https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf) | Народный банк / KASE | 2014 | первичный документ | автоматическая выписка |
+| `HALAGM12` | [Выписка из протокола № 30 годового общего собрания акционеров Народного банка, 19.04.2012](https://kase.kz/files/emitters/HSBK/hsbk_resh_190412_.pdf) | Народный банк / KASE | 2012-04-19 | первичный документ | автоматическая выписка |
+| `KASE1152983` | [Halyk Savings Bank of Kazakhstan set to buy back from own shareholders part of preferred shares](https://kase.kz/en/news/show/1152983) | Народный банк / KASE | 2011-11-22 | первичный документ | текст оригинала |
+| `RNS150609` | [Buy-back of preferred shares by JSC Halyk Bank](https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html) | Народный банк / Лондонская биржа | 2015-06-09 | первичный документ | выдержка в поиске |
+| `KKB09D` | [Kazkommertsbank receives KZT120 bn from Samruk-Kazyna (недельный обзор KASE)](https://KASE.KZ/files/weekly_reports/en/2009/nbfr01290204.pdf) | KASE | 2009-02 | пресса | выдержка в поиске |
+| `SKMORT09` | [Samruk-Kazyna: extension of the mortgage refinancing programme to 1 October 2009 (таблица по банкам)](https://kase.kz/en/news/show/1077218) | KASE / ИРБИС | 2009-06-26 | пресса | выдержка в поиске |
+| `SK0907` | [Kelimbetov: use of KZT 766.8bn of National Fund money (21.07.2009)](https://kase.kz/en/news/show/1079191) | KASE / ИРБИС | 2009-07-21 | пресса | выдержка в поиске |
+| `IFC09B` | [IFC to invest in JSC Bank CenterCredit](https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=25540) | IFC | 2009-09-28 | обзор госоргана или международной организации | выдержка в поиске |
+| `REU09B` | [S.Korea's Kookmin cuts planned Kazakh bank stake (Reuters)](https://investing.com/news/equities-news/interview-s.korea's-kookmin-cuts-planned-kazakh-bank-stake-77402) | Investing.com по Reuters | 2009-08-07 | пресса | выдержка в поиске |
+| `MIGA09` | [ATF Bank JSC — гарантия MIGA $190 млн по займу UniCredit Bank Austria $200 млн](https://www.miga.org/project/atf-bank-jsc) | MIGA (группа Всемирного банка) | 2009 | обзор госоргана или международной организации | выдержка в поиске |
+| `MDY10` | [Moody's downgrades ATF Bank's ratings (гарантия UniCredit по более чем 40% портфеля)](https://kase.kz/en/information/news/show/1112518) | KASE / Moody's | 2010 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -242,4 +253,4 @@
 | `WHAL` | Википедия | энциклопедия |
 | `CONT` | журнал «Континент», статья Д. Ашимбаева, дата не установлена | перепечатка журнальной статьи |
 
-Хотя бы два независимых источника есть у 29 объектов из 51.
+Хотя бы два независимых источника есть у 30 объектов из 51.

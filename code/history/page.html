@@ -72,15 +72,15 @@ const BN=a=>B[a]?B[a].n:a,inB=a=>!bk||a==bk;
 
 const CK=k=>/возврат|выкуп|покупка простых/.test(k)?"--jo":/опцион/.test(k)?"--kz":/капитал|депозит/.test(k)?"--fo":"--no";
 const SHORT={"государство («Самрук-Казына»)":"государство","Народный банк":"банк","миноритарные акционеры":"миноритарии","заёмщики по программам":"заёмщики","пенсионный фонд банка":"НПФ банка","иностранные инвесторы":"иностранцы"};
-function cap(){const G=D.CG,es=G.edges.filter(e=>e.year<=y),nd=G.nodes,W=Math.max(340,Math.min(1000,$("view").clientWidth||640)),nar=W<620,X1=nar?112:200,h=nd.length*(nar?46:54)+30,mx=Math.max(1,...G.edges.map(e=>e.amount||0)),yy=i=>30+i*(nar?46:54);
+function cap(){const G=D.CG,es=G.edges.filter(e=>e.year<=y||y==Y1),nd=G.nodes,W=Math.max(340,Math.min(1000,$("view").clientWidth||640)),nar=W<620,X1=nar?112:200,h=nd.length*(nar?46:54)+30,mx=Math.max(1,...G.edges.map(e=>e.amount||0)),yy=i=>30+i*(nar?46:54);
 const lab=(t,x,a,i)=>`<text x="${x}" y="${yy(i)+4}" text-anchor="${a}">${E(nar?(SHORT[t]||t):t)}</text>`;
 let g=`<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Граф денежных потоков"><text x="8" y="14" class="s" style="fill:var(--mut)">платил</text><text x="${W-8}" y="14" text-anchor="end" style="fill:var(--mut)">получил</text>`;
 nd.forEach((t,i)=>{g+=lab(t,8,"start",i)+lab(t,W-8,"end",i)+`<rect x="${X1-4}" y="${yy(i)-8}" width="6" height="16" rx="2" fill="var(--line)"/><rect x="${W-X1-2}" y="${yy(i)-8}" width="6" height="16" rx="2" fill="var(--line)"/>`});
 es.forEach((e,k)=>{const a=yy(nd.indexOf(e.source)),b=yy(nd.indexOf(e.target)),w=e.amount?Math.max(2.5,(nar?16:22)*Math.sqrt(e.amount/mx)):2.5;
 g+=`<path class="l" data-e="CG:${G.edges.indexOf(e)}" d="M${X1+2} ${a} C ${W/2} ${a}, ${W/2} ${b}, ${W-X1-2} ${b}" stroke="var(${CK(e.kind)})" stroke-width="${w}" ${e.amount?"":'stroke-dasharray="5 5"'}><title>${E(e.source)} → ${E(e.target)}: ${E(e.kind)}, ${e.amount?N(e.amount)+" млн ₸":"сумма не раскрыта"} (${e.year})</title></path>`});
-g+="</svg>";const r=G.roles.filter(x=>x.year==y);
+g+="</svg>";const r=G.roles.filter(x=>x.year==y||(y==Y1&&x.year>Y1));
 const tot=(f)=>es.filter(f).reduce((s,e)=>s+(e.amount||0),0),toS=tot(e=>/государство/.test(e.target)),frS=tot(e=>/государство/.test(e.source)),toA=tot(e=>/Алмэкс/.test(e.target));
-return g+`<p class="s">Накоплено к ${y} году: от государства — ${N(frS)} млн ₸, государству — ${N(toS)} млн ₸, «Алмэксу» от банка — ${N(toA)} млн ₸. Это суммы платежей, не прибыль; депозит, выданный и возвращённый, учтён в обе стороны.</p>`+
+return g+`<p class="s">Накоплено к ${y==Y1?"2014":y} году${y==Y1?" (на последней отметке шкалы показаны и операции после 2012 года)":""}: от государства — ${N(frS)} млн ₸, государству — ${N(toS)} млн ₸, «Алмэксу» от банка — ${N(toA)} млн ₸. Это суммы платежей, не прибыль; депозит, выданный и возвращённый, учтён в обе стороны.</p>`+
 (r.length?`<h3>Операции ${y} года: роли участников</h3>`+r.map(x=>`<div class="c"><b>${E(x.event)}</b>${x.amount?` — ${N(x.amount)} млн ₸`:""}<br>Финансировал: ${E(x.financier)}<br>Приобрёл: ${E(x.acquirer)}<br>Нёс риск: ${E(x.risk)}<br>Владел после: ${E(x.owner_after)}<br>Получил доход: ${E(x.income)}<br>Вернули государству: ${x.returned_to_state?N(x.returned_to_state)+" млн ₸":"—"}<br><span class="s">${src(x.source)}</span></div>`).join(""):`<p class="s">В ${y} году операций в этом графе нет.</p>`)}
 function bank(){const ed=[],BA=new Set(D.A.filter(a=>a.s=="банк").map(a=>a.id));
 if(on.sh){const last={};D.BS.forEach((r,i)=>{if(yr(r[1])<=y&&y-yr(r[1])<=4&&inB(r[0])){const k=r[0]+"|"+r[2]+"|"+r[4];if(!last[k]||String(D.BS[last[k]][1])<=String(r[1]))last[k]=i}});
