@@ -1278,6 +1278,105 @@
    "url": "https://kase.kz/en/news/show/1064493",
    "locator": "меморандум ноября 2008 года",
    "depends_on": []
+  },
+  {
+   "id": "HAL11F",
+   "title": "Консолидированная отчётность Народного банка за 2011, 2010 и 2009 годы",
+   "publisher": "Народный банк / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf",
+   "locator": "примечания 1, 23",
+   "depends_on": []
+  },
+  {
+   "id": "HAL11N",
+   "title": "Halyk Bank: exercise of the Option, buy-out of 213,000,000 common shares",
+   "publisher": "Народный банк / KASE",
+   "published": "2011-04-08",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1133062/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12N",
+   "title": "Halyk Bank intends to buy back its preferred shares from Samruk-Kazyna",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-05-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/1167425/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12B",
+   "title": "Halyk Bank announces early buy-back of 40,000,000 preferred shares from Samruk-Kazyna",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-07-05",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/1169871/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "II11",
+   "title": "Halyk to buy back $226m state stake",
+   "publisher": "Institutional Investor по Reuters",
+   "published": "2011-03",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.institutionalinvestor.com/article/2bsz1tmje9tfrj5ec4t1c/innovation/halyk-to-buy-back-226m-state-stake",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC11",
+   "title": "[2011] EWHC 2506 (Comm), JSC BTA Bank v Ablyazov and others",
+   "publisher": "Высокий суд Англии, судья Кристофер Кларк",
+   "published": "2011-10-04",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2011/2506",
+   "locator": "пп. 3–10: позиция банка, а не выводы суда",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09P",
+   "title": "Годовой отчёт Альянс Банка за 2009 год",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnp_2009_1.pdf",
+   "locator": "таблицы 3, 10, 21; реструктуризация",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09N",
+   "title": "Alliance Bank to reduce its debt by USD3 bn after restructuring",
+   "publisher": "KASE",
+   "published": "2009-07-09",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1078232/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09R",
+   "title": "Alliance Bank: extract from shareholders register as of September 30, 2009",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1086685/",
+   "locator": "заметка",
+   "depends_on": []
   }
  ],
  "upstream": {

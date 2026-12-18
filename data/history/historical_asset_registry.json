@@ -1300,7 +1300,8 @@
    "H202",
    "H204",
    "H209",
-   "H212"
+   "H212",
+   "H216"
   ],
   "snapshots": [
    "S39",
@@ -1313,6 +1314,7 @@
    "BTAP03",
    "EWCA12",
    "EWHC10",
+   "EWHC11",
    "EWHC13",
    "ICSBTA",
    "IFC01P",
@@ -1324,7 +1326,7 @@
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 15,
+  "independent_sources": 16,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1390,7 +1392,12 @@
    "H187",
    "H188",
    "H207",
-   "H208"
+   "H208",
+   "H213",
+   "H214",
+   "H215",
+   "H219",
+   "H220"
   ],
   "snapshots": [
    "S32",
@@ -1415,15 +1422,20 @@
    "HAL06",
    "HAL09F",
    "HAL09N",
+   "HAL11F",
+   "HAL11N",
+   "HAL12B",
+   "HAL12N",
    "HALAR02",
    "HALAR03",
+   "II11",
    "IRB01",
    "KAB01",
    "MAR01",
    "MOF01",
    "REU02"
   ],
-  "independent_sources": 16,
+  "independent_sources": 21,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1703,18 +1715,21 @@
    "H186",
    "H190",
    "H191",
-   "H210"
+   "H210",
+   "H217",
+   "H218"
   ],
   "snapshots": [],
   "sources": [
    "ASB02M",
    "ASB05E",
+   "ASB09P",
    "ASB16",
    "KASE107638",
    "SK09A",
    "WALL"
   ],
-  "independent_sources": 6,
+  "independent_sources": 7,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

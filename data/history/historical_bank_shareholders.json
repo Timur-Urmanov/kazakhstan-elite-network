@@ -1248,5 +1248,65 @@
   "source": "HAL09A",
   "evidence": "A",
   "note": "доля голосующих акций"
+ },
+ {
+  "bank": "halyk",
+  "date": "2010-12-31",
+  "holder": "Т. Кулибаев и Д. Кулибаева",
+  "share": 41.8,
+  "form": "контроль через связанное лицо",
+  "source": "HAL11F",
+  "evidence": "A",
+  "note": "67,71% голосующих"
+ },
+ {
+  "bank": "halyk",
+  "date": "2010-12-31",
+  "holder": "Самрук-Казына",
+  "share": 26.81,
+  "form": "прямое владение",
+  "source": "HAL11F",
+  "evidence": "A",
+  "note": "24,71% голосующих"
+ },
+ {
+  "bank": "halyk",
+  "date": "2011-12-31",
+  "holder": "Т. Кулибаев и Д. Кулибаева",
+  "share": 44.51,
+  "form": "контроль через связанное лицо",
+  "source": "HAL11F",
+  "evidence": "A",
+  "note": "90,28% голосующих — после выкупа банком собственных акций"
+ },
+ {
+  "bank": "halyk",
+  "date": "2011-12-31",
+  "holder": "Самрук-Казына",
+  "share": 11.55,
+  "form": "прямое владение",
+  "source": "HAL11F",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "all",
+  "date": "2009-09-30",
+  "holder": "Seimar Alliance",
+  "share": 83.44,
+  "form": "прямое владение",
+  "source": "ASB09R",
+  "evidence": "A",
+  "note": "доля в простых акциях"
+ },
+ {
+  "bank": "all",
+  "date": "2010-01-01",
+  "holder": "Самрук-Казына",
+  "share": 96.01,
+  "form": "прямое владение",
+  "source": "ASB09P",
+  "evidence": "A",
+  "note": null
  }
 ]

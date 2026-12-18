@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 109, утверждений: 212.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 118, утверждений: 220.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 33.
-- Автоматическая выписка: 127.
-- Выдержка в поиске: 52.
+- Автоматическая выписка: 133.
+- Выдержка в поиске: 54.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -131,6 +131,15 @@
 | `SK09A` | [Сообщение о банках БТА и Альянс (Интерфакс-Казахстан)](https://kase.kz/en/news/show/1065760/) | KASE | 2009-02 | пресса | выдержка в поиске |
 | `SK09B` | [Итоги мер «Самрук-Казыны» по банкам](https://kase.kz/en/news/show/1079191) | KASE | 2009 | пресса | выдержка в поиске |
 | `SK09M` | [Samruk-Kazyna ready to provide $1 bn for four banks](https://kase.kz/en/news/show/1064493) | KASE / Интерфакс-Казахстан | 2009-01-14 | пресса | выдержка в поиске |
+| `HAL11F` | [Консолидированная отчётность Народного банка за 2011, 2010 и 2009 годы](https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf) | Народный банк / KASE | 2012 | первичный документ | автоматическая выписка |
+| `HAL11N` | [Halyk Bank: exercise of the Option, buy-out of 213,000,000 common shares](https://kase.kz/en/news/show/1133062/) | Народный банк / KASE | 2011-04-08 | первичный документ | выдержка в поиске |
+| `HAL12N` | [Halyk Bank intends to buy back its preferred shares from Samruk-Kazyna](https://kase.kz/en/news/show/1167425/) | Народный банк / KASE | 2012-05-22 | первичный документ | автоматическая выписка |
+| `HAL12B` | [Halyk Bank announces early buy-back of 40,000,000 preferred shares from Samruk-Kazyna](https://kase.kz/en/news/show/1169871/) | Народный банк / KASE | 2012-07-05 | первичный документ | автоматическая выписка |
+| `II11` | [Halyk to buy back $226m state stake](https://www.institutionalinvestor.com/article/2bsz1tmje9tfrj5ec4t1c/innovation/halyk-to-buy-back-226m-state-stake) | Institutional Investor по Reuters | 2011-03 | пресса | выдержка в поиске |
+| `EWHC11` | [[2011] EWHC 2506 (Comm), JSC BTA Bank v Ablyazov and others](https://caselaw.nationalarchives.gov.uk/ewhc/comm/2011/2506) | Высокий суд Англии, судья Кристофер Кларк | 2011-10-04 | свидетельство участника | автоматическая выписка |
+| `ASB09P` | [Годовой отчёт Альянс Банка за 2009 год](https://kase.kz/files/emitters/ASBN/asbnp_2009_1.pdf) | Альянс Банк / KASE | 2010 | первичный документ | автоматическая выписка |
+| `ASB09N` | [Alliance Bank to reduce its debt by USD3 bn after restructuring](https://kase.kz/en/news/show/1078232/) | KASE | 2009-07-09 | пресса | выдержка в поиске |
+| `ASB09R` | [Alliance Bank: extract from shareholders register as of September 30, 2009](https://kase.kz/en/news/show/1086685/) | KASE | 2009 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
