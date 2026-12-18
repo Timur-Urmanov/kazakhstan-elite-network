@@ -18,7 +18,7 @@ def test_claims_and_flows_reference_registries():
         assert f["source"] in SRC and f["currency"] in ("USD", "KZT") and (f["amount"] is None or f["amount"] > 0) and all(a in ASSETS for a in f["assets"]), f["id"]
 def test_every_asset_and_source_used():
     Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
-    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]}
+    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]} | {x["source"] for x in L("halyk_state_relations")["ledger"]+L("halyk_state_relations")["before_support"]+L("capital_flow_graph")["roles"]+L("eurasian_bank_track")["steps"]} | {s for o in L("halyk_state_relations")["options"] for s in o["sources"]} | {L("halyk_state_relations")["decree_644"]["source"]}
     assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
 def test_dates_valid():
     for c in L("historical_claims")+L("ownership_snapshots"):
@@ -113,3 +113,38 @@ def test_ownership_pledge_and_beneficial_control_kept_apart():
         if c["claim_type"] == B3.PARTY: assert c["stake_pct"] is None or c["mechanism"] in (B3.BAL, B3.ANN), c["id"]
 def test_halyk_option_payments_total():
     F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K43"]["amount"] + F["K58"]["amount"] == 19981
+
+def test_state_ledger_flows_and_balances_apart():
+    import halyk_state as HS
+    D = L("halyk_state_relations"); led = {x["id"]: x for x in D["ledger"]}
+    assert {x["kind"] for x in D["ledger"]} <= {"поток", "остаток"} and {x["category"] for x in D["ledger"]} <= set(HS.CATS)
+    assert sum(x["amount_kzt_m"] for x in D["ledger"] if x["category"] == "прямая капитализация") == 60000
+    # то, что пересекается, перечислено и не складывается
+    ns = {x["item"] for x in D["not_summed"]}; assert {"G03", "G21", "G22", "G24", "G25"} <= ns
+    assert all(led[i]["kind"] == "остаток" for i in ("G07", "G21", "G22"))
+    assert "не государственный расход" in led["G24"]["note"]
+def test_documented_money_is_conserved():
+    P = {p["party"].split(" ")[0]: p["net_equity_cash"] for p in L("halyk_state_relations")["participants"]}
+    assert P["государство"] == 7048 and P["банк"] == -21188 and P["«Алмэкс»"] == 14140
+    assert P["государство"] + P["банк"] + P["«Алмэкс»"] == 0
+    assert P["миноритарные"] is None and P["заёмщики"] is None
+def test_unknown_terms_stay_none():
+    D = L("halyk_state_relations"); assert D["economics"]["deposit"]["rate_paid"] is None
+    assert all(o["premium"] is None and o["approvals"] is None for o in D["options"])
+    assert L("eurasian_bank_track")["world_bank_table_date"] is None
+def test_counterfactuals_kept_apart():
+    C = L("counterfactuals"); assert "не установленные факты" in C["note"]
+    assert all("контрфакт" not in (x["note"] or "") for x in L("halyk_state_relations")["ledger"])
+    assert [s["block_discount"] for s in C["scenarios"]] == [0, 0.2, 0.4]
+def test_gap_259_not_resolved_by_guess():
+    G = L("halyk_state_relations")["gap_259"]; assert G["difference"] == 259 and G["verdict"].startswith("Не разрешено") and len(G["candidates"]) >= 3
+def test_capital_flow_graph_is_money_only():
+    G = L("capital_flow_graph"); nd = set(G["nodes"])
+    for e in G["edges"]: assert e["source"] in nd and e["target"] in nd and "владение" not in e["kind"]
+    assert all(set(r) >= {"financier", "acquirer", "risk", "owner_after", "income", "returned_to_state"} for r in G["roles"])
+def test_halyk_reports_ru_en_agree():
+    ru = (R/"reports/history/HALYK_CAPITAL_HISTORY.md").read_text(encoding="utf-8"); en = (R/"reports/history/HALYK_CAPITAL_HISTORY_EN.md").read_text(encoding="utf-8")
+    for a, b in (("19 981", "19,981"), ("7 048", "7,048"), ("67 048", "67,048"), ("14 140", "14,140")): assert a in ru and b in en, (a, b)
+def test_page_has_capital_mode():
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert '"cap","Капитал"' in page and len(d["CG"]["edges"]) == len(L("capital_flow_graph")["edges"])

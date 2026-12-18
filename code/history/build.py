@@ -3,7 +3,7 @@ import json, pathlib, re, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3
+import finance as FN, banks3 as B3, halyk_state as HS
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
@@ -112,6 +112,9 @@ def main():
         ("capital_origins_historical", [dict(who=a, finding=b, event_date=c, source=d, strength=e, missing=f) for a, b, c, d, e, f in CAP]), ("archive_gaps", dict(not_accessible=[dict(document=a, url=b or None, reason=c, expected=d, next_step=e) for a, b, c, d, e in GAPS], missing_primary=[dict(document=a, where=b, would_show=c) for a, b, c in FN.GAPS2+B3.GAPS3])), ("summary", summary(Q, A, X, F)))
     sh, cf, col, ch, net, bta, hal = bank3(Q)
     out += (("historical_bank_shareholders", sh), ("historical_credit_flows", dict(note="Займ Нацбанка $60 млн и выкуп долгов Реабилитационным банком $62 млн — разные задокументированные операции; не суммируются.", flows=cf, balance_turanalem=bta, balance_halyk=hal, reinvestment_chains=ch)), ("collateral_registry", col), ("bank_industry_network", net), ("evidence_grades", dict(grades=B3.WHY, sources={i: B3.CLS(i) for i in SRC})))
+    out += (("halyk_state_relations", HS.output(SRC)), ("capital_flow_graph", HS.capital_flow_graph()), ("counterfactuals", HS.counterfactuals()),
+        ("bank_mechanism_matrix", dict(mechanisms=HS.MECH, banks=[dict(bank=b, cells=dict(zip(HS.MECH, v))) for b, v in HS.MATRIX.items()], verdict=HS.VERDICT)),
+        ("eurasian_bank_track", dict(steps=[dict(date=d, what=w, source=s, claim_type=t) for d, w, s, t in HS.EUB_TRACK], offshore_holders=[dict(name=n, jurisdiction=j, status=st) for n, j, st in HS.OFFSHORE], world_bank_table_date=None)))
     for n, d in out: save(n, d)
     return summary(Q, A, X, F)
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))

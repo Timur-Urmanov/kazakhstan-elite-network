@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 146, утверждений: 250.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 168, утверждений: 263.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 35.
-- Автоматическая выписка: 141.
-- Выдержка в поиске: 74.
+- Текст оригинала: 37.
+- Автоматическая выписка: 144.
+- Выдержка в поиске: 82.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -168,6 +168,28 @@
 | `KZCR04` | [Проспект облигаций ТНК «Казхром» (данные на 01.10.2004)](https://kase.kz/files/emitters/KZCR/kzcrf9b1_2006.pdf) | Казхром / KASE | 2004 | первичный документ | автоматическая выписка |
 | `SSGP04` | [Отчёт о результатах деятельности АО «ССГПО» за 2004 год](https://kase.kz/files/emitters/SSGP/ssgpp_2004.pdf) | ССГПО / KASE | 2005 | первичный документ | автоматическая выписка |
 | `KASE165772` | [АО «Альянс Банк» разъясняет причины участия государства в его уставном капитале](https://kase.kz/ru/information/news/show/165772) | KASE / ИРБИС по пресс-релизу банка | 2004-12-08 | пресса | текст оригинала |
+| `P644` | [Постановление Правительства РК от 06.07.1998 № 644 «Об Основных направлениях поэтапной приватизации Акционерного Народного Сберегательного Банка Казахстана на 1998–2001 годы»](https://continent-online.com/Document/?doc_id=1009957) | Правительство РК / «Континент» | 1998-07-06 | обзор госоргана или международной организации | автоматическая выписка |
+| `P1051` | [Постановление Правительства РК от 03.07.1997 № 1051 о Программе поэтапной приватизации Народного банка](https://zakon.uchet.kz/rus/docs/P970001051_) | Правительство РК / zakon.uchet.kz | 1997-07-03 | обзор госоргана или международной организации | выдержка в поиске |
+| `P402` | [Постановление Правительства РК от 06.05.1998 № 402 «Некоторые вопросы Акционерного Народного Сберегательного Банка Казахстана»](https://continent-online.com/Document/?doc_id=1012773) | Правительство РК / «Континент» | 1998-05-06 | обзор госоргана или международной организации | выдержка в поиске |
+| `P559` | [Постановление Правительства РК 1998 года № 559 «Вопросы Акционерного Народного Сберегательного Банка Казахстана»](https://zakon.uchet.kz/rus/docs/P980000559_) | Правительство РК / zakon.uchet.kz | 1998 | обзор госоргана или международной организации | выдержка в поиске |
+| `HAL09Y` | [Консолидированная отчётность Народного банка за 2009, 2008 и 2007 годы — примечания 20, 34, 35 и связанные стороны](https://kase.kz/files/emitters/HSBK/hsbkf6_2009_cons_e.pdf) | Народный банк / KASE | 2010 | первичный документ | автоматическая выписка |
+| `HALP09` | [Year 2009 Financial Results Presentation, 1 April 2010](https://halykbank.kz/storage/app/media/Investers%20ang/investor%20presentations/2009%20-%204.pdf) | Народный банк | 2010-04-01 | первичный документ | автоматическая выписка |
+| `RNS100622` | [On early return of the deposit to Samruk-Kazyna](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) | Народный банк / Лондонская биржа (RNS) | 2010-06-22 | первичный документ | автоматическая выписка |
+| `RNS090605` | [Successful finalisation of transaction on the Government's participation in Halyk Bank's capital](https://www.lse.co.uk/rns/governments-participation-in-halyk-banks-capital-dxcie8h0u6zo6ua.html) | Народный банк / Лондонская биржа (RNS) | 2009-06-05 | первичный документ | выдержка в поиске |
+| `RNS110407` | [Completion of exercise of the call option on common shares of JSC Halyk Bank](https://www.lse.co.uk/rns/HSBK/completion-of-exercise-of-the-call-option-cy9md8jvn3xnq02.html) | Народный банк / Лондонская биржа (RNS) | 2011-04-07 | первичный документ | выдержка в поиске |
+| `RNS120705` | [Press-release in relation to buy-back of preferred shares from Samruk-Kazyna](https://www.lse.co.uk/rns/HSBK/buy-back-of-preferred-shares-from-samruk-kazyna-utkeb9x78od3abn.html) | Народный банк / Лондонская биржа (RNS) | 2012-07-05 | первичный документ | выдержка в поиске |
+| `KASE1133062` | [Halyk Bank informs its shareholders on exercise of the Option (March 30, 2011)](https://kase.kz/en/news/show/1133062/) | Народный банк / KASE | 2011-04 | первичный документ | выдержка в поиске |
+| `KASE1072812` | [Halyk Savings Bank of Kazakhstan informs on implementation of three government programs](https://kase.kz/en/news/show/1072812/) | KASE | 2009-04-30 | пресса | выдержка в поиске |
+| `KASE1122336` | [Halyk Savings Bank of Kazakhstan announced performance results for nine months of 2010](https://kase.kz/en/news/show/1122336/) | KASE | 2010-11-23 | пресса | выдержка в поиске |
+| `INF09` | [Народный банк получил два срочных депозита от ФНБ «Самрук-Казына» на общую сумму 120 млрд тенге](https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395) | Казинформ | 2009-02-03 | пресса | автоматическая выписка |
+| `TRD11` | [Kazakh bank Halyk to repurchase state-held shares (по Reuters)](https://www.trend.az/business/economy/1843050.html) | Trend | 2011-03-10 | пресса | выдержка в поиске |
+| `EUM11` | [Kazakhstan: Halyk Bank makes a clean break with the past](https://www.euromoney.com/article/b12kj4vcmsjx4z/kazakhstan-halyk-bank-makes-a-clean-break-with-the-past) | Euromoney | 2011 | пресса | выдержка в поиске |
+| `HAL12H` | [Промежуточная отчётность Народного банка за шесть месяцев 2012 года](https://kase.kz/files/emitters/HSBK/hsbkf6m6_2012_e.pdf) | Народный банк / KASE | 2012 | первичный документ | выдержка в поиске |
+| `HAL12Q3` | [Промежуточная отчётность Народного банка за девять месяцев 2012 года](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf) | Народный банк / KASE | 2012 | первичный документ | выдержка в поиске |
+| `HAL12FS` | [Консолидированная отчётность Народного банка за 2012, 2011 и 2010 годы (KASE)](https://KASE.KZ/files/emitters/HSBK/hsbkf6_2012_cons_eng.pdf) | Народный банк / KASE | 2013 | первичный документ | выдержка в поиске |
+| `KASE124385` | [Eurasian bank (Kazakhstan) is ready to buy state blocks of big companies (по Reuters)](https://kase.kz/en/news/show/124385) | KASE / ИРБИС | 2000-06-23 | пресса | текст оригинала |
+| `KASE139585` | [Kazakhstan exhibits for sale state blocks of shares of three largest metal producers (Reuters)](https://kase.kz/en/news/show/139585/) | KASE | 2002-10-04 | пресса | выдержка в поиске |
+| `EUB06` | [Eurasian bank JSC informed KASE about its big shareholders as of January 1, 2006](https://kase.kz/en/news/show/188433) | KASE | 2006-02-22 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
