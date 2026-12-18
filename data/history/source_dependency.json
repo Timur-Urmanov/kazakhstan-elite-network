@@ -1454,6 +1454,50 @@
    "url": "https://KASE.KZ/files/weekly_reports/en/2006/nbfr12280110.pdf",
    "locator": "о размещении Казкоммерцбанка",
    "depends_on": []
+  },
+  {
+   "id": "KZMH2",
+   "title": "Group history (повторное чтение)",
+   "publisher": "KAZ Minerals",
+   "published": "дата не указана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kazminerals.com/about-us/who-we-are/group-history",
+   "locator": "запись о выкупе менеджерами",
+   "depends_on": []
+  },
+  {
+   "id": "KASE133873",
+   "title": "Corporation Kazakhmys bought 10% block of its own shares",
+   "publisher": "KASE / ИРБИС по «Панораме»",
+   "published": "2001-11-23",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/133873",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MIN10",
+   "title": "Kazakhmys chairman offloads $1.3bn stake",
+   "publisher": "Mining.com по Financial Times",
+   "published": "2010-10",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.mining.com/?p=7647",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "GW10",
+   "title": "Questions still remain over who controls Kazakhmys plc",
+   "publisher": "Global Witness",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc",
+   "locator": "пресс-релиз",
+   "depends_on": []
   }
  ],
  "upstream": {

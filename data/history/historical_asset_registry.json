@@ -16,7 +16,11 @@
    "H009",
    "H010",
    "H011",
-   "H101"
+   "H101",
+   "H227",
+   "H228",
+   "H229",
+   "H230"
   ],
   "snapshots": [
    "S01",
@@ -24,12 +28,16 @@
   ],
   "sources": [
    "CCG99",
+   "GW10",
+   "KASE133873",
    "KZM11",
    "KZMH",
+   "KZMH2",
    "LUND",
+   "MIN10",
    "WB02"
   ],
-  "independent_sources": 5,
+  "independent_sources": 9,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",

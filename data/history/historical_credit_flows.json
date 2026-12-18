@@ -784,6 +784,22 @@
    "source": "KASEW06",
    "evidence": "C",
    "evidence_note": null
+  },
+  {
+   "id": "K52",
+   "lender": "Самрук-Казына",
+   "borrower": "В. Ким",
+   "amount": 1300,
+   "currency": "USD",
+   "event_date": "2010-10",
+   "purpose": "покупка 11% Kazakhmys PLC",
+   "collateral": null,
+   "asset": "zhez",
+   "repayment": "государство покупает у частного владельца долю в приватизированном в 1990-е годы активе",
+   "money_type": "государственные деньги",
+   "source": "MIN10",
+   "evidence": "C",
+   "evidence_note": "сумма по прессе"
   }
  ],
  "balance_turanalem": [
