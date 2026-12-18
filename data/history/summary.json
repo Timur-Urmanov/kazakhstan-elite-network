@@ -1,15 +1,31 @@
 {
- "assets": 40,
- "claims": 100,
- "sources": 22,
- "conflicts": 11,
- "claims_undated": 12,
- "claims_by_reading": {
-  "автоматическая выписка": 74,
-  "выдержка в поиске": 15,
-  "текст оригинала": 11
+ "assets": 47,
+ "claims": 141,
+ "first_pass_claims": 100,
+ "sources": 49,
+ "conflicts": 23,
+ "conflicts_by_status": {
+  "частично объяснено": 2,
+  "не разрешено": 18,
+  "объяснено": 1,
+  "объяснено датами": 1,
+  "объяснено датами частично": 1
  },
- "assets_two_independent": 19,
+ "claims_undated": 15,
+ "claims_by_reading": {
+  "автоматическая выписка": 92,
+  "выдержка в поиске": 27,
+  "текст оригинала": 22
+ },
+ "first_pass_check": {
+  "не перепроверено": 19,
+  "сверено: цитата": 42,
+  "не подтверждено при сверке": 5,
+  "сверено: повторная выписка": 21,
+  "прочитано в оригинале": 11,
+  "подтверждено другим документом": 2
+ },
+ "assets_two_independent": 24,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -22,25 +38,54 @@
   "не установлено": 15
  },
  "kept": {
-  "нет": 9,
+  "нет": 10,
   "да": 4,
   "частично": 4
  },
- "kept_known": 17,
+ "kept_known": 18,
  "later_in_ranking": 8,
  "later_not_first": 5,
- "started_with_management": 15,
+ "started_with_management": 16,
+ "manager_became_buyer": [
+  "karmet",
+  "paz",
+  "zhez"
+ ],
+ "flows": 40,
+ "flows_with_amount": 34,
+ "flows_by_kind": {
+  "заём": 14,
+  "платёж": 12,
+  "обязательство вложить": 7,
+  "принятый долг": 2,
+  "списание по суду": 1,
+  "фактические вложения": 1,
+  "размещение акций": 1,
+  "взнос в капитал": 1,
+  "выкуп обязательств": 1
+ },
+ "flows_by_mechanism": {
+  "иностранный кредитор → приобретатель": 4,
+  "государство → частный собственник": 6,
+  "прочее": 13,
+  "покупка за счёт денег самого предприятия": 3,
+  "банк → связанная компания → покупатель": 1,
+  "продажа актива и вложение выручки": 1,
+  "иностранный инвестор → казахстанская группа": 8,
+  "государственная рекапитализация → приватизация": 4
+ },
+ "banks": 8,
  "priced_assets": [
   "aktobe",
   "atyrau",
   "bogat",
+  "halyk",
   "karmet",
   "kazchrome",
   "paz",
   "shnos",
   "turan",
   "ung",
-  "uzen",
   "zhez"
  ],
  "v7_objects": 21,
@@ -49,22 +94,29 @@
   "achi",
   "akch",
   "almen",
+  "atf",
   "atyrau",
   "balkh",
+  "bcc",
   "borly",
+  "eub",
   "gold",
   "karag",
   "karazh",
   "karcoal",
+  "kkb",
   "kkm",
+  "kramds",
   "ktk",
   "lead",
   "maik",
+  "nur",
   "phos",
   "sever",
   "shnos",
   "step",
   "tco",
+  "tgk",
   "tobac",
   "uktmp",
   "uzen",
@@ -85,7 +137,6 @@
   "kazchrome",
   "paz",
   "shnos",
-  "ung",
-  "uzen"
+  "ung"
  ]
 }

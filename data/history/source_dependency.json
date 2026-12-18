@@ -105,14 +105,16 @@
   },
   {
    "id": "BTAK",
-   "title": "Bank TuranAlem: brief description",
-   "publisher": "KASE / ИРБИС",
-   "published": "дата не прочитана",
+   "title": "Bank TuranAlem OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2001-02-20",
    "doc_class": "первичный документ",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/information/news/show/128769/",
-   "locator": "справка об эмитенте",
-   "depends_on": []
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "BTAISS"
+   ]
   },
   {
    "id": "ICSBTA",
@@ -267,6 +269,328 @@
    "depends_on": [
     "PECK98"
    ]
+  },
+  {
+   "id": "ICRR98",
+   "title": "ICR Review ICRR10161: Financial Sector Adjustment Loan",
+   "publisher": "Всемирный банк, отдел оценки",
+   "published": "1998-07-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf",
+   "locator": "разделы о ТуранАлеме и банках",
+   "depends_on": []
+  },
+  {
+   "id": "KKB01",
+   "title": "KAZKOMMERTSBANK OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2001-01-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/127911/",
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "KKBISS"
+   ]
+  },
+  {
+   "id": "BCC00",
+   "title": "Bank CentreCredit OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2000-12-18",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/127586/",
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "BCCISS"
+   ]
+  },
+  {
+   "id": "HAL06",
+   "title": "Проспект Halyk Bank, 2006",
+   "publisher": "Halyk Savings Bank / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf",
+   "locator": "с. 43–45; с. 17",
+   "depends_on": [
+    "HALISS"
+   ]
+  },
+  {
+   "id": "USGS98",
+   "title": "The Mineral Industry of Kazakhstan in 1998",
+   "publisher": "Геологическая служба США",
+   "published": "не ранее 1999",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf",
+   "locator": "разделы о TWG и собственности",
+   "depends_on": [
+    "PECK98",
+    "TWGPR"
+   ]
+  },
+  {
+   "id": "KOM99",
+   "title": "TWG попросили из Казахстана",
+   "publisher": "Коммерсантъ",
+   "published": "1999",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kommersant.ru/doc/213598",
+   "locator": "вводная часть",
+   "depends_on": []
+  },
+  {
+   "id": "NUK",
+   "title": "Transnational corporations in private international law",
+   "publisher": "Nukusheva и др., Entrepreneurship and Sustainability Issues",
+   "published": "дата не прочитана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.jssidoi.org/jesi/uploads/articles/29/Nukusheva_Transnational_corporations_in_private_international_law_do_Kazakhstan_and_Russia_have_the_potential_to_take_the_lead.pdf",
+   "locator": "пересказ дела № 809-37-7 со ссылкой на Didenko 1999",
+   "depends_on": [
+    "DID99"
+   ]
+  },
+  {
+   "id": "PLD99",
+   "title": "Форма 10-K за 1998 год",
+   "publisher": "PLD Telekom / SEC EDGAR",
+   "published": "1999-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "http://sec.edgar-online.com/pld-telekom-inc/10-k-annual-report/1999/04/01/section3.aspx",
+   "locator": "Item 1, Казахстан",
+   "depends_on": [
+    "PRESSREP"
+   ]
+  },
+  {
+   "id": "TCP98",
+   "title": "Kazaktelecom 30% stake to be sold by bank",
+   "publisher": "Telecompaper",
+   "published": "1998-06-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.telecompaper.com/news/kazaktelecom-30-stake-to-be-sold-by-bank--141513",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "JAM98T",
+   "title": "Kazakhtelecom in favorable telecommunications deal",
+   "publisher": "Jamestown Foundation",
+   "published": "1998-10-09",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/",
+   "locator": "со ссылкой на EIU",
+   "depends_on": [
+    "EIU"
+   ]
+  },
+  {
+   "id": "CCG99W",
+   "title": "Country Commercial Guide FY2000, глава VIII",
+   "publisher": "Посольство США / Госдепартамент",
+   "published": "1999-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html",
+   "locator": "Brief Description of Banking System",
+   "depends_on": [
+    "CCG99"
+   ]
+  },
+  {
+   "id": "IMF97",
+   "title": "Staff Country Report 97/67",
+   "publisher": "МВФ",
+   "published": "1997",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml",
+   "locator": "раздел о банках",
+   "depends_on": []
+  },
+  {
+   "id": "WB20522",
+   "title": "Отчёт № 20522",
+   "publisher": "Всемирный банк",
+   "published": "дата не прочитана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf",
+   "locator": "лицензии банков по годам",
+   "depends_on": []
+  },
+  {
+   "id": "P6554",
+   "title": "President's Report P-6554-KZ",
+   "publisher": "Всемирный банк",
+   "published": "1995",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf",
+   "locator": "п. 26",
+   "depends_on": []
+  },
+  {
+   "id": "WB728",
+   "title": "Обзор банковских кризисов переходных стран",
+   "publisher": "Всемирный банк",
+   "published": "дата не прочитана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf",
+   "locator": "число банков",
+   "depends_on": []
+  },
+  {
+   "id": "FKZ12",
+   "title": "Казахстанские банки: кто есть кто",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/kazahstanskie_banki_kto_est_kto",
+   "locator": "АТФБанк; Нурбанк",
+   "depends_on": []
+  },
+  {
+   "id": "WATF",
+   "title": "АТФБанк",
+   "publisher": "Википедия, копия WIKI 2",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://wiki2.org/ru/АТФБанк",
+   "locator": "История",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WEUB",
+   "title": "Евразийский банк",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BD%D0%BA",
+   "locator": "История; Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "KAPM",
+   "title": "Машкевич Александр Антонович",
+   "publisher": "Kapital.kz, досье",
+   "published": "дата не указана",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/dossier/mashkevich-aleksandr",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "WSEM",
+   "title": "Daulet Sembaev",
+   "publisher": "Википедия и её копия Cavacopedia",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Daulet_Sembaev",
+   "locator": "карьера",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "KASE00H",
+   "title": "Anvar Saidenov was assigned as a chairman of Halyk Bank",
+   "publisher": "KASE / ИРБИС по данным агентства «Хабар»",
+   "published": "2000-08-15",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/125320/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MSAKH",
+   "title": "Serik Akhanov",
+   "publisher": "MarketScreener, справка",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://uk.marketscreener.com/insider/SERIK-AKHMETZHANOVICH-AKHANOV-A1CDQX/",
+   "locator": "прежние должности",
+   "depends_on": []
+  },
+  {
+   "id": "WDAM",
+   "title": "Kadyrzhan Damitov",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Kadyrzhan_Damitov",
+   "locator": "карьера",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "GALE",
+   "title": "Kazakhstan's presidential transition and the evolution of elite networks",
+   "publisher": "научная статья, Gale OneFile",
+   "published": "дата не прочитана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://go.gale.com/ps/i.do?asid=a6e7b054&id=GALE%7CA600697356&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1",
+   "locator": "о Казкоммерцбанке",
+   "depends_on": []
+  },
+  {
+   "id": "USC",
+   "title": "City of Almaty v. Ablyazov",
+   "publisher": "федеральный суд США, Нью-Йорк",
+   "published": "дата не прочитана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://case-law.vlex.com/vid/city-of-almaty-v-940205708",
+   "locator": "п. 8",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC25",
+   "title": "[2025] EWHC 452 (Comm), World Wide Minerals v Kazakhstan",
+   "publisher": "Высокий суд Англии",
+   "published": "2025",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.italaw.com/sites/default/files/case-documents/italaw1826639.pdf",
+   "locator": "изложение обстоятельств",
+   "depends_on": []
+  },
+  {
+   "id": "LITER",
+   "title": "Елбасы и бизнес-элита",
+   "publisher": "Liter.kz",
+   "published": "2021",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/",
+   "locator": "о банках 1988–1995",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -277,7 +601,16 @@
   "MFDB": "данные ведомств Казахстана",
   "SHNISS": "материалы самой компании",
   "DNED": "«Деловая неделя» и «Панорама»",
-  "ABL": "показания М. Аблязова"
+  "ABL": "показания М. Аблязова",
+  "TWGPR": "пресс-релиз Trans World Group",
+  "DID99": "Didenko, 1999",
+  "HALISS": "материалы Halyk Bank",
+  "KKBISS": "материалы Казкоммерцбанка",
+  "BCCISS": "материалы Банка ЦентрКредит",
+  "BTAISS": "материалы ТуранАлема",
+  "EIU": "Economist Intelligence Unit",
+  "PRESSREP": "сообщения прессы без названия",
+  "WIKI": "Википедия"
  },
  "links": [
   {
@@ -349,6 +682,76 @@
    "source": "ICSBTA",
    "depends_on": "ABL",
    "basis": "слова самого М. Аблязова"
+  },
+  {
+   "source": "USGS98",
+   "depends_on": "TWGPR",
+   "basis": "пресс-релиз TWG от 17.02.1999 и Rozhkova, Frolov 1999"
+  },
+  {
+   "source": "USGS98",
+   "depends_on": "PECK98",
+   "basis": "A. Peck, 1998"
+  },
+  {
+   "source": "NUK",
+   "depends_on": "DID99",
+   "basis": "Didenko, 1999"
+  },
+  {
+   "source": "HAL06",
+   "depends_on": "HALISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "KKB01",
+   "depends_on": "KKBISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "BCC00",
+   "depends_on": "BCCISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "BTAK",
+   "depends_on": "BTAISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "CCG99W",
+   "depends_on": "CCG99",
+   "basis": "та же книга, веб-версия главы"
+  },
+  {
+   "source": "JAM98T",
+   "depends_on": "EIU",
+   "basis": "EIU Country Profile"
+  },
+  {
+   "source": "PLD99",
+   "depends_on": "PRESSREP",
+   "basis": "ссылка на сообщения прессы"
+  },
+  {
+   "source": "WSEM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WATF",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WEUB",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WDAM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
   }
  ]
 }

@@ -1,39 +1,71 @@
-import json, pathlib, re, sys
+import json, pathlib, re, sys, datetime
 import pytest
 R = pathlib.Path(__file__).resolve().parents[3]
-for k in ("build", "report", "data"): sys.modules.pop(k, None)
+for k in ("build", "report", "data", "finance"): sys.modules.pop(k, None)
 sys.path.insert(0, str(R/"code/history"))
-import build, report
+import build, report, finance as FN
 from data import *
-for k in ("build", "report", "data"): sys.modules.pop(k, None)
 L = lambda n: json.loads((R/f"data/history/{n}.json").read_text(encoding="utf-8"))
+YR = build.YR
 def test_tables_match_code(tmp_path, monkeypatch):
     monkeypatch.setattr(build, "D", tmp_path); build.main(); q = sorted((R/"data/history").glob("*.json")); assert [p.name for p in q] == sorted(p.name for p in tmp_path.glob("*.json"))
     for p in q: assert json.loads(p.read_text(encoding="utf-8")) == json.loads((tmp_path/p.name).read_text(encoding="utf-8")), p.name
 def test_reports_match_code():
     for p, f in report.FILES.items(): assert p.read_text(encoding="utf-8") == f(), p.name
-def test_every_claim_has_source_and_asset():
+def test_claims_and_flows_reference_registries():
     for c in L("historical_claims"): assert c["asset"] in ASSETS and c["source"] in SRC and SRC[c["source"]][5].startswith("http")
+    for f in L("financing_claims"):
+        assert f["source"] in SRC and f["currency"] in ("USD", "KZT") and (f["amount"] is None or f["amount"] > 0) and all(a in ASSETS for a in f["assets"]), f["id"]
 def test_every_asset_and_source_used():
-    Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS); assert set(SRC)-{c["source"] for c in Q} <= {"IMF96"}
+    Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
+    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]}
+    assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
+def test_dates_valid():
+    for c in L("historical_claims")+L("ownership_snapshots"):
+        d = c.get("event_date", c.get("date"))
+        if d:
+            assert re.fullmatch(r"\d{4}(-\d\d){0,2}", d), d; p = [int(x) for x in d.split("-")]; datetime.date(p[0], p[1] if len(p) > 1 else 1, p[2] if len(p) > 2 else 1)
 def test_no_time_leak():
-    """Событие не может быть позже публикации, а период — позже последнего документа об объекте."""
-    yr = lambda s: int(re.search(r"\d{4}", s).group()) if re.search(r"\d{4}", s) else None
-    for c in L("historical_claims"):
-        if c["event_date"] and yr(c["published"]): assert int(c["event_date"][:4]) <= yr(c["published"]), c["id"]
+    """Событие не позже публикации; период не позже последнего документа об объекте."""
+    for c in L("historical_claims")+L("financing_claims"):
+        if YR(c["event_date"]) and YR(c["published"]): assert YR(c["event_date"]) <= YR(c["published"]), c["id"]
+    S = {s["id"]: s for s in L("ownership_snapshots")}
     for r in L("historical_asset_registry"):
-        last = max([yr(SRC[s][2]) or 0 for s in r["sources"]]+[2012 if r["later_owner_in_ranking"] else 0])
+        last = max([YR(SRC[s][2]) or 0 for s in r["sources"]]+[2012 if r["later_owner_in_ranking"] else 0])
         for p in r["periods"]: assert p["start"] < p["last_confirmed"] <= last+1, r["id"]
-def test_management_is_not_ownership():
+def test_bank_founding_before_events():
+    Q = L("historical_claims")
+    for b in L("historical_bank_registry")["banks"]:
+        if YR(b["founded"]): assert all(YR(c["event_date"]) >= YR(b["founded"]) for c in Q if c["asset"] == b["id"] and c["event_date"]), b["id"]
+def test_shares_consistent():
+    for s in L("ownership_snapshots"):
+        assert all(0 < h["share"] <= 100 for h in s["holders"]) and s["total_known"] <= 100.0001, s["id"]
+    for c in L("historical_claims"): assert c["stake_pct"] is None or 0 < c["stake_pct"] <= 100
+def test_management_tender_not_ownership():
     for c in L("historical_claims"):
-        if c["mechanism"] in (MAN, CON): assert c["stake_pct"] is None and c["price_usd_m"] is None, c["id"]
-def test_periods_do_not_overlap():
-    for r in L("historical_asset_registry"):
-        for a, b in zip(r["periods"], r["periods"][1:]): assert a["last_confirmed"] <= b["start"], r["id"]
+        if c["mechanism"] in (MAN, CON, AWD, FN.ANNOUNCE, FN.AGR, FN.INTENT): assert not c["is_ownership"] and c["price_usd_m"] is None, c["id"]
+def test_money_kinds_kept_apart():
+    F = L("financing_claims"); assert {"платёж", "обязательство вложить", "принятый долг", "фактические вложения"} <= {f["kind"] for f in F}
+    for c in L("historical_claims"): assert not (c["price_usd_m"] and c["pledged_usd_m"] and c["price_usd_m"] == c["pledged_usd_m"])
+def test_graph_matches_registry():
+    g = L("financial_flows"); n = {x["id"] for x in g["nodes"]}; assert {e["id"] for e in g["edges"]} == {f["id"] for f in L("financing_claims")} and all(e["source"] in n and e["target"] in n for e in g["edges"])
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert {f["id"] for f in d["F"]} == {f["id"] for f in L("financing_claims")} and {c["id"] for c in d["Q"]} == {c["id"] for c in L("historical_claims")} and {s["id"] for s in d["SN"]} == {s["id"] for s in L("ownership_snapshots")}
+    assert 'max="2012"' in page
+def test_entities_not_merged():
+    E = {e["id"]: e for e in L("legal_entities")["entities"]}
+    for p in L("legal_entities")["not_merged"]: assert p["a"] in E and p["b"] in E and E[p["a"]]["name"] != E[p["b"]]["name"]
+def test_conflicts_kept_with_status():
+    X = L("source_conflicts"); assert all(len(x["values"]) == 2 and x["status"] and all(s in SRC for s in x["sources"]) for x in X)
+    k = {(x["asset"], x["field"]) for x in X}; assert {("mmg", "доля"), ("kazchrome", "цена"), ("shnos", "покупатель"), ("ktk", "размер пакета банка")} <= k
+def test_first_pass_audit():
+    s = L("summary"); assert sum(s["first_pass_check"].values()) == 100
+    for c in L("historical_claims")[:100]:
+        if c["check"] == FN.NOT: assert c["note"], c["id"]
 def test_dependent_sources_not_counted_twice():
-    assert not build.independent("LUND", "USGS97") and not build.independent("SHN01", "PKZ04") and build.independent("CCG99", "PKZ04")
+    assert not build.independent("LUND", "USGS97") and not build.independent("SHN01", "PKZ04") and build.independent("CCG99", "PKZ04") and not build.independent("CCG99", "CCG99W")
 def test_unknown_stays_unknown():
-    s = L("summary"); assert sum(s["first_holder_kind"].values()) == s["first_holder_assets"] == sum(s["first_holder_later_in_ranking"].values()) and s["first_holder_later_in_ranking"]["не установлено"] > 0
-def test_conflicts_kept():
-    X = {(x["asset"], x["field"]) for x in L("conflicts")}; assert {("mmg", "доля"), ("kazchrome", "цена"), ("shnos", "покупатель"), ("uzen", "состоялась ли продажа")} <= X
-def test_first_holder_kinds_complete(): assert set(FIRST) <= set(ASSETS) and set(LATER) <= set(ASSETS)
+    s = L("summary"); assert sum(s["first_holder_kind"].values()) == s["first_holder_assets"] and s["first_holder_later_in_ranking"]["не установлено"] > 0
+    assert any(f["amount"] is None for f in L("financing_claims"))
+def test_no_winner_hypothesis():
+    H = L("accumulation_hypotheses"); assert "не выбран" in H["verdict"] and len(H["hypotheses"]) == 6

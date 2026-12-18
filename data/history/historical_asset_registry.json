@@ -15,15 +15,21 @@
    "H008",
    "H009",
    "H010",
-   "H011"
+   "H011",
+   "H101"
+  ],
+  "snapshots": [
+   "S01",
+   "S02"
   ],
   "sources": [
    "CCG99",
    "KZM11",
    "KZMH",
-   "LUND"
+   "LUND",
+   "WB02"
   ],
-  "independent_sources": 4,
+  "independent_sources": 5,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -70,6 +76,7 @@
    "H013",
    "H014"
   ],
+  "snapshots": [],
   "sources": [
    "LUND",
    "USGS97"
@@ -120,11 +127,16 @@
    "H015",
    "H016",
    "H017",
-   "H018"
+   "H018",
+   "H108"
+  ],
+  "snapshots": [
+   "S14"
   ],
   "sources": [
    "CCG99",
    "USGS97",
+   "USGS98",
    "WB02"
   ],
   "independent_sources": 3,
@@ -162,16 +174,26 @@
    "H022",
    "H023",
    "H024",
-   "H025"
+   "H025",
+   "H104",
+   "H105",
+   "H106"
+  ],
+  "snapshots": [
+   "S03",
+   "S04"
   ],
   "sources": [
    "BVI99",
    "CCG99",
    "ENRC07",
+   "KOM99",
    "LUND",
+   "NUK",
+   "USGS98",
    "WB02"
   ],
-  "independent_sources": 5,
+  "independent_sources": 7,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "да",
   "first_holder_kept": "частично",
@@ -193,7 +215,7 @@
     "mode": "контроль"
    },
    {
-    "holder": "группа Шодиева, ENRC",
+    "holder": "Евразийский банк и группа Шодиева, затем ENRC",
     "kind": "казахстанский",
     "start": 1999,
     "last_confirmed": 2007.9,
@@ -211,6 +233,9 @@
    "H027",
    "H028",
    "H029"
+  ],
+  "snapshots": [
+   "S05"
   ],
   "sources": [
    "ENRC07",
@@ -239,7 +264,7 @@
     "mode": "управление"
    },
    {
-    "holder": "группа Шодиева, ENRC",
+    "holder": "Евразийский банк и группа Шодиева, затем ENRC",
     "kind": "казахстанский",
     "start": 1999,
     "last_confirmed": 2007.9,
@@ -256,11 +281,21 @@
    "H030",
    "H031",
    "H032",
-   "H033"
+   "H033",
+   "H102",
+   "H103",
+   "H107"
+  ],
+  "snapshots": [
+   "S06",
+   "S07",
+   "S08"
   ],
   "sources": [
    "LUND",
+   "PECK04",
    "USGS97",
+   "USGS98",
    "WB02"
   ],
   "independent_sources": 2,
@@ -285,7 +320,7 @@
     "mode": "контроль"
    },
    {
-    "holder": "группа Шодиева, ENRC",
+    "holder": "Евразийский банк и группа Шодиева, затем ENRC",
     "kind": "казахстанский",
     "start": 1999,
     "last_confirmed": 2007.9,
@@ -304,6 +339,11 @@
    "H036",
    "H037",
    "H038"
+  ],
+  "snapshots": [
+   "S09",
+   "S10",
+   "S11"
   ],
   "sources": [
    "LUND",
@@ -349,6 +389,10 @@
    "H039",
    "H040"
   ],
+  "snapshots": [
+   "S12",
+   "S13"
+  ],
   "sources": [
    "USGS97",
    "WB02"
@@ -386,6 +430,7 @@
    "H042",
    "H043"
   ],
+  "snapshots": [],
   "sources": [
    "ENRC07",
    "LUND"
@@ -428,6 +473,9 @@
   "claims": [
    "H044"
   ],
+  "snapshots": [
+   "S15"
+  ],
   "sources": [
    "WB02"
   ],
@@ -448,6 +496,7 @@
    "H045",
    "H046"
   ],
+  "snapshots": [],
   "sources": [
    "LUND"
   ],
@@ -467,6 +516,7 @@
   "claims": [
    "H047"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -486,6 +536,7 @@
   "claims": [
    "H048"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -505,6 +556,7 @@
   "claims": [
    "H049"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -524,6 +576,9 @@
   "claims": [
    "H050",
    "H051"
+  ],
+  "snapshots": [
+   "S16"
   ],
   "sources": [
    "PECK04",
@@ -545,6 +600,7 @@
   "claims": [
    "H052"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -565,6 +621,10 @@
    "H053",
    "H054",
    "H055"
+  ],
+  "snapshots": [
+   "S17",
+   "S18"
   ],
   "sources": [
    "CCG99",
@@ -604,14 +664,21 @@
    "H058",
    "H059",
    "H060",
-   "H061"
+   "H061",
+   "H112"
+  ],
+  "snapshots": [
+   "S19",
+   "S20",
+   "S21"
   ],
   "sources": [
+   "CCG99",
    "OECD98",
    "PKZ04",
    "SHN01"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -652,6 +719,9 @@
    "H064",
    "H065"
   ],
+  "snapshots": [
+   "S22"
+  ],
   "sources": [
    "CCG99",
    "EURM98",
@@ -690,6 +760,9 @@
    "H066",
    "H067"
   ],
+  "snapshots": [
+   "S23"
+  ],
   "sources": [
    "CCG99",
    "JAM98"
@@ -726,6 +799,7 @@
    "H068",
    "H069"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99",
    "USGS97"
@@ -746,6 +820,7 @@
   "claims": [
    "H070"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99"
   ],
@@ -767,10 +842,14 @@
    "H072",
    "H073"
   ],
-  "sources": [
-   "CCG99"
+  "snapshots": [
+   "S26"
   ],
-  "independent_sources": 1,
+  "sources": [
+   "CCG99",
+   "USGS97"
+  ],
+  "independent_sources": 2,
   "first_holder_kind": "совместный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "да",
@@ -787,6 +866,7 @@
    "H074",
    "H075"
   ],
+  "snapshots": [],
   "sources": [
    "CHAP97",
    "CHAP98"
@@ -823,6 +903,9 @@
    "H076",
    "H077"
   ],
+  "snapshots": [
+   "S30"
+  ],
   "sources": [
    "CCG99",
    "SHN01"
@@ -858,6 +941,9 @@
   "claims": [
    "H078",
    "H079"
+  ],
+  "snapshots": [
+   "S31"
   ],
   "sources": [
    "CCG99",
@@ -901,6 +987,7 @@
   "claims": [
    "H080"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99"
   ],
@@ -937,6 +1024,9 @@
    "H082",
    "H083"
   ],
+  "snapshots": [
+   "S24"
+  ],
   "sources": [
    "CCG99",
    "USGS97"
@@ -957,6 +1047,7 @@
   "claims": [
    "H084"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -976,6 +1067,7 @@
   "claims": [
    "H085"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -996,6 +1088,7 @@
    "H086",
    "H087"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -1014,6 +1107,9 @@
   "original_owner": "Государство",
   "claims": [
    "H088"
+  ],
+  "snapshots": [
+   "S25"
   ],
   "sources": [
    "USGS97"
@@ -1034,6 +1130,7 @@
   "claims": [
    "H089"
   ],
+  "snapshots": [],
   "sources": [
    "USGS97"
   ],
@@ -1053,6 +1150,7 @@
   "claims": [
    "H090"
   ],
+  "snapshots": [],
   "sources": [
    "LUND"
   ],
@@ -1072,6 +1170,7 @@
   "claims": [
    "H091"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99"
   ],
@@ -1106,6 +1205,7 @@
   "claims": [
    "H092"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99"
   ],
@@ -1124,12 +1224,23 @@
   "original_owner": "Государство",
   "claims": [
    "H093",
-   "H094"
+   "H094",
+   "H113",
+   "H114",
+   "H115"
+  ],
+  "snapshots": [
+   "S27",
+   "S28",
+   "S29"
   ],
   "sources": [
-   "CCG99"
+   "CCG99",
+   "JAM98T",
+   "PLD99",
+   "TCP98"
   ],
-  "independent_sources": 1,
+  "independent_sources": 4,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1140,8 +1251,22 @@
     "holder": "Государство",
     "kind": "государство",
     "start": 1991,
-    "last_confirmed": 1999.5,
+    "last_confirmed": 1997.4,
     "mode": "контроль"
+   },
+   {
+    "holder": "Daewoo, 40%",
+    "kind": "иностранный",
+    "start": 1997.4,
+    "last_confirmed": 1998.1,
+    "mode": "доля"
+   },
+   {
+    "holder": "Казкоммерцбанк, 30%",
+    "kind": "казахстанский",
+    "start": 1998.1,
+    "last_confirmed": 1998.8,
+    "mode": "доля"
    }
   ]
  },
@@ -1154,15 +1279,24 @@
    "H095",
    "H096",
    "H097",
-   "H098"
+   "H098",
+   "H121",
+   "H122",
+   "H123"
+  ],
+  "snapshots": [
+   "S39",
+   "S40",
+   "S41"
   ],
   "sources": [
    "BTAK",
    "ICSBTA",
    "TAF05",
+   "USC",
    "WB98"
   ],
-  "independent_sources": 4,
+  "independent_sources": 5,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1191,12 +1325,31 @@
   "sector": "банк",
   "original_owner": "Государство",
   "claims": [
-   "H099"
+   "H099",
+   "H124",
+   "H125",
+   "H126",
+   "H127",
+   "H128",
+   "H129",
+   "H130",
+   "H131",
+   "H132"
+  ],
+  "snapshots": [
+   "S32",
+   "S33",
+   "S34",
+   "S35",
+   "S36",
+   "S37",
+   "S38"
   ],
   "sources": [
-   "CCG99"
+   "CCG99",
+   "HAL06"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1207,8 +1360,15 @@
     "holder": "Государство",
     "kind": "государство",
     "start": 1991,
-    "last_confirmed": 1999.5,
+    "last_confirmed": 2000.9,
     "mode": "контроль"
+   },
+   {
+    "holder": "«Алмекс», крупнейший акционер",
+    "kind": "казахстанский",
+    "start": 2002,
+    "last_confirmed": 2006.3,
+    "mode": "доля"
    }
   ]
  },
@@ -1220,13 +1380,171 @@
   "claims": [
    "H100"
   ],
+  "snapshots": [],
   "sources": [
    "CCG99"
   ],
   "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "kkb",
+  "name": "Казкоммерцбанк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H116",
+   "H117",
+   "H118",
+   "H119",
+   "H120"
+  ],
+  "snapshots": [
+   "S42"
+  ],
+  "sources": [
+   "KKB01"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "bcc",
+  "name": "Банк ЦентрКредит",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H133",
+   "H134",
+   "H135"
+  ],
+  "snapshots": [
+   "S43"
+  ],
+  "sources": [
+   "BCC00"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "eub",
+  "name": "Евразийский банк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H136"
+  ],
+  "snapshots": [],
+  "sources": [
+   "WEUB"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "atf",
+  "name": "АТФ Банк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H137",
+   "H138"
+  ],
+  "snapshots": [],
+  "sources": [
+   "FKZ12",
+   "WATF"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "nur",
+  "name": "Нурбанк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H139"
+  ],
+  "snapshots": [],
+  "sources": [
+   "FKZ12"
+  ],
+  "independent_sources": 1,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "kramds",
+  "name": "Крамдс Банк",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H140",
+   "H141"
+  ],
+  "snapshots": [],
+  "sources": [
+   "IMF97",
+   "WB98"
+  ],
+  "independent_sources": 2,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "tgk",
+  "name": "Целинный горно-химический комбинат",
+  "sector": "уран",
+  "original_owner": "Государство",
+  "claims": [
+   "H109",
+   "H110",
+   "H111"
+  ],
+  "snapshots": [],
+  "sources": [
+   "USGS97",
+   "USGS98"
+  ],
+  "independent_sources": 1,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
-  "first_holder_kept": "не установлено",
+  "first_holder_kept": "нет",
   "later_owner_in_ranking": null,
   "later_owner_sources": null,
   "periods": [
@@ -1234,14 +1552,21 @@
     "holder": "Государство",
     "kind": "государство",
     "start": 1991,
-    "last_confirmed": 1993,
+    "last_confirmed": 1996,
     "mode": "контроль"
    },
    {
-    "holder": "Philip Morris",
+    "holder": "World Wide Minerals",
     "kind": "иностранный",
-    "start": 1993,
-    "last_confirmed": 1999.5,
+    "start": 1996,
+    "last_confirmed": 1997.5,
+    "mode": "управление"
+   },
+   {
+    "holder": "Sabton Ltd.",
+    "kind": "не установлен",
+    "start": 1999,
+    "last_confirmed": 1999.9,
     "mode": "контроль"
    }
   ]

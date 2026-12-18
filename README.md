@@ -10,7 +10,7 @@
 
 > **Ветка версии 8.** Здесь начата [выборка крупных собственников без опоры на Forbes](reports/v8/BEYOND_FORBES.md) и [пробное сравнение с контрольной группой](reports/v8/CONTROL_GROUP.md). Данные — в `data/beyond`, код — в `code/beyond`. Отдельно идёт [аудит данных о госзакупках](reports/v8/procurement/PROCUREMENT_DATA_AUDIT.md).
 >
-> **Ветка зарубежных архивов.** [Приватизация 1991–2012](reports/history/PRIVATIZATION_1991_2012.md), [первые капиталы](reports/history/CAPITAL_ORIGINS_HISTORICAL.md), [источники](reports/history/HISTORICAL_ARCHIVES.md), [пробелы](reports/history/ARCHIVE_GAPS.md), [сравнение с версиями 7 и 8](reports/history/COMPARISON_WITH_V8.md). Данные — в `data/history`, лента и граф — `docs/history/index.html`. Предварительно.
+> **Ветка зарубежных архивов.** [Приватизация 1991–2012](reports/history/PRIVATIZATION_1991_2012.md), [первые капиталы](reports/history/CAPITAL_ORIGINS_HISTORICAL.md), [источники](reports/history/HISTORICAL_ARCHIVES.md), [пробелы](reports/history/ARCHIVE_GAPS.md), [сравнение с версиями 7 и 8](reports/history/COMPARISON_WITH_V8.md). Второй проход: [банки](reports/history/BANKING_HISTORY_1991_2012.md), [их приватизация](reports/history/BANK_PRIVATIZATION.md), [чем платили за активы](reports/history/CAPITAL_FINANCING.md), [господдержка](reports/history/STATE_SUPPORT_HISTORICAL.md), [иностранный капитал](reports/history/FOREIGN_CAPITAL_FLOWS.md), [информационное преимущество](reports/history/INFORMATION_ASYMMETRY.md), [модели накопления](reports/history/ACCUMULATION_MODELS.md). Данные — в `data/history`, лента и граф — `docs/history/index.html`. Предварительно.
 
 ## Что получилось
 Вопрос: обновляется ли элита или воспроизводятся прежние сети?

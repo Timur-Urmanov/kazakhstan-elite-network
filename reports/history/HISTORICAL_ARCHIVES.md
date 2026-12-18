@@ -1,13 +1,23 @@
 # Зарубежные архивы: каталог источников
 
-Первый проход, 18.12.2026. Источников: 22, утверждений из них: 100.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 49, утверждений: 141.
 
-## Как прочитано
-- **Текст оригинала:** 11 утверждений. Нужное место прочитано на самой странице.
-- **Автоматическая выписка:** 74. Документ обработала программа, с оригиналом запись не сверена.
-- **Выдержка в поиске:** 15. Виден только кусок текста.
+## Сверка первого прохода
+Из 100 записей первого прохода:
 
-Две нижние группы нужно сверить с оригиналом до использования в выводах. Некоторые документы прочитаны частично.
+- в оригинале прочитано 11;
+- сверено по цитате — 42;
+- сверено по повторной выписке программы — 21;
+- подтверждено другим документом — 2;
+- **не подтвердилось — 5**: записи исправлены, старые значения названы в примечаниях;
+- не перепроверено — 19: проспект Kazakhmys, отчёты ENRC и Chaparral, МВФ (сайт закрыт), часть прессы.
+
+«Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
+
+## Как прочитаны все утверждения
+- Текст оригинала: 22.
+- Автоматическая выписка: 92.
+- Выдержка в поиске: 27.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -21,7 +31,7 @@
 | `CHAP97` | [Форма 10-K за 1996 год, приложение](https://www.sec.gov/Archives/edgar/data/0000019252/000102189097000116/0001021890-97-000116.txt) | Chaparral Resources / SEC EDGAR | 1997 | первичный документ | выдержка в поиске |
 | `ENRC07` | [Annual Report 2007](https://wpstorage7ceb827ed5.blob.core.windows.net/wpblob7ceb827ed5/formidable/17/AnnualReport2007.pdf) | ENRC PLC | 2008 | первичный документ | выдержка в поиске |
 | `TAF05` | [Offering Circular](http://data.cbonds.info/emissions/2961/TuranalemFinanc15_Prospectus.pdf) | TuranAlem Finance B.V. | 2005 | первичный документ | выдержка в поиске |
-| `BTAK` | [Bank TuranAlem: brief description](https://kase.kz/ru/information/news/show/128769/) | KASE / ИРБИС | дата не прочитана | первичный документ | выдержка в поиске |
+| `BTAK` | [Bank TuranAlem OJSC: brief description](https://kase.kz/ru/information/news/show/128769/) | KASE / ИРБИС, по материалам банка | 2001-02-20 | первичный документ | текст оригинала |
 | `ICSBTA` | [Документ по делу МЦУИС, CL-0173](https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0173.pdf) | МЦУИС (ICSID) | дата не прочитана | свидетельство участника | выдержка в поиске |
 | `WB98` | [Отчёт № 18013](https://documents1.worldbank.org/curated/en/891381468272046760/pdf/multi-page.pdf) | Всемирный банк | 1998 | обзор госоргана или международной организации | выдержка в поиске |
 | `WB02` | [Strategic Review of the Mining and Metallurgy Sector, № 24708-KA](https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf) | Всемирный банк | 2002-09 | обзор госоргана или международной организации | автоматическая выписка |
@@ -34,12 +44,37 @@
 | `JAM98` | [Kazakhstan takes first steps toward blue chips sale](https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/) | Jamestown Foundation | 1998-04-28 | пресса | выдержка в поиске |
 | `LUND` | [Internationalization of production in Kazakhstan, диссертация](https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf) | Лундский университет | после 2010 | аналитический пересказ | автоматическая выписка |
 | `PECK04` | [Economic Development in Kazakhstan](https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html) | A. E. Peck, Routledge | 2004 | аналитический пересказ | выдержка в поиске |
+| `ICRR98` | [ICR Review ICRR10161: Financial Sector Adjustment Loan](https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf) | Всемирный банк, отдел оценки | 1998-07-20 | обзор госоргана или международной организации | автоматическая выписка |
+| `KKB01` | [KAZKOMMERTSBANK OJSC: brief description](https://kase.kz/en/information/news/show/127911/) | KASE / ИРБИС, по материалам банка | 2001-01-09 | первичный документ | текст оригинала |
+| `BCC00` | [Bank CentreCredit OJSC: brief description](https://kase.kz/en/information/news/show/127586/) | KASE / ИРБИС, по материалам банка | 2000-12-18 | первичный документ | текст оригинала |
+| `HAL06` | [Проспект Halyk Bank, 2006](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) | Halyk Savings Bank / KASE | 2006 | первичный документ | автоматическая выписка |
+| `USGS98` | [The Mineral Industry of Kazakhstan in 1998](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) | Геологическая служба США | не ранее 1999 | обзор госоргана или международной организации | автоматическая выписка |
+| `KOM99` | [TWG попросили из Казахстана](https://www.kommersant.ru/doc/213598) | Коммерсантъ | 1999 | пресса | выдержка в поиске |
+| `NUK` | [Transnational corporations in private international law](https://www.jssidoi.org/jesi/uploads/articles/29/Nukusheva_Transnational_corporations_in_private_international_law_do_Kazakhstan_and_Russia_have_the_potential_to_take_the_lead.pdf) | Nukusheva и др., Entrepreneurship and Sustainability Issues | дата не прочитана | аналитический пересказ | выдержка в поиске |
+| `PLD99` | [Форма 10-K за 1998 год](http://sec.edgar-online.com/pld-telekom-inc/10-k-annual-report/1999/04/01/section3.aspx) | PLD Telekom / SEC EDGAR | 1999-04-01 | первичный документ | выдержка в поиске |
+| `TCP98` | [Kazaktelecom 30% stake to be sold by bank](https://www.telecompaper.com/news/kazaktelecom-30-stake-to-be-sold-by-bank--141513) | Telecompaper | 1998-06-21 | пресса | выдержка в поиске |
+| `JAM98T` | [Kazakhtelecom in favorable telecommunications deal](https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/) | Jamestown Foundation | 1998-10-09 | пресса | выдержка в поиске |
+| `CCG99W` | [Country Commercial Guide FY2000, глава VIII](https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html) | Посольство США / Госдепартамент | 1999-07 | обзор госоргана или международной организации | выдержка в поиске |
+| `IMF97` | [Staff Country Report 97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml) | МВФ | 1997 | обзор госоргана или международной организации | выдержка в поиске |
+| `WB20522` | [Отчёт № 20522](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
+| `P6554` | [President's Report P-6554-KZ](https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf) | Всемирный банк | 1995 | обзор госоргана или международной организации | выдержка в поиске |
+| `WB728` | [Обзор банковских кризисов переходных стран](https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
+| `FKZ12` | [Казахстанские банки: кто есть кто](https://forbes.kz/articles/kazahstanskie_banki_kto_est_kto) | Forbes Kazakhstan | 2012 | пресса | выдержка в поиске |
+| `WATF` | [АТФБанк](https://wiki2.org/ru/АТФБанк) | Википедия, копия WIKI 2 | дата не указана | энциклопедия или справочник | выдержка в поиске |
+| `WEUB` | [Евразийский банк](https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BD%D0%BA) | Википедия | дата не указана | энциклопедия или справочник | выдержка в поиске |
+| `KAPM` | [Машкевич Александр Антонович](https://kapital.kz/dossier/mashkevich-aleksandr) | Kapital.kz, досье | дата не указана | пресса | выдержка в поиске |
+| `WSEM` | [Daulet Sembaev](https://en.wikipedia.org/wiki/Daulet_Sembaev) | Википедия и её копия Cavacopedia | дата не указана | энциклопедия или справочник | выдержка в поиске |
+| `KASE00H` | [Anvar Saidenov was assigned as a chairman of Halyk Bank](https://kase.kz/en/news/show/125320/) | KASE / ИРБИС по данным агентства «Хабар» | 2000-08-15 | пресса | выдержка в поиске |
+| `MSAKH` | [Serik Akhanov](https://uk.marketscreener.com/insider/SERIK-AKHMETZHANOVICH-AKHANOV-A1CDQX/) | MarketScreener, справка | дата не указана | энциклопедия или справочник | выдержка в поиске |
+| `WDAM` | [Kadyrzhan Damitov](https://en.wikipedia.org/wiki/Kadyrzhan_Damitov) | Википедия | дата не указана | энциклопедия или справочник | выдержка в поиске |
+| `GALE` | [Kazakhstan's presidential transition and the evolution of elite networks](https://go.gale.com/ps/i.do?asid=a6e7b054&id=GALE%7CA600697356&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1) | научная статья, Gale OneFile | дата не прочитана | аналитический пересказ | выдержка в поиске |
+| `USC` | [City of Almaty v. Ablyazov](https://case-law.vlex.com/vid/city-of-almaty-v-940205708) | федеральный суд США, Нью-Йорк | дата не прочитана | первичный документ | выдержка в поиске |
+| `EWHC25` | [[2025] EWHC 452 (Comm), World Wide Minerals v Kazakhstan](https://www.italaw.com/sites/default/files/case-documents/italaw1826639.pdf) | Высокий суд Англии | 2025 | первичный документ | выдержка в поиске |
+| `LITER` | [Елбасы и бизнес-элита](https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/) | Liter.kz | 2021 | пресса | выдержка в поиске |
 
-KASE — казахстанская площадка. Две её справки взяты потому, что пересказывают бумаги эмитентов, но зарубежным архивом они не считаются.
+Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
 ## Кто на кого опирается
-Если два источника восходят к одному, это одно подтверждение, а не два.
-
 | Источник | Опирается на | Основание |
 |---|---|---|
 | `USGS97` | A. Peck, исследование 1998 года | отчёт прямо ссылается на A. Peck, 1998 |
@@ -56,5 +91,19 @@ KASE — казахстанская площадка. Две её справки
 | `WB98` | данные ведомств Казахстана | вероятно, данные ведомств Казахстана; не проверено |
 | `JAM98` | «Деловая неделя» и «Панорама» | казахстанские газеты |
 | `ICSBTA` | показания М. Аблязова | слова самого М. Аблязова |
+| `USGS98` | пресс-релиз Trans World Group | пресс-релиз TWG от 17.02.1999 и Rozhkova, Frolov 1999 |
+| `USGS98` | A. Peck, исследование 1998 года | A. Peck, 1998 |
+| `NUK` | Didenko, 1999 | Didenko, 1999 |
+| `HAL06` | материалы Halyk Bank | материалы самого банка |
+| `KKB01` | материалы Казкоммерцбанка | материалы самого банка |
+| `BCC00` | материалы Банка ЦентрКредит | материалы самого банка |
+| `BTAK` | материалы ТуранАлема | материалы самого банка |
+| `CCG99W` | `CCG99` | та же книга, веб-версия главы |
+| `JAM98T` | Economist Intelligence Unit | EIU Country Profile |
+| `PLD99` | сообщения прессы без названия | ссылка на сообщения прессы |
+| `WSEM` | Википедия | энциклопедия, вторичный источник |
+| `WATF` | Википедия | энциклопедия, вторичный источник |
+| `WEUB` | Википедия | энциклопедия, вторичный источник |
+| `WDAM` | Википедия | энциклопедия, вторичный источник |
 
-Из 40 объектов хотя бы два независимых источника есть у 19. Независимость здесь означает «общий первоисточник не найден»: его могли не указать.
+Хотя бы два независимых источника есть у 24 объектов из 47.
