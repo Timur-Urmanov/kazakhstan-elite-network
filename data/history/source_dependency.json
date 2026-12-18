@@ -1663,6 +1663,28 @@
    "url": "https://kase.kz/files/emitters/KZCR/kzcrf9b1_2006.pdf",
    "locator": "история; акционеры; аффилированные лица; кредиторы",
    "depends_on": []
+  },
+  {
+   "id": "SSGP04",
+   "title": "Отчёт о результатах деятельности АО «ССГПО» за 2004 год",
+   "publisher": "ССГПО / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/SSGP/ssgpp_2004.pdf",
+   "locator": "акционеры на 01.01.2005; аффилированные лица; кредиты; инвестиции",
+   "depends_on": []
+  },
+  {
+   "id": "KASE165772",
+   "title": "АО «Альянс Банк» разъясняет причины участия государства в его уставном капитале",
+   "publisher": "KASE / ИРБИС по пресс-релизу банка",
+   "published": "2004-12-08",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/165772",
+   "locator": "заметка целиком",
+   "depends_on": []
   }
  ],
  "upstream": {

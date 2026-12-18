@@ -928,6 +928,22 @@
    "source": "KZCR04",
    "evidence": "A",
    "evidence_note": "проспект Казхрома"
+  },
+  {
+   "id": "K61",
+   "lender": "Евразийский банк",
+   "borrower": "ССГПО",
+   "amount": 1500,
+   "currency": "KZT",
+   "event_date": "2003",
+   "purpose": "кредиты: 1 153 млн ₸ (АО) и 347 млн ₸ (ЗАО «Евразийский банк»)",
+   "collateral": null,
+   "asset": "ssgpo",
+   "repayment": "в 2004 году — кредит 347 млн ₸",
+   "money_type": "заём",
+   "source": "SSGP04",
+   "evidence": "A",
+   "evidence_note": null
   }
  ],
  "balance_turanalem": [
