@@ -1378,5 +1378,15 @@
   "source": "KKB10",
   "evidence": "A",
   "note": null
+ },
+ {
+  "bank": "eub",
+  "date": "2007-06-30",
+  "holder": "основатели ENRC (частная собственность)",
+  "share": null,
+  "form": "прямое владение",
+  "source": "ENRCP",
+  "evidence": "A",
+  "note": "банк не вошёл в группу"
  }
 ]

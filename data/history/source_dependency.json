@@ -666,7 +666,7 @@
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://kase.kz/files/emitters/GB_ENRC/gbenrcf9_2008e.pdf",
-   "locator": "с. 1, 6, 12, 49–50",
+   "locator": "с. 1, 6, 12, 49–50, 84, 91, 93, 109, 111–114, 126",
    "depends_on": [
     "ENRCISS"
    ]

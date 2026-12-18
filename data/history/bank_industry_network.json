@@ -736,6 +736,16 @@
    "doc": "MIN10"
   },
   {
+   "source": "группа ENRC",
+   "target": "ENRC Kazakhstan Holding B.V. (основатели) и Комитет госимущества",
+   "layer": "деньги",
+   "form": "собственные деньги",
+   "amount": 750,
+   "currency": "USD",
+   "date": "2007",
+   "doc": "ENRCP"
+  },
+  {
    "source": "государство",
    "target": "halyk",
    "layer": "акционер",
@@ -1976,6 +1986,15 @@
    "share": 28.565,
    "date": "2010-01-14",
    "doc": "KKB10"
+  },
+  {
+   "source": "основатели ENRC (частная собственность)",
+   "target": "eub",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": null,
+   "date": "2007-06-30",
+   "doc": "ENRCP"
   }
  ],
  "nodes": [
@@ -1986,6 +2005,7 @@
   "Central Asian Industrial Holdings",
   "Central Asian Investment Company",
   "Cuprum Holding и Perry Partners",
+  "ENRC Kazakhstan Holding B.V. (основатели) и Комитет госимущества",
   "Hurricane Hydrocarbons",
   "IFC",
   "Japan Chrome и Ivedon",

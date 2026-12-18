@@ -295,7 +295,9 @@
    "H102",
    "H103",
    "H107",
-   "H153"
+   "H153",
+   "H232",
+   "H233"
   ],
   "snapshots": [
    "S06",
@@ -1567,13 +1569,15 @@
   "sector": "банк",
   "original_owner": "Государство",
   "claims": [
-   "H136"
+   "H136",
+   "H231"
   ],
   "snapshots": [],
   "sources": [
+   "ENRCP",
    "WEUB"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
