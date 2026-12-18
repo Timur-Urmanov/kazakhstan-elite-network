@@ -1372,7 +1372,8 @@
    "H242",
    "H317",
    "H328",
-   "H341"
+   "H341",
+   "H348"
   ],
   "snapshots": [
    "S39",
@@ -1400,10 +1401,11 @@
    "SP09",
    "TAF05",
    "USC",
+   "WB18013T",
    "WB20522",
    "WB98"
   ],
-  "independent_sources": 22,
+  "independent_sources": 23,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1516,7 +1518,9 @@
    "H313",
    "H314",
    "H323",
-   "H342"
+   "H342",
+   "H344",
+   "H347"
   ],
   "snapshots": [
    "S32",
@@ -1564,6 +1568,7 @@
    "IMFWP9896",
    "INF09",
    "IRB01",
+   "K2044",
    "KAB01",
    "KAK23",
    "KASE1152983",
@@ -1590,9 +1595,10 @@
    "SAI23",
    "SK0907",
    "TNG11",
-   "TRD11"
+   "TRD11",
+   "WB18013T"
   ],
-  "independent_sources": 59,
+  "independent_sources": 61,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1653,11 +1659,15 @@
    "H337",
    "H338",
    "H339",
-   "H340"
+   "H340",
+   "H343",
+   "H346",
+   "H349"
   ],
   "snapshots": [],
   "sources": [
    "IMFWP9896",
+   "K2044",
    "P1144",
    "P1145",
    "P1351",
@@ -1667,9 +1677,30 @@
    "P656",
    "P668",
    "P698",
-   "P988"
+   "P988",
+   "WB18013T"
   ],
-  "independent_sources": 11,
+  "independent_sources": 13,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "turanbank",
+  "name": "Туран Банк до слияния 1997 года",
+  "sector": "банк",
+  "original_owner": "Государство",
+  "claims": [
+   "H345"
+  ],
+  "snapshots": [],
+  "sources": [
+   "WB18013T"
+  ],
+  "independent_sources": 1,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
