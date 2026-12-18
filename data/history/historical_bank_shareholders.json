@@ -1148,5 +1148,15 @@
   "source": "BTA02L",
   "evidence": "C",
   "note": "привилегированные акции"
+ },
+ {
+  "bank": "turan",
+  "date": "2003-12-31",
+  "holder": "VALAXIS Asset Management SA",
+  "share": 7.35,
+  "form": "прямое владение",
+  "source": "BTAP03",
+  "evidence": "A",
+  "note": "куплено на вторичном рынке в 2003 году"
  }
 ]

@@ -512,6 +512,22 @@
    "source": "BTA02F",
    "evidence": "A",
    "evidence_note": "остаток"
+  },
+  {
+   "id": "K35",
+   "lender": "Банк ТуранАлем",
+   "borrower": "Темирбанк",
+   "amount": 144.22,
+   "currency": "KZT",
+   "event_date": "2003-12-31",
+   "purpose": "заём",
+   "collateral": null,
+   "asset": "tem",
+   "repayment": "председатель правления Темирбанка — член совета директоров ТуранАлема",
+   "money_type": "заём",
+   "source": "BTAP03",
+   "evidence": "A",
+   "evidence_note": "годовой отчёт ТуранАлема"
   }
  ],
  "balance_turanalem": [

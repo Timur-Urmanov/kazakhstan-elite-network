@@ -180,6 +180,14 @@
    "doc": "HAL04F"
   },
   {
+   "source": "Банк ТуранАлем",
+   "target": "tem",
+   "layer": "контроль",
+   "form": "форма не установлена",
+   "date": "2003-12-31",
+   "doc": "BTAP03"
+  },
+  {
    "source": "Казкоммерцбанк",
    "target": "компании-заёмщики, имена не названы",
    "layer": "деньги",
@@ -498,6 +506,16 @@
    "currency": "KZT",
    "date": "2001-12-31",
    "doc": "BTA02F"
+  },
+  {
+   "source": "Банк ТуранАлем",
+   "target": "Темирбанк",
+   "layer": "деньги",
+   "form": "заём",
+   "amount": 144.22,
+   "currency": "KZT",
+   "date": "2003-12-31",
+   "doc": "BTAP03"
   },
   {
    "source": "государство",
@@ -1533,6 +1551,15 @@
    "share": 9.46,
    "date": "2002-01-01",
    "doc": "BTA02L"
+  },
+  {
+   "source": "VALAXIS Asset Management SA",
+   "target": "turan",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 7.35,
+   "date": "2003-12-31",
+   "doc": "BTAP03"
   }
  ],
  "nodes": [

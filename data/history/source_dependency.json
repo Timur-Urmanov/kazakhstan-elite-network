@@ -1065,9 +1065,20 @@
    "publisher": "Темирбанк / KASE",
    "published": "2003",
    "doc_class": "первичный документ",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://kase.kz/files/emitters/TEBN/tebnp_2002.pdf",
-   "locator": "состав правления",
+   "locator": "органы управления; крупные сделки; пресс-конференция 10.06.2002",
+   "depends_on": []
+  },
+  {
+   "id": "BTAP03",
+   "title": "Годовой отчёт ТуранАлема за 2003 год",
+   "publisher": "Банк ТуранАлем / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasp_2003.pdf",
+   "locator": "акционеры; события 2003; участия; органы управления",
    "depends_on": []
   }
  ],
