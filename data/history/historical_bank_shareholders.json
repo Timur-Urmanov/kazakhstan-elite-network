@@ -1308,5 +1308,75 @@
   "source": "ASB09P",
   "evidence": "A",
   "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-05-14",
+  "holder": "Central Asian Investment Company",
+  "share": 32.12,
+  "form": "прямое владение",
+  "source": "KKB09B",
+  "evidence": "A",
+  "note": "до размещения"
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-05-14",
+  "holder": "Alnair Capital Holding",
+  "share": 25.15,
+  "form": "прямое владение",
+  "source": "KKB09B",
+  "evidence": "A",
+  "note": "до размещения"
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-05-14",
+  "holder": "Н. Субханбердин",
+  "share": 12.62,
+  "form": "прямое владение",
+  "source": "KKB09B",
+  "evidence": "A",
+  "note": "до размещения"
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-09-01",
+  "holder": "Central Asian Investment Company",
+  "share": 23.72,
+  "form": "прямое владение",
+  "source": "KKB09R",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-09-01",
+  "holder": "Самрук-Казына",
+  "share": 21.26,
+  "form": "прямое владение",
+  "source": "KKB09R",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2009-09-01",
+  "holder": "ЕБРР",
+  "share": 9.77,
+  "form": "прямое владение",
+  "source": "KKB09R",
+  "evidence": "A",
+  "note": null
+ },
+ {
+  "bank": "kkb",
+  "date": "2010-01-14",
+  "holder": "Alnair Capital Holding",
+  "share": 28.565,
+  "form": "прямое владение",
+  "source": "KKB10",
+  "evidence": "A",
+  "note": null
  }
 ]

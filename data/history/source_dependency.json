@@ -1377,6 +1377,61 @@
    "url": "https://kase.kz/en/news/show/1086685/",
    "locator": "заметка",
    "depends_on": []
+  },
+  {
+   "id": "KKB09A",
+   "title": "Kazkommertsbank signed the documents package on implementation of the Memorandum with Samruk-Kazyna",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2009-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1064543",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09B",
+   "title": "Kazkommertsbank announces results of offering of common shares and entry of Samruk-Kazyna",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2009-05-15",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1073914",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB10",
+   "title": "Kazkommertsbank: Alnair Capital Holding acquired additional common shares to 28.57%",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2010-01-14",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1093305",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09R",
+   "title": "Kazkommertsbank: extract from share register as on September 1, 2009",
+   "publisher": "KASE",
+   "published": "2009-10-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1084682/",
+   "locator": "выписка",
+   "depends_on": []
+  },
+  {
+   "id": "TREND14",
+   "title": "Samruk-Kazyna decreases its share in Kazkommertsbank",
+   "publisher": "Trend",
+   "published": "2014-08-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.trend.az/business/economy/2302283.html",
+   "locator": "заметка",
+   "depends_on": []
   }
  ],
  "upstream": {

@@ -704,6 +704,38 @@
    "source": "EWHC11",
    "evidence": "B",
    "evidence_note": "утверждение стороны, не вывод суда"
+  },
+  {
+   "id": "K47",
+   "lender": "Самрук-Казына",
+   "borrower": "Казкоммерцбанк",
+   "amount": 36000,
+   "currency": "KZT",
+   "event_date": "2009-05",
+   "purpose": "165 517 241 простая акция",
+   "collateral": null,
+   "asset": "kkb",
+   "repayment": "опцион на эти акции — у основных акционеров на четыре года",
+   "money_type": "государственные деньги",
+   "source": "KKB09B",
+   "evidence": "A",
+   "evidence_note": "капитал"
+  },
+  {
+   "id": "K48",
+   "lender": "Самрук-Казына",
+   "borrower": "Казкоммерцбанк",
+   "amount": 120000,
+   "currency": "KZT",
+   "event_date": "2009-01-30",
+   "purpose": "срочные депозиты",
+   "collateral": null,
+   "asset": "kkb",
+   "repayment": "входят в 476 млрд ₸ по четырём банкам — не суммировать с K42",
+   "money_type": "государственные деньги",
+   "source": "SK09",
+   "evidence": "C",
+   "evidence_note": "депозиты"
   }
  ],
  "balance_turanalem": [

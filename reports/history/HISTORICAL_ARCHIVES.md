@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 118, утверждений: 220.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 123, утверждений: 224.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -17,7 +17,7 @@
 ## Как прочитаны все утверждения
 - Текст оригинала: 33.
 - Автоматическая выписка: 133.
-- Выдержка в поиске: 54.
+- Выдержка в поиске: 58.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -140,6 +140,11 @@
 | `ASB09P` | [Годовой отчёт Альянс Банка за 2009 год](https://kase.kz/files/emitters/ASBN/asbnp_2009_1.pdf) | Альянс Банк / KASE | 2010 | первичный документ | автоматическая выписка |
 | `ASB09N` | [Alliance Bank to reduce its debt by USD3 bn after restructuring](https://kase.kz/en/news/show/1078232/) | KASE | 2009-07-09 | пресса | выдержка в поиске |
 | `ASB09R` | [Alliance Bank: extract from shareholders register as of September 30, 2009](https://kase.kz/en/news/show/1086685/) | KASE | 2009 | пресса | выдержка в поиске |
+| `KKB09A` | [Kazkommertsbank signed the documents package on implementation of the Memorandum with Samruk-Kazyna](https://kase.kz/en/news/show/1064543) | Казкоммерцбанк / KASE | 2009-01 | первичный документ | выдержка в поиске |
+| `KKB09B` | [Kazkommertsbank announces results of offering of common shares and entry of Samruk-Kazyna](https://kase.kz/en/news/show/1073914) | Казкоммерцбанк / KASE | 2009-05-15 | первичный документ | выдержка в поиске |
+| `KKB10` | [Kazkommertsbank: Alnair Capital Holding acquired additional common shares to 28.57%](https://kase.kz/en/news/show/1093305) | Казкоммерцбанк / KASE | 2010-01-14 | первичный документ | выдержка в поиске |
+| `KKB09R` | [Kazkommertsbank: extract from share register as on September 1, 2009](https://kase.kz/en/news/show/1084682/) | KASE | 2009-10-01 | пресса | выдержка в поиске |
+| `TREND14` | [Samruk-Kazyna decreases its share in Kazkommertsbank](https://www.trend.az/business/economy/2302283.html) | Trend | 2014-08-12 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

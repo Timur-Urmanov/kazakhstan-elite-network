@@ -220,6 +220,22 @@
    "doc": "HAL11F"
   },
   {
+   "source": "Alnair Capital Holding ← 6,448% акций фонда",
+   "target": "kkb",
+   "layer": "контроль",
+   "form": "доверительное управление",
+   "date": "2009",
+   "doc": "KKB10"
+  },
+  {
+   "source": "CAIC, Alnair, Н. Субханбердин — опцион на акции фонда",
+   "target": "kkb",
+   "layer": "контроль",
+   "form": "право голоса",
+   "date": "2009-01",
+   "doc": "KKB09A"
+  },
+  {
    "source": "Казкоммерцбанк",
    "target": "компании-заёмщики, имена не названы",
    "layer": "деньги",
@@ -658,6 +674,26 @@
    "currency": "USD",
    "date": "2007-11/2008-08",
    "doc": "EWHC11"
+  },
+  {
+   "source": "Самрук-Казына",
+   "target": "Казкоммерцбанк",
+   "layer": "деньги",
+   "form": "государственные деньги",
+   "amount": 36000,
+   "currency": "KZT",
+   "date": "2009-05",
+   "doc": "KKB09B"
+  },
+  {
+   "source": "Самрук-Казына",
+   "target": "Казкоммерцбанк",
+   "layer": "деньги",
+   "form": "государственные деньги",
+   "amount": 120000,
+   "currency": "KZT",
+   "date": "2009-01-30",
+   "doc": "SK09"
   },
   {
    "source": "государство",
@@ -1837,10 +1873,75 @@
    "share": 96.01,
    "date": "2010-01-01",
    "doc": "ASB09P"
+  },
+  {
+   "source": "Central Asian Investment Company",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 32.12,
+   "date": "2009-05-14",
+   "doc": "KKB09B"
+  },
+  {
+   "source": "Alnair Capital Holding",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 25.15,
+   "date": "2009-05-14",
+   "doc": "KKB09B"
+  },
+  {
+   "source": "Н. Субханбердин",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 12.62,
+   "date": "2009-05-14",
+   "doc": "KKB09B"
+  },
+  {
+   "source": "Central Asian Investment Company",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 23.72,
+   "date": "2009-09-01",
+   "doc": "KKB09R"
+  },
+  {
+   "source": "Самрук-Казына",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 21.26,
+   "date": "2009-09-01",
+   "doc": "KKB09R"
+  },
+  {
+   "source": "ЕБРР",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 9.77,
+   "date": "2009-09-01",
+   "doc": "KKB09R"
+  },
+  {
+   "source": "Alnair Capital Holding",
+   "target": "kkb",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 28.565,
+   "date": "2010-01-14",
+   "doc": "KKB10"
   }
  ],
  "nodes": [
+  "Alnair Capital Holding ← 6,448% акций фонда",
   "Bank of New York",
+  "CAIC, Alnair, Н. Субханбердин — опцион на акции фонда",
   "Central Asian Industrial Holdings",
   "Central Asian Investment Company",
   "Cuprum Holding и Perry Partners",

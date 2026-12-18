@@ -1495,7 +1495,11 @@
    "H203",
    "H205",
    "H206",
-   "H211"
+   "H211",
+   "H221",
+   "H222",
+   "H223",
+   "H224"
   ],
   "snapshots": [
    "S42"
@@ -1507,9 +1511,13 @@
    "KKB01",
    "KKB02",
    "KKB04E",
-   "SK09B"
+   "KKB09A",
+   "KKB09B",
+   "KKB10",
+   "SK09B",
+   "TREND14"
   ],
-  "independent_sources": 7,
+  "independent_sources": 11,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
