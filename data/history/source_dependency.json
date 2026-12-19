@@ -3280,6 +3280,28 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf",
    "locator": "строки «уставный капитал», «простые акции» (выдержка поисковика)",
    "depends_on": []
+  },
+  {
+   "id": "HALIPO06",
+   "title": "Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), ноябрь 2006, с финансовой отчётностью за 2005 и 2004 годы",
+   "publisher": "Halyk Bank",
+   "published": "2006-11-27",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.com/storage/187/IPO-2006.pdf",
+   "locator": "с. 2; F-37 (прим. 1); F-49 (прим. 9); с. 28 (прим. 17) и 42–43 (прим. 25) отчётности за 2005 год. Вероятно, тот же документ, что HAL06 (копия на KASE), — не сверено",
+   "depends_on": []
+  },
+  {
+   "id": "NB337",
+   "title": "Постановление Правления Национального Банка РК от 02.09.2002 № 337 о присвоении ТОО «Фирма «АЛМЭКС» статуса банковского холдинга АО «Народный Банк Казахстана» (по ссылке в меморандуме банка)",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
+   "locator": "раздел об акционерах (выдержка поисковика); текст самого постановления не найден",
+   "depends_on": []
   }
  ],
  "upstream": {
