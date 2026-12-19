@@ -270,3 +270,7 @@ def test_step33_delta_and_careers():
     assert sum(1 for k in K if k["person"] == "Т. Кулибаев") >= 6
     assert any(c["source"] == "HSBK04MD" and "Азербаева, 58" in c["note"] for c in L("historical_claims"))
     assert any("H-OIL" in (c["note"] or "") for c in L("historical_claims"))
+
+def test_step34_asia_invest_ratio():
+    assert round(1387283180 / 1320000) == 1051
+    assert any(c["source"] == "DFOAI" and "НЕ подтверждено" in c["note"] for c in L("historical_claims"))

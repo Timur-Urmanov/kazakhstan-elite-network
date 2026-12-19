@@ -1,8 +1,8 @@
 {
- "assets": 59,
- "claims": 537,
+ "assets": 60,
+ "claims": 541,
  "first_pass_claims": 100,
- "sources": 371,
+ "sources": 374,
  "conflicts": 75,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -21,8 +21,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 244,
-  "выдержка в поиске": 212,
+  "автоматическая выписка": 245,
+  "выдержка в поиске": 215,
   "текст оригинала": 81
  },
  "first_pass_check": {
@@ -111,6 +111,7 @@
   "almex",
   "altynalmas",
   "alvz",
+  "asiainvest",
   "atf",
   "atyrau",
   "balkh",
