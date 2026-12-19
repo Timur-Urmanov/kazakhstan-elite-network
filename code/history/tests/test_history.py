@@ -258,3 +258,9 @@ def test_hacc_lower_bound():
     assert eq - hal == 1324394 and round(hal / eq * 100) == 82
     assert re_ - (hal - issue7) == 2597098 and re_ > hal
     assert any(c["source"] == "ALMXFS04B" and "2 597 098" in c["note"] and c["note"].startswith("[по поисковому индексу") for c in L("historical_claims"))
+
+def test_step32_early_traces():
+    Q = L("historical_claims")
+    assert any(c["source"] == "ALMXP06R" and c["event_date"] == "1996-06-24" for c in Q)
+    assert any(c["source"] == "HAL02P9" and "H-DELTA" in c["note"] for c in Q)
+    assert round((53 + 241 + 287228) / 1e6, 2) == 0.29

@@ -1,8 +1,8 @@
 {
- "assets": 58,
- "claims": 530,
+ "assets": 59,
+ "claims": 535,
  "first_pass_claims": 100,
- "sources": 363,
+ "sources": 368,
  "conflicts": 75,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -21,8 +21,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 240,
-  "выдержка в поиске": 209,
+  "автоматическая выписка": 242,
+  "выдержка в поиске": 212,
   "текст оригинала": 81
  },
  "first_pass_check": {
@@ -110,6 +110,7 @@
   "almen",
   "almex",
   "altynalmas",
+  "alvz",
   "atf",
   "atyrau",
   "balkh",
