@@ -1563,7 +1563,11 @@
    "H377",
    "H378",
    "H379",
-   "H380"
+   "H380",
+   "H381",
+   "H382",
+   "H383",
+   "H384"
   ],
   "snapshots": [
    "S32",
@@ -1610,6 +1614,7 @@
    "II11",
    "IMFWP9896",
    "INF09",
+   "IRB000621",
    "IRB01",
    "JMT97",
    "JMT98",
@@ -1623,6 +1628,9 @@
    "KASE134653",
    "KASE990813",
    "KASE990916",
+   "KASE991110",
+   "KASE991222E",
+   "KASE991222T",
    "KASE99545",
    "KASEL00",
    "KWR011129",
@@ -1649,7 +1657,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 69,
+  "independent_sources": 73,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

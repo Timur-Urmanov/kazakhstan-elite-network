@@ -2983,6 +2983,50 @@
    "url": "https://kase.kz/ru/news/show/83765",
    "locator": "весь текст",
    "depends_on": []
+  },
+  {
+   "id": "KASE991222T",
+   "title": "KASE, 22.12.1999: «16.7% shares of Halyk Savings Bank of Kazakhstan was sold at the closed tender» (сообщение Комитета приватизации Минфина)",
+   "publisher": "KASE",
+   "published": "1999-12-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/121263",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASE991222E",
+   "title": "KASE, 22.12.1999: «Placement of the 4-th issue of Halyk Savings Bank of Kazakhstan shares» (пресс-релиз банка)",
+   "publisher": "KASE",
+   "published": "1999-12-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/121259",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASE991110",
+   "title": "KASE, 10.11.1999: «Halyk Bank of Kazakhstan floats the fourth issue of its shares from November 10 trough 23»",
+   "publisher": "KASE",
+   "published": "1999-11-10",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/120383",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "IRB000621",
+   "title": "ИРБИС / Reuters, 21.06.2000: «1999 dividends to the shares of Halyk Bank (Kazakhstan) — 10.4% of face value»",
+   "publisher": "KASE",
+   "published": "2000-06-21",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/124325",
+   "locator": "весь текст",
+   "depends_on": []
   }
  ],
  "upstream": {
