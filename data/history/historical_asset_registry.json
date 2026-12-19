@@ -1597,7 +1597,11 @@
    "H430",
    "H431",
    "H432",
-   "H434"
+   "H434",
+   "H444",
+   "H447",
+   "H449",
+   "H450"
   ],
   "snapshots": [
    "S32",
@@ -1641,6 +1645,7 @@
    "HALAR02",
    "HALAR03",
    "HALAR08",
+   "HALAR10",
    "HALAR11R",
    "HALAR12",
    "HALAR12R",
@@ -1704,9 +1709,11 @@
    "SK0907",
    "TNG11",
    "TRD11",
-   "WB18013T"
+   "WB18013T",
+   "WL2407",
+   "WL2637"
   ],
-  "independent_sources": 92,
+  "independent_sources": 95,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1844,20 +1851,31 @@
    "H433",
    "H435",
    "H436",
-   "H437"
+   "H437",
+   "H438",
+   "H439",
+   "H440",
+   "H441",
+   "H442",
+   "H443",
+   "H445",
+   "H446",
+   "H448"
   ],
   "snapshots": [],
   "sources": [
    "ALMX06P",
    "ALMXFS04",
+   "ALMXFS05",
    "CB060919",
    "HSBK04C",
    "HSBK05P",
    "HSBK06B",
+   "IFRS3EU",
    "KZIS03P",
    "NB337"
   ],
-  "independent_sources": 8,
+  "independent_sources": 10,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

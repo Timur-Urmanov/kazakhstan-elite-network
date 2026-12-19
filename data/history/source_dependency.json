@@ -3302,6 +3302,105 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
    "locator": "раздел об акционерах (выдержка поисковика); текст самого постановления не найден",
    "depends_on": []
+  },
+  {
+   "id": "ALMXFS05",
+   "title": "Almex / АО «Холдинговая группа «АЛМЭКС». Consolidated Financial Statements 2005",
+   "publisher": "Алмэкс / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2005e.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] с. 8 (движение денег); с. 27 (прим. 15 — повтор таблицы движения инвестиций в ассоциированные компании за 2004 год). Извлечено владельцем репозитория из текста поискового индекса KASE 19.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "IFRS3EU",
+   "title": "Регламент Комиссии (ЕС) № 2236/2004 от 29.12.2004 — текст IFRS 3 «Объединения бизнеса» (2004), п. 56, 58–60, 78",
+   "publisher": "EUR-Lex",
+   "published": "2004-12-29",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004R2236:EN:HTML",
+   "locator": "IFRS 3: п. 56 (превышение доли над стоимостью), п. 58–60 (поэтапное приобретение), п. 78 (дата вступления в силу)",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR10",
+   "title": "JSC Halyk Bank, Annual Report 2010 (биографии членов совета директоров)",
+   "publisher": "Halyk Bank / annualreports.com",
+   "published": "2011",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/j/jsc-halyk-bank_2010.pdf",
+   "locator": "раздел о совете директоров (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "WL2407",
+   "title": "US Embassy Almaty, cable 05ALMATY2407 «GOK announces purchase of Almaty Power Consolidated (APK)», 28.06.2005, UNCLASSIFIED",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-06-28",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2407_a.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "WL2637",
+   "title": "US Embassy Almaty, cable 05ALMATY2637 «Marchenko believes elections to be early…», 18.07.2005, CONFIDENTIAL",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-07-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2637_a.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHKAP",
+   "title": "Kapital.kz: «Назарбаев оценил работу Марченко» (биографическая справка)",
+   "publisher": "Kapital.kz",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/gosudarstvo/21596/nazarbaev-ocenil-rabotu-marchenko.html",
+   "locator": "биографическая справка",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHFKZ",
+   "title": "Finance.kz: «Марченко Григорий Александрович» (биография)",
+   "publisher": "Finance.kz",
+   "published": "2013",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://finance.kz/persons/marchenko_grigoriy_aleksandrovich-436",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHZAK",
+   "title": "Zakon.kz: «Григорий Марченко освобождён от должности Председателя Национального Банка РК» (биография)",
+   "publisher": "Zakon.kz",
+   "published": "2013-10-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.zakon.kz/politika/4579101-grigorijj-marchenko-osvobozhden-ot.html",
+   "locator": "биография: советник президента, совет директоров «Казахинстраха»",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHWIKI",
+   "title": "Wikipedia: Grigori Marchenko",
+   "publisher": "Wikipedia",
+   "published": "2026",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Grigori_Marchenko",
+   "locator": "карточка должностей с датами",
+   "depends_on": []
   }
  ],
  "upstream": {

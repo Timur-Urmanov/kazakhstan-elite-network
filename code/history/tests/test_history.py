@@ -194,3 +194,19 @@ def test_index_only_sources_marked():
         s = B3.SRC3[k]; assert s[4] == FS.SNIP and s[6].startswith(FS.INDEX_MARK), k
     cl = [c for c in L("historical_claims") if c.get("source") in FS.INDEX_ONLY or c.get("src") in FS.INDEX_ONLY]
     assert cl and all("поисковому индексу" in (c.get("note") or "") for c in cl)
+def test_almex_2004_note11_and_cashflow_arithmetic():
+    n11 = [9283171, 5862551, -672, -114728, -14904, 3324602, -18316848]
+    assert sum(n11) == 23172
+    assert abs(18316848 - (12454296 + 5862551)) <= 1
+    cf = [14039249, -5862701, -47528417, 14192793, 20981668, -1080200, 33690]
+    assert sum(cf) == -5223918 and 5862701 - 5862551 == 150
+    assert 34729498 - 6279093 - 12454296 - 5862551 == 10133558
+    kmg = {"loans": (6105694, 1196362), "dep": (72995966, 627549)}
+    assert kmg["loans"][0] - kmg["loans"][1] == 4909332 and kmg["dep"][0] - kmg["dep"][1] == 72368417
+    c = L("historical_claims"); t = " ".join(x["note"] or "" for x in c if x["source"] == "ALMXFS04")
+    assert "4 093 439" in t and "23 172" in t
+def test_marchenko_layer_and_almex_conflicts():
+    K = [x for x in L("careers_historical") if x["person"] == "Г. Марченко"]
+    assert len(K) >= 6 and any("помощник президента" in x["role"] for x in K)
+    X = L("source_conflicts"); f = {x["field"] for x in X if x["asset"] in ("almex", "halyk")}
+    assert {"дата получения контроля над банком", "доля группы в банке на 30.09.2004"} <= f

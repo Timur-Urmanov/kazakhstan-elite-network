@@ -43,6 +43,13 @@
 | К. Дамитов | 1998–1999 | председатель Нацбанка | государство | [Википедия](https://en.wikipedia.org/wiki/Kadyrzhan_Damitov) |
 | А. Машкевич | 1994–1998 | вице-президент, председатель набсовета Евразийского банка | банк | [Kapital.kz, досье](https://kapital.kz/dossier/mashkevich-aleksandr) |
 | Н. Субханбердин | 1991–2015 | контроль и руководство Казкоммерцбанком | банк | [научная статья, Gale OneFile](https://go.gale.com/ps/i.do?asid=a6e7b054&id=GALE%7CA600697356&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1) |
+| Г. Марченко | 1999–2004 | председатель Нацбанка (12.10.1999 – 06.01.2004) | государство | [Wikipedia](https://en.wikipedia.org/wiki/Grigori_Marchenko) |
+| Г. Марченко | 2004–2004 | первый вице-премьер (06.01 – 14.04.2004) | государство | [Kapital.kz](https://kapital.kz/gosudarstvo/21596/nazarbaev-ocenil-rabotu-marchenko.html) |
+| Г. Марченко | 2004–2004 | помощник президента по экономическим вопросам (апрель – октябрь 2004) | государство | [Finance.kz](https://finance.kz/persons/marchenko_grigoriy_aleksandrovich-436) |
+| Г. Марченко | 2004–2009 | внештатный советник президента (с 05.11.2004) | государство | [Zakon.kz](https://www.zakon.kz/politika/4579101-grigorijj-marchenko-osvobozhden-ot.html) |
+| Г. Марченко | 2005–2009 | председатель правления Народного банка (январь 2005 – январь 2009) | банк | [Kapital.kz](https://kapital.kz/gosudarstvo/21596/nazarbaev-ocenil-rabotu-marchenko.html) |
+| Г. Марченко | 2005–2009 | член, председатель совета директоров «Казахинстраха» (дочерняя компания группы «Алмэкс») | бизнес | [Zakon.kz](https://www.zakon.kz/politika/4579101-grigorijj-marchenko-osvobozhden-ot.html) |
+| Г. Марченко | 2009–2013 | председатель Нацбанка (22.01.2009 – 01.10.2013) | государство | [Wikipedia](https://en.wikipedia.org/wiki/Grigori_Marchenko) |
 | М. Абуов | 1997–1999 | генеральный директор, председатель правления ТОО «Фирма Алмэкс» | частный сектор | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | М. Абуов | 1999–1999 | зампред правления Народного банка | банк | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | М. Абуов | 1999–2002 | директор ТОО «Дельта» | частный сектор | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |

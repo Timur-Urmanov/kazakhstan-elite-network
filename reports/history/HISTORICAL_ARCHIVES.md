@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 293, утверждений: 437.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 302, утверждений: 450.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 81.
-- Автоматическая выписка: 214.
-- Выдержка в поиске: 142.
+- Автоматическая выписка: 220.
+- Выдержка в поиске: 149.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -315,6 +315,15 @@
 | `HSBKB04` | [АО «Народный Банк Казахстана», бухгалтерский баланс (форма № 1) на 01.01.2005](https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf) | Народный банк / KASE | 2005-01-01 | первичный документ | выдержка в поиске |
 | `HALIPO06` | [Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), ноябрь 2006, с финансовой отчётностью за 2005 и 2004 годы](https://halykbank.com/storage/187/IPO-2006.pdf) | Halyk Bank | 2006-11-27 | первичный документ | автоматическая выписка |
 | `NB337` | [Постановление Правления Национального Банка РК от 02.09.2002 № 337 о присвоении ТОО «Фирма «АЛМЭКС» статуса банковского холдинга АО «Народный Банк Казахстана» (по ссылке в меморандуме банка)](https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf) | Народный банк / KASE | 2009 | первичный документ | выдержка в поиске |
+| `ALMXFS05` | [Almex / АО «Холдинговая группа «АЛМЭКС». Consolidated Financial Statements 2005](https://kase.kz/files/emitters/ALMX/almxf6_2005e.pdf) | Алмэкс / KASE | 2006 | первичный документ | выдержка в поиске |
+| `IFRS3EU` | [Регламент Комиссии (ЕС) № 2236/2004 от 29.12.2004 — текст IFRS 3 «Объединения бизнеса» (2004), п. 56, 58–60, 78](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004R2236:EN:HTML) | EUR-Lex | 2004-12-29 | обзор госоргана или международной организации | автоматическая выписка |
+| `HALAR10` | [JSC Halyk Bank, Annual Report 2010 (биографии членов совета директоров)](https://www.annualreports.com/HostedData/AnnualReportArchive/j/jsc-halyk-bank_2010.pdf) | Halyk Bank / annualreports.com | 2011 | первичный документ | выдержка в поиске |
+| `WL2407` | [US Embassy Almaty, cable 05ALMATY2407 «GOK announces purchase of Almaty Power Consolidated (APK)», 28.06.2005, UNCLASSIFIED](https://wikileaks.org/plusd/cables/05ALMATY2407_a.html) | WikiLeaks (PlusD) | 2005-06-28 | пресса | автоматическая выписка |
+| `WL2637` | [US Embassy Almaty, cable 05ALMATY2637 «Marchenko believes elections to be early…», 18.07.2005, CONFIDENTIAL](https://wikileaks.org/plusd/cables/05ALMATY2637_a.html) | WikiLeaks (PlusD) | 2005-07-18 | пресса | автоматическая выписка |
+| `MARCHKAP` | [Kapital.kz: «Назарбаев оценил работу Марченко» (биографическая справка)](https://kapital.kz/gosudarstvo/21596/nazarbaev-ocenil-rabotu-marchenko.html) | Kapital.kz | 2013 | пресса | выдержка в поиске |
+| `MARCHFKZ` | [Finance.kz: «Марченко Григорий Александрович» (биография)](https://finance.kz/persons/marchenko_grigoriy_aleksandrovich-436) | Finance.kz | 2013 | аналитический пересказ | выдержка в поиске |
+| `MARCHZAK` | [Zakon.kz: «Григорий Марченко освобождён от должности Председателя Национального Банка РК» (биография)](https://www.zakon.kz/politika/4579101-grigorijj-marchenko-osvobozhden-ot.html) | Zakon.kz | 2013-10-01 | пресса | выдержка в поиске |
+| `MARCHWIKI` | [Wikipedia: Grigori Marchenko](https://en.wikipedia.org/wiki/Grigori_Marchenko) | Wikipedia | 2026 | аналитический пересказ | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
