@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 397, утверждений: 570.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 406, утверждений: 579.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 90.
-- Автоматическая выписка: 248.
-- Выдержка в поиске: 232.
+- Текст оригинала: 93.
+- Автоматическая выписка: 252.
+- Выдержка в поиске: 234.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -43,7 +43,7 @@
 | `EURM98` | [Kazakhstan builds its local markets](https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/) | Euromoney | 1998-04-01 | пресса | выдержка в поиске |
 | `JAM98` | [Kazakhstan takes first steps toward blue chips sale](https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/) | Jamestown Foundation | 1998-04-28 | пресса | выдержка в поиске |
 | `LUND` | [Internationalization of production in Kazakhstan, диссертация](https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf) | Лундский университет | после 2010 | аналитический пересказ | автоматическая выписка |
-| `PECK04` | [Peck A. E. Economic Development in Kazakhstan: The Role of Large Enterprises and Foreign Investment. Routledge, 2004](https://ndl.ethernet.edu.et/handle/123456789/8396) | Routledge | 2004 | аналитический пересказ | выдержка в поиске |
+| `PECK04` | [Economic Development in Kazakhstan](https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html) | A. E. Peck, Routledge | 2004 | аналитический пересказ | выдержка в поиске |
 | `ICRR98` | [ICR Review ICRR10161: Financial Sector Adjustment Loan](https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf) | Всемирный банк, отдел оценки | 1998-07-20 | обзор госоргана или международной организации | автоматическая выписка |
 | `KKB01` | [KAZKOMMERTSBANK OJSC: brief description](https://kase.kz/en/information/news/show/127911/) | KASE / ИРБИС, по материалам банка | 2001-01-09 | первичный документ | текст оригинала |
 | `BCC00` | [Bank CentreCredit OJSC: brief description](https://kase.kz/en/information/news/show/127586/) | KASE / ИРБИС, по материалам банка | 2000-12-18 | первичный документ | текст оригинала |
@@ -416,9 +416,18 @@
 | `JGOKM02` | [ОАО «Жайремский ГОК»: информационный меморандум (проспект компании), 2002](https://kase.kz/files/emitters/JGOK/jgokf7_2002.pdf) | Жайремский ГОК / KASE | 2002 | первичный документ | выдержка в поиске |
 | `JGOKP02` | [Проспект выпуска ценных бумаг ОАО «Жайремский ГОК», зарегистрирован Национальным банком, 2002](https://kase.kz/files/emitters/JGOK/jgokf8_2002.pdf) | Жайремский ГОК / KASE | 2002 | первичный документ | выдержка в поиске |
 | `WIKIZHR` | [Жайремский горно-обогатительный комбинат — статья Википедии (русская)](https://ru.wikipedia.org/wiki/Жайремский_горно-обогатительный_комбинат) | Википедия | 2026 | аналитический пересказ | выдержка в поиске |
+| `PECK04N` | [Peck A. E. Economic Development in Kazakhstan (Routledge, 2004), с. 252, прим. 28 — отдельная запись для примечания о Жайреме; сама книга — источник PECK04](https://ndl.ethernet.edu.et/handle/123456789/8396) | Routledge | 2004 | аналитический пересказ | выдержка в поиске |
 | `SHAB99OLBA` | [SHAB № 121 (25.06.1999), с. 4263: EDV-Services Marti AG → OLBERG Holding AG (запись 21.06.1999)](https://www.e-periodica.ch/view/sha-001/1999/117/4404) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1999-06-25 | обзор госоргана или международной организации | текст оригинала |
 | `SHAB99OLBB` | [SHAB № 163 (24.08.1999), с. 5777: OLBERG Holding AG — увеличение капитала (запись 18.08.1999)](https://www.e-periodica.ch/view/sha-001/1999/117/5960) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1999-08-24 | обзор госоргана или международной организации | текст оригинала |
 | `EPOLBERG` | [E-Periodica: поиск «Olberg Holding» по SHAB 1999–2020 (13 публикаций)](https://www.e-periodica.ch/search?q=%22olberg%20holding%22) | E-Periodica (ETH) | 2026 | обзор госоргана или международной организации | выдержка в поиске |
+| `POST1290` | [Постановление Президента РК от 23.06.1993 № 1290 «О мерах по организации инвестиционных приватизационных фондов» и утверждённое им Положение об ИПФ (утратило силу 18.06.2009)](https://zakon.uchet.kz/rus/docs/K930001290_) | Президент РК / копия текста на zakon.uchet.kz (официальный «Әділет», K930001290_, при проверке не отвечал) | 1993-06-23 | обзор госоргана или международной организации | автоматическая выписка |
+| `KOMM98LEB` | [Рожкова М., Азаров К. «Лебединский ГОК достался швейцарцам» // Коммерсантъ, № 142, 06.08.1998, с. 7](https://www.kommersant.ru/doc/203022) | Коммерсантъ | 1998-08-06 | пресса | автоматическая выписка |
+| `USCMP04` | [United States v. All Funds on Deposit at Bank Julius Baer & Co., Guernsey Branch, et al., No. 1:04-cv-00798 (D.D.C.), Verified Complaint for Forfeiture In Rem, ECF No. 1, 14.05.2004](https://www.courtlistener.com/docket/4201881/1/united-states-v-all-funds-on-deposit-at/) | Окружной суд США по округу Колумбия / RECAP | 2004-05-14 | обзор госоргана или международной организации | выдержка в поиске |
+| `USAMC05` | [То же дело: Amended Complaint, ECF No. 18-1, 30.06.2005](https://star.worldbank.org/sites/default/files/2023-11/Lazarenko_Amended%20Complaint_June%202005.pdf) | Окружной суд США по округу Колумбия / архив StAR Всемирного банка | 2005-06-30 | обзор госоргана или международной организации | текст оригинала |
+| `USOPN20` | [То же дело: Memorandum Opinion and Order, ECF No. 1397, 30.12.2020 (судья-магистрат G. Michael Harvey)](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_04-cv-00798/pdf/USCOURTS-dcd-1_04-cv-00798-42.pdf) | Окружной суд США по округу Колумбия / govinfo.gov | 2020-12-30 | обзор госоргана или международной организации | автоматическая выписка |
+| `USDEP16A` | [То же дело: выдержка из видеодопроса свидетеля (делового партнёра П. Лазаренко), т. I, 12.09.2016, ECF No. 1268-1 (рассекречена по ECF 1397)](https://www.courtlistener.com/docket/4201881/1268/1/united-states-v-all-funds-on-deposit-at/) | Окружной суд США / RECAP | 2016-09-12 | свидетельство участника | текст оригинала |
+| `USDEP16C` | [То же дело: выдержка из видеодопроса того же свидетеля, т. III, 14.09.2016, ECF No. 1268-3](https://www.courtlistener.com/docket/4201881/1268/3/united-states-v-all-funds-on-deposit-at/) | Окружной суд США / RECAP | 2016-09-14 | свидетельство участника | текст оригинала |
+| `CLNAK` | [CourtListener (RECAP): полнотекстовый поиск «Nakosta» по делам 1:04-cv-00798 (D.D.C.) и 3:00-cr-00284 (N.D. Cal.)](https://www.courtlistener.com/?q=Nakosta&type=r) | Free Law Project | 2026 | обзор госоргана или международной организации | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -467,4 +476,4 @@
 | `WHAL` | Википедия | энциклопедия |
 | `CONT` | журнал «Континент», статья Д. Ашимбаева, дата не установлена | перепечатка журнальной статьи |
 
-Хотя бы два независимых источника есть у 41 объектов из 60.
+Хотя бы два независимых источника есть у 42 объектов из 61.

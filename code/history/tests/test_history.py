@@ -314,11 +314,23 @@ def test_step37c_shab_archive():
 def test_step38_zhairem_chain():
     Q = [c for c in L("historical_claims") if c["asset"] == "zhairem"]
     src = {c["source"] for c in Q}
-    assert {"KARAV98ZH", "JGOKM02", "SHAB99OLBA", "SHAB99OLBB", "PECK04"} <= src
-    p = [c for c in Q if c["source"] == "PECK04"][0]
+    assert {"KARAV98ZH", "JGOKM02", "SHAB99OLBA", "SHAB99OLBB", "PECK04N"} <= src
+    p = [c for c in Q if c["source"] == "PECK04N"][0]
     assert "НЕ СВЕРЕН" in p["note"] and p["claim_type"] != "факт"
     assert all(c["note"].startswith("[по поисковому индексу") for c in Q if c["source"] == "JGOKM02")
     assert any("оболочка" in c["note"] for c in Q if c["source"] == "SHAB99OLBA")
     cp = L("coupon_privatization")
     assert any("Тутынушы" in f["name"] for f in cp["funds"])
     assert any(e["target"] == "Olberg Holding AG (Цуг)" for e in cp["edges"])
+
+
+def test_step39_rule_and_us_case():
+    Q = L("historical_claims")
+    r = [c for c in Q if c["asset"] == "zhairem" and "РАСЧЁТ ПО НОРМЕ" in c["note"]][0]
+    assert "2,31" in r["note"] and "НЕ ВЫВОД О НАРУШЕНИИ" in r["note"]
+    us = [c for c in Q if c["asset"] == "nakosta_ext"]
+    assert all(c["claim_type"] != "факт по документу" for c in us if c["source"] in ("USAMC05", "USCMP04", "USDEP16A", "USDEP16C"))
+    assert any("нельзя" in c["note"] for c in us if c["source"] == "USDEP16C")
+    srcs = json.dumps(L("historical_claims"), ensure_ascii=False)
+    for name in ("Куркаев", "Kurkaev", "Krukayev", "Kiritchenko", "Кириченко"):
+        assert name not in srcs

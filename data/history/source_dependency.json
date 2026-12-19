@@ -259,13 +259,13 @@
   },
   {
    "id": "PECK04",
-   "title": "Peck A. E. Economic Development in Kazakhstan: The Role of Large Enterprises and Foreign Investment. Routledge, 2004",
-   "publisher": "Routledge",
+   "title": "Economic Development in Kazakhstan",
+   "publisher": "A. E. Peck, Routledge",
    "published": "2004",
    "doc_class": "аналитический пересказ",
    "read_as": "выдержка в поиске",
-   "url": "https://ndl.ethernet.edu.et/handle/123456789/8396",
-   "locator": "с. 252, прим. 28 — по сообщению; ТЕКСТ НЕ СВЕРЕН: в найденной библиотеке файл закрыт («request a copy»), ограничение не обходилось",
+   "url": "https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html",
+   "locator": "только выдержка; книгу читать в библиотеке",
    "depends_on": [
     "PECK98"
    ]
@@ -4415,6 +4415,17 @@
    "depends_on": []
   },
   {
+   "id": "PECK04N",
+   "title": "Peck A. E. Economic Development in Kazakhstan (Routledge, 2004), с. 252, прим. 28 — отдельная запись для примечания о Жайреме; сама книга — источник PECK04",
+   "publisher": "Routledge",
+   "published": "2004",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://ndl.ethernet.edu.et/handle/123456789/8396",
+   "locator": "с. 252, прим. 28 — по сообщению; ТЕКСТ НЕ СВЕРЕН: в найденной библиотеке файл закрыт («request a copy»), ограничение не обходилось",
+   "depends_on": []
+  },
+  {
    "id": "SHAB99OLBA",
    "title": "SHAB № 121 (25.06.1999), с. 4263: EDV-Services Marti AG → OLBERG Holding AG (запись 21.06.1999)",
    "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
@@ -4445,6 +4456,94 @@
    "read_as": "выдержка в поиске",
    "url": "https://www.e-periodica.ch/search?q=%22olberg%20holding%22",
    "locator": "строки результатов",
+   "depends_on": []
+  },
+  {
+   "id": "POST1290",
+   "title": "Постановление Президента РК от 23.06.1993 № 1290 «О мерах по организации инвестиционных приватизационных фондов» и утверждённое им Положение об ИПФ (утратило силу 18.06.2009)",
+   "publisher": "Президент РК / копия текста на zakon.uchet.kz (официальный «Әділет», K930001290_, при проверке не отвечал)",
+   "published": "1993-06-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://zakon.uchet.kz/rus/docs/K930001290_",
+   "locator": "Положение, п. 3 (аффилированность), п. 26 (ограничения); в п. 26 нет сноски об изменении 23.02.1994 № 1575",
+   "depends_on": []
+  },
+  {
+   "id": "KOMM98LEB",
+   "title": "Рожкова М., Азаров К. «Лебединский ГОК достался швейцарцам» // Коммерсантъ, № 142, 06.08.1998, с. 7",
+   "publisher": "Коммерсантъ",
+   "published": "1998-08-06",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.kommersant.ru/doc/203022",
+   "locator": "весь текст (через инструмент выдержки)",
+   "depends_on": []
+  },
+  {
+   "id": "USCMP04",
+   "title": "United States v. All Funds on Deposit at Bank Julius Baer & Co., Guernsey Branch, et al., No. 1:04-cv-00798 (D.D.C.), Verified Complaint for Forfeiture In Rem, ECF No. 1, 14.05.2004",
+   "publisher": "Окружной суд США по округу Колумбия / RECAP",
+   "published": "2004-05-14",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.courtlistener.com/docket/4201881/1/united-states-v-all-funds-on-deposit-at/",
+   "locator": "строка полнотекстового поиска CourtListener",
+   "depends_on": []
+  },
+  {
+   "id": "USAMC05",
+   "title": "То же дело: Amended Complaint, ECF No. 18-1, 30.06.2005",
+   "publisher": "Окружной суд США по округу Колумбия / архив StAR Всемирного банка",
+   "published": "2005-06-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://star.worldbank.org/sites/default/files/2023-11/Lazarenko_Amended%20Complaint_June%202005.pdf",
+   "locator": "с. 22, п. 50(l); страница просмотрена визуально 20.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "USOPN20",
+   "title": "То же дело: Memorandum Opinion and Order, ECF No. 1397, 30.12.2020 (судья-магистрат G. Michael Harvey)",
+   "publisher": "Окружной суд США по округу Колумбия / govinfo.gov",
+   "published": "2020-12-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_04-cv-00798/pdf/USCOURTS-dcd-1_04-cv-00798-42.pdf",
+   "locator": "с. 4–5, 9–10, резолютивная часть",
+   "depends_on": []
+  },
+  {
+   "id": "USDEP16A",
+   "title": "То же дело: выдержка из видеодопроса свидетеля (делового партнёра П. Лазаренко), т. I, 12.09.2016, ECF No. 1268-1 (рассекречена по ECF 1397)",
+   "publisher": "Окружной суд США / RECAP",
+   "published": "2016-09-12",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://www.courtlistener.com/docket/4201881/1268/1/united-states-v-all-funds-on-deposit-at/",
+   "locator": "с. 142–145 стенограммы; текстовый слой RECAP",
+   "depends_on": []
+  },
+  {
+   "id": "USDEP16C",
+   "title": "То же дело: выдержка из видеодопроса того же свидетеля, т. III, 14.09.2016, ECF No. 1268-3",
+   "publisher": "Окружной суд США / RECAP",
+   "published": "2016-09-14",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://www.courtlistener.com/docket/4201881/1268/3/united-states-v-all-funds-on-deposit-at/",
+   "locator": "с. 373–374, 521–524, 537–544 стенограммы",
+   "depends_on": []
+  },
+  {
+   "id": "CLNAK",
+   "title": "CourtListener (RECAP): полнотекстовый поиск «Nakosta» по делам 1:04-cv-00798 (D.D.C.) и 3:00-cr-00284 (N.D. Cal.)",
+   "publisher": "Free Law Project",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.courtlistener.com/?q=Nakosta&type=r",
+   "locator": "строки результатов: ECF 1310 (2020) — «payments from Nakosta AG»; ECF 1161-1 (2019, закрыт) — «Nakosta Metal, which was operated by Alexander…»; ECF 1268-4 «FBI 302» — в перечне вложений, в открытом доступе не найден",
    "depends_on": []
   }
  ],

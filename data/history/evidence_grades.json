@@ -27,7 +27,7 @@
   "EURM98": "C",
   "JAM98": "C",
   "LUND": "D",
-  "PECK04": "B",
+  "PECK04": "D",
   "ICRR98": "B",
   "KKB01": "A",
   "BCC00": "A",
@@ -400,8 +400,17 @@
   "JGOKM02": "A",
   "JGOKP02": "A",
   "WIKIZHR": "D",
+  "PECK04N": "B",
   "SHAB99OLBA": "A",
   "SHAB99OLBB": "A",
-  "EPOLBERG": "B"
+  "EPOLBERG": "B",
+  "POST1290": "A",
+  "KOMM98LEB": "B",
+  "USCMP04": "B",
+  "USAMC05": "B",
+  "USOPN20": "A",
+  "USDEP16A": "B",
+  "USDEP16C": "B",
+  "CLNAK": "B"
  }
 }

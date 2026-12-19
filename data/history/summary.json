@@ -1,8 +1,8 @@
 {
- "assets": 60,
- "claims": 570,
+ "assets": 61,
+ "claims": 579,
  "first_pass_claims": 100,
- "sources": 397,
+ "sources": 406,
  "conflicts": 79,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -21,9 +21,9 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 248,
-  "выдержка в поиске": 232,
-  "текст оригинала": 90
+  "автоматическая выписка": 252,
+  "выдержка в поиске": 234,
+  "текст оригинала": 93
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -33,7 +33,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 41,
+ "assets_two_independent": 42,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -133,6 +133,7 @@
   "kzis",
   "lead",
   "maik",
+  "nakosta_ext",
   "nur",
   "phos",
   "rehab",
