@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 376, утверждений: 545.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 381, утверждений: 550.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 81.
+- Текст оригинала: 82.
 - Автоматическая выписка: 243.
-- Выдержка в поиске: 221.
+- Выдержка в поиске: 225.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -398,6 +398,11 @@
 | `GEOKZ07` | [Реестр контрактов на недропользование (выдержка), 2007](https://geoportal-kz.org/wp-content/uploads/tpi.pdf) | geoportal-kz.org | 2007 | обзор госоргана или международной организации | выдержка в поиске |
 | `BAIG12` | [Baigabylova N. Internationalization of production in Kazakhstan and its economic implications: the role of foreign investment and transnational corporations. Licentiate thesis](https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf) | Lund University, Department of Economic History | 2012 | аналитический пересказ | автоматическая выписка |
 | `KARAG95` | [Карагусов Ф. С. «Содержание права доверительного управления имуществом» (статья)](https://online.zakon.kz/Document/?doc_id=30061094) | Zakon.kz | 2010 | аналитический пересказ | выдержка в поиске |
+| `ZGRESON` | [Handelsregister des Kantons Zug: Reson Holding AG (in Liquidation), CHE-100.849.705 — выписка с погашёнными записями](https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20061207&uid=CHE-100.849.705) | Handelsregisteramt des Kantons Zug | 2026 | обзор госоргана или международной организации | текст оригинала |
+| `WL08A618` | [US Embassy Astana, cable 08ASTANA618 «Kazakhstan economic and energy update, February 23 – March 7, 2008», UNCLASSIFIED (WikiLeaks)](https://wikileaks.org/plusd/cables/08ASTANA618_a.html) | WikiLeaks | 2008-03 | первичный документ | выдержка в поиске |
+| `WL09A662` | [US Embassy Astana, cable 09ASTANA662 «Kazakhstan: future of largest banks remains unclear», SBU (WikiLeaks, зеркало wikileakskz)](https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/) | WikiLeaks | 2009-04 | первичный документ | выдержка в поиске |
+| `WL07A125` | [US Embassy Astana, cable 07ASTANA125 «Kazakhstan: new cabinet to maintain policy course», CONFIDENTIAL (WikiLeaks, зеркало wikileakskz)](https://wikileakskz.wordpress.com/category/confidential/page/9/) | WikiLeaks | 2007-01-16 | первичный документ | выдержка в поиске |
+| `IDB26` | [«Inside Deutsche Bank» — публикации консорциума журналистов по утечке 15 млн внутренних файлов банка (The Black Sea, Follow the Money и др.)](https://theblacksea.eu/investigations/idb/inside-deutsche-bank/) | The Black Sea / FTM | 2026-11-17 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

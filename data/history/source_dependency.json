@@ -4215,6 +4215,61 @@
    "url": "https://online.zakon.kz/Document/?doc_id=30061094",
    "locator": "абзац об Указе «О приватизации» от 23.12.1995",
    "depends_on": []
+  },
+  {
+   "id": "ZGRESON",
+   "title": "Handelsregister des Kantons Zug: Reson Holding AG (in Liquidation), CHE-100.849.705 — выписка с погашёнными записями",
+   "publisher": "Handelsregisteramt des Kantons Zug",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20061207&uid=CHE-100.849.705",
+   "locator": "выписка, просмотрена 19.12.2026 в облачном браузере",
+   "depends_on": []
+  },
+  {
+   "id": "WL08A618",
+   "title": "US Embassy Astana, cable 08ASTANA618 «Kazakhstan economic and energy update, February 23 – March 7, 2008», UNCLASSIFIED (WikiLeaks)",
+   "publisher": "WikiLeaks",
+   "published": "2008-03",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA618_a.html",
+   "locator": "абзац о Troika Dialog и Almex Asset Management; по оговорке депеши — пересказ местной прессы",
+   "depends_on": []
+  },
+  {
+   "id": "WL09A662",
+   "title": "US Embassy Astana, cable 09ASTANA662 «Kazakhstan: future of largest banks remains unclear», SBU (WikiLeaks, зеркало wikileakskz)",
+   "publisher": "WikiLeaks",
+   "published": "2009-04",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/",
+   "locator": "абзац о Народном банке и примечание посольства",
+   "depends_on": []
+  },
+  {
+   "id": "WL07A125",
+   "title": "US Embassy Astana, cable 07ASTANA125 «Kazakhstan: new cabinet to maintain policy course», CONFIDENTIAL (WikiLeaks, зеркало wikileakskz)",
+   "publisher": "WikiLeaks",
+   "published": "2007-01-16",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileakskz.wordpress.com/category/confidential/page/9/",
+   "locator": "аннотация: оценка посольства о соперничестве элитных групп",
+   "depends_on": []
+  },
+  {
+   "id": "IDB26",
+   "title": "«Inside Deutsche Bank» — публикации консорциума журналистов по утечке 15 млн внутренних файлов банка (The Black Sea, Follow the Money и др.)",
+   "publisher": "The Black Sea / FTM",
+   "published": "2026-11-17",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://theblacksea.eu/investigations/idb/inside-deutsche-bank/",
+   "locator": "раздел «Room to Manoeuvre»; позиция юристов Т. Кулибаева приведена там же",
+   "depends_on": []
   }
  ],
  "upstream": {

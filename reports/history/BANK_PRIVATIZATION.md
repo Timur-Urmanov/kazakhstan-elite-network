@@ -155,6 +155,7 @@
 | Народный банк | 2009-01-30 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Казинформ](https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395) |
 | Народный банк | 2009-03-27 | допэмиссия |  | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf) |
 | Народный банк | 2009-03-27 | допэмиссия | Народный банк | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
+| Народный банк | 2009-04 | снимок долей |  |  | — | — | [WikiLeaks](https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/) |
 | Народный банк | 2009-06-05 | снимок долей |  | Холдинговая группа «Алмэкс» | 54,1 | — | [Народный банк / KASE](https://kase.kz/en/news/show/1075774) |
 | Народный банк | 2009-07-21 | объявленное намерение | Национальный фонд | программы «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/news/show/1079191) |
 | Народный банк | 2010-06-18 | соглашение о вложениях | Народный банк | Самрук-Казына | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) |

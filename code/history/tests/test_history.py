@@ -292,3 +292,9 @@ def test_c6_registry_tally():
     passed = [i for i in ids if any(p["kind"] in ("иностранный", "совместный") or (i == "kazzinc" and "Metalou" in p["holder"]) for p in A[i]["periods"])]
     later_kz = [i for i in passed if A[i]["periods"][-1]["kind"] == "казахстанский"]
     assert len(passed) == 9 and len(later_kz) == 6, (passed, later_kz)
+
+def test_step37_foreign_archives():
+    Q = L("historical_claims")
+    r = [c for c in Q if c["source"] == "ZGRESON"]
+    assert r and "НА ПРЕДЪЯВИТЕЛЯ" in r[0]["note"] and r[0]["event_date"] == "2006-12-07"
+    assert any(c["source"] == "IDB26" and c["claim_type"] != "факт" and "УКАЗАТЕЛЬ ИЗ УТЕЧКИ" in c["note"] for c in Q)
