@@ -50,6 +50,14 @@ Sources marked "index" were read only through the KASE search index (rule: [SEAR
 
 The reported gain matches the case in which the June shares cost the group nothing. This may also be a reporting or extraction error; it is not an allegation.
 
+## 4a. Fifth pass (19 Dec 2026)
+
+- All ten KASE weeklies for 7 Jul–14 Sep 2004 were read. They show only small common-share trades (32,246 shares in total) and no blocks or repo. Off-exchange transfers would not appear in these weeklies.
+- In September 2004, direct deals were probably settled T+0. If so, the 21 Sep proceeds would have arrived before the 27 Sep payment. This is a hypothesis: the 2004 text of the rules was not found.
+- The Almex accounts are consistent with a purchase and resale within January–September, but they do not confirm it line by line. The group held no trading securities at end-2003, and the cash-flow change in trading securities equals the bank's post-acquisition change exactly.
+- On 1 Jan 2006 Almex held 736,122,100 shares, which is exactly 10 × (70,533,075 + 3,079,135). If shares were re-counted 1:10 in 2005, Delta's remaining block went to Almex and the 21 Sep shares did not. However, KASE lists only a 2012 split, so the mechanism is unresolved.
+- No institutional portfolios for Q3 2004 were found. The 21 Sep buyers remain unidentified and are not attributed to anyone.
+
 ## 5. Next checks
 
 1. Obtain full Almex financial statements for 2004–2005.

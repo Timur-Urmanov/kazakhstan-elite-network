@@ -3489,6 +3489,61 @@
    "url": "https://www.rns-pdf.londonstockexchange.com/rns/6650D_1-2013-4-30.pdf",
    "locator": "таблица связанных сторон: депозиты и средние ставки по банкам",
    "depends_on": []
+  },
+  {
+   "id": "KASEW04JA",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», выпуски 07.07–14.09.2004 (10 выпусков)",
+   "publisher": "KASE",
+   "published": "2004-09-14",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_07070713_f4875376f8.pdf",
+   "locator": "таблицы торгов акциями (HSBK, HSBKp) в выпусках NBFR_07070713, 07140720, 07210727, 07280803, 08040810, 08110817, 08180824, 08250831, 09010907, 09080914 (каталог kase.kz/uploads)",
+   "depends_on": []
+  },
+  {
+   "id": "KASER4",
+   "title": "KASE, Приложение R4 к Правилам биржевой торговли: регламент расчётов (редакция с изменениями от 29.12.2004)",
+   "publisher": "KASE",
+   "published": "2004-12-29",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/normative_base/reglment.pdf",
+   "locator": "определения схем Т+0 и Т+N (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "KASETM",
+   "title": "KASE, перечень режимов торгов и кодов расчётов (поздняя редакция)",
+   "publisher": "KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/normative_base/trading_modes_list.pdf",
+   "locator": "строка «Прямые сделки — Т0» (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE060314",
+   "title": "KASE, 14.03.2006: Halyk savings bank provided KASE with extract from shareholders register as of January 1, 2006",
+   "publisher": "KASE",
+   "published": "2006-03-14",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/189509/",
+   "locator": "число размещённых и выкупленных акций на 01.01.2006",
+   "depends_on": []
+  },
+  {
+   "id": "KASEHSBKEN",
+   "title": "KASE, страница инструмента HSBK (сведения о сплитах)",
+   "publisher": "KASE",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/shares/show/HSBK/",
+   "locator": "раздел «Details of the splits carried out»",
+   "depends_on": []
   }
  ],
  "upstream": {

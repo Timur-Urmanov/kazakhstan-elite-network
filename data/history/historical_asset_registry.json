@@ -1613,7 +1613,14 @@
    "H463",
    "H464",
    "H465",
-   "H466"
+   "H466",
+   "H467",
+   "H468",
+   "H469",
+   "H471",
+   "H472",
+   "H473",
+   "H474"
   ],
   "snapshots": [
    "S32",
@@ -1683,6 +1690,7 @@
    "KAB01",
    "KAK23",
    "KASE001201",
+   "KASE060314",
    "KASE1152983",
    "KASE1158326",
    "KASE121137",
@@ -1694,15 +1702,19 @@
    "KASE991222E",
    "KASE991222T",
    "KASE99545",
+   "KASEHSBKEN",
    "KASEL00",
    "KASEL02",
    "KASEL03",
+   "KASER4",
+   "KASETM",
    "KASEW001130",
    "KASEW040629",
    "KASEW040706",
    "KASEW040921",
    "KASEW040928",
    "KASEW04AJ",
+   "KASEW04JA",
    "KMGEP12",
    "KWR011129",
    "KWR020425",
@@ -1732,7 +1744,7 @@
    "WL2637",
    "WL3912"
   ],
-  "independent_sources": 102,
+  "independent_sources": 107,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1883,7 +1895,8 @@
    "H457",
    "H458",
    "H459",
-   "H460"
+   "H460",
+   "H470"
   ],
   "snapshots": [],
   "sources": [

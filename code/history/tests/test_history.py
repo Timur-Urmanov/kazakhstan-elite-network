@@ -223,3 +223,8 @@ def test_sept_2004_series_recorded():
     c = [x for x in L("historical_claims") if x["source"] == "KASEW040921"]
     assert any("778,78" in (x["note"] or "") for x in c) and any("ГИПОТЕЗЫ" in (x["note"] or "") for x in c)
     E = L("halyk_ownership_graph")["edges"]; assert sum(1 for e in E if e["date"] in ("2004-09-16", "2004-09-21") and not e["known"]) == 2
+def test_halyk_2006_trace_arithmetic():
+    assert 736122100 == 10 * (70533075 + 3079135)
+    assert round(736122100 / (899016660 - 1633610) * 100, 2) == 82.03
+    assert 899016660 - 736122100 - 1633610 == 161260950 >= 11280255 * 10
+    assert 39023403 - 34634779 == 4388624
