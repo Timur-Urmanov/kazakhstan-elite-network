@@ -83,11 +83,13 @@
 | Народный банк | 2002-01-10 | покупка доли | консорциум с Мангистаумунайгазом | Agys, Dakot, Karat 24, Tara-Invest, АТФБ | — | — | [KASE / Kazakhstan today](https://kase.kz/en/news/show/134653/) |
 | Народный банк | 2002-01-29 | снимок долей |  | владельцы 97,31% голосующих акций на собрании | — | — | [KASE по Reuters](https://kase.kz/en/information/news/show/134988/) |
 | Народный банк | 2002-04-26 | допэмиссия |  | покупатели не названы | — | — | [KASE / ИРБИС](https://KASE.KZ/files/weekly_reports/en/2002/nbfr04250501.pdf) |
+| Народный банк | 2002-05-12 | снимок долей |  |  | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb2_list.pdf) |
 | Народный банк | 2002-09 | допэмиссия |  | покупатели новых акций, в проспекте — «Алмекс» | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf) |
 | Народный банк | 2003 | покупка доли | Дельта | «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
 | Народный банк | 2003 | покупка доли | не названы | Народный банк | 59,3 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2003-01 | допэмиссия |  | покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
 | Народный банк | 2003-03 | снимок долей |  | одна связанная сторона (не названа) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2003-04-01 | снимок долей |  | «Алмэкс» 43,93%; «Азия-Инвест» 9,77%; «Дельта» 9,71%; АТФБанк 7,73%; «Агыс ЛТД» 6,99%; Dakot 5,09%; «Карат 24» 5,09% | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb3_list.pdf) |
 | Народный банк | 2003-04-29 | допэмиссия |  | Фирма Алмэкс | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2003-07-07 | договор отменён |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
 | Народный банк | 2003-12-31 | снимок долей |  | «Алмэкс» 43,71% | 43,71 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf) |

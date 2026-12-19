@@ -3071,6 +3071,28 @@
    "url": "https://www.caravan.kz/?p=167135",
    "locator": "выдержка в поиске",
    "depends_on": []
+  },
+  {
+   "id": "KASEL03",
+   "title": "Заключение листинговой комиссии KASE по облигациям Народного банка третьего выпуска (HSBKb3), 11.06.2003",
+   "publisher": "KASE",
+   "published": "2003-06-11",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb3_list.pdf",
+   "locator": "выписка из реестра на 01.04.2003; сведения об акциях",
+   "depends_on": []
+  },
+  {
+   "id": "KASEL02",
+   "title": "Заключение листинговой комиссии KASE по облигациям Народного банка второго выпуска (HSBKb2), 12.05.2002",
+   "publisher": "KASE",
+   "published": "2002-05-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb2_list.pdf",
+   "locator": "весь текст",
+   "depends_on": []
   }
  ],
  "upstream": {

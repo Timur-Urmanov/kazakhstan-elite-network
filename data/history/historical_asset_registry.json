@@ -1575,7 +1575,9 @@
    "H389",
    "H390",
    "H391",
-   "H392"
+   "H392",
+   "H393",
+   "H394"
   ],
   "snapshots": [
    "S32",
@@ -1644,6 +1646,8 @@
    "KASE991222T",
    "KASE99545",
    "KASEL00",
+   "KASEL02",
+   "KASEL03",
    "KASEW001130",
    "KWR011129",
    "KWR020425",
@@ -1669,7 +1673,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 77,
+  "independent_sources": 79,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
