@@ -1,8 +1,8 @@
 {
- "assets": 53,
- "claims": 396,
+ "assets": 55,
+ "claims": 407,
  "first_pass_claims": 100,
- "sources": 275,
+ "sources": 282,
  "conflicts": 55,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -18,8 +18,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 191,
-  "выдержка в поиске": 124,
+  "автоматическая выписка": 199,
+  "выдержка в поиске": 127,
   "текст оригинала": 81
  },
  "first_pass_check": {
@@ -30,7 +30,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 36,
+ "assets_two_independent": 37,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -105,6 +105,7 @@
   "akch",
   "all",
   "almen",
+  "almex",
   "atf",
   "atyrau",
   "balkh",
@@ -120,6 +121,7 @@
   "kkm",
   "kramds",
   "ktk",
+  "kzis",
   "lead",
   "maik",
   "nur",
