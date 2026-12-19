@@ -27,7 +27,7 @@
   "EURM98": "C",
   "JAM98": "C",
   "LUND": "D",
-  "PECK04": "D",
+  "PECK04": "B",
   "ICRR98": "B",
   "KKB01": "A",
   "BCC00": "A",
@@ -394,6 +394,14 @@
   "SHAB95NAKB": "A",
   "SHAB95NAKC": "A",
   "SHAB97NAK": "A",
-  "EPRESON": "B"
+  "EPRESON": "B",
+  "KARAV98ZH": "B",
+  "NEWEUR14ZH": "C",
+  "JGOKM02": "A",
+  "JGOKP02": "A",
+  "WIKIZHR": "D",
+  "SHAB99OLBA": "A",
+  "SHAB99OLBB": "A",
+  "EPOLBERG": "B"
  }
 }

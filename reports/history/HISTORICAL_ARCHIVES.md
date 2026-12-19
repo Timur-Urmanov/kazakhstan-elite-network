@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 389, утверждений: 558.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 397, утверждений: 570.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 88.
-- Автоматическая выписка: 243.
-- Выдержка в поиске: 227.
+- Текст оригинала: 90.
+- Автоматическая выписка: 248.
+- Выдержка в поиске: 232.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -43,7 +43,7 @@
 | `EURM98` | [Kazakhstan builds its local markets](https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/) | Euromoney | 1998-04-01 | пресса | выдержка в поиске |
 | `JAM98` | [Kazakhstan takes first steps toward blue chips sale](https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/) | Jamestown Foundation | 1998-04-28 | пресса | выдержка в поиске |
 | `LUND` | [Internationalization of production in Kazakhstan, диссертация](https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf) | Лундский университет | после 2010 | аналитический пересказ | автоматическая выписка |
-| `PECK04` | [Economic Development in Kazakhstan](https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html) | A. E. Peck, Routledge | 2004 | аналитический пересказ | выдержка в поиске |
+| `PECK04` | [Peck A. E. Economic Development in Kazakhstan: The Role of Large Enterprises and Foreign Investment. Routledge, 2004](https://ndl.ethernet.edu.et/handle/123456789/8396) | Routledge | 2004 | аналитический пересказ | выдержка в поиске |
 | `ICRR98` | [ICR Review ICRR10161: Financial Sector Adjustment Loan](https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf) | Всемирный банк, отдел оценки | 1998-07-20 | обзор госоргана или международной организации | автоматическая выписка |
 | `KKB01` | [KAZKOMMERTSBANK OJSC: brief description](https://kase.kz/en/information/news/show/127911/) | KASE / ИРБИС, по материалам банка | 2001-01-09 | первичный документ | текст оригинала |
 | `BCC00` | [Bank CentreCredit OJSC: brief description](https://kase.kz/en/information/news/show/127586/) | KASE / ИРБИС, по материалам банка | 2000-12-18 | первичный документ | текст оригинала |
@@ -411,6 +411,14 @@
 | `SHAB95NAKC` | [SHAB № 172 (05.09.1995), с. 4963: Nakosta AG — изменение записанных лиц 28.08.1995](https://www.e-periodica.ch/view/sha-001/1995/113/5186) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1995-09-05 | обзор госоргана или международной организации | текст оригинала |
 | `SHAB97NAK` | [SHAB № 126 (04.07.1997), с. 4683: Nakosta AG — увеличение капитала 19.06.1997](https://www.e-periodica.ch/view/sha-001/1997/115/4812) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1997-07-04 | обзор госоргана или международной организации | текст оригинала |
 | `EPRESON` | [E-Periodica: полнотекстовый поиск «Reson Holding» по SHAB 1987–2006 (15 публикаций)](https://www.e-periodica.ch/search?q=%22reson%20holding%22) | E-Periodica (ETH) | 2026 | обзор госоргана или международной организации | выдержка в поиске |
+| `KARAV98ZH` | [Жданов А. «Жайремская аномалия» // Караван, № 22 (355), 29.05.1998 (архив neweurasia.info)](https://www.neweurasia.info/archive/archives/may/Econ115.htm) | Караван | 1998-05-29 | пресса | автоматическая выписка |
+| `NEWEUR14ZH` | [Бурминский Д. «Исторические этапы приватизации в Казахстане» (перепечатка 2014 года; автор — сопредседатель Социалистического движения Казахстана)](https://www.neweurasia.info/sobytiya-i-mneniya/istoricheskie-etapy-privatizatsii-v-kazakhstane) | neweurasia.info | 2014 | аналитический пересказ | автоматическая выписка |
+| `JGOKM02` | [ОАО «Жайремский ГОК»: информационный меморандум (проспект компании), 2002](https://kase.kz/files/emitters/JGOK/jgokf7_2002.pdf) | Жайремский ГОК / KASE | 2002 | первичный документ | выдержка в поиске |
+| `JGOKP02` | [Проспект выпуска ценных бумаг ОАО «Жайремский ГОК», зарегистрирован Национальным банком, 2002](https://kase.kz/files/emitters/JGOK/jgokf8_2002.pdf) | Жайремский ГОК / KASE | 2002 | первичный документ | выдержка в поиске |
+| `WIKIZHR` | [Жайремский горно-обогатительный комбинат — статья Википедии (русская)](https://ru.wikipedia.org/wiki/Жайремский_горно-обогатительный_комбинат) | Википедия | 2026 | аналитический пересказ | выдержка в поиске |
+| `SHAB99OLBA` | [SHAB № 121 (25.06.1999), с. 4263: EDV-Services Marti AG → OLBERG Holding AG (запись 21.06.1999)](https://www.e-periodica.ch/view/sha-001/1999/117/4404) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1999-06-25 | обзор госоргана или международной организации | текст оригинала |
+| `SHAB99OLBB` | [SHAB № 163 (24.08.1999), с. 5777: OLBERG Holding AG — увеличение капитала (запись 18.08.1999)](https://www.e-periodica.ch/view/sha-001/1999/117/5960) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1999-08-24 | обзор госоргана или международной организации | текст оригинала |
+| `EPOLBERG` | [E-Periodica: поиск «Olberg Holding» по SHAB 1999–2020 (13 публикаций)](https://www.e-periodica.ch/search?q=%22olberg%20holding%22) | E-Periodica (ETH) | 2026 | обзор госоргана или международной организации | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
