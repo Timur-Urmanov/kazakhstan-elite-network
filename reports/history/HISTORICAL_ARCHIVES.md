@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 381, утверждений: 550.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 383, утверждений: 552.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 82.
+- Текст оригинала: 83.
 - Автоматическая выписка: 243.
-- Выдержка в поиске: 225.
+- Выдержка в поиске: 226.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -403,6 +403,8 @@
 | `WL09A662` | [US Embassy Astana, cable 09ASTANA662 «Kazakhstan: future of largest banks remains unclear», SBU (WikiLeaks, зеркало wikileakskz)](https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/) | WikiLeaks | 2009-04 | первичный документ | выдержка в поиске |
 | `WL07A125` | [US Embassy Astana, cable 07ASTANA125 «Kazakhstan: new cabinet to maintain policy course», CONFIDENTIAL (WikiLeaks, зеркало wikileakskz)](https://wikileakskz.wordpress.com/category/confidential/page/9/) | WikiLeaks | 2007-01-16 | первичный документ | выдержка в поиске |
 | `IDB26` | [«Inside Deutsche Bank» — публикации консорциума журналистов по утечке 15 млн внутренних файлов банка (The Black Sea, Follow the Money и др.)](https://theblacksea.eu/investigations/idb/inside-deutsche-bank/) | The Black Sea / FTM | 2026-11-17 | пресса | выдержка в поиске |
+| `ZGNAKOSTA` | [Handelsregister des Kantons Zug: Nakosta AG (in Liquidation), CHE-107.518.161, прежнее название — Nakosta K. & K. Enterprise AG](https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20101123&uid=CHE-107.518.161) | Handelsregisteramt des Kantons Zug | 2026 | обзор госоргана или международной организации | текст оригинала |
+| `ZEFIXCAM` | [Zefix (центральный индекс фирм Швейцарии): поиск «CAM Finance» с удалёнными фирмами](https://www.zefix.ch/en/search/entity/list?deletedFirms=true&formerNames=true&mainSearch=CAM%20Finance) | Federal Office of Justice / Zefix | 2026 | обзор госоргана или международной организации | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -451,4 +453,4 @@
 | `WHAL` | Википедия | энциклопедия |
 | `CONT` | журнал «Континент», статья Д. Ашимбаева, дата не установлена | перепечатка журнальной статьи |
 
-Хотя бы два независимых источника есть у 40 объектов из 60.
+Хотя бы два независимых источника есть у 41 объектов из 60.

@@ -4270,6 +4270,28 @@
    "url": "https://theblacksea.eu/investigations/idb/inside-deutsche-bank/",
    "locator": "раздел «Room to Manoeuvre»; позиция юристов Т. Кулибаева приведена там же",
    "depends_on": []
+  },
+  {
+   "id": "ZGNAKOSTA",
+   "title": "Handelsregister des Kantons Zug: Nakosta AG (in Liquidation), CHE-107.518.161, прежнее название — Nakosta K. & K. Enterprise AG",
+   "publisher": "Handelsregisteramt des Kantons Zug",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20101123&uid=CHE-107.518.161",
+   "locator": "выписка, просмотрена 19.12.2026 в облачном браузере",
+   "depends_on": []
+  },
+  {
+   "id": "ZEFIXCAM",
+   "title": "Zefix (центральный индекс фирм Швейцарии): поиск «CAM Finance» с удалёнными фирмами",
+   "publisher": "Federal Office of Justice / Zefix",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.zefix.ch/en/search/entity/list?deletedFirms=true&formerNames=true&mainSearch=CAM%20Finance",
+   "locator": "строки результатов; карточка без UID не открывается",
+   "depends_on": []
   }
  ],
  "upstream": {

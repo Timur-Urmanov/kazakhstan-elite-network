@@ -94,14 +94,16 @@
   "claims": [
    "H012",
    "H013",
-   "H014"
+   "H014",
+   "H552"
   ],
   "snapshots": [],
   "sources": [
    "LUND",
-   "USGS97"
+   "USGS97",
+   "ZEFIXCAM"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "нет",
   "first_holder_kept": "нет",
@@ -491,14 +493,16 @@
   "claims": [
    "H041",
    "H042",
-   "H043"
+   "H043",
+   "H551"
   ],
   "snapshots": [],
   "sources": [
    "ENRC07",
-   "LUND"
+   "LUND",
+   "ZGNAKOSTA"
   ],
-  "independent_sources": 2,
+  "independent_sources": 3,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
