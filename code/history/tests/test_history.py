@@ -274,3 +274,9 @@ def test_step33_delta_and_careers():
 def test_step34_asia_invest_ratio():
     assert round(1387283180 / 1320000) == 1051
     assert any(c["source"] == "DFOAI" and "НЕ подтверждено" in c["note"] for c in L("historical_claims"))
+
+def test_origin_map():
+    O = L("almex_origin_map"); S = {x["id"] for x in L("source_dependency")["sources"]}
+    assert O["target"]["unexplained_min_kzt_thousand"] == 2597098
+    assert all(s in S for h in O["hypotheses"] for s in h["sources"]), [s for h in O["hypotheses"] for s in h["sources"] if s not in S]
+    assert {h["id"] for h in O["hypotheses"]} >= {"H-ATF", "H-ACC", "H-DELTA", "H-OIL", "H-AI"} and len(O["requests"]) >= 6
