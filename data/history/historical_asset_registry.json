@@ -1584,7 +1584,9 @@
    "H398",
    "H399",
    "H403",
-   "H404"
+   "H404",
+   "H409",
+   "H414"
   ],
   "snapshots": [
    "S32",
@@ -1631,6 +1633,7 @@
    "HALAR12",
    "HALAR12R",
    "HALPR120629",
+   "HSBK04C",
    "HSBK04IM",
    "HSBK06B",
    "HSBK07B",
@@ -1684,7 +1687,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 83,
+  "independent_sources": 84,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1810,17 +1813,23 @@
    "H401",
    "H402",
    "H405",
-   "H406"
+   "H406",
+   "H408",
+   "H410",
+   "H411",
+   "H412",
+   "H413"
   ],
   "snapshots": [],
   "sources": [
    "ALMX06P",
+   "ALMXFS04",
    "CB060919",
    "HSBK05P",
    "HSBK06B",
    "KZIS03P"
   ],
-  "independent_sources": 5,
+  "independent_sources": 6,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
