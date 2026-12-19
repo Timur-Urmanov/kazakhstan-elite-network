@@ -1567,7 +1567,12 @@
    "H381",
    "H382",
    "H383",
-   "H384"
+   "H384",
+   "H385",
+   "H386",
+   "H387",
+   "H388",
+   "H389"
   ],
   "snapshots": [
    "S32",
@@ -1584,6 +1589,8 @@
   "sources": [
    "BNE06",
    "CAR01A",
+   "CAR01C",
+   "CAR01D",
    "CCG99",
    "HAL02",
    "HAL02P",
@@ -1621,6 +1628,7 @@
    "K2044",
    "KAB01",
    "KAK23",
+   "KASE001201",
    "KASE1152983",
    "KASE1158326",
    "KASE121137",
@@ -1633,6 +1641,7 @@
    "KASE991222T",
    "KASE99545",
    "KASEL00",
+   "KASEW001130",
    "KWR011129",
    "KWR020425",
    "MAR01",
@@ -1657,7 +1666,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 73,
+  "independent_sources": 77,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

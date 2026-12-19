@@ -3027,6 +3027,50 @@
    "url": "https://kase.kz/en/news/show/124325",
    "locator": "весь текст",
    "depends_on": []
+  },
+  {
+   "id": "KASEW001130",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 30.11–06.12.2000",
+   "publisher": "KASE",
+   "published": "2000-12-06",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/weekly_reports/ru/2000/nbfr11301206.pdf",
+   "locator": "раздел о торгах акциями; HSBK",
+   "depends_on": []
+  },
+  {
+   "id": "KASE001201",
+   "title": "ИРБИС, 01.12.2000: «В ноябре 2000 года на KASE объём сделок по НЦБ … достиг $31,6 млн»",
+   "publisher": "KASE",
+   "published": "2000-12-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/92179",
+   "locator": "абзац о HSBK",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01C",
+   "title": "Караван: «Стартовая цена госпакета акций Народного банка большой роли не играет — вице-премьер РК», 2001",
+   "publisher": "Караван",
+   "published": "2001",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=168496",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01D",
+   "title": "Караван: «Пенсионные активы ЗАО «НПФ НБК» превысили уровень в 30 млрд тенге», 29.06.2001",
+   "publisher": "Караван",
+   "published": "2001-06-29",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=167135",
+   "locator": "выдержка в поиске",
+   "depends_on": []
   }
  ],
  "upstream": {
