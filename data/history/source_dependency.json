@@ -4292,6 +4292,72 @@
    "url": "https://www.zefix.ch/en/search/entity/list?deletedFirms=true&formerNames=true&mainSearch=CAM%20Finance",
    "locator": "строки результатов; карточка без UID не открывается",
    "depends_on": []
+  },
+  {
+   "id": "SHAB93NAK",
+   "title": "SHAB № 194 (06.10.1993), с. 5226: регистрация Nakosta K. & K. Enterprise AG, Цуг (запись от 22.09.1993)",
+   "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
+   "published": "1993-10-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.e-periodica.ch/view/sha-001/1993/111/5423",
+   "locator": "скан страницы, прочитан визуально 19.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "SHAB95NAKA",
+   "title": "SHAB № 46 (07.03.1995), с. 1281: Nakosta AG — изменение устава 22.02.1995, новая цель",
+   "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
+   "published": "1995-03-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.e-periodica.ch/view/sha-001/1995/113/1330",
+   "locator": "скан, прочитан визуально",
+   "depends_on": []
+  },
+  {
+   "id": "SHAB95NAKB",
+   "title": "SHAB № 145 (28.07.1995), с. 4265: Nakosta AG — устав 13.07.1995, акции на предъявителя",
+   "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
+   "published": "1995-07-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.e-periodica.ch/view/sha-001/1995/113/4461",
+   "locator": "скан, прочитан визуально",
+   "depends_on": []
+  },
+  {
+   "id": "SHAB95NAKC",
+   "title": "SHAB № 172 (05.09.1995), с. 4963: Nakosta AG — изменение записанных лиц 28.08.1995",
+   "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
+   "published": "1995-09-05",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.e-periodica.ch/view/sha-001/1995/113/5186",
+   "locator": "скан, прочитан визуально",
+   "depends_on": []
+  },
+  {
+   "id": "SHAB97NAK",
+   "title": "SHAB № 126 (04.07.1997), с. 4683: Nakosta AG — увеличение капитала 19.06.1997",
+   "publisher": "Schweizerisches Handelsamtsblatt / E-Periodica (ETH)",
+   "published": "1997-07-04",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.e-periodica.ch/view/sha-001/1997/115/4812",
+   "locator": "скан, прочитан визуально",
+   "depends_on": []
+  },
+  {
+   "id": "EPRESON",
+   "title": "E-Periodica: полнотекстовый поиск «Reson Holding» по SHAB 1987–2006 (15 публикаций)",
+   "publisher": "E-Periodica (ETH)",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.e-periodica.ch/search?q=%22reson%20holding%22",
+   "locator": "строки результатов поиска; сканы не открывались",
+   "depends_on": []
   }
  ],
  "upstream": {

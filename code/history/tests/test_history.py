@@ -298,3 +298,14 @@ def test_step37_foreign_archives():
     r = [c for c in Q if c["source"] == "ZGRESON"]
     assert r and "НА ПРЕДЪЯВИТЕЛЯ" in r[0]["note"] and r[0]["event_date"] == "2006-12-07"
     assert any(c["source"] == "IDB26" and c["claim_type"] != "факт" and "УКАЗАТЕЛЬ ИЗ УТЕЧКИ" in c["note"] for c in Q)
+
+
+def test_step37c_shab_archive():
+    Q = L("historical_claims")
+    n = {c["event_date"]: c for c in Q if c["source"].startswith("SHAB9")}
+    assert "ИМЕННЫХ" in n["1993-09-22"]["note"]
+    assert "ТРАСТОВЫЕ МАНДАТЫ" in n["1995-02-22"]["note"]
+    assert "НА ПРЕДЪЯВИТЕЛЯ" in n["1995-07-13"]["note"]
+    assert "Kasachstan" in n["1995-08-28"]["note"] and "НЕ показывает" in n["1995-08-28"]["note"]
+    assert "2 600 000" in n["1997-06-19"]["note"]
+    assert any(c["source"] == "EPRESON" and "НЕ создавалась" in c["note"] for c in Q)

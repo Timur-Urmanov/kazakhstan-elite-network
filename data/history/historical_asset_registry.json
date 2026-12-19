@@ -494,15 +494,25 @@
    "H041",
    "H042",
    "H043",
-   "H551"
+   "H551",
+   "H553",
+   "H554",
+   "H555",
+   "H556",
+   "H557"
   ],
   "snapshots": [],
   "sources": [
    "ENRC07",
    "LUND",
+   "SHAB93NAK",
+   "SHAB95NAKA",
+   "SHAB95NAKB",
+   "SHAB95NAKC",
+   "SHAB97NAK",
    "ZGNAKOSTA"
   ],
-  "independent_sources": 3,
+  "independent_sources": 8,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -2306,7 +2316,8 @@
    "H524",
    "H525",
    "H526",
-   "H546"
+   "H546",
+   "H558"
   ],
   "snapshots": [],
   "sources": [
@@ -2317,6 +2328,7 @@
    "ATFIM07",
    "BBGUTEM",
    "CAMEDIA13",
+   "EPRESON",
    "EXCLAT08",
    "FKZ12",
    "KASEATF00",
@@ -2328,7 +2340,7 @@
    "WATF",
    "ZGRESON"
   ],
-  "independent_sources": 16,
+  "independent_sources": 17,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 383, утверждений: 552.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 389, утверждений: 558.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 83.
+- Текст оригинала: 88.
 - Автоматическая выписка: 243.
-- Выдержка в поиске: 226.
+- Выдержка в поиске: 227.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -405,6 +405,12 @@
 | `IDB26` | [«Inside Deutsche Bank» — публикации консорциума журналистов по утечке 15 млн внутренних файлов банка (The Black Sea, Follow the Money и др.)](https://theblacksea.eu/investigations/idb/inside-deutsche-bank/) | The Black Sea / FTM | 2026-11-17 | пресса | выдержка в поиске |
 | `ZGNAKOSTA` | [Handelsregister des Kantons Zug: Nakosta AG (in Liquidation), CHE-107.518.161, прежнее название — Nakosta K. & K. Enterprise AG](https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20101123&uid=CHE-107.518.161) | Handelsregisteramt des Kantons Zug | 2026 | обзор госоргана или международной организации | текст оригинала |
 | `ZEFIXCAM` | [Zefix (центральный индекс фирм Швейцарии): поиск «CAM Finance» с удалёнными фирмами](https://www.zefix.ch/en/search/entity/list?deletedFirms=true&formerNames=true&mainSearch=CAM%20Finance) | Federal Office of Justice / Zefix | 2026 | обзор госоргана или международной организации | выдержка в поиске |
+| `SHAB93NAK` | [SHAB № 194 (06.10.1993), с. 5226: регистрация Nakosta K. & K. Enterprise AG, Цуг (запись от 22.09.1993)](https://www.e-periodica.ch/view/sha-001/1993/111/5423) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1993-10-06 | обзор госоргана или международной организации | текст оригинала |
+| `SHAB95NAKA` | [SHAB № 46 (07.03.1995), с. 1281: Nakosta AG — изменение устава 22.02.1995, новая цель](https://www.e-periodica.ch/view/sha-001/1995/113/1330) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1995-03-07 | обзор госоргана или международной организации | текст оригинала |
+| `SHAB95NAKB` | [SHAB № 145 (28.07.1995), с. 4265: Nakosta AG — устав 13.07.1995, акции на предъявителя](https://www.e-periodica.ch/view/sha-001/1995/113/4461) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1995-07-28 | обзор госоргана или международной организации | текст оригинала |
+| `SHAB95NAKC` | [SHAB № 172 (05.09.1995), с. 4963: Nakosta AG — изменение записанных лиц 28.08.1995](https://www.e-periodica.ch/view/sha-001/1995/113/5186) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1995-09-05 | обзор госоргана или международной организации | текст оригинала |
+| `SHAB97NAK` | [SHAB № 126 (04.07.1997), с. 4683: Nakosta AG — увеличение капитала 19.06.1997](https://www.e-periodica.ch/view/sha-001/1997/115/4812) | Schweizerisches Handelsamtsblatt / E-Periodica (ETH) | 1997-07-04 | обзор госоргана или международной организации | текст оригинала |
+| `EPRESON` | [E-Periodica: полнотекстовый поиск «Reson Holding» по SHAB 1987–2006 (15 публикаций)](https://www.e-periodica.ch/search?q=%22reson%20holding%22) | E-Periodica (ETH) | 2026 | обзор госоргана или международной организации | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
