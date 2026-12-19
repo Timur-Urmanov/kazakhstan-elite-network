@@ -103,9 +103,11 @@
 | Народный банк | 2006-03-31 | снимок долей |  | Т. Кулибаев с семьёй — бенефициары 100% «Алмэкса» (по заявлению эмитента) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-12 | покупка доли | Холдинговая группа «Алмекс» | держатели депозитарных расписок | 20 | — | [bne IntelliNews](https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne) |
 | Народный банк | 2006-12-14 | покупка доли | Холдинговая группа «Алмэкс» | покупатели депозитарных расписок в Лондоне | — | 748 | [Народный банк / KASE](https://kase.kz/en/news/show/1013590) |
+| Народный банк | 2009-01-01 | снимок долей |  | «Алмэкс» 62,09%; НПФ Народного банка 5,24% (доли всех размещённых акций) | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
 | Народный банк | 2009-01-15 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf) |
 | Народный банк | 2009-01-30 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Казинформ](https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395) |
 | Народный банк | 2009-03-27 | допэмиссия |  | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf) |
+| Народный банк | 2009-03-27 | допэмиссия | Народный банк | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
 | Народный банк | 2009-06-05 | снимок долей |  | Холдинговая группа «Алмэкс» | 54,1 | — | [Народный банк / KASE](https://kase.kz/en/news/show/1075774) |
 | Народный банк | 2009-07-21 | объявленное намерение | Национальный фонд | программы «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/news/show/1079191) |
 | Народный банк | 2010-06-18 | соглашение о вложениях | Народный банк | Самрук-Казына | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) |

@@ -3093,6 +3093,17 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkb2_list.pdf",
    "locator": "весь текст",
    "depends_on": []
+  },
+  {
+   "id": "HALAR08",
+   "title": "Консолидированный ежегодный отчёт АО «Народный Банк Казахстана» за 2008 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf",
+   "locator": "с. 4 (раздел 2.2, акционеры и акции); с. 19 (события 2009 года)",
+   "depends_on": []
   }
  ],
  "upstream": {

@@ -1577,7 +1577,9 @@
    "H391",
    "H392",
    "H393",
-   "H394"
+   "H394",
+   "H395",
+   "H396"
   ],
   "snapshots": [
    "S32",
@@ -1619,6 +1621,7 @@
    "HALAGM12",
    "HALAR02",
    "HALAR03",
+   "HALAR08",
    "HALAR11R",
    "HALAR12",
    "HALAR12R",
@@ -1673,7 +1676,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 79,
+  "independent_sources": 80,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
