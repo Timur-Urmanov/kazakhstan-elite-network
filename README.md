@@ -1,6 +1,6 @@
 # Сеть элиты Казахстана, 1991–2026
 
-[English](README.en.md) · [Релизы](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases) · [Как цитировать](CITATIONS.md) · [Предложить исправление](CONTRIBUTING.md)
+[![CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Timur-Urmanov/kazakhstan-elite-network/actions/workflows/ci.yml) · [English](README.en.md) · [Публичная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) · [Релизы](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases) · [Как цитировать](CITATIONS.md) · [Предложить исправление](CONTRIBUTING.md)
 
 Открытый исследовательский проект о воспроизводстве публично видимой экономической элиты Казахстана, структуре собственности и происхождении капитала. Реестры основаны на открытых источниках, расчёты и ограничения документированы. Независимой экспертной проверки пока не было.
 
@@ -13,13 +13,14 @@
 | Происхождение и движение капитала, 1991–2012 | [Рабочая ветка](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/privatization-archives), бета ещё не опубликована | [Архивы](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/privatization-archives/reports/history/HISTORICAL_ARCHIVES.md) · [Финансирование](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/privatization-archives/reports/history/CAPITAL_FINANCING.md) · [Пробелы источников](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/privatization-archives/reports/history/ARCHIVE_GAPS.md) |
 | Отдельный кейс Тимура Турлова | [turlov-v1.1-beta](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases/tag/turlov-v1.1-beta), предварительная версия | [Рабочая ветка](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/turlov) |
 
-**Важно:** `main` пока содержит код и данные версии [v6.0.0-beta.1](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases/tag/v6.0.0-beta.1); [интерактивная страница](https://timur-urmanov.github.io/kazakhstan-elite-network/) собирается из `main`, а не из тега v7. Для воспроизведения новых результатов скачивайте соответствующий релиз. В файлах замороженного v7 встречается рабочее обозначение 7.0.0-beta.1: при цитировании используйте опубликованный тег v7.0.0 и его SHA.
+**Версии:** `main` интегрирует неизменённые расчёты и данные [v7.0.0](https://github.com/Timur-Urmanov/kazakhstan-elite-network/releases/tag/v7.0.0), обновлённую документацию и навигацию. Pages публикует только результат успешного CI на `main`. В файлах замороженного v7 сохранено внутреннее обозначение 7.0.0-beta.1; при цитировании используйте тег v7.0.0 и SHA. Стабильность сборки не равна независимой научной проверке. V8 и историческое исследование остаются отдельными ветками; на сайте доступны ссылки, но их рабочие данные не включены в сборку.
 
 ## Основные результаты v7
 
 - Из 50 участников списка Forbes Kazakhstan 2013 года в первых 50 строках 2026 года осталось 23; на них приходится примерно 73% капитала этой выборки.
 - Верх рейтинга устойчивее низа: наблюдаемая ежегодная доля выходов — 1,5% для первой пятёрки и 17% для мест 26–50.
 - Исправлена временная утечка v6: при учёте только связей, известных к 2013 году, различие в удержании между группами статистически неубедительно (p = 0,56).
+- По связям, доказанным к 2013 году, сохранилось 19 из 38 групп.
 - Выборка сделок неполна: участникам рейтингов достались 30 из 53 активов с известным получателем; это не оценка всех сделок страны.
 
 ## Что добавляет v8
@@ -43,3 +44,11 @@
 ## Воспроизведение и проверка
 
 Выберите нужный тег и инструкции для него: [REPRODUCE.md](REPRODUCE.md). [Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Известные проблемы](KNOWN_ISSUES.md) · [Как цитировать](CITATIONS.md).
+
+## Отчёты версии 7
+[Краткий](reports/v7/SUMMARY.md) · [технический](reports/v7/TECHNICAL_REPORT.md) · [причинные модели](reports/v7/CAUSAL_MODELS.md) · [происхождение капитала](reports/v7/CAPITAL_ORIGINS.md) · [проверка цен](reports/v7/PRICE_AUDIT.md) · [Freedom, OpenAI и Bilim Group](reports/v7/CASE_FREEDOM_OPENAI.md) · [история ошибок](reports/v7/ERROR_HISTORY.md) · [финальный аудит](reports/v7/AUDIT.md) · [готовность](reports/v7/READINESS.md) · итерации [2](reports/v7/ITERATION_2.md), [3](reports/v7/ITERATION_3.md), [4](reports/v7/ITERATION_4.md)
+
+## Документы
+[Методология](METHODOLOGY.md) · [Ограничения](LIMITATIONS.md) · [Что проверить](KNOWN_ISSUES.md) · [Происхождение версий](PROVENANCE.md) · [Сторонние материалы](THIRD_PARTY.md) · [Что нового](RELEASE_NOTES_V7.md) · [План версии 8](ROADMAP_V8.md) · [Как цитировать](CITATIONS.md)
+
+[Карта связей](https://timur-urmanov.github.io/kazakhstan-elite-network/network.html) · [Динамика](https://timur-urmanov.github.io/kazakhstan-elite-network/v7/index.html) · [Инфографика](https://timur-urmanov.github.io/kazakhstan-elite-network/v7/cards.html) · [Турлов](https://timur-urmanov.github.io/kazakhstan-elite-network/turlov/index.html)

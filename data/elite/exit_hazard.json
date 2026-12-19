@@ -1,0 +1,112 @@
+[
+ {
+  "factor": "место",
+  "level": "топ-5",
+  "person_years": 65,
+  "people": 8,
+  "exits": 1,
+  "annual_exit": 0.0154,
+  "lo": 0.0027,
+  "hi": 0.0821
+ },
+ {
+  "factor": "стаж в списках",
+  "level": "2013 или раньше",
+  "person_years": 428,
+  "people": 50,
+  "exits": 35,
+  "annual_exit": 0.0818,
+  "lo": 0.0594,
+  "hi": 0.1116
+ },
+ {
+  "factor": "период",
+  "level": "2014–2019",
+  "person_years": 300,
+  "people": 76,
+  "exits": 37,
+  "annual_exit": 0.1233,
+  "lo": 0.0908,
+  "hi": 0.1654
+ },
+ {
+  "factor": "все",
+  "level": "все",
+  "person_years": 649,
+  "people": 101,
+  "exits": 67,
+  "annual_exit": 0.1032,
+  "lo": 0.0821,
+  "hi": 0.129
+ },
+ {
+  "factor": "место",
+  "level": "6–10",
+  "person_years": 65,
+  "people": 20,
+  "exits": 4,
+  "annual_exit": 0.0615,
+  "lo": 0.0242,
+  "hi": 0.1478
+ },
+ {
+  "factor": "место",
+  "level": "11–25",
+  "person_years": 195,
+  "people": 41,
+  "exits": 7,
+  "annual_exit": 0.0359,
+  "lo": 0.0175,
+  "hi": 0.0722
+ },
+ {
+  "factor": "место",
+  "level": "26–50",
+  "person_years": 324,
+  "people": 78,
+  "exits": 55,
+  "annual_exit": 0.1698,
+  "lo": 0.1328,
+  "hi": 0.2144
+ },
+ {
+  "factor": "стаж в списках",
+  "level": "1–2 года",
+  "person_years": 88,
+  "people": 51,
+  "exits": 17,
+  "annual_exit": 0.1932,
+  "lo": 0.1243,
+  "hi": 0.2878
+ },
+ {
+  "factor": "стаж в списках",
+  "level": "3 года и больше",
+  "person_years": 133,
+  "people": 27,
+  "exits": 15,
+  "annual_exit": 0.1128,
+  "lo": 0.0695,
+  "hi": 0.1778
+ },
+ {
+  "factor": "период",
+  "level": "2020–2021",
+  "person_years": 99,
+  "people": 54,
+  "exits": 8,
+  "annual_exit": 0.0808,
+  "lo": 0.0415,
+  "hi": 0.1514
+ },
+ {
+  "factor": "период",
+  "level": "2022–2026",
+  "person_years": 250,
+  "people": 67,
+  "exits": 22,
+  "annual_exit": 0.088,
+  "lo": 0.0588,
+  "hi": 0.1296
+ }
+]

@@ -361,6 +361,7 @@ mobility_data_needs,status,str,8,8,"подтверждённый факт, сл�
 mobility_data_needs,comment,str,8,8,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,name,str,49,49,"Имя, как в реестре"
 newcomer_features,first_listed,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
+newcomer_features,first_listed_in_four_lists,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,usd_m,float,49,49,"Состояние, $ млн"
 newcomer_features,rank_2026,int,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,in_top50_2026,bool,49,49,Входит в первые 50 строк 2026 года
@@ -374,7 +375,7 @@ newcomer_features,tie_before_detail,str,17,49,"Служебный или рас�
 newcomer_features,tie_at_capital_formation,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,capital_before_tie,str,1,49,"Не пусто, если крупный капитал подтверждён до первой связи с прежним списком"
 newcomer_features,tie_after,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
-newcomer_features,tie_after_detail,str,3,49,"Служебный или расчётный показатель, см. код и отчёт"
+newcomer_features,tie_after_detail,str,5,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,kin_in_list_2013,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,inherited,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
 newcomer_features,relocated,str,49,49,"Служебный или расчётный показатель, см. код и отчёт"
@@ -450,11 +451,11 @@ publisher_dropout,links_only_here,int,36,36,"Служебный или расч�
 publisher_dropout,documented,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 publisher_dropout,possible,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
 publisher_dropout,cumulative,float,36,36,"Служебный или расчётный показатель, см. код и отчёт"
-renewal,depth,int,13,13,"Глубина списка, одинаковая для обоих лет"
-renewal,status,str,13,13,"подтверждённый факт, слабое свидетельство или модель: совпадение"
-renewal,people,int,13,13,Число участников
-renewal,capital_share,float,13,13,Доля в $61 833 млн
-renewal,names,list,13,13,"Служебный или расчётный показатель, см. код и отчёт"
+renewal,depth,int,14,14,"Глубина списка, одинаковая для обоих лет"
+renewal,status,str,14,14,"подтверждённый факт, слабое свидетельство или модель: совпадение"
+renewal,people,int,14,14,Число участников
+renewal,capital_share,float,14,14,Доля в $61 833 млн
+renewal,names,list,14,14,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,sizes,dict,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,overlaps,list,1,1,"Служебный или расчётный показатель, см. код и отчёт"
 resource_overlap,all_four,list,0,1,"Служебный или расчётный показатель, см. код и отчёт"

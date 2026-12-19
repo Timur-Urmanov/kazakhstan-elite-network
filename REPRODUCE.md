@@ -34,13 +34,13 @@ python3 code/tools/audit_release.py
 
 Историческая ветка ещё развивается: для неё фиксируйте SHA, смотрите [CI](https://github.com/Timur-Urmanov/kazakhstan-elite-network/blob/research/privatization-archives/.github/workflows/ci.yml). Не выдавайте рабочую ветку за релиз.
 
-## Воспроизведение v6 (main)
+## Воспроизведение исторической v6
 
 Нужны Python 3.13, Node.js 22 и gcc. Сеть нужна только для установки библиотек.
 
 ```bash
-git clone https://github.com/Timur-Urmanov/kazakhstan-elite-network
-cd kazakhstan-elite-network
+git clone --branch v6.0.0-beta.1 https://github.com/Timur-Urmanov/kazakhstan-elite-network.git elite-v6
+cd elite-v6
 pip install -r requirements.txt
 python3 code/elite/src/layout.py   # координаты карты
 python3 code/elite/src/build.py    # таблицы в data/elite, около 3 минут
@@ -64,7 +64,18 @@ python3 -m pytest tests
 
 ## Ветка о Тимуре Турлове
 ```bash
-git checkout research/turlov
+git checkout turlov-v1.1-beta
 python3 code/turlov/src/build.py && python3 code/turlov/src/page.py && python3 code/turlov/src/docs.py
 python3 -m pytest code/turlov/tests
 ```
+
+## Пересборка main и сайта
+
+Нужны Python 3.13, Node.js 22 и gcc. Используйте команды v7 выше в клоне `main`. Порядок этапов: `layout` → `build` → `stage7` → `stage8` → `stage9` → `stage10` → `page` → `docs` → `docs7` → `docs8` → `docs9` → `docs10`. Координаты карты могут отличаться на другой архитектуре; расчёты от них не зависят.
+
+```bash
+git fetch --depth 1 origin refs/tags/turlov-v1.1-beta
+python3 code/tools/assemble_site.py _site FETCH_HEAD
+```
+
+Сайт собирается в `_site`: главная страница, карта, динамика, инфографика и зафиксированный кейс Турлова. CI проверяет ссылки и загружает ровно этот артефакт; деплой выполняется только после успеха всей сборки `main`. V8 и исторические материалы доступны отдельными ссылками.

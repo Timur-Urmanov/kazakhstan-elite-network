@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-03",
+  "asset": "Алтыналмас",
+  "stake": "100%",
+  "seller": "Джуманбаев и Gouden Reserves",
+  "buyer": "Муталип",
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "date": "2026-03",
+  "asset": "Turkish Bank",
+  "stake": "99,32%",
+  "seller": "Özyol Holding и National Bank of Kuwait",
+  "buyer": "Турлов",
+  "source_ids": [
+   "P26"
+  ]
+ }
+]

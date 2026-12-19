@@ -1,0 +1,164 @@
+[
+ {
+  "prices": "точные цены",
+  "recipient": "участник рейтингов",
+  "deals": 30,
+  "share_by_count": 0.566,
+  "priced": 7,
+  "usd_m": 3180.6,
+  "share_by_value": 0.5088
+ },
+ {
+  "prices": "точные цены",
+  "recipient": "государство",
+  "deals": 9,
+  "share_by_count": 0.1698,
+  "priced": 0,
+  "usd_m": 0,
+  "share_by_value": 0.0
+ },
+ {
+  "prices": "точные цены",
+  "recipient": "иностранная компания",
+  "deals": 7,
+  "share_by_count": 0.1321,
+  "priced": 2,
+  "usd_m": 2260.8,
+  "share_by_value": 0.3617
+ },
+ {
+  "prices": "точные цены",
+  "recipient": "другой частный владелец",
+  "deals": 5,
+  "share_by_count": 0.0943,
+  "priced": 0,
+  "usd_m": 0,
+  "share_by_value": 0.0
+ },
+ {
+  "prices": "точные цены",
+  "recipient": "публичный рынок",
+  "deals": 2,
+  "share_by_count": 0.0377,
+  "priced": 2,
+  "usd_m": 809.8,
+  "share_by_value": 0.1295
+ },
+ {
+  "prices": "точные цены",
+  "recipient": "получатель не установлен",
+  "deals": 12,
+  "share_by_count": null,
+  "priced": 2,
+  "usd_m": 24.4,
+  "share_by_value": null
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "участник рейтингов",
+  "deals": 30,
+  "share_by_count": 0.566,
+  "priced": 8,
+  "usd_m": 3259.6,
+  "share_by_value": 0.5149
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "государство",
+  "deals": 9,
+  "share_by_count": 0.1698,
+  "priced": 0,
+  "usd_m": 0,
+  "share_by_value": 0.0
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "иностранная компания",
+  "deals": 7,
+  "share_by_count": 0.1321,
+  "priced": 2,
+  "usd_m": 2260.8,
+  "share_by_value": 0.3571
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "другой частный владелец",
+  "deals": 5,
+  "share_by_count": 0.0943,
+  "priced": 0,
+  "usd_m": 0,
+  "share_by_value": 0.0
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "публичный рынок",
+  "deals": 2,
+  "share_by_count": 0.0377,
+  "priced": 2,
+  "usd_m": 809.8,
+  "share_by_value": 0.1279
+ },
+ {
+  "prices": "точные цены и нижние границы",
+  "recipient": "получатель не установлен",
+  "deals": 12,
+  "share_by_count": null,
+  "priced": 3,
+  "usd_m": 57.4,
+  "share_by_value": null
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "участник рейтингов",
+  "deals": 30,
+  "share_by_count": 0.566,
+  "priced": 10,
+  "usd_m": 3732.4,
+  "share_by_value": 0.3443
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "государство",
+  "deals": 9,
+  "share_by_count": 0.1698,
+  "priced": 2,
+  "usd_m": 2837.8,
+  "share_by_value": 0.2618
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "иностранная компания",
+  "deals": 7,
+  "share_by_count": 0.1321,
+  "priced": 3,
+  "usd_m": 3460.8,
+  "share_by_value": 0.3192
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "другой частный владелец",
+  "deals": 5,
+  "share_by_count": 0.0943,
+  "priced": 0,
+  "usd_m": 0,
+  "share_by_value": 0.0
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "публичный рынок",
+  "deals": 2,
+  "share_by_count": 0.0377,
+  "priced": 2,
+  "usd_m": 809.8,
+  "share_by_value": 0.0747
+ },
+ {
+  "prices": "все, включая оценки",
+  "recipient": "получатель не установлен",
+  "deals": 12,
+  "share_by_count": null,
+  "priced": 3,
+  "usd_m": 57.4,
+  "share_by_value": null
+ }
+]

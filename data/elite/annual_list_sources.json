@@ -1,0 +1,107 @@
+[
+ {
+  "year": 2012,
+  "source_id": "F12W",
+  "status": "прочитан, обрабатывается локально; опубликованы только производные показатели",
+  "url": "https://www.lada.kz/another_news/3198-top-50-bogateyshih-lyudey-kazahstana.html",
+  "rows": 0
+ },
+ {
+  "year": 2013,
+  "source_id": "F13",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2013",
+  "rows": 50
+ },
+ {
+  "year": 2014,
+  "source_id": "F14R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2014",
+  "rows": 50
+ },
+ {
+  "year": 2015,
+  "source_id": "F15A",
+  "status": "полный, из текста статьи",
+  "url": "https://forbes.kz/leader/50_bogateyshih_biznesmenov_kazahstana_-_2015/",
+  "rows": 50
+ },
+ {
+  "year": 2016,
+  "source_id": "F16R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2016",
+  "rows": 50
+ },
+ {
+  "year": 2017,
+  "source_id": "F17R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2017",
+  "rows": 50
+ },
+ {
+  "year": 2018,
+  "source_id": "F18A",
+  "status": "полный, из текста статьи",
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_2018",
+  "rows": 50
+ },
+ {
+  "year": 2019,
+  "source_id": "F19A",
+  "status": "полный, из текста статьи",
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_-_2019/amp",
+  "rows": 49
+ },
+ {
+  "year": 2020,
+  "source_id": "F20",
+  "status": "полный",
+  "url": "",
+  "rows": 50
+ },
+ {
+  "year": 2021,
+  "source_id": "F21",
+  "status": "полный",
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_-_2021",
+  "rows": 50
+ },
+ {
+  "year": 2022,
+  "source_id": "F22R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2022",
+  "rows": 50
+ },
+ {
+  "year": 2023,
+  "source_id": "F23R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2023",
+  "rows": 50
+ },
+ {
+  "year": 2024,
+  "source_id": "F24R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/75_bogateyshih_biznesmenov_kazahstana_-_2024",
+  "rows": 75
+ },
+ {
+  "year": 2025,
+  "source_id": "F25R",
+  "status": "полный",
+  "url": "https://forbes.kz/ranking/75-bogateyshih-biznesmenov-kazahstana-2025-401358",
+  "rows": 75
+ },
+ {
+  "year": 2026,
+  "source_id": "F26",
+  "status": "полный",
+  "url": "https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a",
+  "rows": 75
+ }
+]

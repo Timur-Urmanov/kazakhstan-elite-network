@@ -1,0 +1,1454 @@
+[
+ {
+  "table": "annual_panel",
+  "meaning": "Все строки рейтингов 2013–2026",
+  "rows": 775,
+  "fields": [
+   "name",
+   "position",
+   "printed_name",
+   "source_id",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "annual_list_sources",
+  "meaning": "Откуда взят каждый список",
+  "rows": 15,
+  "fields": [
+   "rows",
+   "source_id",
+   "status",
+   "url",
+   "year"
+  ]
+ },
+ {
+  "table": "trajectories",
+  "meaning": "Год, место и оценка по каждой строке",
+  "rows": 126,
+  "fields": [
+   "in_2012",
+   "name",
+   "points"
+  ]
+ },
+ {
+  "table": "presence",
+  "meaning": "Первое и последнее появление, перерывы, возвраты: строка, семья, группа",
+  "rows": 341,
+  "fields": [
+   "best_position",
+   "first_confirmed",
+   "first_confirmed_note",
+   "first_usd_m",
+   "gaps",
+   "group",
+   "in_2012",
+   "in_2026",
+   "last_confirmed",
+   "last_usd_m",
+   "name",
+   "peak_usd_m",
+   "re_entries",
+   "spells",
+   "unit",
+   "years_in_top50",
+   "years_listed"
+  ]
+ },
+ {
+  "table": "transitions",
+  "meaning": "Переходы между частями списка за год",
+  "rows": 404,
+  "fields": [
+   "count",
+   "from_state",
+   "period",
+   "share",
+   "to_state",
+   "unit"
+  ]
+ },
+ {
+  "table": "yearly_stability",
+  "meaning": "Кто остался через год, по глубине списка",
+  "rows": 156,
+  "fields": [
+   "capital_weighted",
+   "depth",
+   "end",
+   "size",
+   "start",
+   "stayed",
+   "stayed_share",
+   "unit"
+  ]
+ },
+ {
+  "table": "retention",
+  "meaning": "Доля первых 50 через k лет, возвраты засчитаны",
+  "rows": 315,
+  "fields": [
+   "after_years",
+   "cohort",
+   "present",
+   "share",
+   "size",
+   "unit",
+   "year"
+  ]
+ },
+ {
+  "table": "survival",
+  "meaning": "Кривые Каплана — Мейера и лог-ранг",
+  "rows": 3,
+  "fields": [
+   "curves",
+   "link_tests",
+   "note"
+  ]
+ },
+ {
+  "table": "exit_hazard",
+  "meaning": "Годовой риск выхода из первых 50",
+  "rows": 11,
+  "fields": [
+   "annual_exit",
+   "exits",
+   "factor",
+   "hi",
+   "level",
+   "lo",
+   "people",
+   "person_years"
+  ]
+ },
+ {
+  "table": "people_vs_groups",
+  "meaning": "Строки, семьи и группы списка 2013 года по годам",
+  "rows": 42,
+  "fields": [
+   "capital_share",
+   "present",
+   "present_share",
+   "top5_share",
+   "unit",
+   "units_2013",
+   "year"
+  ]
+ },
+ {
+  "table": "former_participants",
+  "meaning": "Кого нет в списке 2026 года и что известно о причине",
+  "rows": 51,
+  "fields": [
+   "capital_after_exit",
+   "distance_to_threshold",
+   "first_confirmed",
+   "group",
+   "group_usd_m_2026",
+   "last_confirmed",
+   "last_position",
+   "last_usd_m",
+   "name",
+   "peak_usd_m",
+   "reason",
+   "reason_detail",
+   "reason_source",
+   "reason_status",
+   "recorded_links",
+   "sales_near_exit",
+   "threshold_next_year",
+   "years_listed"
+  ]
+ },
+ {
+  "table": "former_summary",
+  "meaning": "Итоги по бывшим участникам",
+  "rows": 5,
+  "fields": [
+   "by_capital",
+   "by_reason",
+   "people",
+   "unknown_reason_near_threshold",
+   "unknown_reason_with_recorded_sale"
+  ]
+ },
+ {
+  "table": "order_of_events",
+  "meaning": "Что раньше: список или первая найденная связь",
+  "rows": 76,
+  "fields": [
+   "capital_level",
+   "first_listed",
+   "first_tie",
+   "first_tie_dated",
+   "first_tie_year",
+   "first_usd_m",
+   "in_2026",
+   "initial_capital",
+   "name",
+   "order",
+   "recorded_links",
+   "usd_m_2026"
+  ]
+ },
+ {
+  "table": "asset_moves",
+  "meaning": "Переходы собственности по периодам и видам",
+  "rows": 38,
+  "fields": [
+   "asset",
+   "buyer",
+   "date",
+   "financing",
+   "move",
+   "period",
+   "price",
+   "seller",
+   "source_ids",
+   "stake",
+   "state_involved",
+   "ultimate_beneficiary_confirmed"
+  ]
+ },
+ {
+  "table": "capital_registry",
+  "meaning": "Что известно о происхождении капитала; пусто — не найдено",
+  "rows": 127,
+  "fields": [
+   "fields_found",
+   "fields_total",
+   "first_business",
+   "first_confirmed",
+   "first_major_asset",
+   "inheritance",
+   "initial_capital",
+   "loans_and_guarantees",
+   "name",
+   "partners",
+   "privatisation",
+   "source_ids",
+   "source_level",
+   "soviet_career",
+   "state_aid",
+   "state_contracts"
+  ]
+ },
+ {
+  "table": "education_registry",
+  "meaning": "Восемь видов учебных и служебных связей",
+  "rows": 154,
+  "fields": [
+   "a",
+   "b",
+   "basis",
+   "institution",
+   "kind",
+   "note",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "education_order",
+  "meaning": "Учёба и первое общее дело",
+  "rows": 5,
+  "fields": [
+   "a",
+   "asset",
+   "b",
+   "cohort",
+   "community",
+   "first_joint_business",
+   "graduated",
+   "institution",
+   "order"
+  ]
+ },
+ {
+  "table": "admin_denominators",
+  "meaning": "Все занимавшие пост и найденные у них бизнес-роли",
+  "rows": 4,
+  "fields": [
+   "bank_names",
+   "bank_role_any_time",
+   "business_after",
+   "business_after_names",
+   "business_before",
+   "business_before_names",
+   "business_not_checked",
+   "cohort",
+   "ever_in_forbes",
+   "forbes_names",
+   "people"
+  ]
+ },
+ {
+  "table": "distance_to_power",
+  "meaning": "Кратчайшие пути до чиновников",
+  "rows": 36,
+  "fields": [
+   "1 шаг",
+   "2 шага",
+   "3–4 шага",
+   "5 и больше",
+   "layers",
+   "mode",
+   "officials",
+   "officials_in_registry",
+   "year",
+   "нет пути",
+   "сам"
+  ]
+ },
+ {
+  "table": "identifiability",
+  "meaning": "Что можно и чего нельзя оценить",
+  "rows": 9,
+  "fields": [
+   "needed",
+   "parameter",
+   "status",
+   "why"
+  ]
+ },
+ {
+  "table": "tie_timing_2013",
+  "meaning": "Связи участников 2013 года: до рейтинга, после или неизвестно",
+  "rows": 134,
+  "fields": [
+   "edge_id",
+   "first_published",
+   "found_later",
+   "layer",
+   "source",
+   "source_ids",
+   "start",
+   "start_basis",
+   "target",
+   "timing_2013"
+  ]
+ },
+ {
+  "table": "political_timing",
+  "meaning": "Связь с властью и удержание, пять вариантов",
+  "rows": 25,
+  "fields": [
+   "definition",
+   "linked_2013",
+   "linked_names",
+   "linked_share",
+   "linked_stayed",
+   "mean_years_linked",
+   "mean_years_unlinked",
+   "p_holm",
+   "p_holm_all_variants",
+   "p_two_sided",
+   "q_bh",
+   "q_bh_all_variants",
+   "unlinked_2013",
+   "unlinked_share",
+   "unlinked_stayed",
+   "variant"
+  ]
+ },
+ {
+  "table": "political_bounds",
+  "meaning": "Границы p при недоказанных датах",
+  "rows": 5,
+  "fields": [
+   "assignments",
+   "certain",
+   "definition",
+   "p_max",
+   "p_min",
+   "uncertain",
+   "uncertain_names"
+  ]
+ },
+ {
+  "table": "derived_2012",
+  "meaning": "Производные показатели списка 2012 года; строки не публикуются",
+  "rows": 12,
+  "fields": [
+   "billionaires",
+   "concentration",
+   "listed_and_never_again",
+   "listed_and_present_later",
+   "retention",
+   "rows",
+   "sector_2026",
+   "sha256_of_normalised_rows",
+   "size_model_2026",
+   "survival",
+   "total_usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "listed_2012",
+  "meaning": "Кто из панели был и в 2012 году",
+  "rows": 5,
+  "fields": [
+   "earlier_than_panel",
+   "entered_2013",
+   "in_2012_not_2013",
+   "note",
+   "of_2013_in_2012"
+  ]
+ },
+ {
+  "table": "concentration_by_year",
+  "meaning": "Доли, HHI, Джини в первых 50 по годам",
+  "rows": 42,
+  "fields": [
+   "effective_number",
+   "gini",
+   "hhi",
+   "median_usd_m",
+   "threshold_usd_m",
+   "top1",
+   "top10",
+   "top5",
+   "total_usd_m",
+   "unit",
+   "units",
+   "year"
+  ]
+ },
+ {
+  "table": "turnover_by_year",
+  "meaning": "Входы, выходы, возвраты и сдвиг долей",
+  "rows": 39,
+  "fields": [
+   "end",
+   "entries",
+   "exits",
+   "first_entries",
+   "rank_correlation",
+   "returns",
+   "share_moved",
+   "start",
+   "turnover",
+   "unit"
+  ]
+ },
+ {
+  "table": "group_stability",
+  "meaning": "Доли групп 2013 года по годам",
+  "rows": 36,
+  "fields": [
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "change",
+   "group",
+   "years"
+  ]
+ },
+ {
+  "table": "exit_models",
+  "meaning": "Логистические модели выхода",
+  "rows": 8,
+  "fields": [
+   "auc",
+   "clusters",
+   "events",
+   "log_likelihood",
+   "mcfadden_r2",
+   "model",
+   "n",
+   "terms"
+  ]
+ },
+ {
+  "table": "exit_by_size",
+  "meaning": "Сколько выходов объяснил бы один размер",
+  "rows": 4,
+  "fields": [
+   "band",
+   "expected_by_size",
+   "expected_rate",
+   "observed",
+   "observed_rate",
+   "person_years"
+  ]
+ },
+ {
+  "table": "comparison",
+  "meaning": "Сравнение с Россией, Украиной и другими странами",
+  "rows": 6,
+  "fields": [
+   "fisher_p",
+   "kazakhstan_year_2021",
+   "privatisation",
+   "rows",
+   "treisman_table3",
+   "ukraine"
+  ]
+ },
+ {
+  "table": "akims",
+  "meaning": "Акимы четырёх областей с 1992 года",
+  "rows": 45,
+  "fields": [
+   "days",
+   "end",
+   "person",
+   "region",
+   "source_ids",
+   "start"
+  ]
+ },
+ {
+  "table": "akims_summary",
+  "meaning": "Итоги по акимам",
+  "rows": 9,
+  "fields": [
+   "forbes_possible",
+   "later_high_post",
+   "median_days",
+   "note",
+   "people",
+   "people_list",
+   "several_terms",
+   "terms",
+   "two_regions"
+  ]
+ },
+ {
+  "table": "capital_first_money",
+  "meaning": "Первый бизнес и первые деньги",
+  "rows": 27,
+  "fields": [
+   "added",
+   "before_business",
+   "first_business",
+   "first_money",
+   "first_year",
+   "kind",
+   "level",
+   "loan",
+   "name",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "capital_first_money_summary",
+  "meaning": "Итоги по первым деньгам",
+  "rows": 9,
+  "fields": [
+   "any_information",
+   "first_money_before_iteration",
+   "first_money_described",
+   "kinds",
+   "loans_mentioned",
+   "note",
+   "own_words",
+   "panel_names",
+   "primary_documents"
+  ]
+ },
+ {
+  "table": "former_assets",
+  "meaning": "Судьба активов бывших участников",
+  "rows": 18,
+  "fields": [
+   "asset",
+   "buyer_in_lists",
+   "date",
+   "event",
+   "explains_exit",
+   "name",
+   "source_ids",
+   "to"
+  ]
+ },
+ {
+  "table": "former_assets_summary",
+  "meaning": "Итоги и вероятные объяснения выхода",
+  "rows": 6,
+  "fields": [
+   "assets",
+   "explained",
+   "note",
+   "people",
+   "to_list_members",
+   "with_known_recipient"
+  ]
+ },
+ {
+  "table": "education_additions",
+  "meaning": "Новые сведения об учёбе",
+  "rows": 7,
+  "fields": [
+   "institution",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "global_forbes_fragments",
+  "meaning": "Отдельные оценки мирового Forbes до 2012 года",
+  "rows": 7,
+  "fields": [
+   "name",
+   "source_ids",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "sources_v7",
+  "meaning": "Источники второй итерации",
+  "rows": 37,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "forbes_manifest",
+  "meaning": "Ссылки и контрольные суммы исходных рейтингов",
+  "rows": 15,
+  "fields": [
+   "rows",
+   "rows_published",
+   "sha256",
+   "total_usd_m",
+   "url",
+   "year"
+  ]
+ },
+ {
+  "table": "origin_registry",
+  "meaning": "Происхождение капитала каждого из 127 имён: что известно о начале, чего нет",
+  "rows": 127,
+  "fields": [
+   "before_business",
+   "degree",
+   "first_business",
+   "first_listed",
+   "first_major_asset",
+   "first_money",
+   "inheritance",
+   "kind",
+   "last_listed",
+   "loan",
+   "missing",
+   "name",
+   "new_this_iteration",
+   "peak_usd_m",
+   "primary_document",
+   "source_ids",
+   "source_level",
+   "start_year",
+   "state_resource"
+  ]
+ },
+ {
+  "table": "origin_summary",
+  "meaning": "Полнота сведений о начале капитала",
+  "rows": 12,
+  "fields": [
+   "by_degree",
+   "capital_2026_nothing",
+   "capital_2026_with_first_money",
+   "kinds",
+   "largest_without_start",
+   "median_peak_described",
+   "median_peak_other",
+   "names",
+   "note",
+   "primary_documents",
+   "size_difference_p",
+   "with_state_resource"
+  ]
+ },
+ {
+  "table": "asset_deals",
+  "meaning": "Все найденные сделки с активами участников, одна строка — одна сделка",
+  "rows": 95,
+  "fields": [
+   "any_seller_left",
+   "asset",
+   "buyer_listed_before",
+   "buyers",
+   "buyers_listed",
+   "date",
+   "id",
+   "in_forbes_reviews",
+   "move",
+   "note",
+   "price",
+   "recipient",
+   "route",
+   "seller_group_left",
+   "sellers",
+   "sellers_listed",
+   "source_ids",
+   "stake",
+   "year"
+  ]
+ },
+ {
+  "table": "recipient_shares",
+  "meaning": "Кому достались активы: доли, интервалы и границы при неизвестных получателях",
+  "rows": 7,
+  "fields": [
+   "bound_high",
+   "bound_low",
+   "buyer_already_listed",
+   "buyer_entered_later",
+   "by_recipient",
+   "cluster_hi",
+   "cluster_lo",
+   "deals",
+   "hi",
+   "known",
+   "lo",
+   "sample",
+   "sellers",
+   "share",
+   "share_per_seller",
+   "to_listed",
+   "unknown"
+  ]
+ },
+ {
+  "table": "recipient_detection",
+  "meaning": "Как меняется доля, если сделки внутри рейтинга замечают чаще",
+  "rows": 21,
+  "fields": [
+   "assumption",
+   "corrected_share",
+   "other",
+   "ratio",
+   "sample",
+   "to_listed"
+  ]
+ },
+ {
+  "table": "recipient_replication",
+  "meaning": "Проверка первого вывода «7 из 10»",
+  "rows": 6,
+  "fields": [
+   "buyer_itself_left_later",
+   "expanded",
+   "first_claim",
+   "independent_after_cleaning",
+   "inside_family",
+   "same_bank_counted_twice"
+  ]
+ },
+ {
+  "table": "ownership_periods",
+  "meaning": "Виды перехода собственности по периодам",
+  "rows": 5,
+  "fields": [
+   "deals",
+   "listed_to_state",
+   "moves",
+   "per_year",
+   "period",
+   "state_to_listed",
+   "years"
+  ]
+ },
+ {
+  "table": "ownership_tests",
+  "meaning": "Переходы к государству до и после 2022 года, доля семьи первого президента, выходы по периодам",
+  "rows": 6,
+  "fields": [
+   "exit_by_period",
+   "family_share",
+   "fisher_p",
+   "note",
+   "to_state_after_2022",
+   "to_state_before_2022"
+  ]
+ },
+ {
+  "table": "deals_not_closed",
+  "meaning": "Объявленные, но не завершённые сделки",
+  "rows": 2,
+  "fields": [
+   "asset",
+   "buyer",
+   "date",
+   "seller",
+   "source_ids",
+   "stake"
+  ]
+ },
+ {
+  "table": "privatisation",
+  "meaning": "Приватизированные объекты: первый получатель, цена, следующие владельцы",
+  "rows": 20,
+  "fields": [
+   "disagreement",
+   "first_kind",
+   "first_recipient",
+   "first_year",
+   "later_owners",
+   "listed_in_chain",
+   "method",
+   "object",
+   "owner_now",
+   "owner_now_kind",
+   "price",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "privatisation_summary",
+  "meaning": "Итоги по приватизации",
+  "rows": 9,
+  "fields": [
+   "first_foreign_now_listed",
+   "first_recipient",
+   "first_recipient_was_listed_later",
+   "note",
+   "objects",
+   "of_1990s",
+   "owner_now",
+   "price_known",
+   "returned_to_state"
+  ]
+ },
+ {
+  "table": "office_verification",
+  "meaning": "Чем подтверждена каждая запись о должности",
+  "rows": 284,
+  "fields": [
+   "confirmed_part",
+   "document",
+   "end",
+   "office",
+   "organisation",
+   "person",
+   "source_ids",
+   "start",
+   "status"
+  ]
+ },
+ {
+  "table": "office_documents",
+  "meaning": "Указы и официальные сообщения, найденные для сверки",
+  "rows": 12,
+  "fields": [
+   "basis",
+   "date",
+   "event",
+   "office",
+   "person",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "office_verification_summary",
+  "meaning": "Итоги сверки должностей",
+  "rows": 5,
+  "fields": [
+   "by_status",
+   "conflicts",
+   "documents_read",
+   "note",
+   "records"
+  ]
+ },
+ {
+  "table": "work_ties",
+  "meaning": "Пары, работавшие в одной организации",
+  "rows": 24,
+  "fields": [
+   "a",
+   "a_role",
+   "a_when",
+   "b",
+   "b_role",
+   "b_when",
+   "kin",
+   "later_joint_business",
+   "organisation",
+   "overlap",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "education_additions_3",
+  "meaning": "Учёба: добавлено в третьей итерации",
+  "rows": 1,
+  "fields": [
+   "institution",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date",
+  "meaning": "Экономические группы по связям, доказанным к апрелю каждого года",
+  "rows": 101,
+  "fields": [
+   "bonds",
+   "key",
+   "members",
+   "share",
+   "size",
+   "usd_m",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date_events",
+  "meaning": "Появление, слияние и распад групп",
+  "rows": 37,
+  "fields": [
+   "kind",
+   "members",
+   "was",
+   "year"
+  ]
+ },
+ {
+  "table": "groups_by_date_comparison",
+  "meaning": "Сколько групп 2013 года осталось при разных определениях",
+  "rows": 4,
+  "fields": [
+   "capital_2026",
+   "definition",
+   "groups_2013",
+   "note",
+   "remained",
+   "share"
+  ]
+ },
+ {
+  "table": "groups_by_date_pairs",
+  "meaning": "Расхождение групп по датам и групп, собранных вручную",
+  "rows": 14,
+  "fields": [
+   "common",
+   "only_by_date",
+   "only_manual",
+   "pairs_by_date",
+   "pairs_manual",
+   "year"
+  ]
+ },
+ {
+  "table": "causal_models",
+  "meaning": "Семь причинных моделей",
+  "rows": 7,
+  "fields": [
+   "arrows",
+   "id",
+   "meaning",
+   "name",
+   "prediction"
+  ]
+ },
+ {
+  "table": "causal_testability",
+  "meaning": "Что можно и что нельзя проверить",
+  "rows": 10,
+  "fields": [
+   "answer",
+   "data",
+   "needed",
+   "question",
+   "status"
+  ]
+ },
+ {
+  "table": "causal_mediation",
+  "meaning": "Размер как посредник: полный, прямой и косвенный эффект",
+  "rows": 7,
+  "fields": [
+   "estimate",
+   "hi",
+   "lo",
+   "quantity"
+  ]
+ },
+ {
+  "table": "causal_mediation_no_interaction",
+  "meaning": "То же без взаимодействия связи и размера",
+  "rows": 7,
+  "fields": [
+   "estimate",
+   "hi",
+   "lo",
+   "quantity"
+  ]
+ },
+ {
+  "table": "causal_lagged",
+  "meaning": "Что идёт раньше: связь или размер",
+  "rows": 3,
+  "fields": [
+   "clusters",
+   "events",
+   "model",
+   "n",
+   "terms"
+  ]
+ },
+ {
+  "table": "causal_link_changes",
+  "meaning": "Десять случаев появления связи в панели",
+  "rows": 10,
+  "fields": [
+   "after",
+   "after_3",
+   "before",
+   "before_2",
+   "kind",
+   "name",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "causal_placebo",
+  "meaning": "Проверка будущей связью",
+  "rows": 5,
+  "fields": [
+   "fisher_p",
+   "future_linked",
+   "never_linked",
+   "note",
+   "people_future"
+  ]
+ },
+ {
+  "table": "causal_confounding",
+  "meaning": "Какой силы нужна скрытая причина",
+  "rows": 2,
+  "fields": [
+   "ci_high",
+   "e_value",
+   "e_value_ci",
+   "model",
+   "note",
+   "odds_ratio"
+  ]
+ },
+ {
+  "table": "causal_selection_simulation",
+  "meaning": "Учебная имитация отбора в список",
+  "rows": 3,
+  "fields": [
+   "ability_gap_inside_list",
+   "link_effect_on_entry",
+   "median_risk_ratio_exit",
+   "simulated"
+  ]
+ },
+ {
+  "table": "sources_v7_3",
+  "meaning": "Источники третьей итерации",
+  "rows": 30,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "not_read",
+  "meaning": "Что найти не удалось",
+  "rows": 5,
+  "fields": [
+   "source",
+   "why"
+  ]
+ },
+ {
+  "table": "deal_details",
+  "meaning": "Сделки: цена, доля, контроль, форма, владельцы до и после, деньги",
+  "rows": 96,
+  "fields": [
+   "asset",
+   "buyer_era",
+   "buyer_status",
+   "buyers",
+   "buyers_listed",
+   "channel",
+   "closing",
+   "control_transferred",
+   "correction",
+   "currency",
+   "date",
+   "document_level",
+   "financing",
+   "form",
+   "form_documented",
+   "fx_basis",
+   "id",
+   "implied_100_usd_m",
+   "owner_after",
+   "owner_before",
+   "previous_date",
+   "price_check",
+   "price_covers_pct",
+   "price_kind",
+   "price_note",
+   "price_original",
+   "price_scope",
+   "price_usd_m",
+   "recipient",
+   "seller_era",
+   "sellers",
+   "sellers_listed",
+   "source_ids",
+   "stake_pct",
+   "stake_text",
+   "stake_value_kzt_bn",
+   "stake_value_note",
+   "year"
+  ]
+ },
+ {
+  "table": "value_flows",
+  "meaning": "Кому достались активы: по числу сделок и по цене",
+  "rows": 18,
+  "fields": [
+   "deals",
+   "priced",
+   "prices",
+   "recipient",
+   "share_by_count",
+   "share_by_value",
+   "usd_m"
+  ]
+ },
+ {
+  "table": "value_sensitivity",
+  "meaning": "Устойчивость доли по цене к одной сделке",
+  "rows": 2,
+  "fields": [
+   "boot_hi",
+   "boot_lo",
+   "deals",
+   "highest_without_one",
+   "lowest_without_one",
+   "prices",
+   "share_to_listed",
+   "top3",
+   "top3_share",
+   "total_usd_m",
+   "without_highest",
+   "without_lowest"
+  ]
+ },
+ {
+  "table": "deal_channels",
+  "meaning": "Сделки между прежней элитой, новичками, государством и другими",
+  "rows": 17,
+  "fields": [
+   "channel",
+   "control_moved",
+   "deals",
+   "usd_m",
+   "with_price"
+  ]
+ },
+ {
+  "table": "buyer_status_at_deal",
+  "meaning": "Был ли покупатель в рейтинге на дату сделки",
+  "rows": 4,
+  "fields": [
+   "buyers",
+   "status"
+  ]
+ },
+ {
+  "table": "coverage",
+  "meaning": "Доля известных сведений по числу наблюдений и по капиталу",
+  "rows": 31,
+  "fields": [
+   "by_capital",
+   "by_count",
+   "field",
+   "known",
+   "table",
+   "total"
+  ]
+ },
+ {
+  "table": "privatisation_events",
+  "meaning": "Приватизация по событиям: управление, продажа, пакет, контроль",
+  "rows": 46,
+  "fields": [
+   "date",
+   "document_level",
+   "is_ownership",
+   "note",
+   "object",
+   "owner_kind",
+   "price_usd_m",
+   "source_ids",
+   "stage",
+   "stake_pct",
+   "who"
+  ]
+ },
+ {
+  "table": "privatisation_events_summary",
+  "meaning": "Итоги по событиям приватизации",
+  "rows": 10,
+  "fields": [
+   "events",
+   "foreign_stayed",
+   "foreign_to_kazakh",
+   "management_events",
+   "manager_later_bought",
+   "note",
+   "objects",
+   "objects_with_management",
+   "priced",
+   "with_primary"
+  ]
+ },
+ {
+  "table": "foreign_to_kazakh",
+  "meaning": "Переходы от иностранных инвесторов к казахстанским владельцам",
+  "rows": 7,
+  "fields": [
+   "foreign_holder",
+   "kazakh_control",
+   "known",
+   "missing",
+   "object",
+   "received",
+   "source_ids",
+   "when"
+  ]
+ },
+ {
+  "table": "programme_funding",
+  "meaning": "Государственные программы, которые финансируют частные компании",
+  "rows": 2,
+  "fields": [
+   "amount_usd_m",
+   "document",
+   "end",
+   "funder",
+   "id",
+   "kind",
+   "partners",
+   "person",
+   "programme",
+   "source_ids",
+   "start",
+   "state_bodies",
+   "status"
+  ]
+ },
+ {
+  "table": "programme_links",
+  "meaning": "Слой связей: финансирование государственных программ",
+  "rows": 10,
+  "fields": [
+   "end",
+   "layer",
+   "programme_id",
+   "role",
+   "source",
+   "source_ids",
+   "start",
+   "target",
+   "used_in_power_feature"
+  ]
+ },
+ {
+  "table": "case_openai_timeline",
+  "meaning": "Хронология: Freedom, OpenAI, Bilim Group",
+  "rows": 14,
+  "fields": [
+   "date",
+   "event",
+   "source_ids"
+  ]
+ },
+ {
+  "table": "case_openai_facts",
+  "meaning": "Тот же случай: стороны, обязательства, интересы, непрерывность",
+  "rows": 13,
+  "fields": [
+   "finding",
+   "question",
+   "source_ids",
+   "status"
+  ]
+ },
+ {
+  "table": "active_link_models",
+  "meaning": "Модели выхода с действующей и прошедшей связью",
+  "rows": 20,
+  "fields": [
+   "active",
+   "adjusted",
+   "definition",
+   "former",
+   "never",
+   "terms",
+   "variant"
+  ]
+ },
+ {
+  "table": "link_losses",
+  "meaning": "Случаи потери связи",
+  "rows": 9,
+  "fields": [
+   "end_documented",
+   "ended",
+   "left_within_3",
+   "name",
+   "only_unconfirmed",
+   "size_at",
+   "size_before",
+   "size_plus_2",
+   "source_ids",
+   "year"
+  ]
+ },
+ {
+  "table": "link_dates",
+  "meaning": "Начало, окончание и первое упоминание каждой связи",
+  "rows": 315,
+  "fields": [
+   "edge_id",
+   "end_status",
+   "ended",
+   "first_documented",
+   "layer",
+   "source",
+   "source_ids",
+   "start_not_later",
+   "started",
+   "target",
+   "years_to_document"
+  ]
+ },
+ {
+  "table": "groups_by_date_retention",
+  "meaning": "Группы 2013 года по датированным связям: сколько осталось по годам",
+  "rows": 14,
+  "fields": [
+   "capital_share",
+   "groups_2013",
+   "present",
+   "share",
+   "year"
+  ]
+ },
+ {
+  "table": "identity_register",
+  "meaning": "Однофамильцы: кто есть кто",
+  "rows": 32,
+  "fields": [
+   "basis",
+   "decision",
+   "people",
+   "stem"
+  ]
+ },
+ {
+  "table": "sources_v7_4",
+  "meaning": "Источники четвёртой итерации",
+  "rows": 51,
+  "fields": [
+   "accessed",
+   "date",
+   "id",
+   "kind",
+   "publisher",
+   "read_as",
+   "title",
+   "url"
+  ]
+ },
+ {
+  "table": "not_read_4",
+  "meaning": "Что не удалось прочитать в четвёртой итерации",
+  "rows": 7,
+  "fields": [
+   "source",
+   "why"
+  ]
+ },
+ {
+  "table": "price_audit",
+  "meaning": "Проверка каждой известной цены: за какую долю она заплачена",
+  "rows": 37,
+  "fields": [
+   "asset",
+   "before_audit",
+   "closing",
+   "currency",
+   "date",
+   "id",
+   "implied_100_usd_m",
+   "price_covers_pct",
+   "price_kind",
+   "price_original",
+   "price_usd_m",
+   "result",
+   "scope",
+   "source_ids",
+   "stake_pct"
+  ]
+ },
+ {
+  "table": "value_checks",
+  "meaning": "Доля участников по цене при других допущениях",
+  "rows": 5,
+  "fields": [
+   "assumption",
+   "share_to_listed",
+   "total_usd_m"
+  ]
+ },
+ {
+  "table": "third_party_fields",
+  "meaning": "Поля с чужими оценками, на которые CC BY не распространяется",
+  "rows": 24,
+  "fields": [
+   "content",
+   "fields",
+   "license",
+   "owner",
+   "rows",
+   "table"
+  ]
+ }
+]

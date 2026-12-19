@@ -1,0 +1,4389 @@
+[
+ {
+  "id": "T001",
+  "date": "1997-05",
+  "year": 1997,
+  "asset": "Мангистаумунайгаз",
+  "stake_text": "госпакет",
+  "stake_pct": 70,
+  "sellers": [],
+  "buyers": [
+   "Central Asia Petroleum"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "вне рейтингов → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "первичная приватизация",
+  "form_documented": true,
+  "owner_before": "не установлен",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "вне рейтингов",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "OILR"
+  ]
+ },
+ {
+  "id": "T002",
+  "date": "1997-11",
+  "year": 1997,
+  "asset": "Кентауский трансформаторный завод",
+  "stake_text": "контрольный пакет",
+  "stake_pct": null,
+  "sellers": [
+   "менеджмент завода"
+  ],
+  "buyers": [
+   "Кожабаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Кожабаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Кожабаев": "рейтинга ещё не было"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FKT2",
+   "FKTZ"
+  ]
+ },
+ {
+  "id": "T003",
+  "date": "1998-03",
+  "year": 1998,
+  "asset": "БТА Банк",
+  "stake_text": "100% консорциуму",
+  "stake_pct": 100,
+  "sellers": [
+   "Минфин"
+  ],
+  "buyers": [
+   "Астана-Холдинг"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "вне рейтингов → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "первичная приватизация",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "вне рейтингов",
+  "buyer_era": null,
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KBTA01"
+  ]
+ },
+ {
+  "id": "T004",
+  "date": "2001-11-20",
+  "year": 2001,
+  "asset": "Halyk Bank",
+  "stake_text": "33,33% консорциуму",
+  "stake_pct": 33.33,
+  "sellers": [
+   "Минфин"
+  ],
+  "buyers": [
+   "Мангистаумунайгаз"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "вне рейтингов → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа госпакета",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "вне рейтингов",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KH01"
+  ]
+ },
+ {
+  "id": "T005",
+  "date": "2006-12",
+  "year": 2006,
+  "asset": "Банк Каспийский / Kaspi",
+  "stake_text": "доля не раскрыта",
+  "stake_pct": null,
+  "sellers": [
+   "Ю. Цхай"
+  ],
+  "buyers": [
+   "Baring Vostok"
+  ],
+  "sellers_listed": [
+   "Ю. Цхай"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "новичок → иностранная компания",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KCSB11",
+   "SPT"
+  ]
+ },
+ {
+  "id": "T006",
+  "date": "2007",
+  "year": 2007,
+  "asset": "Eurasia Gold",
+  "stake_text": "79%",
+  "stake_pct": 79.0,
+  "sellers": [
+   "Мукашевы"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Мукашевы"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "оценка или расчёт",
+  "price_original": 270,
+  "currency": "USD млн",
+  "price_usd_m": 270.0,
+  "price_note": "весь проданный пакет, не только доля Мукашевых",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вл. Ким": "рейтинга ещё не было"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F14T"
+  ]
+ },
+ {
+  "id": "T007",
+  "date": "2007",
+  "year": 2007,
+  "asset": "АТФ Банк",
+  "stake_text": "9,6%",
+  "stake_pct": 9.6,
+  "sellers": [
+   "Б. Утемуратов",
+   "А. Утемуратов"
+  ],
+  "buyers": [
+   "UniCredit"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов",
+   "А. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
+  "price_kind": "точная цена",
+  "price_original": 2200,
+  "currency": "USD млн",
+  "price_usd_m": 2200.0,
+  "price_note": "вся сделка с UniCredit; другой источник называет $2,3 млрд",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BUTE",
+   "FATF",
+   "FUTE",
+   "KATF07"
+  ]
+ },
+ {
+  "id": "T008",
+  "date": "2009",
+  "year": 2009,
+  "asset": "Мангистаумунайгаз",
+  "stake_text": "контроль",
+  "stake_pct": 100,
+  "sellers": [
+   "Сарсеновы"
+  ],
+  "buyers": [
+   "КазМунайГаз"
+  ],
+  "sellers_listed": [
+   "Сарсеновы"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "прежняя элита → государство",
+  "price_kind": "оценка или расчёт",
+  "price_original": 2750,
+  "currency": "USD млн",
+  "price_usd_m": 2750.0,
+  "price_note": "середина оценок экспертов $2,5–3 млрд; бывший банкир Аблязов, заинтересованное лицо, писал о более чем $6 млрд",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "собственные средства КазМунайГаза; пресса пишет о китайском кредите",
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "AZHMMG",
+   "FSAR",
+   "KURMMG",
+   "ZKMMG"
+  ]
+ },
+ {
+  "id": "T009",
+  "date": "2010-05-14",
+  "year": 2010,
+  "asset": "Нурбанк",
+  "stake_text": "вместе с Д. Назарбаевой, 69,3%",
+  "stake_pct": 69.3,
+  "sellers": [
+   "Д. Назарбаева",
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "Софья Сарсенова"
+  ],
+  "sellers_listed": [
+   "Д. Назарбаева",
+   "Н. Алиев"
+  ],
+  "buyers_listed": [
+   "Софья Сарсенова"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Софья Сарсенова": "рейтинга ещё не было"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KNB"
+  ]
+ },
+ {
+  "id": "T010",
+  "date": "2012",
+  "year": 2012,
+  "asset": "KazPetroDrilling",
+  "stake_text": "контроль",
+  "stake_pct": null,
+  "sellers": [
+   "Я. Цхай"
+  ],
+  "buyers": [
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Я. Цхай"
+  ],
+  "buyers_listed": [
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "новичок → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Ракишев": "неизвестно: год известен, месяц нет"
+  },
+  "seller_era": "новичок",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FRAK"
+  ]
+ },
+ {
+  "id": "T011",
+  "date": "2013-03-15",
+  "year": 2013,
+  "asset": "АТФ Банк",
+  "stake_text": "контроль",
+  "stake_pct": 99.69,
+  "sellers": [
+   "UniCredit"
+  ],
+  "buyers": [
+   "Есенов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Есенов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "оценка или расчёт",
+  "price_original": 493,
+  "currency": "USD млн",
+  "price_usd_m": 493.0,
+  "price_note": "сумма не раскрыта; собственный капитал банка как верхняя граница, у Reuters — около $500 млн",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Есенов": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": "2013",
+  "correction": "Дата объявления сделки уточнена до дня",
+  "source_ids": [
+   "F13",
+   "FATF",
+   "FATF13",
+   "FATFR"
+  ]
+ },
+ {
+  "id": "T012",
+  "date": "2013-11",
+  "year": 2013,
+  "asset": "ERG / ENRC",
+  "stake_text": "пакет ENRC, вместе с партнёрами",
+  "stake_pct": 26,
+  "sellers": [
+   "Вл. Ким"
+  ],
+  "buyers": [
+   "Ибрагимовы"
+  ],
+  "sellers_listed": [
+   "Вл. Ким"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "точная цена",
+  "price_original": 1194,
+  "currency": "USD млн",
+  "price_usd_m": 1194.0,
+  "price_note": "$875 млн деньгами и 77 млн акций Kazakhmys, за вычетом расходов",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа с обменом на акции",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "деньги и акции Kazakhmys",
+  "buyer_status": {
+   "Ибрагимовы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KKZ13",
+   "KZMAR13"
+  ]
+ },
+ {
+  "id": "T013",
+  "date": "2014-07-04",
+  "year": 2014,
+  "asset": "БТА Банк",
+  "stake_text": "46,5%",
+  "stake_pct": 93,
+  "sellers": [
+   "Самрук-Қазына"
+  ],
+  "buyers": [
+   "Субханбердин",
+   "Ракишев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Субханбердин",
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не меньше",
+  "price_original": 72.075,
+  "currency": "KZT млрд",
+  "price_usd_m": 465.0,
+  "price_note": "доля Казкоммерцбанка; сколько заплатил Ракишев за такую же, не прочитано",
+  "fx_basis": "из источника: 72,075 млрд ₸ = $465 млн",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа госпакета",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "рассрочка: 31 млрд ₸ сразу, 41,075 млрд ₸ до 01.07.2017",
+  "buyer_status": {
+   "Субханбердин": "в последнем рейтинге до сделки",
+   "Ракишев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FBTA14",
+   "FSUB",
+   "KAPBTA",
+   "KKBAR14"
+  ]
+ },
+ {
+  "id": "T014",
+  "date": "2015",
+  "year": 2015,
+  "asset": "Казкоммерцбанк",
+  "stake_text": "7,22% и далее",
+  "stake_pct": 7.22,
+  "sellers": [
+   "Субханбердин",
+   "Нуриева"
+  ],
+  "buyers": [
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Субханбердин",
+   "Нуриева"
+  ],
+  "buyers_listed": [
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Ракишев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FKKB",
+   "FNUP"
+  ]
+ },
+ {
+  "id": "T015",
+  "date": "2016-04",
+  "year": 2016,
+  "asset": "Нурбанк",
+  "stake_text": "84,45%",
+  "stake_pct": 84.45,
+  "sellers": [
+   "Софья Сарсенова"
+  ],
+  "buyers": [
+   "Сарсеновы"
+  ],
+  "sellers_listed": [
+   "Софья Сарсенова"
+  ],
+  "buyers_listed": [
+   "Сарсеновы"
+  ],
+  "recipient": "внутри семьи",
+  "channel": "внутри семьи",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "передача внутри семьи",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Сарсеновы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FSAR"
+  ]
+ },
+ {
+  "id": "T016",
+  "date": "2016-07",
+  "year": 2016,
+  "asset": "24,5% «Казахтелекома»",
+  "stake_text": "продажа",
+  "stake_pct": 24.5,
+  "sellers": [
+   "Нуриева"
+  ],
+  "buyers": [
+   "Клебанов"
+  ],
+  "sellers_listed": [
+   "Нуриева"
+  ],
+  "buyers_listed": [
+   "Клебанов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Клебанов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BNTK",
+   "F17G"
+  ]
+ },
+ {
+  "id": "T017",
+  "date": "2017-01",
+  "year": 2017,
+  "asset": "«Азия Авто»",
+  "stake_text": "9,99% получила «Цесна»",
+  "stake_pct": 9.99,
+  "sellers": [
+   "Балушкин"
+  ],
+  "buyers": [
+   "Джаксыбековы"
+  ],
+  "sellers_listed": [
+   "Балушкин"
+  ],
+  "buyers_listed": [
+   "Джаксыбековы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Джаксыбековы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F17C"
+  ]
+ },
+ {
+  "id": "T018",
+  "date": "2017-05",
+  "year": 2017,
+  "asset": "Magnum",
+  "stake_text": "30%",
+  "stake_pct": 30.0,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вяч. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FVK"
+  ]
+ },
+ {
+  "id": "T019",
+  "date": "2017-07",
+  "year": 2017,
+  "asset": "Казкоммерцбанк",
+  "stake_text": "контроль",
+  "stake_pct": 96.81,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "номинальная цена",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": "1 ₸ за пакет; покупатель обязался внести в капитал банка 185 млрд ₸, это не цена",
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа за номинальную цену",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "капитал банка пополнил покупатель, долг БТА выкупило государство",
+  "buyer_status": {
+   "Т. Кулибаев": "в последнем рейтинге до сделки",
+   "Д. Кулибаева": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "AIRK",
+   "AZKKB",
+   "INKKB"
+  ]
+ },
+ {
+  "id": "T020",
+  "date": "2017-11",
+  "year": 2017,
+  "asset": "Bank RBK",
+  "stake_text": "смена единственного участника",
+  "stake_pct": null,
+  "sellers": [
+   "Идрисов",
+   "Аблазимов"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Идрисов",
+   "Аблазимов"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вл. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FRBK"
+  ]
+ },
+ {
+  "id": "T021",
+  "date": "2018",
+  "year": 2018,
+  "asset": "41,38% Банка ЦентрКредит",
+  "stake_text": "куплено в 2017 году, продано через год",
+  "stake_pct": 41.38,
+  "sellers": [
+   "Джаксыбековы"
+  ],
+  "buyers": [
+   "Байсеитов",
+   "В. Ли"
+  ],
+  "sellers_listed": [
+   "Джаксыбековы"
+  ],
+  "buyers_listed": [
+   "Байсеитов",
+   "В. Ли"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Байсеитов": "в последнем рейтинге до сделки",
+   "В. Ли": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "CZTS",
+   "F17C"
+  ]
+ },
+ {
+  "id": "T022",
+  "date": "2018",
+  "year": 2018,
+  "asset": "«Иволга-Холдинг»",
+  "stake_text": "банкротство",
+  "stake_pct": null,
+  "sellers": [
+   "Розинов"
+  ],
+  "buyers": [
+   "«Олжа Агро» и другие компании"
+  ],
+  "sellers_listed": [
+   "Розинов"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "прежняя элита → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "банкротство",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "IVWK"
+  ]
+ },
+ {
+  "id": "T023",
+  "date": "2018",
+  "year": 2018,
+  "asset": "Казахтелеком",
+  "stake_text": "через люксембургскую структуру",
+  "stake_pct": 24.96,
+  "sellers": [
+   "Клебанов"
+  ],
+  "buyers": [
+   "Сатыбалды"
+  ],
+  "sellers_listed": [
+   "Клебанов"
+  ],
+  "buyers_listed": [
+   "Сатыбалды"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Сатыбалды": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "AZSAT"
+  ]
+ },
+ {
+  "id": "T024",
+  "date": "2018-08",
+  "year": 2018,
+  "asset": "ЦАТЭК",
+  "stake_text": "часть 31%",
+  "stake_pct": 31,
+  "sellers": [
+   "Амирханов"
+  ],
+  "buyers": [
+   "Клебанов",
+   "С. Кан"
+  ],
+  "sellers_listed": [
+   "Амирханов"
+  ],
+  "buyers_listed": [
+   "Клебанов",
+   "С. Кан"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Клебанов": "в последнем рейтинге до сделки",
+   "С. Кан": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "CAP18"
+  ]
+ },
+ {
+  "id": "T025",
+  "date": "2018–2019",
+  "year": 2018,
+  "asset": "Цеснабанк",
+  "stake_text": "государство купило проблемные кредиты на 450 млрд ₸, затем банк перешёл новому владельцу и вошёл в Jusan",
+  "stake_pct": null,
+  "sellers": [
+   "Джаксыбековы"
+  ],
+  "buyers": [
+   "будущий Jusan Bank"
+  ],
+  "sellers_listed": [
+   "Джаксыбековы"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "прежняя элита → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "спасение банка и передача",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "CZTS"
+  ]
+ },
+ {
+  "id": "T026",
+  "date": "2019-05",
+  "year": 2019,
+  "asset": "Улытау Нан",
+  "stake_text": "не названа",
+  "stake_pct": null,
+  "sellers": [
+   "Е. Нигматулин и другой совладелец"
+  ],
+  "buyers": [
+   "Огай"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Огай"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Огай": "был раньше, к сделке выбыл"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T027",
+  "date": "2020-12",
+  "year": 2020,
+  "asset": "Участки Карабау и Балкудук",
+  "stake_text": "право недропользования",
+  "stake_pct": null,
+  "sellers": [
+   "государство"
+  ],
+  "buyers": [
+   "Сейтжановы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сейтжановы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "точная цена",
+  "price_original": 0.5489,
+  "currency": "KZT млрд",
+  "price_usd_m": 1.31,
+  "price_note": "два участка",
+  "fx_basis": "приближённый курс 420, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "государственный аукцион",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Сейтжановы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T028",
+  "date": "2020-12-28",
+  "year": 2020,
+  "asset": "Bank Kassa Nova",
+  "stake_text": "100%, $52,9 млн деньгами",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "точная цена",
+  "price_original": 52.9,
+  "currency": "USD млн",
+  "price_usd_m": 52.9,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "деньги компании",
+  "buyer_status": {
+   "Турлов": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KURKN",
+   "SEC8K20"
+  ]
+ },
+ {
+  "id": "T029",
+  "date": "2021-02",
+  "year": 2021,
+  "asset": "Алтыналмас",
+  "stake_text": "8%",
+  "stake_pct": 8.0,
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Д. Канашев и И. Ветиул"
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "новичок → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T030",
+  "date": "2021-05-25",
+  "year": 2021,
+  "asset": "Казфосфат",
+  "stake_text": "контроль, $611,2 млн",
+  "stake_pct": null,
+  "sellers": [
+   "Есенов",
+   "А. Есім"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов",
+   "А. Есім"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "точная цена",
+  "price_original": 611.2,
+  "currency": "USD млн",
+  "price_usd_m": 611.2,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вл. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FESI"
+  ]
+ },
+ {
+  "id": "T031",
+  "date": "2021-06",
+  "year": 2021,
+  "asset": "ГК «Бенкала»",
+  "stake_text": "43,27%",
+  "stake_pct": 43.27,
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Amros Group B.V."
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "точная цена",
+  "price_original": 14.97,
+  "currency": "USD млн",
+  "price_usd_m": 14.97,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T032",
+  "date": "2021-07",
+  "year": 2021,
+  "asset": "Вираж Караганда Сервис",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Е. Нигматулин"
+  ],
+  "buyers": [
+   "Огай"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Огай"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Огай": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T033",
+  "date": "2021-10",
+  "year": 2021,
+  "asset": "SapaInvestment",
+  "stake_text": "доля",
+  "stake_pct": null,
+  "sellers": [
+   "С. Омаров"
+  ],
+  "buyers": [
+   "Сейтжановы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сейтжановы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Сейтжановы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T034",
+  "date": "2021-10",
+  "year": 2021,
+  "asset": "ГК «Бенкала»",
+  "stake_text": "26,73%",
+  "stake_pct": 26.73,
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Amros Group B.V."
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "точная цена",
+  "price_original": 9.46,
+  "currency": "USD млн",
+  "price_usd_m": 9.46,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T035",
+  "date": "2021-12-10",
+  "year": 2021,
+  "asset": "КазАзот",
+  "stake_text": "85% простых акций",
+  "stake_pct": 85.0,
+  "sellers": [
+   "Т. Кулибаев",
+   "Идрисов",
+   "Достыбаев"
+  ],
+  "buyers": [
+   "ТОО Kazakhstan Petrochemicals"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Идрисов",
+   "Достыбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "прежняя элита → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "RBKZ"
+  ]
+ },
+ {
+  "id": "T036",
+  "date": "2022",
+  "year": 2022,
+  "asset": "15% «РТС Деко»",
+  "stake_text": "продажа",
+  "stake_pct": 15,
+  "sellers": [
+   "Каппарова"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Каппарова"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "прежняя элита → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "не установлен",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F24A"
+  ]
+ },
+ {
+  "id": "T037",
+  "date": "2022",
+  "year": 2022,
+  "asset": "28% «Казахтелекома»",
+  "stake_text": "безвозмездно передано государству",
+  "stake_pct": 28,
+  "sellers": [
+   "Сатыбалды"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Сатыбалды"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "новичок → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "безвозмездная передача государству",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F22A"
+  ]
+ },
+ {
+  "id": "T038",
+  "date": "2022",
+  "year": 2022,
+  "asset": "PayBox Technologies",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 11.5,
+  "currency": "USD млн",
+  "price_usd_m": 11.5,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T039",
+  "date": "2022",
+  "year": 2022,
+  "asset": "Ticketon Events",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 3,
+  "currency": "USD млн",
+  "price_usd_m": 3.0,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T040",
+  "date": "2022",
+  "year": 2022,
+  "asset": "Лондон-Алматы",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 16.3,
+  "currency": "USD млн",
+  "price_usd_m": 16.3,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T041",
+  "date": "2022-01",
+  "year": 2022,
+  "asset": "Порт Витино",
+  "stake_text": "90%",
+  "stake_pct": 90.0,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Владимир Голубев, холдинг «Адамант»"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D22"
+  ]
+ },
+ {
+  "id": "T042",
+  "date": "2022-03",
+  "year": 2022,
+  "asset": "Галаз и Компания",
+  "stake_text": "99,9%",
+  "stake_pct": 99.9,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Татишев",
+   "Копбаев",
+   "Нуржанов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 47.3,
+  "currency": "USD млн",
+  "price_usd_m": 47.3,
+  "price_note": "20,5 млрд ₸",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Татишев": "в последнем рейтинге до сделки",
+   "Копбаев": "в последнем рейтинге до сделки",
+   "Нуржанов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T043",
+  "date": "2022-04",
+  "year": 2022,
+  "asset": "СП «Жетымшокы»",
+  "stake_text": "60%",
+  "stake_pct": 60.0,
+  "sellers": [
+   "Джуманбаев"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [
+   "Джуманбаев"
+  ],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "новичок → прежняя элита",
+  "price_kind": "точная цена",
+  "price_original": 2.3,
+  "currency": "KZT млрд",
+  "price_usd_m": 5.17,
+  "price_note": "отчёт покупателя",
+  "fx_basis": "приближённый курс 445, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вл. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "новичок",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T044",
+  "date": "2022-06",
+  "year": 2022,
+  "asset": "Petrosun",
+  "stake_text": "49%",
+  "stake_pct": 49.0,
+  "sellers": [
+   "Т. Кулибаев"
+  ],
+  "buyers": [
+   "КазМунайГаз"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "прежняя элита → государство",
+  "price_kind": "номинальная цена",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": "1 ₸",
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа за номинальную цену",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T045",
+  "date": "2022-06",
+  "year": 2022,
+  "asset": "Люкс Сервис KZ",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "EBF Investment, структура «Елбасы фонда»"
+  ],
+  "buyers": [
+   "Вл. Ким"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Вл. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "точная цена",
+  "price_original": 1.3,
+  "currency": "KZT млрд",
+  "price_usd_m": 2.95,
+  "price_note": "отчёт покупателя",
+  "fx_basis": "приближённый курс 440, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вл. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T046",
+  "date": "2022-11–2023-04",
+  "year": 2022,
+  "asset": "Инвестиционный дом Fincraft",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "7 физических лиц"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "прежняя элита → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T047",
+  "date": "после 2022",
+  "year": 2022,
+  "asset": "ПХСНГ",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "Т. Кулибаев"
+  ],
+  "buyers": [
+   "Атырауский НПЗ"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "прежняя элита → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "изъятие по суду",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T048",
+  "date": "2023",
+  "year": 2023,
+  "asset": "Allur",
+  "stake_text": "16,52%",
+  "stake_pct": 16.52,
+  "sellers": [
+   "Ю. Цхай"
+  ],
+  "buyers": [
+   "Лаврентьев"
+  ],
+  "sellers_listed": [
+   "Ю. Цхай"
+  ],
+  "buyers_listed": [
+   "Лаврентьев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "новичок → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Лаврентьев": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "новичок",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FLAV"
+  ]
+ },
+ {
+  "id": "T049",
+  "date": "2023",
+  "year": 2023,
+  "asset": "Qarmet, бывший ArcelorMittal Temirtau",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "ArcelorMittal, через государственную компанию"
+  ],
+  "buyers": [
+   "Лаврентьев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Лаврентьев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "передача через государственную компанию",
+  "form_documented": true,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": "отсрочка платежей $450 млн через государственную компанию",
+  "buyer_status": {
+   "Лаврентьев": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXP2",
+   "FQAR",
+   "P25"
+  ]
+ },
+ {
+  "id": "T050",
+  "date": "2023",
+  "year": 2023,
+  "asset": "Российская часть Freedom Holding",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Турлов"
+  ],
+  "buyers": [
+   "покупатель в тексте не назван"
+  ],
+  "sellers_listed": [
+   "Турлов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "не меньше",
+  "price_original": 33,
+  "currency": "USD млн",
+  "price_usd_m": 33.0,
+  "price_note": "ещё обязательства примерно на $107 млн",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "не установлен",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T051",
+  "date": "2023",
+  "year": 2023,
+  "asset": "Текелийский горно-перерабатывающий комплекс",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Сарсеновы"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Сарсеновы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Сарсеновы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FAM26"
+  ]
+ },
+ {
+  "id": "T052",
+  "date": "2023-04",
+  "year": 2023,
+  "asset": "Aviata и Chocotravel",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Chocofamily"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 32.3,
+  "currency": "USD млн",
+  "price_usd_m": 32.3,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "D23"
+  ]
+ },
+ {
+  "id": "T053",
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "Phystech II",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "Минфин"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "новичок → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": 35.4,
+  "stake_value_note": "оценка при возврате; позже передан внутри государства по 8,1 млрд ₸",
+  "control_transferred": "да",
+  "form": "возврат по соглашению",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T054",
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "Азия Газ Чунджа",
+  "stake_text": "не названа",
+  "stake_pct": null,
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "Минфин"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "новичок → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": 14,
+  "stake_value_note": "рыночная оценка в статье",
+  "control_transferred": "не установлено",
+  "form": "возврат по соглашению",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T055",
+  "date": "2023-10",
+  "year": 2023,
+  "asset": "КазТурбоРемонт",
+  "stake_text": "не названа",
+  "stake_pct": null,
+  "sellers": [
+   "Боранбаев"
+  ],
+  "buyers": [
+   "возврат государству оспаривается в самой статье"
+  ],
+  "sellers_listed": [
+   "Боранбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": "переход оспаривается",
+  "fx_basis": null,
+  "stake_value_kzt_bn": 9,
+  "stake_value_note": "«более 9 млрд ₸»",
+  "control_transferred": "не установлено",
+  "form": "возврат по соглашению, оспаривается",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXNG"
+  ]
+ },
+ {
+  "id": "T056",
+  "date": "2023-12",
+  "year": 2023,
+  "asset": "Казахский институт нефти и газа",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "К. Кан"
+  ],
+  "buyers": [
+   "С. Кан"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "С. Кан"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "С. Кан": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T057",
+  "date": "к 2023",
+  "year": 2023,
+  "asset": "доля в KAZ Minerals",
+  "stake_text": "постепенная продажа",
+  "stake_pct": null,
+  "sellers": [
+   "Владислав Ким"
+  ],
+  "buyers": [
+   "не установлен"
+  ],
+  "sellers_listed": [
+   "Владислав Ким"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "не установлен",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F23A"
+  ]
+ },
+ {
+  "id": "T058",
+  "date": "2024",
+  "year": 2024,
+  "asset": "AltynEx",
+  "stake_text": "100 → 28,6%",
+  "stake_pct": 71.4,
+  "sellers": [
+   "Сарсеновы"
+  ],
+  "buyers": [
+   "несколько акционеров, среди них Идрисов"
+  ],
+  "sellers_listed": [
+   "Сарсеновы"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "прежняя элита → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FAM26",
+   "P25"
+  ]
+ },
+ {
+  "id": "T059",
+  "date": "2024",
+  "year": 2024,
+  "asset": "TNS+",
+  "stake_text": "49%",
+  "stake_pct": 49.0,
+  "sellers": [
+   "Veon"
+  ],
+  "buyers": [
+   "А. Утемуратов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "А. Утемуратов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 137.5,
+  "currency": "USD млн",
+  "price_usd_m": 137.5,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "А. Утемуратов": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T060",
+  "date": "2024",
+  "year": 2024,
+  "asset": "Отель «Думан»",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Д. Назарбаева"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Д. Назарбаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "прежняя элита → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "возврат приватизированного",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FDN",
+   "P25"
+  ]
+ },
+ {
+  "id": "T061",
+  "date": "2024-01",
+  "year": 2024,
+  "asset": "Kaspi.kz",
+  "stake_text": "часть пакета",
+  "stake_pct": null,
+  "sellers": [
+   "Вяч. Ким"
+  ],
+  "buyers": [
+   "размещение на NASDAQ"
+  ],
+  "sellers_listed": [
+   "Вяч. Ким"
+  ],
+  "buyers_listed": [],
+  "recipient": "публичный рынок",
+  "channel": "прежняя элита → публичный рынок",
+  "price_kind": "точная цена",
+  "price_original": 334.4,
+  "currency": "USD млн",
+  "price_usd_m": 334.4,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "размещение на бирже",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T062",
+  "date": "2024-01",
+  "year": 2024,
+  "asset": "Отдел стройматериалов Alina",
+  "stake_text": "75%",
+  "stake_pct": 75.0,
+  "sellers": [
+   "Балфанбаев"
+  ],
+  "buyers": [
+   "Nippon Paint"
+  ],
+  "sellers_listed": [
+   "Балфанбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "новичок → иностранная компания",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25",
+   "P26"
+  ]
+ },
+ {
+  "id": "T063",
+  "date": "2024-04",
+  "year": 2024,
+  "asset": "Halyk Bank Кыргызстан",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "Карибжанов"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [
+   "Карибжанов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "точная цена",
+  "price_original": 15.66,
+  "currency": "KZT млрд",
+  "price_usd_m": 35.03,
+  "price_note": "аудиторский отчёт за 2024 год",
+  "fx_basis": "приближённый курс 447, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Карибжанов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T064",
+  "date": "2024-05",
+  "year": 2024,
+  "asset": "Оператор аэропорта Сары-Арка",
+  "stake_text": "60%",
+  "stake_pct": 60.0,
+  "sellers": [
+   "Ерлан Оспанов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T065",
+  "date": "2024-09-17",
+  "year": 2024,
+  "asset": "Шубарколь Премиум",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Т. Кулибаев",
+   "Раушан Сагдиева"
+  ],
+  "buyers": [
+   "Ибрагимовы",
+   "Ракишев"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Раушан Сагдиева"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы",
+   "Ракишев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Ибрагимовы": "в последнем рейтинге до сделки",
+   "Ракишев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25",
+   "SHPR"
+  ]
+ },
+ {
+  "id": "T066",
+  "date": "2024-12",
+  "year": 2024,
+  "asset": "Актюбинский завод нефтяного оборудования",
+  "stake_text": "58,3%",
+  "stake_pct": 58.3,
+  "sellers": [
+   "Идрисов"
+  ],
+  "buyers": [
+   "Kazmetalinvest"
+  ],
+  "sellers_listed": [
+   "Идрисов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "прежняя элита → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T067",
+  "date": "2024-12",
+  "year": 2024,
+  "asset": "Казахтелеком",
+  "stake_text": "9,19%",
+  "stake_pct": 9.19,
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "точная цена",
+  "price_original": 42.77,
+  "currency": "KZT млрд",
+  "price_usd_m": 82.25,
+  "price_note": "983 350 акций; рассрочка",
+  "fx_basis": "приближённый курс 520, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "рассрочка до 24.03.2025",
+  "buyer_status": {
+   "Артыкбаев": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FKT25",
+   "KURKT"
+  ]
+ },
+ {
+  "id": "T068",
+  "date": "2025",
+  "year": 2025,
+  "asset": "5% abr+",
+  "stake_text": "5%",
+  "stake_pct": 5.0,
+  "sellers": [
+   "А. Байтасов"
+  ],
+  "buyers": [
+   "Bank RBK"
+  ],
+  "sellers_listed": [
+   "А. Байтасов"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T069",
+  "date": "2025",
+  "year": 2025,
+  "asset": "IL-TOV",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "не назван"
+  ],
+  "buyers": [
+   "Толукпаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Толукпаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 2.1,
+  "currency": "KZT млрд",
+  "price_usd_m": 4.04,
+  "price_note": null,
+  "fx_basis": "приближённый курс 520, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Толукпаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T070",
+  "date": "2025",
+  "year": 2025,
+  "asset": "RG Gold",
+  "stake_text": "доля группы",
+  "stake_pct": null,
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Zijin Gold"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
+  "price_kind": "оценка или расчёт",
+  "price_original": 1200,
+  "currency": "USD млн",
+  "price_usd_m": 1200.0,
+  "price_note": "предварительная цена всей компании; доля группы меньше",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T071",
+  "date": "2025",
+  "year": 2025,
+  "asset": "Railverse",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "покупатель не назван"
+  ],
+  "sellers_listed": [
+   "Н. Алиев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "прежняя элита → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "не установлен",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T072",
+  "date": "2025",
+  "year": 2025,
+  "asset": "«Рядом»",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Choco"
+  ],
+  "buyers": [
+   "Томский"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Томский"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Томский": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T073",
+  "date": "2025",
+  "year": 2025,
+  "asset": "Меломан-Марвин",
+  "stake_text": "компания",
+  "stake_pct": null,
+  "sellers": [
+   "Дериглазов"
+  ],
+  "buyers": [
+   "Итемгенов"
+  ],
+  "sellers_listed": [
+   "Дериглазов"
+  ],
+  "buyers_listed": [
+   "Итемгенов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "новичок → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Итемгенов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "новичок",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "id": "T074",
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "Aitas KZ",
+  "stake_text": "14,34%",
+  "stake_pct": 14.34,
+  "sellers": [
+   "Baiterek Venture Fund и AOM Rail"
+  ],
+  "buyers": [
+   "Толукпаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Толукпаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 18.9,
+  "currency": "KZT млрд",
+  "price_usd_m": 37.06,
+  "price_note": "опционы 2019 года",
+  "fx_basis": "приближённый курс 510, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "исполнение опциона",
+  "form_documented": true,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Толукпаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T075",
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "JFood Kazakhstan, бывший «Цеста-Астык»",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Алагузов"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Алагузов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Алагузов": "вошёл в рейтинг после сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T076",
+  "date": "2025-02",
+  "year": 2025,
+  "asset": "КБТУ",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "государство"
+  ],
+  "sellers_listed": [
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "прежняя элита → государство",
+  "price_kind": "безвозмездно или по решению",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "возврат приватизированного",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FDK",
+   "P25"
+  ]
+ },
+ {
+  "id": "T077",
+  "date": "2025-03",
+  "year": 2025,
+  "asset": "Burger King Казахстан",
+  "stake_text": "франшиза",
+  "stake_pct": null,
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Султангазин"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [
+   "Султангазин"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Султангазин": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T078",
+  "date": "2025-04",
+  "year": 2025,
+  "asset": "ARK Petroleum",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "С. Кожахметов и Р. Асамбаев через компании"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [],
+  "recipient": "другой частный владелец",
+  "channel": "прежняя элита → другой частный",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван прессой",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25",
+   "P26"
+  ]
+ },
+ {
+  "id": "T079",
+  "date": "2025-04",
+  "year": 2025,
+  "asset": "Майнкаинзолото",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Rense Enterprises, Кипр"
+  ],
+  "buyers": [
+   "Джуманбаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Джуманбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Джуманбаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P25"
+  ]
+ },
+ {
+  "id": "T080",
+  "date": "2025-04-30",
+  "year": 2025,
+  "asset": "ASTEL",
+  "stake_text": "100%, вместе с другими продавцами",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Абдрахманов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FAST"
+  ]
+ },
+ {
+  "id": "T081",
+  "date": "2025-07",
+  "year": 2025,
+  "asset": "Jusan / Alatau City Bank",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не меньше",
+  "price_original": 79,
+  "currency": "USD млн",
+  "price_usd_m": 79.0,
+  "price_note": "известна только цена последних 20,11%, 40,9 млрд ₸",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вяч. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BNK25",
+   "KAPAC",
+   "P26"
+  ]
+ },
+ {
+  "id": "T082",
+  "date": "2025-08",
+  "year": 2025,
+  "asset": "Sky Mobile",
+  "stake_text": "доля группы",
+  "stake_pct": null,
+  "sellers": [
+   "Б. Утемуратов"
+  ],
+  "buyers": [
+   "Eldik Bank, Кыргызстан"
+  ],
+  "sellers_listed": [
+   "Б. Утемуратов"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T083",
+  "date": "2025-08",
+  "year": 2025,
+  "asset": "Unit Telecom",
+  "stake_text": "51%",
+  "stake_pct": 51.0,
+  "sellers": [
+   "Н. Алиев"
+  ],
+  "buyers": [
+   "Есенов"
+  ],
+  "sellers_listed": [
+   "Н. Алиев"
+  ],
+  "buyers_listed": [
+   "Есенов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Есенов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "id": "T084",
+  "date": "2025-10",
+  "year": 2025,
+  "asset": "Kcell (KC Holding)",
+  "stake_text": "14,87% Kcell",
+  "stake_pct": 14.87,
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Вяч. Ким"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Вяч. Ким"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Вяч. Ким": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "id": "T085",
+  "date": "2025-10",
+  "year": 2025,
+  "asset": "Tenge Bank, Узбекистан",
+  "stake_text": "49%",
+  "stake_pct": 49.0,
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "акционеры Click"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
+  "price_kind": "точная цена",
+  "price_original": 60.76,
+  "currency": "USD млн",
+  "price_usd_m": 60.76,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "компания без раскрытого владельца",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BNK25"
+  ]
+ },
+ {
+  "id": "T086",
+  "date": "2025-11",
+  "year": 2025,
+  "asset": "Halyk Bank",
+  "stake_text": "7,5%",
+  "stake_pct": 7.5,
+  "sellers": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers": [
+   "вторичное размещение"
+  ],
+  "sellers_listed": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "buyers_listed": [],
+  "recipient": "публичный рынок",
+  "channel": "прежняя элита → публичный рынок",
+  "price_kind": "точная цена",
+  "price_original": 475.4,
+  "currency": "USD млн",
+  "price_usd_m": 475.4,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "размещение на бирже",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "прежняя элита",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BNK25",
+   "P26"
+  ]
+ },
+ {
+  "id": "T087",
+  "date": "2025-11",
+  "year": 2025,
+  "asset": "Шубарколь Премиум",
+  "stake_text": "50%",
+  "stake_pct": 50.0,
+  "sellers": [
+   "Ракишев"
+  ],
+  "buyers": [
+   "Ибрагимовы"
+  ],
+  "sellers_listed": [
+   "Ракишев"
+  ],
+  "buyers_listed": [
+   "Ибрагимовы"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → прежняя элита",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "совместный, 50%",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Ибрагимовы": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FAM26",
+   "P26"
+  ]
+ },
+ {
+  "id": "T088",
+  "date": "2025-12",
+  "year": 2025,
+  "asset": "Home Credit Bank",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "PPF и И. Шмейц"
+  ],
+  "buyers": [
+   "Б. Утемуратов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Б. Утемуратов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → прежняя элита",
+  "price_kind": "не меньше",
+  "price_original": 46.152,
+  "currency": "KZT млрд",
+  "price_usd_m": 93.05,
+  "price_note": "цена первых 26,8%",
+  "fx_basis": "из источника: 595,3 млрд ₸ = $1,2 млрд",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Б. Утемуратов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "прежняя элита",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "BNK25"
+  ]
+ },
+ {
+  "id": "T089",
+  "date": "2025-12-05",
+  "year": 2025,
+  "asset": "Корпорация Казахмыс",
+  "stake_text": "вместе с Вл. Кимом, 99,9%",
+  "stake_pct": 99.9,
+  "sellers": [
+   "Вл. Ким",
+   "Огай"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Вл. Ким",
+   "Огай"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "точная цена",
+  "price_original": 1200,
+  "currency": "USD млн",
+  "price_usd_m": 1200.0,
+  "price_note": "595,3 млрд ₸; на дату перехода контроля 533,6 млрд ₸ ещё не оплачены",
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": "два аванса и долг покупателя; пресса сообщала о финансировании Mercuria",
+  "buyer_status": {
+   "Артыкбаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "KAPKC",
+   "P26",
+   "ULKZ"
+  ]
+ },
+ {
+  "id": "T090",
+  "date": "2026",
+  "year": 2026,
+  "asset": "ФК «Актобе»",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "государство"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 0.364,
+  "currency": "KZT млрд",
+  "price_usd_m": 0.74,
+  "price_note": null,
+  "fx_basis": "приближённый курс 490, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа госпакета",
+  "form_documented": true,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Артыкбаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T091",
+  "date": "2026-04",
+  "year": 2026,
+  "asset": "Kcell (KC Holding)",
+  "stake_text": "14,87% Kcell",
+  "stake_pct": 14.87,
+  "sellers": [
+   "Вяч. Ким"
+  ],
+  "buyers": [
+   "Артыкбаев"
+  ],
+  "sellers_listed": [
+   "Вяч. Ким"
+  ],
+  "buyers_listed": [
+   "Артыкбаев"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "оценка или расчёт",
+  "price_original": 99.39,
+  "currency": "KZT млрд",
+  "price_usd_m": 202.84,
+  "price_note": "биржевая стоимость пакета, а не цена сделки",
+  "fx_basis": "приближённый курс 490, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Артыкбаев": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "F26",
+   "P26"
+  ]
+ },
+ {
+  "id": "T092",
+  "date": "2026-04",
+  "year": 2026,
+  "asset": "ТРЦ ADK River",
+  "stake_text": "100%",
+  "stake_pct": 100.0,
+  "sellers": [
+   "Чукреев"
+  ],
+  "buyers": [
+   "покупатель не назван"
+  ],
+  "sellers_listed": [
+   "Чукреев"
+  ],
+  "buyers_listed": [],
+  "recipient": "получатель не установлен",
+  "channel": "новичок → получатель не установлен",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "не установлен",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "P26"
+  ]
+ },
+ {
+  "id": "T093",
+  "date": "2026-05-23",
+  "year": 2026,
+  "asset": "ERG",
+  "stake_text": "39,3%",
+  "stake_pct": 39.3,
+  "sellers": [
+   "П. Шодиев и наследники А. Машкевича"
+  ],
+  "buyers": [
+   "Муталип"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Муталип"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "не установлено",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Муталип": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "EXP2"
+  ]
+ },
+ {
+  "id": "T094",
+  "date": "2026-08-03",
+  "year": 2026,
+  "asset": "Unit Telecom",
+  "stake_text": "51%, вместе со вторым владельцем, у которого было 49%; цена не раскрыта",
+  "stake_pct": 51.0,
+  "sellers": [
+   "Есенов"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [
+   "Есенов"
+  ],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "прежняя элита → новичок",
+  "price_kind": "не раскрыта",
+  "price_original": null,
+  "currency": null,
+  "price_usd_m": null,
+  "price_note": null,
+  "fx_basis": null,
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
+  "document_level": "пресса или справка",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "FTTK",
+   "KURTK"
+  ]
+ },
+ {
+  "id": "T095",
+  "date": "2026-04",
+  "year": 2026,
+  "asset": "Казахтелеком",
+  "stake_text": "9,19%",
+  "stake_pct": 9.2,
+  "sellers": [
+   "Артыкбаев"
+  ],
+  "buyers": [
+   "Самрук-Қазына"
+  ],
+  "sellers_listed": [
+   "Артыкбаев"
+  ],
+  "buyers_listed": [],
+  "recipient": "государство",
+  "channel": "новичок → государство",
+  "price_kind": "оценка или расчёт",
+  "price_original": 43,
+  "currency": "KZT млрд",
+  "price_usd_m": 87.76,
+  "price_note": "середина расчёта 41–45 млрд ₸ по средней цене выкупа",
+  "fx_basis": "приближённый курс 490, не сверен",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "нет",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "назван",
+  "owner_after": "назван",
+  "financing": null,
+  "buyer_status": {},
+  "seller_era": "новичок",
+  "buyer_era": null,
+  "document_level": "пресса или справка",
+  "previous_date": "2026-09",
+  "correction": "Пакет выкупили в апреле 2026 года. 1 сентября Артыкбаев вышел из самой компании Telecom Systems, у которой акций уже не было",
+  "source_ids": [
+   "FKT26",
+   "FKTS",
+   "NBKT",
+   "NBSK"
+  ]
+ },
+ {
+  "id": "T096",
+  "date": "2026-09-09",
+  "year": 2026,
+  "asset": "Bilim Group",
+  "stake_text": "60%",
+  "stake_pct": 60.0,
+  "sellers": [
+   "не названы"
+  ],
+  "buyers": [
+   "Турлов"
+  ],
+  "sellers_listed": [],
+  "buyers_listed": [
+   "Турлов"
+  ],
+  "recipient": "участник рейтингов",
+  "channel": "вне рейтингов → новичок",
+  "price_kind": "точная цена",
+  "price_original": 19.815,
+  "currency": "USD млн",
+  "price_usd_m": 19.82,
+  "price_note": null,
+  "fx_basis": "цена в долларах",
+  "stake_value_kzt_bn": null,
+  "stake_value_note": null,
+  "control_transferred": "да",
+  "form": "продажа, форма по прессе",
+  "form_documented": false,
+  "owner_before": "не установлен",
+  "owner_after": "назван",
+  "financing": "в отчёте за полугодие — отток $10,92 млн на покупку; почему он меньше цены, в прочитанной части не объяснено",
+  "buyer_status": {
+   "Турлов": "в последнем рейтинге до сделки"
+  },
+  "seller_era": "вне рейтингов",
+  "buyer_era": "новичок",
+  "document_level": "первичный документ или отчётность",
+  "previous_date": null,
+  "correction": null,
+  "source_ids": [
+   "DBIL",
+   "FBIL",
+   "FRQ26",
+   "KZ24B"
+  ]
+ }
+]

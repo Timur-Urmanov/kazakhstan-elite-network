@@ -1,0 +1,100 @@
+[
+ {
+  "year": 2013,
+  "groups_2013": 38,
+  "present": 38,
+  "share": 1.0,
+  "capital_share": 1.0
+ },
+ {
+  "year": 2014,
+  "groups_2013": 38,
+  "present": 34,
+  "share": 0.8947,
+  "capital_share": 0.9528
+ },
+ {
+  "year": 2015,
+  "groups_2013": 38,
+  "present": 33,
+  "share": 0.8684,
+  "capital_share": 0.9334
+ },
+ {
+  "year": 2016,
+  "groups_2013": 38,
+  "present": 32,
+  "share": 0.8421,
+  "capital_share": 0.9103
+ },
+ {
+  "year": 2017,
+  "groups_2013": 38,
+  "present": 30,
+  "share": 0.7895,
+  "capital_share": 0.876
+ },
+ {
+  "year": 2018,
+  "groups_2013": 38,
+  "present": 28,
+  "share": 0.7368,
+  "capital_share": 0.8751
+ },
+ {
+  "year": 2019,
+  "groups_2013": 38,
+  "present": 27,
+  "share": 0.7105,
+  "capital_share": 0.876
+ },
+ {
+  "year": 2020,
+  "groups_2013": 38,
+  "present": 25,
+  "share": 0.6579,
+  "capital_share": 0.8438
+ },
+ {
+  "year": 2021,
+  "groups_2013": 38,
+  "present": 22,
+  "share": 0.5789,
+  "capital_share": 0.7111
+ },
+ {
+  "year": 2022,
+  "groups_2013": 38,
+  "present": 21,
+  "share": 0.5526,
+  "capital_share": 0.7392
+ },
+ {
+  "year": 2023,
+  "groups_2013": 38,
+  "present": 23,
+  "share": 0.6053,
+  "capital_share": 0.778
+ },
+ {
+  "year": 2024,
+  "groups_2013": 38,
+  "present": 21,
+  "share": 0.5526,
+  "capital_share": 0.7464
+ },
+ {
+  "year": 2025,
+  "groups_2013": 38,
+  "present": 20,
+  "share": 0.5263,
+  "capital_share": 0.7201
+ },
+ {
+  "year": 2026,
+  "groups_2013": 38,
+  "present": 19,
+  "share": 0.5,
+  "capital_share": 0.7339
+ }
+]

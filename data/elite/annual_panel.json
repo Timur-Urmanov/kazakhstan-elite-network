@@ -1,0 +1,6202 @@
+[
+ {
+  "year": 2013,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": null,
+  "usd_m": 2300.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 2,
+  "name": "Б. Утемуратов",
+  "printed_name": null,
+  "usd_m": 2200.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 3,
+  "name": "Ибрагимовы",
+  "printed_name": null,
+  "usd_m": 2100.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 4,
+  "name": "Т. Кулибаев",
+  "printed_name": null,
+  "usd_m": 1300.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 5,
+  "name": "Д. Кулибаева",
+  "printed_name": null,
+  "usd_m": 1300.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 6,
+  "name": "Субханбердин",
+  "printed_name": null,
+  "usd_m": 950.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 7,
+  "name": "Сарсеновы",
+  "printed_name": null,
+  "usd_m": 920.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 8,
+  "name": "Алшинбаев",
+  "printed_name": null,
+  "usd_m": 810.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 9,
+  "name": "Нуриева",
+  "printed_name": null,
+  "usd_m": 780.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 10,
+  "name": "Фельд",
+  "printed_name": null,
+  "usd_m": 750.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 11,
+  "name": "Байсеитов",
+  "printed_name": null,
+  "usd_m": 640.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 12,
+  "name": "Розинов",
+  "printed_name": null,
+  "usd_m": 625.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 13,
+  "name": "Д. Назарбаева",
+  "printed_name": null,
+  "usd_m": 595.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 14,
+  "name": "Есенов",
+  "printed_name": null,
+  "usd_m": 480.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 15,
+  "name": "Смагулов",
+  "printed_name": null,
+  "usd_m": 450.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 16,
+  "name": "Н. Бизаков",
+  "printed_name": null,
+  "usd_m": 440.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 17,
+  "name": "Идрисов",
+  "printed_name": null,
+  "usd_m": 430.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 18,
+  "name": "Софья Сарсенова",
+  "printed_name": null,
+  "usd_m": 400.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 19,
+  "name": "Джаксыбековы",
+  "printed_name": null,
+  "usd_m": 380.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 20,
+  "name": "Тлеубаев",
+  "printed_name": null,
+  "usd_m": 338.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 21,
+  "name": "Ракишев",
+  "printed_name": null,
+  "usd_m": 332.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 22,
+  "name": "Молдабеков",
+  "printed_name": null,
+  "usd_m": 320.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 23,
+  "name": "Вяч. Ким",
+  "printed_name": null,
+  "usd_m": 300.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 24,
+  "name": "Куанышевы",
+  "printed_name": null,
+  "usd_m": 300.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 25,
+  "name": "Бекшенов",
+  "printed_name": null,
+  "usd_m": 290.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 26,
+  "name": "Рахимбаев",
+  "printed_name": null,
+  "usd_m": 245.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 27,
+  "name": "Новачук",
+  "printed_name": null,
+  "usd_m": 242.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 28,
+  "name": "Клебанов",
+  "printed_name": null,
+  "usd_m": 225.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 29,
+  "name": "Жумашов",
+  "printed_name": null,
+  "usd_m": 215.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 30,
+  "name": "Амирханов",
+  "printed_name": null,
+  "usd_m": 200.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 31,
+  "name": "С. Кан",
+  "printed_name": null,
+  "usd_m": 200.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 32,
+  "name": "Н. Алиев",
+  "printed_name": null,
+  "usd_m": 200.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 33,
+  "name": "Сейтжановы",
+  "printed_name": null,
+  "usd_m": 185.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 34,
+  "name": "Мукашевы",
+  "printed_name": null,
+  "usd_m": 180.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 35,
+  "name": "Э. Ким",
+  "printed_name": null,
+  "usd_m": 180.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 36,
+  "name": "Беловичи",
+  "printed_name": null,
+  "usd_m": 170.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 37,
+  "name": "Апсалямов",
+  "printed_name": null,
+  "usd_m": 160.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 38,
+  "name": "Даутов",
+  "printed_name": null,
+  "usd_m": 155.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 39,
+  "name": "Толбасы",
+  "printed_name": null,
+  "usd_m": 150.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 40,
+  "name": "Н. Каппаров",
+  "printed_name": null,
+  "usd_m": 120.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 41,
+  "name": "Каниев",
+  "printed_name": null,
+  "usd_m": 114.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 42,
+  "name": "Е. Досаев",
+  "printed_name": null,
+  "usd_m": 114.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 43,
+  "name": "Пак",
+  "printed_name": null,
+  "usd_m": 113.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 44,
+  "name": "И. Школьник",
+  "printed_name": null,
+  "usd_m": 110.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 45,
+  "name": "Мынбаев",
+  "printed_name": null,
+  "usd_m": 110.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 46,
+  "name": "Мажибаев",
+  "printed_name": null,
+  "usd_m": 107.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 47,
+  "name": "Арм. Байтасов",
+  "printed_name": null,
+  "usd_m": 87.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 48,
+  "name": "Жусупова",
+  "printed_name": null,
+  "usd_m": 83.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 49,
+  "name": "Сафин",
+  "printed_name": null,
+  "usd_m": 82.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2013,
+  "position": 50,
+  "name": "Балушкин",
+  "printed_name": null,
+  "usd_m": 80.0,
+  "source_id": "F13"
+ },
+ {
+  "year": 2014,
+  "position": 1,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2200.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 1800.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 1800.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 4,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 1700.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 5,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 1600.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 6,
+  "name": "Субханбердин",
+  "printed_name": "Нуржан Субханбердин",
+  "usd_m": 950.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 7,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 850.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 8,
+  "name": "Алшинбаев",
+  "printed_name": "Аскар Алшинбаев",
+  "usd_m": 800.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 9,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 780.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 10,
+  "name": "Фельд",
+  "printed_name": "Евгений Фельд",
+  "usd_m": 730.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 11,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 635.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 12,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 595.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 13,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 540.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 14,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 465.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 15,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 440.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 16,
+  "name": "Н. Бизаков",
+  "printed_name": "Нурлан Бизаков",
+  "usd_m": 440.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 17,
+  "name": "Джаксыбековы",
+  "printed_name": "Семья Джаксыбековых",
+  "usd_m": 420.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 18,
+  "name": "Розинов",
+  "printed_name": "Василий Розинов",
+  "usd_m": 360.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 19,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 340.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 20,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 305.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 21,
+  "name": "Куанышевы",
+  "printed_name": "Семья Куанышевых",
+  "usd_m": 300.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 22,
+  "name": "Бекшенов",
+  "printed_name": "Нуржан Бекшенов",
+  "usd_m": 290.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 23,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 280.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 24,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 260.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 25,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 260.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 26,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 250.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 27,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 250.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 28,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 240.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 29,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 230.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 30,
+  "name": "Амирханов",
+  "printed_name": "Еркын Амирханов",
+  "usd_m": 229.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 31,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 225.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 32,
+  "name": "Бауржан Оспанов",
+  "printed_name": "Бауржан Оспанов",
+  "usd_m": 225.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 33,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 220.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 34,
+  "name": "Тлеубаев",
+  "printed_name": "Нурлан Тлеубаев",
+  "usd_m": 210.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 35,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 185.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 36,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 180.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 37,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 165.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 38,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 160.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 39,
+  "name": "Софья Сарсенова",
+  "printed_name": "Софья Сарсенова",
+  "usd_m": 156.5,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 40,
+  "name": "И. Школьник",
+  "printed_name": "Игорь Школьник",
+  "usd_m": 150.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 41,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 135.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 42,
+  "name": "Молдабеков",
+  "printed_name": "Руслан Молдабеков",
+  "usd_m": 123.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 43,
+  "name": "Н. Каппаров",
+  "printed_name": "Нурлан Каппаров",
+  "usd_m": 110.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 44,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 110.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 45,
+  "name": "Е. Досаев",
+  "printed_name": "Ерболат Досаев",
+  "usd_m": 110.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 46,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 107.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 47,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 105.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 48,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 95.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 49,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 90.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2014,
+  "position": 50,
+  "name": "Попелюшко",
+  "printed_name": "Анатолий Попелюшко",
+  "usd_m": 85.0,
+  "source_id": "F14R"
+ },
+ {
+  "year": 2015,
+  "position": 1,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2600.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 2,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 2200.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 3,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 2100.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 4,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 2100.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 5,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 1800.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 6,
+  "name": "Субханбердин",
+  "printed_name": "Нуржан Субханбердин",
+  "usd_m": 980.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 7,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 920.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 8,
+  "name": "Сарсеновы",
+  "printed_name": "Рашит Сарсенов",
+  "usd_m": 870.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 9,
+  "name": "Фельд",
+  "printed_name": "Евгений Фельд",
+  "usd_m": 701.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 10,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 684.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 11,
+  "name": "Джаксыбековы",
+  "printed_name": "Семья Джаксыбековых",
+  "usd_m": 628.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 12,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 610.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 13,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 506.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 14,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 498.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 15,
+  "name": "Н. Бизаков",
+  "printed_name": "Нурлан Бизаков",
+  "usd_m": 487.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 16,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 450.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 17,
+  "name": "Тлеубаев",
+  "printed_name": "Нурлан Тлеубаев",
+  "usd_m": 401.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 18,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 376.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 19,
+  "name": "Розинов",
+  "printed_name": "Василий Розинов",
+  "usd_m": 329.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 20,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 325.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 21,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 320.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 22,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 317.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 23,
+  "name": "И. Школьник",
+  "printed_name": "Игорь Школьник",
+  "usd_m": 315.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 24,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 305.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 25,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 304.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 26,
+  "name": "Амирханов",
+  "printed_name": "Еркын Амирханов",
+  "usd_m": 301.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 27,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 301.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 28,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 296.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 29,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 260.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 30,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 235.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 31,
+  "name": "Балушкин",
+  "printed_name": "Анатолий Балушкин",
+  "usd_m": 230.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 32,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 220.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 33,
+  "name": "Бауржан Оспанов",
+  "printed_name": "Бауржан Оспанов",
+  "usd_m": 203.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 34,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 200.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 35,
+  "name": "Софья Сарсенова",
+  "printed_name": "Софья Сарсенова",
+  "usd_m": 193.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 36,
+  "name": "Шадиев",
+  "printed_name": "Орифджан Шадиев",
+  "usd_m": 180.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 37,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 174.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 38,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 165.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 39,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 145.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 40,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 145.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 41,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 140.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 42,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 139.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 43,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 137.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 44,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 135.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 45,
+  "name": "Нурбол Султан",
+  "printed_name": "Нурбол Султан",
+  "usd_m": 113.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 46,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 106.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 47,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 97.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 48,
+  "name": "Молдабеков",
+  "printed_name": "Руслан Молдабеков",
+  "usd_m": 95.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 49,
+  "name": "Джунусовы",
+  "printed_name": "Семья Джунусовых",
+  "usd_m": 93.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2015,
+  "position": 50,
+  "name": "Побияхо",
+  "printed_name": "Анатолий Побияхо",
+  "usd_m": 90.0,
+  "source_id": "F15A"
+ },
+ {
+  "year": 2016,
+  "position": 1,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2400.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 2100.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 2100.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 4,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 1800.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 5,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 1700.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 6,
+  "name": "Субханбердин",
+  "printed_name": "Нуржан Субханбердин",
+  "usd_m": 946.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 7,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 718.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 8,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 675.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 9,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 669.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 10,
+  "name": "Джаксыбековы",
+  "printed_name": "Дәурен Жақсыбек",
+  "usd_m": 486.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 11,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 479.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 12,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 470.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 13,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 435.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 14,
+  "name": "Н. Бизаков",
+  "printed_name": "Нурлан Бизаков",
+  "usd_m": 420.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 15,
+  "name": "Боранбаев",
+  "printed_name": "Кайрат Боранбаев",
+  "usd_m": 350.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 16,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 340.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 17,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 320.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 18,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 302.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 19,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 299.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 20,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 280.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 21,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 270.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 22,
+  "name": "Тлеубаев",
+  "printed_name": "Нурлан Тлеубаев",
+  "usd_m": 257.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 23,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 238.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 24,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 230.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 25,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 230.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 26,
+  "name": "И. Школьник",
+  "printed_name": "Игорь Школьник",
+  "usd_m": 220.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 27,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 200.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 28,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 180.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 29,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 170.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 30,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 167.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 31,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 167.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 32,
+  "name": "Амирханов",
+  "printed_name": "Еркын Амирханов",
+  "usd_m": 163.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 33,
+  "name": "Кульжанов",
+  "printed_name": "Шынгыс Кульжанов",
+  "usd_m": 159.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 34,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 135.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 35,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 133.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 36,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 125.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 37,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 124.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 38,
+  "name": "Балушкин",
+  "printed_name": "Анатолий Балушкин",
+  "usd_m": 122.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 39,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 111.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 40,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 106.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 41,
+  "name": "Розинов",
+  "printed_name": "Василий Розинов",
+  "usd_m": 105.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 42,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 102.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 43,
+  "name": "Шадиев",
+  "printed_name": "Орифджан Шадиев",
+  "usd_m": 98.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 44,
+  "name": "Джунусовы",
+  "printed_name": "Семья Джунусовых",
+  "usd_m": 91.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 45,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 80.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 46,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 78.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 47,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 77.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 48,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 76.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 49,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 75.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2016,
+  "position": 50,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 74.0,
+  "source_id": "F16R"
+ },
+ {
+  "year": 2017,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 2500.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 2,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2400.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 3,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 2200.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 4,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 2200.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 5,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 2000.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 6,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 720.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 7,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 705.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 8,
+  "name": "Джаксыбековы",
+  "printed_name": "Дәурен Жақсыбек",
+  "usd_m": 498.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 9,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 470.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 10,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 449.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 11,
+  "name": "Н. Бизаков",
+  "printed_name": "Нурлан Бизаков",
+  "usd_m": 445.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 12,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 435.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 13,
+  "name": "Боранбаев",
+  "printed_name": "Кайрат Боранбаев",
+  "usd_m": 430.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 14,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 400.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 15,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 390.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 16,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 350.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 17,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 296.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 18,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 295.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 19,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 290.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 20,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 280.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 21,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 275.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 22,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 270.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 23,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 260.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 24,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 220.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 25,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 215.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 26,
+  "name": "И. Школьник",
+  "printed_name": "Игорь Школьник",
+  "usd_m": 210.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 27,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 205.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 28,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 200.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 29,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 198.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 30,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 167.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 31,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 166.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 32,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 165.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 33,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 163.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 34,
+  "name": "Сатыбалды",
+  "printed_name": "Кайрат Сатыбалды",
+  "usd_m": 150.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 35,
+  "name": "Талгат Ахметов",
+  "printed_name": "Талгат Ахметов",
+  "usd_m": 145.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 36,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 140.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 37,
+  "name": "Шадиев",
+  "printed_name": "Орифджан Шадиев",
+  "usd_m": 140.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 38,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 140.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 39,
+  "name": "Балушкин",
+  "printed_name": "Анатолий Балушкин",
+  "usd_m": 136.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 40,
+  "name": "Амирханов",
+  "printed_name": "Еркын Амирханов",
+  "usd_m": 135.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 41,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 125.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 42,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 110.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 43,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 100.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 44,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 90.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 45,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 87.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 46,
+  "name": "Куанышевы",
+  "printed_name": "Семья Куанышевых",
+  "usd_m": 85.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 47,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 85.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 48,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 77.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 49,
+  "name": "Нурбол Султан",
+  "printed_name": "Нурбол Султан",
+  "usd_m": 73.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2017,
+  "position": 50,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 70.0,
+  "source_id": "F17R"
+ },
+ {
+  "year": 2018,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 3400.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 3100.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 3100.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 4,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2600.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 5,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 2300.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 6,
+  "name": "Сарсеновы",
+  "printed_name": "Рашит Сарсенов",
+  "usd_m": 735.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 7,
+  "name": "Джаксыбековы",
+  "printed_name": "Дәурен Жақсыбек",
+  "usd_m": 700.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 8,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 691.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 9,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 571.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 10,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 450.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 11,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 410.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 12,
+  "name": "Боранбаев",
+  "printed_name": "Кайрат Боранбаев",
+  "usd_m": 391.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 13,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 374.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 14,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 370.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 15,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 352.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 16,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 350.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 17,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 331.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 18,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 324.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 19,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 317.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 20,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 295.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 21,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 288.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 22,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 285.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 23,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 280.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 24,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 263.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 25,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 254.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 26,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 248.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 27,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 222.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 28,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 219.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 29,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 205.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 30,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 200.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 31,
+  "name": "Шадиев",
+  "printed_name": "Орифджан Шадиев",
+  "usd_m": 177.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 32,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 167.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 33,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 166.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 34,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 166.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 35,
+  "name": "Балушкин",
+  "printed_name": "Анатолий Балушкин",
+  "usd_m": 165.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 36,
+  "name": "Сатыбалды",
+  "printed_name": "Кайрат Сатыбалды",
+  "usd_m": 163.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 37,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 151.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 38,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 125.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 39,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 117.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 40,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 115.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 41,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 110.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 42,
+  "name": "Нурбол Султан",
+  "printed_name": "Нурбол Султан",
+  "usd_m": 94.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 43,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 91.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 44,
+  "name": "Толеген Балгимбаев",
+  "printed_name": "Толеген Балгимбаев",
+  "usd_m": 90.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 45,
+  "name": "Акдрашев",
+  "printed_name": "Ибрагим Акдрашев",
+  "usd_m": 88.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 46,
+  "name": "Я. Клебанов",
+  "printed_name": "Яков Клебанов",
+  "usd_m": 84.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 47,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 83.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 48,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 82.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 49,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 81.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2018,
+  "position": 50,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 80.0,
+  "source_id": "F18A"
+ },
+ {
+  "year": 2019,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 4500.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 2,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 3400.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 3,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 3100.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 4,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 3100.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 5,
+  "name": "Ибрагимовы",
+  "printed_name": "Алиджан Ибрагимов",
+  "usd_m": 2300.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 6,
+  "name": "Сарсеновы",
+  "printed_name": "Рашит Сарсенов",
+  "usd_m": 780.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 7,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 610.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 8,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 545.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 9,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 540.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 10,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 525.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 11,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 485.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 12,
+  "name": "Беловичи",
+  "printed_name": "Александр Белович",
+  "usd_m": 480.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 13,
+  "name": "Боранбаев",
+  "printed_name": "Кайрат Боранбаев",
+  "usd_m": 445.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 14,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 430.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 15,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 415.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 16,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 412.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 17,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 390.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 18,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 360.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 19,
+  "name": "Нуриева",
+  "printed_name": "Айгуль Нуриева",
+  "usd_m": 350.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 20,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 340.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 21,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 330.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 22,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 313.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 23,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 297.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 24,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 269.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 25,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 261.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 26,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 250.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 27,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 249.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 28,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 219.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 29,
+  "name": "Жумашов",
+  "printed_name": "Сержан Жумашов",
+  "usd_m": 210.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 30,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 201.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 31,
+  "name": "Нуржанов",
+  "printed_name": "Даулет Нуржанов",
+  "usd_m": 199.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 32,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 188.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 33,
+  "name": "Балушкин",
+  "printed_name": "Анатолий Балушкин",
+  "usd_m": 185.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 34,
+  "name": "Беловичи",
+  "printed_name": "Павел Белович",
+  "usd_m": 150.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 35,
+  "name": "Апсалямов",
+  "printed_name": "Ерболат Апсалямов",
+  "usd_m": 150.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 36,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 149.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 37,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 146.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 38,
+  "name": "Касановы",
+  "printed_name": "Семья Касановых",
+  "usd_m": 140.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 39,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 130.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 40,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 121.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 41,
+  "name": "Каныбековы",
+  "printed_name": "Семья Каныбековых",
+  "usd_m": 120.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 42,
+  "name": "Каппарова",
+  "printed_name": "Семья Каппаровых",
+  "usd_m": 114.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 43,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 112.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 44,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 110.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 45,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 107.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 46,
+  "name": "Кожабаев",
+  "printed_name": "Сайдулла Кожабаев",
+  "usd_m": 105.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 47,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 96.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 48,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 92.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 49,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 91.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2019,
+  "position": 50,
+  "name": "Я. Клебанов",
+  "printed_name": "Яков Клебанов",
+  "usd_m": 90.0,
+  "source_id": "F19A"
+ },
+ {
+  "year": 2020,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": null,
+  "usd_m": 4100.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": null,
+  "usd_m": 2900.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": null,
+  "usd_m": 2900.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 4,
+  "name": "Б. Утемуратов",
+  "printed_name": null,
+  "usd_m": 2800.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 5,
+  "name": "Ибрагимовы",
+  "printed_name": null,
+  "usd_m": 900.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 6,
+  "name": "Ракишев",
+  "printed_name": null,
+  "usd_m": 890.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 7,
+  "name": "Беловичи",
+  "printed_name": null,
+  "usd_m": 690.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 8,
+  "name": "Вяч. Ким",
+  "printed_name": null,
+  "usd_m": 639.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 9,
+  "name": "Сарсеновы",
+  "printed_name": null,
+  "usd_m": 632.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 10,
+  "name": "Боранбаев",
+  "printed_name": null,
+  "usd_m": 519.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 11,
+  "name": "Рахимбаев",
+  "printed_name": null,
+  "usd_m": 514.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 12,
+  "name": "Смагулов",
+  "printed_name": null,
+  "usd_m": 490.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 13,
+  "name": "Абулгазины",
+  "printed_name": null,
+  "usd_m": 432.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 14,
+  "name": "Татишев",
+  "printed_name": null,
+  "usd_m": 400.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 15,
+  "name": "Клебанов",
+  "printed_name": null,
+  "usd_m": 374.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 16,
+  "name": "Сейтжановы",
+  "printed_name": null,
+  "usd_m": 349.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 17,
+  "name": "Новачук",
+  "printed_name": null,
+  "usd_m": 287.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 18,
+  "name": "Есенов",
+  "printed_name": null,
+  "usd_m": 285.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 19,
+  "name": "С. Кан",
+  "printed_name": null,
+  "usd_m": 269.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 20,
+  "name": "Н. Алиев",
+  "printed_name": null,
+  "usd_m": 269.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 21,
+  "name": "Э. Ким",
+  "printed_name": null,
+  "usd_m": 231.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 22,
+  "name": "Огай",
+  "printed_name": null,
+  "usd_m": 228.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 23,
+  "name": "Владислав Ким",
+  "printed_name": null,
+  "usd_m": 226.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 24,
+  "name": "Мукашевы",
+  "printed_name": null,
+  "usd_m": 225.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 25,
+  "name": "Байсеитов",
+  "printed_name": null,
+  "usd_m": 211.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 26,
+  "name": "Карибжанов",
+  "printed_name": null,
+  "usd_m": 201.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 27,
+  "name": "Гарбер",
+  "printed_name": null,
+  "usd_m": 181.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 28,
+  "name": "Копбаев",
+  "printed_name": null,
+  "usd_m": 174.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 29,
+  "name": "Джуманбаев",
+  "printed_name": null,
+  "usd_m": 171.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 30,
+  "name": "Толбасы",
+  "printed_name": null,
+  "usd_m": 170.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 31,
+  "name": "Нуржанов",
+  "printed_name": null,
+  "usd_m": 169.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 32,
+  "name": "Султангазин",
+  "printed_name": null,
+  "usd_m": 165.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 33,
+  "name": "Исабаев",
+  "printed_name": null,
+  "usd_m": 164.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 34,
+  "name": "Я. Цхай",
+  "printed_name": null,
+  "usd_m": 163.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 35,
+  "name": "Балушкин",
+  "printed_name": null,
+  "usd_m": 153.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 36,
+  "name": "Мажибаев",
+  "printed_name": null,
+  "usd_m": 148.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 37,
+  "name": "Н. Бизаков",
+  "printed_name": null,
+  "usd_m": 145.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 38,
+  "name": "Жумашов",
+  "printed_name": null,
+  "usd_m": 143.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 39,
+  "name": "Идрисов",
+  "printed_name": null,
+  "usd_m": 125.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 40,
+  "name": "Омаров",
+  "printed_name": null,
+  "usd_m": 123.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 41,
+  "name": "Я. Клебанов",
+  "printed_name": null,
+  "usd_m": 119.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 42,
+  "name": "Балфанбаев",
+  "printed_name": null,
+  "usd_m": 107.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 43,
+  "name": "Марат Сарсенов",
+  "printed_name": null,
+  "usd_m": 103.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 44,
+  "name": "Кожабаев",
+  "printed_name": null,
+  "usd_m": 99.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 45,
+  "name": "Аблазимов",
+  "printed_name": null,
+  "usd_m": 89.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 46,
+  "name": "Каниев",
+  "printed_name": null,
+  "usd_m": 88.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 47,
+  "name": "Каныбековы",
+  "printed_name": null,
+  "usd_m": 86.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 48,
+  "name": "Пак",
+  "printed_name": null,
+  "usd_m": 82.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 49,
+  "name": "Каппарова",
+  "printed_name": null,
+  "usd_m": 80.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2020,
+  "position": 50,
+  "name": "Мынбаев",
+  "printed_name": null,
+  "usd_m": 79.0,
+  "source_id": "F20"
+ },
+ {
+  "year": 2021,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": null,
+  "usd_m": 4700.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 2,
+  "name": "Вяч. Ким",
+  "printed_name": null,
+  "usd_m": 4200.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 3,
+  "name": "Ломтадзе",
+  "printed_name": null,
+  "usd_m": 3900.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 4,
+  "name": "Б. Утемуратов",
+  "printed_name": null,
+  "usd_m": 3500.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 5,
+  "name": "Т. Кулибаев",
+  "printed_name": null,
+  "usd_m": 2900.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 6,
+  "name": "Д. Кулибаева",
+  "printed_name": null,
+  "usd_m": 2900.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 7,
+  "name": "Турлов",
+  "printed_name": null,
+  "usd_m": 2000.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 8,
+  "name": "Ибрагимовы",
+  "printed_name": null,
+  "usd_m": 980.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 9,
+  "name": "Ракишев",
+  "printed_name": null,
+  "usd_m": 950.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 10,
+  "name": "Сарсеновы",
+  "printed_name": null,
+  "usd_m": 810.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 11,
+  "name": "Смагулов",
+  "printed_name": null,
+  "usd_m": 710.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 12,
+  "name": "Беловичи",
+  "printed_name": null,
+  "usd_m": 646.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 13,
+  "name": "Рахимбаев",
+  "printed_name": null,
+  "usd_m": 610.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 14,
+  "name": "Боранбаев",
+  "printed_name": null,
+  "usd_m": 590.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 15,
+  "name": "Клебанов",
+  "printed_name": null,
+  "usd_m": 530.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 16,
+  "name": "Абулгазины",
+  "printed_name": null,
+  "usd_m": 455.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 17,
+  "name": "Итемгенов",
+  "printed_name": null,
+  "usd_m": 430.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 18,
+  "name": "Огай",
+  "printed_name": null,
+  "usd_m": 416.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 19,
+  "name": "Новачук",
+  "printed_name": null,
+  "usd_m": 416.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 20,
+  "name": "Идрисов",
+  "printed_name": null,
+  "usd_m": 415.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 21,
+  "name": "Есенов",
+  "printed_name": null,
+  "usd_m": 412.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 22,
+  "name": "Татишев",
+  "printed_name": null,
+  "usd_m": 331.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 23,
+  "name": "Сейтжановы",
+  "printed_name": null,
+  "usd_m": 330.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 24,
+  "name": "Джуманбаев",
+  "printed_name": null,
+  "usd_m": 313.5,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 25,
+  "name": "С. Кан",
+  "printed_name": null,
+  "usd_m": 285.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 26,
+  "name": "Байсеитов",
+  "printed_name": null,
+  "usd_m": 270.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 27,
+  "name": "Владислав Ким",
+  "printed_name": null,
+  "usd_m": 240.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 28,
+  "name": "Исабаев",
+  "printed_name": null,
+  "usd_m": 222.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 29,
+  "name": "Карибжанов",
+  "printed_name": null,
+  "usd_m": 214.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 30,
+  "name": "Э. Ким",
+  "printed_name": null,
+  "usd_m": 209.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 31,
+  "name": "Н. Алиев",
+  "printed_name": null,
+  "usd_m": 195.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 32,
+  "name": "Марат Сарсенов",
+  "printed_name": null,
+  "usd_m": 193.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 33,
+  "name": "Мукашевы",
+  "printed_name": null,
+  "usd_m": 189.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 34,
+  "name": "Султангазин",
+  "printed_name": null,
+  "usd_m": 185.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 35,
+  "name": "Мажибаев",
+  "printed_name": null,
+  "usd_m": 170.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 36,
+  "name": "Омаров",
+  "printed_name": null,
+  "usd_m": 166.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 37,
+  "name": "Копбаев",
+  "printed_name": null,
+  "usd_m": 165.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 38,
+  "name": "Нуржанов",
+  "printed_name": null,
+  "usd_m": 165.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 39,
+  "name": "Я. Цхай",
+  "printed_name": null,
+  "usd_m": 164.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 40,
+  "name": "Гарбер",
+  "printed_name": null,
+  "usd_m": 156.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 41,
+  "name": "Сейсембаевы",
+  "printed_name": null,
+  "usd_m": 128.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 42,
+  "name": "Балфанбаев",
+  "printed_name": null,
+  "usd_m": 125.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 43,
+  "name": "Кожабаев",
+  "printed_name": null,
+  "usd_m": 120.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 44,
+  "name": "Аблазимов",
+  "printed_name": null,
+  "usd_m": 115.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 45,
+  "name": "Толбасы",
+  "printed_name": null,
+  "usd_m": 112.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 46,
+  "name": "Каппарова",
+  "printed_name": null,
+  "usd_m": 90.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 47,
+  "name": "Каныбековы",
+  "printed_name": null,
+  "usd_m": 85.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 48,
+  "name": "Мынбаев",
+  "printed_name": null,
+  "usd_m": 85.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 49,
+  "name": "Каниев",
+  "printed_name": null,
+  "usd_m": 80.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2021,
+  "position": 50,
+  "name": "Пак",
+  "printed_name": null,
+  "usd_m": 80.0,
+  "source_id": "F21"
+ },
+ {
+  "year": 2022,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 5000.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 3900.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 3900.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 4,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 3200.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 5,
+  "name": "Ломтадзе",
+  "printed_name": "Михаил Ломтадзе",
+  "usd_m": 3000.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 6,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2800.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 7,
+  "name": "Турлов",
+  "printed_name": "Тимур Турлов",
+  "usd_m": 2200.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 8,
+  "name": "Ибрагимовы",
+  "printed_name": "Семья Ибрагимовых",
+  "usd_m": 1290.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 9,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 960.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 10,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 897.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 11,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 750.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 12,
+  "name": "Беловичи",
+  "printed_name": "Семья Беловичей",
+  "usd_m": 705.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 13,
+  "name": "Д. Назарбаева",
+  "printed_name": "Дарига Назарбаева",
+  "usd_m": 584.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 14,
+  "name": "Огай",
+  "printed_name": "Эдуард Огай",
+  "usd_m": 583.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 15,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 580.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 16,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 520.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 17,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 510.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 18,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 415.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 19,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 408.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 20,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 374.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 21,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 335.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 22,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 331.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 23,
+  "name": "Джуманбаев",
+  "printed_name": "Владимир Джуманбаев",
+  "usd_m": 323.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 24,
+  "name": "Итемгенов",
+  "printed_name": "Кайрат Итемгенов",
+  "usd_m": 298.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 25,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 285.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 26,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 263.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 27,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 254.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 28,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 253.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 29,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 250.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 30,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 242.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 31,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 240.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 32,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 236.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 33,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 216.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 34,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 208.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 35,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 205.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 36,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 194.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 37,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 187.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 38,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 182.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 39,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 168.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 40,
+  "name": "Нуржанов",
+  "printed_name": "Даулет Нуржанов",
+  "usd_m": 168.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 41,
+  "name": "Нурбол Назарбаев",
+  "printed_name": "Нурбол Назарбаев",
+  "usd_m": 160.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 42,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 155.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 43,
+  "name": "Балфанбаев",
+  "printed_name": "Ерлик Балфанбаев",
+  "usd_m": 150.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 44,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 146.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 45,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 140.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 46,
+  "name": "Достыбаев",
+  "printed_name": "Ержан Достыбаев",
+  "usd_m": 130.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 47,
+  "name": "Кожабаев",
+  "printed_name": "Сайдулла Кожабаев",
+  "usd_m": 120.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 48,
+  "name": "Дериглазов",
+  "printed_name": "Александр Дериглазов",
+  "usd_m": 102.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 49,
+  "name": "Толукпаев",
+  "printed_name": "Серик Толукпаев",
+  "usd_m": 101.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2022,
+  "position": 50,
+  "name": "Баймуратов",
+  "printed_name": "Ерлан Баймуратов",
+  "usd_m": 85.0,
+  "source_id": "F22R"
+ },
+ {
+  "year": 2023,
+  "position": 1,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 4600.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 4300.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 4300.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 4,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 3600.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 5,
+  "name": "Турлов",
+  "printed_name": "Тимур Турлов",
+  "usd_m": 3100.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 6,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2700.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 7,
+  "name": "Ибрагимовы",
+  "printed_name": "Семья Ибрагимовых",
+  "usd_m": 1320.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 8,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 950.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 9,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 810.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 10,
+  "name": "Беловичи",
+  "printed_name": "Семья Беловичей",
+  "usd_m": 790.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 11,
+  "name": "Огай",
+  "printed_name": "Эдуард Огай",
+  "usd_m": 750.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 12,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 620.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 13,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 615.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 14,
+  "name": "Д. Назарбаева",
+  "printed_name": "Дарига Назарбаева",
+  "usd_m": 590.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 15,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 570.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 16,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 490.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 17,
+  "name": "Джуманбаев",
+  "printed_name": "Владимир Джуманбаев",
+  "usd_m": 440.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 18,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 435.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 19,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 418.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 20,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 398.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 21,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 392.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 22,
+  "name": "Ф. Махмудов",
+  "printed_name": "Фаррух Махмудов",
+  "usd_m": 385.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 23,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 360.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 24,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 338.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 25,
+  "name": "Итемгенов",
+  "printed_name": "Кайрат Итемгенов",
+  "usd_m": 323.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 26,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 310.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 27,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 290.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 28,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 279.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 29,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 249.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 30,
+  "name": "Владислав Ким",
+  "printed_name": "Владислав Ким",
+  "usd_m": 242.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 31,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 238.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 32,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 233.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 33,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 226.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 34,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 220.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 35,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 214.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 36,
+  "name": "Толукпаев",
+  "printed_name": "Серик Толукпаев",
+  "usd_m": 202.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 37,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 200.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 38,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 198.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 39,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 185.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 40,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 182.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 41,
+  "name": "Кожабаев",
+  "printed_name": "Сайдулла Кожабаев",
+  "usd_m": 170.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 42,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 169.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 43,
+  "name": "Нуржанов",
+  "printed_name": "Даулет Нуржанов",
+  "usd_m": 169.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 44,
+  "name": "Балфанбаев",
+  "printed_name": "Ерлик Балфанбаев",
+  "usd_m": 165.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 45,
+  "name": "Нурбол Назарбаев",
+  "printed_name": "Нурбол Назарбаев",
+  "usd_m": 155.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 46,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 150.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 47,
+  "name": "Каппарова",
+  "printed_name": "Семья Каппаровых",
+  "usd_m": 110.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 48,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 105.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 49,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 89.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2023,
+  "position": 50,
+  "name": "Дериглазов",
+  "printed_name": "Александр Дериглазов",
+  "usd_m": 87.0,
+  "source_id": "F23R"
+ },
+ {
+  "year": 2024,
+  "position": 1,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 5800.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 2,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 5000.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 3,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 5000.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 4,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 3600.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 5,
+  "name": "Турлов",
+  "printed_name": "Тимур Турлов",
+  "usd_m": 3300.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 6,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 2700.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 7,
+  "name": "Ибрагимовы",
+  "printed_name": "Семья Ибрагимовых",
+  "usd_m": 1500.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 8,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 980.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 9,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 970.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 10,
+  "name": "Томский",
+  "printed_name": "Арсен Томский",
+  "usd_m": 920.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 11,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 886.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 12,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 815.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 13,
+  "name": "Огай",
+  "printed_name": "Эдуард Огай",
+  "usd_m": 800.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 14,
+  "name": "Беловичи",
+  "printed_name": "Семья Беловичей",
+  "usd_m": 745.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 15,
+  "name": "Д. Назарбаева",
+  "printed_name": "Дарига Назарбаева",
+  "usd_m": 590.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 16,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 590.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 17,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 530.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 18,
+  "name": "Итемгенов",
+  "printed_name": "Кайрат Итемгенов",
+  "usd_m": 518.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 19,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 435.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 20,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 410.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 21,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 380.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 22,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 376.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 23,
+  "name": "Ф. Махмудов",
+  "printed_name": "Фаррух Махмудов",
+  "usd_m": 375.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 24,
+  "name": "С. Махмудов",
+  "printed_name": "Сухраб Махмудов",
+  "usd_m": 375.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 25,
+  "name": "Джуманбаев",
+  "printed_name": "Владимир Джуманбаев",
+  "usd_m": 365.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 26,
+  "name": "Балфанбаев",
+  "printed_name": "Ерлик Балфанбаев",
+  "usd_m": 350.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 27,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 340.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 28,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 320.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 29,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 305.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 30,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 296.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 31,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 292.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 32,
+  "name": "Чукреев",
+  "printed_name": "Александр Чукреев",
+  "usd_m": 290.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 33,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 282.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 34,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 265.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 35,
+  "name": "Жуман",
+  "printed_name": "Марат Жуман",
+  "usd_m": 260.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 36,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 250.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 37,
+  "name": "Алимжановы",
+  "printed_name": "Семья Алимжановых",
+  "usd_m": 240.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 38,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 228.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 39,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 224.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 40,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 222.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 41,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 220.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 42,
+  "name": "Толукпаев",
+  "printed_name": "Серик Толукпаев",
+  "usd_m": 217.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 43,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 208.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 44,
+  "name": "А. Есім",
+  "printed_name": "Айжан Есім",
+  "usd_m": 207.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 45,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 198.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 46,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 187.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 47,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 185.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 48,
+  "name": "Кожабаев",
+  "printed_name": "Сайдулла Кожабаев",
+  "usd_m": 182.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 49,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 170.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 50,
+  "name": "Нуржанов",
+  "printed_name": "Даулет Нуржанов",
+  "usd_m": 170.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 51,
+  "name": "Нурбол Назарбаев",
+  "printed_name": "Нурбол Назарбаев",
+  "usd_m": 170.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 52,
+  "name": "Жакулины",
+  "printed_name": "Семья Жакулиных",
+  "usd_m": 170.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 53,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 160.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 54,
+  "name": "Альсенов",
+  "printed_name": "Алмаз Альсенов",
+  "usd_m": 160.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 55,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 115.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 56,
+  "name": "Денисов",
+  "printed_name": "Владимир Денисов",
+  "usd_m": 114.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 57,
+  "name": "Дериглазов",
+  "printed_name": "Александр Дериглазов",
+  "usd_m": 110.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 58,
+  "name": "Дулат Кожамжаров",
+  "printed_name": "Дулат Кожамжаров",
+  "usd_m": 110.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 59,
+  "name": "Сидельковский",
+  "printed_name": "Владимир Сидельковский",
+  "usd_m": 105.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 60,
+  "name": "Акдрашев",
+  "printed_name": "Ибрагим Акдрашев",
+  "usd_m": 103.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 61,
+  "name": "Арутюнян",
+  "printed_name": "Ерем Арутюнян",
+  "usd_m": 103.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 62,
+  "name": "Каныбековы",
+  "printed_name": "Семья Каныбековых",
+  "usd_m": 100.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 63,
+  "name": "Сауэр",
+  "printed_name": "Иван Сауэр",
+  "usd_m": 98.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 64,
+  "name": "Буллер",
+  "printed_name": "Виктор Буллер",
+  "usd_m": 96.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 65,
+  "name": "Баймуратов",
+  "printed_name": "Ерлан Баймуратов",
+  "usd_m": 93.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 66,
+  "name": "Бауржан Оспанов",
+  "printed_name": "Бауржан Оспанов",
+  "usd_m": 86.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 67,
+  "name": "Каппарова",
+  "printed_name": "Семья Каппаровых",
+  "usd_m": 86.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 68,
+  "name": "Тугельбаев",
+  "printed_name": "Сагат Тугельбаев",
+  "usd_m": 85.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 69,
+  "name": "В. Ли",
+  "printed_name": "Владислав Ли",
+  "usd_m": 83.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 70,
+  "name": "Абдразаков",
+  "printed_name": "Ельдар Абдразаков",
+  "usd_m": 76.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 71,
+  "name": "Раушан Сагдиева",
+  "printed_name": "Раушан Сагдиева",
+  "usd_m": 74.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 72,
+  "name": "Бердыгожин",
+  "printed_name": "Чингис Бердыгожин",
+  "usd_m": 74.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 73,
+  "name": "Каниев",
+  "printed_name": "Берик Каниев",
+  "usd_m": 64.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 74,
+  "name": "Пак",
+  "printed_name": "Юрий Пак",
+  "usd_m": 64.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2024,
+  "position": 75,
+  "name": "Толеген Балгимбаев",
+  "printed_name": "Толеген Балгимбаев",
+  "usd_m": 63.0,
+  "source_id": "F24R"
+ },
+ {
+  "year": 2025,
+  "position": 1,
+  "name": "Вяч. Ким",
+  "printed_name": "Вячеслав Ким",
+  "usd_m": 7100.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 2,
+  "name": "Турлов",
+  "printed_name": "Тимур Турлов",
+  "usd_m": 5800.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 3,
+  "name": "Вл. Ким",
+  "printed_name": "Владимир Ким",
+  "usd_m": 5700.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 4,
+  "name": "Т. Кулибаев",
+  "printed_name": "Тимур Кулибаев",
+  "usd_m": 5300.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 5,
+  "name": "Д. Кулибаева",
+  "printed_name": "Динара Кулибаева",
+  "usd_m": 5300.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 6,
+  "name": "Б. Утемуратов",
+  "printed_name": "Булат Утемуратов",
+  "usd_m": 3700.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 7,
+  "name": "Ибрагимовы",
+  "printed_name": "Семья Ибрагимовых",
+  "usd_m": 2060.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 8,
+  "name": "Смагулов",
+  "printed_name": "Нурлан Смагулов",
+  "usd_m": 990.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 9,
+  "name": "Сарсеновы",
+  "printed_name": "Семья Сарсеновых",
+  "usd_m": 980.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 10,
+  "name": "Рахимбаев",
+  "printed_name": "Айдын Рахимбаев",
+  "usd_m": 967.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 11,
+  "name": "Томский",
+  "printed_name": "Арсен Томский",
+  "usd_m": 850.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 12,
+  "name": "Лаврентьев",
+  "printed_name": "Андрей Лаврентьев",
+  "usd_m": 840.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 13,
+  "name": "Клебанов",
+  "printed_name": "Александр Клебанов",
+  "usd_m": 828.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 14,
+  "name": "Огай",
+  "printed_name": "Эдуард Огай",
+  "usd_m": 761.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 15,
+  "name": "Беловичи",
+  "printed_name": "Семья Беловичей",
+  "usd_m": 681.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 16,
+  "name": "Байсеитов",
+  "printed_name": "Бакытбек Байсеитов",
+  "usd_m": 580.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 17,
+  "name": "Д. Назарбаева",
+  "printed_name": "Дарига Назарбаева",
+  "usd_m": 571.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 18,
+  "name": "Идрисов",
+  "printed_name": "Динмухамет Идрисов",
+  "usd_m": 563.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 19,
+  "name": "Есенов",
+  "printed_name": "Галимжан Есенов",
+  "usd_m": 560.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 20,
+  "name": "Новачук",
+  "printed_name": "Олег Новачук",
+  "usd_m": 481.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 21,
+  "name": "Джуманбаев",
+  "printed_name": "Владимир Джуманбаев",
+  "usd_m": 472.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 22,
+  "name": "С. Кан",
+  "printed_name": "Сергей Кан",
+  "usd_m": 470.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 23,
+  "name": "Ракишев",
+  "printed_name": "Кенес Ракишев",
+  "usd_m": 435.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 24,
+  "name": "Итемгенов",
+  "printed_name": "Кайрат Итемгенов",
+  "usd_m": 404.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 25,
+  "name": "Абулгазины",
+  "printed_name": "Данияр Абулгазин",
+  "usd_m": 400.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 26,
+  "name": "Балфанбаев",
+  "printed_name": "Ерлик Балфанбаев",
+  "usd_m": 400.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 27,
+  "name": "Ф. Махмудов",
+  "printed_name": "Фаррух Махмудов",
+  "usd_m": 388.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 28,
+  "name": "С. Махмудов",
+  "printed_name": "Сухраб Махмудов",
+  "usd_m": 388.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 29,
+  "name": "Чукреев",
+  "printed_name": "Александр Чукреев",
+  "usd_m": 384.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 30,
+  "name": "Татишев",
+  "printed_name": "Еркин Татишев",
+  "usd_m": 368.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 31,
+  "name": "Сейтжановы",
+  "printed_name": "Семья Сейтжановых",
+  "usd_m": 365.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 32,
+  "name": "Мукашевы",
+  "printed_name": "Семья Мукашевых",
+  "usd_m": 363.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 33,
+  "name": "Толукпаев",
+  "printed_name": "Серик Толукпаев",
+  "usd_m": 359.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 34,
+  "name": "Исабаев",
+  "printed_name": "Бауыржан Исабаев",
+  "usd_m": 323.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 35,
+  "name": "Гарбер",
+  "printed_name": "Александр Гарбер",
+  "usd_m": 297.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 36,
+  "name": "Аблазимов",
+  "printed_name": "Бахаридин Аблазимов",
+  "usd_m": 295.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 37,
+  "name": "Жуман",
+  "printed_name": "Марат Жуман",
+  "usd_m": 293.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 38,
+  "name": "Мынбаев",
+  "printed_name": "Алмас Мынбаев",
+  "usd_m": 292.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 39,
+  "name": "Н. Алиев",
+  "printed_name": "Нурали Алиев",
+  "usd_m": 289.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 40,
+  "name": "Султангазин",
+  "printed_name": "Алмас Султангазин",
+  "usd_m": 285.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 41,
+  "name": "Карибжанов",
+  "printed_name": "Айдан Карибжанов",
+  "usd_m": 278.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 42,
+  "name": "Омаров",
+  "printed_name": "Асхат Омаров",
+  "usd_m": 242.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 43,
+  "name": "Я. Цхай",
+  "printed_name": "Яков Цхай",
+  "usd_m": 236.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 44,
+  "name": "Артыкбаев",
+  "printed_name": "Нурлан Артыкбаев",
+  "usd_m": 228.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 45,
+  "name": "Павлингер",
+  "printed_name": "Семья Павлингер",
+  "usd_m": 227.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 46,
+  "name": "Толбасы",
+  "printed_name": "Серик Толбасы",
+  "usd_m": 225.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 47,
+  "name": "Кожабаев",
+  "printed_name": "Сайдулла Кожабаев",
+  "usd_m": 215.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 48,
+  "name": "Марат Сарсенов",
+  "printed_name": "Марат Сарсенов",
+  "usd_m": 213.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 49,
+  "name": "А. Есім",
+  "printed_name": "Айжан Есім",
+  "usd_m": 210.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 50,
+  "name": "Мажибаев",
+  "printed_name": "Кайрат Мажибаев",
+  "usd_m": 190.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 51,
+  "name": "Э. Ким",
+  "printed_name": "Эдуард Ким",
+  "usd_m": 190.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 52,
+  "name": "Акдрашев",
+  "printed_name": "Ибрагим Акдрашев",
+  "usd_m": 184.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 53,
+  "name": "Копбаев",
+  "printed_name": "Канат Копбаев",
+  "usd_m": 184.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 54,
+  "name": "Нуржанов",
+  "printed_name": "Даулет Нуржанов",
+  "usd_m": 184.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 55,
+  "name": "Денисов",
+  "printed_name": "Владимир Денисов",
+  "usd_m": 181.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 56,
+  "name": "Альсенов",
+  "printed_name": "Алмаз Альсенов",
+  "usd_m": 180.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 57,
+  "name": "Нурбол Назарбаев",
+  "printed_name": "Нурбол Назарбаев",
+  "usd_m": 179.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 58,
+  "name": "Алимжановы",
+  "printed_name": "Семья Алимжановых",
+  "usd_m": 176.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 59,
+  "name": "А. Утемуратов",
+  "printed_name": "Алидар Утемуратов",
+  "usd_m": 161.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 60,
+  "name": "Жакулины",
+  "printed_name": "Семья Жакулиных",
+  "usd_m": 158.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 61,
+  "name": "Алагузов",
+  "printed_name": "Турсенгали Алагузов",
+  "usd_m": 130.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 62,
+  "name": "Сейсембаевы",
+  "printed_name": "Семья Сейсембаевых",
+  "usd_m": 129.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 63,
+  "name": "В. Ли",
+  "printed_name": "Владислав Ли",
+  "usd_m": 125.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 64,
+  "name": "Арм. Байтасов",
+  "printed_name": "Арманжан Байтасов",
+  "usd_m": 120.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 65,
+  "name": "Салимов",
+  "printed_name": "Эршат Салимов",
+  "usd_m": 115.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 66,
+  "name": "Сидельковский",
+  "printed_name": "Владимир Сидельковский",
+  "usd_m": 112.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 67,
+  "name": "А. Байтасов",
+  "printed_name": "Аскар Байтасов",
+  "usd_m": 110.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 68,
+  "name": "Баймуратов",
+  "printed_name": "Ерлан Баймуратов",
+  "usd_m": 108.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 69,
+  "name": "Буллер",
+  "printed_name": "Виктор Буллер",
+  "usd_m": 102.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 70,
+  "name": "Арутюнян",
+  "printed_name": "Ерем Арутюнян",
+  "usd_m": 100.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 71,
+  "name": "Каныбековы",
+  "printed_name": "Семья Каныбековых",
+  "usd_m": 95.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 72,
+  "name": "Каппарова",
+  "printed_name": "Семья Каппаровых",
+  "usd_m": 94.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 73,
+  "name": "Конакбаев",
+  "printed_name": "Серик Конакбаев",
+  "usd_m": 93.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 74,
+  "name": "Дериглазов",
+  "printed_name": "Александр Дериглазов",
+  "usd_m": 92.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2025,
+  "position": 75,
+  "name": "Е. Сулейменов",
+  "printed_name": "Ерлан Сулейменов",
+  "usd_m": 90.0,
+  "source_id": "F25R"
+ },
+ {
+  "year": 2026,
+  "position": 1,
+  "name": "Вяч. Ким",
+  "printed_name": null,
+  "usd_m": 7800.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 2,
+  "name": "Вл. Ким",
+  "printed_name": null,
+  "usd_m": 5900.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 3,
+  "name": "Т. Кулибаев",
+  "printed_name": null,
+  "usd_m": 5400.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 4,
+  "name": "Д. Кулибаева",
+  "printed_name": null,
+  "usd_m": 5400.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 5,
+  "name": "Б. Утемуратов",
+  "printed_name": null,
+  "usd_m": 5400.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 6,
+  "name": "Турлов",
+  "printed_name": null,
+  "usd_m": 5200.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 7,
+  "name": "Ибрагимовы",
+  "printed_name": null,
+  "usd_m": 1677.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 8,
+  "name": "Смагулов",
+  "printed_name": null,
+  "usd_m": 1300.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 9,
+  "name": "Рахимбаев",
+  "printed_name": null,
+  "usd_m": 1100.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 10,
+  "name": "Сарсеновы",
+  "printed_name": null,
+  "usd_m": 972.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 11,
+  "name": "Лаврентьев",
+  "printed_name": null,
+  "usd_m": 877.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 12,
+  "name": "Томский",
+  "printed_name": null,
+  "usd_m": 865.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 13,
+  "name": "Байсеитов",
+  "printed_name": null,
+  "usd_m": 858.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 14,
+  "name": "Клебанов",
+  "printed_name": null,
+  "usd_m": 850.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 15,
+  "name": "Огай",
+  "printed_name": null,
+  "usd_m": 650.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 16,
+  "name": "Джуманбаев",
+  "printed_name": null,
+  "usd_m": 615.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 17,
+  "name": "Идрисов",
+  "printed_name": null,
+  "usd_m": 605.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 18,
+  "name": "Беловичи",
+  "printed_name": null,
+  "usd_m": 600.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 19,
+  "name": "Есенов",
+  "printed_name": null,
+  "usd_m": 564.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 20,
+  "name": "Д. Назарбаева",
+  "printed_name": null,
+  "usd_m": 550.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 21,
+  "name": "Артыкбаев",
+  "printed_name": null,
+  "usd_m": 508.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 22,
+  "name": "Муталип",
+  "printed_name": null,
+  "usd_m": 482.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 23,
+  "name": "С. Кан",
+  "printed_name": null,
+  "usd_m": 450.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 24,
+  "name": "Татишев",
+  "printed_name": null,
+  "usd_m": 435.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 25,
+  "name": "Балфанбаев",
+  "printed_name": null,
+  "usd_m": 415.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 26,
+  "name": "Толбасы",
+  "printed_name": null,
+  "usd_m": 410.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 27,
+  "name": "Ракишев",
+  "printed_name": null,
+  "usd_m": 402.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 28,
+  "name": "Сейтжановы",
+  "printed_name": null,
+  "usd_m": 402.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 29,
+  "name": "Абулгазины",
+  "printed_name": null,
+  "usd_m": 392.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 30,
+  "name": "Новачук",
+  "printed_name": null,
+  "usd_m": 388.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 31,
+  "name": "Итемгенов",
+  "printed_name": null,
+  "usd_m": 388.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 32,
+  "name": "Мукашевы",
+  "printed_name": null,
+  "usd_m": 383.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 33,
+  "name": "Кожабаев",
+  "printed_name": null,
+  "usd_m": 370.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 34,
+  "name": "Чукреев",
+  "printed_name": null,
+  "usd_m": 363.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 35,
+  "name": "Аблазимов",
+  "printed_name": null,
+  "usd_m": 327.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 36,
+  "name": "Мынбаев",
+  "printed_name": null,
+  "usd_m": 320.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 37,
+  "name": "Ф. Махмудов",
+  "printed_name": null,
+  "usd_m": 310.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 38,
+  "name": "С. Махмудов",
+  "printed_name": null,
+  "usd_m": 310.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 39,
+  "name": "Толукпаев",
+  "printed_name": null,
+  "usd_m": 302.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 40,
+  "name": "Павлингер",
+  "printed_name": null,
+  "usd_m": 300.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 41,
+  "name": "Н. Алиев",
+  "printed_name": null,
+  "usd_m": 280.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 42,
+  "name": "Султангазин",
+  "printed_name": null,
+  "usd_m": 280.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 43,
+  "name": "Гарбер",
+  "printed_name": null,
+  "usd_m": 278.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 44,
+  "name": "Жуман",
+  "printed_name": null,
+  "usd_m": 275.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 45,
+  "name": "Карибжанов",
+  "printed_name": null,
+  "usd_m": 263.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 46,
+  "name": "Исабаев",
+  "printed_name": null,
+  "usd_m": 220.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 47,
+  "name": "А. Есім",
+  "printed_name": null,
+  "usd_m": 207.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 48,
+  "name": "Альсенов",
+  "printed_name": null,
+  "usd_m": 204.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 49,
+  "name": "Марат Сарсенов",
+  "printed_name": null,
+  "usd_m": 199.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 50,
+  "name": "Денисов",
+  "printed_name": null,
+  "usd_m": 198.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 51,
+  "name": "Я. Цхай",
+  "printed_name": null,
+  "usd_m": 198.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 52,
+  "name": "В. Ли",
+  "printed_name": null,
+  "usd_m": 197.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 53,
+  "name": "Э. Ким",
+  "printed_name": null,
+  "usd_m": 197.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 54,
+  "name": "Мажибаев",
+  "printed_name": null,
+  "usd_m": 192.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 55,
+  "name": "Копбаев",
+  "printed_name": null,
+  "usd_m": 191.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 56,
+  "name": "Нуржанов",
+  "printed_name": null,
+  "usd_m": 188.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 57,
+  "name": "А. Утемуратов",
+  "printed_name": null,
+  "usd_m": 186.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 58,
+  "name": "Алагузов",
+  "printed_name": null,
+  "usd_m": 160.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 59,
+  "name": "Акдрашев",
+  "printed_name": null,
+  "usd_m": 154.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 60,
+  "name": "Омаров",
+  "printed_name": null,
+  "usd_m": 150.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 61,
+  "name": "Арм. Байтасов",
+  "printed_name": null,
+  "usd_m": 150.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 62,
+  "name": "Сейсембаевы",
+  "printed_name": null,
+  "usd_m": 147.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 63,
+  "name": "Сытник",
+  "printed_name": null,
+  "usd_m": 143.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 64,
+  "name": "Кусаинов",
+  "printed_name": null,
+  "usd_m": 132.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 65,
+  "name": "Сидельковский",
+  "printed_name": null,
+  "usd_m": 131.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 66,
+  "name": "Мамыт",
+  "printed_name": null,
+  "usd_m": 130.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 67,
+  "name": "Арутюнян",
+  "printed_name": null,
+  "usd_m": 130.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 68,
+  "name": "А. Байтасов",
+  "printed_name": null,
+  "usd_m": 112.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 69,
+  "name": "Е. Сулейменов",
+  "printed_name": null,
+  "usd_m": 110.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 70,
+  "name": "Жакулины",
+  "printed_name": null,
+  "usd_m": 109.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 71,
+  "name": "Салимов",
+  "printed_name": null,
+  "usd_m": 102.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 72,
+  "name": "Ю. Цхай",
+  "printed_name": null,
+  "usd_m": 100.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 73,
+  "name": "Дериглазов",
+  "printed_name": null,
+  "usd_m": 96.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 74,
+  "name": "Каныбековы",
+  "printed_name": null,
+  "usd_m": 96.0,
+  "source_id": "F26"
+ },
+ {
+  "year": 2026,
+  "position": 75,
+  "name": "Оспанов",
+  "printed_name": null,
+  "usd_m": 95.0,
+  "source_id": "F26"
+ }
+]

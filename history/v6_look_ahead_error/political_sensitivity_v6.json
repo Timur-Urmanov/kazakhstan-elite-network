@@ -1,0 +1,52 @@
+[
+ {
+  "definition": "своя должность в органах власти",
+  "people_2026": 5,
+  "capital_share_2026": 0.1252,
+  "linked_2013": 6,
+  "linked_stayed": 3,
+  "unlinked_2013": 44,
+  "unlinked_stayed": 20,
+  "p_two_sided": 1
+ },
+ {
+  "definition": "плюс госкомпании",
+  "people_2026": 7,
+  "capital_share_2026": 0.2168,
+  "linked_2013": 7,
+  "linked_stayed": 4,
+  "unlinked_2013": 43,
+  "unlinked_stayed": 19,
+  "p_two_sided": 0.6888
+ },
+ {
+  "definition": "плюс родня и супруги",
+  "people_2026": 15,
+  "capital_share_2026": 0.3268,
+  "linked_2013": 10,
+  "linked_stayed": 7,
+  "unlinked_2013": 40,
+  "unlinked_stayed": 16,
+  "p_two_sided": 0.1548
+ },
+ {
+  "definition": "плюс совладельцы и коллеги",
+  "people_2026": 28,
+  "capital_share_2026": 0.7178,
+  "linked_2013": 24,
+  "linked_stayed": 13,
+  "unlinked_2013": 26,
+  "unlinked_stayed": 10,
+  "p_two_sided": 0.3947
+ },
+ {
+  "definition": "плюс приватизация, помощь и заказы",
+  "people_2026": 35,
+  "capital_share_2026": 0.7941,
+  "linked_2013": 28,
+  "linked_stayed": 17,
+  "unlinked_2013": 22,
+  "unlinked_stayed": 6,
+  "p_two_sided": 0.0244
+ }
+]

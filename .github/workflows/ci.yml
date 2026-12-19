@@ -1,11 +1,14 @@
 name: CI
 on:
   push:
-    branches: [main, "research/**"]
+    branches: [main, "research/**", "integration/**"]
   pull_request:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
@@ -25,11 +28,7 @@ jobs:
       - name: Тесты опубликованных данных
         run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
       - name: Полная пересборка основной модели
-        run: |
-          python code/elite/src/layout.py
-          python code/elite/src/build.py
-          python code/elite/src/page.py
-          python code/elite/src/docs.py
+        run: python code/tools/rebuild.py
       - name: Пересборка ветки о Турлове, если она есть
         run: |
           if [ -d code/turlov ]; then
@@ -41,6 +40,12 @@ jobs:
         run: python code/tools/check_rebuild.py
       - name: Тесты после пересборки
         run: for d in code/*/tests; do python -m pytest -q "$d" || exit 1; done
+      - name: Финальный аудит
+        run: python code/tools/audit_release.py
+      - name: Сборка сайта и проверка ссылок
+        run: |
+          git fetch --depth 1 origin refs/tags/turlov-v1.1-beta
+          python code/tools/assemble_site.py _site FETCH_HEAD
       - uses: actions/upload-artifact@v4
         with:
           name: rebuilt-data-and-pages
@@ -48,3 +53,26 @@ jobs:
             data
             docs
             reports
+            _site
+      - name: Upload tested Pages artifact
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build-and-test
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && success()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

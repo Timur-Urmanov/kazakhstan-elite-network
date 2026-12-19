@@ -1,0 +1,20 @@
+[
+ {
+  "link_effect_on_entry": 0.0,
+  "ability_gap_inside_list": 0.0,
+  "median_risk_ratio_exit": 0.97,
+  "simulated": true
+ },
+ {
+  "link_effect_on_entry": 0.5,
+  "ability_gap_inside_list": -0.343,
+  "median_risk_ratio_exit": 1.74,
+  "simulated": true
+ },
+ {
+  "link_effect_on_entry": 1.0,
+  "ability_gap_inside_list": -0.673,
+  "median_risk_ratio_exit": 3.473,
+  "simulated": true
+ }
+]

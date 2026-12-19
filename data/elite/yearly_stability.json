@@ -1,0 +1,1562 @@
+[
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2013,
+  "end": 2014,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2014,
+  "end": 2015,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2015,
+  "end": 2016,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2016,
+  "end": 2017,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2017,
+  "end": 2018,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2018,
+  "end": 2019,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2019,
+  "end": 2020,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2020,
+  "end": 2021,
+  "size": 5,
+  "stayed": 3,
+  "stayed_share": 0.6,
+  "capital_weighted": 0.7206
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2021,
+  "end": 2022,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8177
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2022,
+  "end": 2023,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8421
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2023,
+  "end": 2024,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2024,
+  "end": 2025,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 5,
+  "start": 2025,
+  "end": 2026,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8014
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2013,
+  "end": 2014,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2014,
+  "end": 2015,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9394
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2015,
+  "end": 2016,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9531
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2016,
+  "end": 2017,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8808
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2017,
+  "end": 2018,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9668
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2018,
+  "end": 2019,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9603
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2019,
+  "end": 2020,
+  "size": 10,
+  "stayed": 7,
+  "stayed_share": 0.7,
+  "capital_weighted": 0.917
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2020,
+  "end": 2021,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9288
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2021,
+  "end": 2022,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2022,
+  "end": 2023,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8541
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2023,
+  "end": 2024,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9702
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2024,
+  "end": 2025,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9691
+ },
+ {
+  "unit": "строка",
+  "depth": 10,
+  "start": 2025,
+  "end": 2026,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2013,
+  "end": 2014,
+  "size": 25,
+  "stayed": 21,
+  "stayed_share": 0.84,
+  "capital_weighted": 0.9162
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2014,
+  "end": 2015,
+  "size": 25,
+  "stayed": 19,
+  "stayed_share": 0.76,
+  "capital_weighted": 0.8801
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2015,
+  "end": 2016,
+  "size": 25,
+  "stayed": 20,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9069
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2016,
+  "end": 2017,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9189
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2017,
+  "end": 2018,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.951
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2018,
+  "end": 2019,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9409
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2019,
+  "end": 2020,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9601
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2020,
+  "end": 2021,
+  "size": 25,
+  "stayed": 20,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9466
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2021,
+  "end": 2022,
+  "size": 25,
+  "stayed": 24,
+  "stayed_share": 0.96,
+  "capital_weighted": 0.9825
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2022,
+  "end": 2023,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9038
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2023,
+  "end": 2024,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9592
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2024,
+  "end": 2025,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9694
+ },
+ {
+  "unit": "строка",
+  "depth": 25,
+  "start": 2025,
+  "end": 2026,
+  "size": 25,
+  "stayed": 21,
+  "stayed_share": 0.84,
+  "capital_weighted": 0.9632
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2013,
+  "end": 2014,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9493
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2014,
+  "end": 2015,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9272
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2015,
+  "end": 2016,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9453
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2016,
+  "end": 2017,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9243
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2017,
+  "end": 2018,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9499
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2018,
+  "end": 2019,
+  "size": 50,
+  "stayed": 43,
+  "stayed_share": 0.86,
+  "capital_weighted": 0.9451
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2019,
+  "end": 2020,
+  "size": 49,
+  "stayed": 45,
+  "stayed_share": 0.9184,
+  "capital_weighted": 0.9745
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2020,
+  "end": 2021,
+  "size": 50,
+  "stayed": 46,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9777
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2021,
+  "end": 2022,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.972
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2022,
+  "end": 2023,
+  "size": 50,
+  "stayed": 47,
+  "stayed_share": 0.94,
+  "capital_weighted": 0.9169
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2023,
+  "end": 2024,
+  "size": 50,
+  "stayed": 44,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9775
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2024,
+  "end": 2025,
+  "size": 50,
+  "stayed": 46,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9821
+ },
+ {
+  "unit": "строка",
+  "depth": 50,
+  "start": 2025,
+  "end": 2026,
+  "size": 50,
+  "stayed": 47,
+  "stayed_share": 0.94,
+  "capital_weighted": 0.9877
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2013,
+  "end": 2014,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2014,
+  "end": 2015,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2015,
+  "end": 2016,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9104
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2016,
+  "end": 2017,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9144
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2017,
+  "end": 2018,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2018,
+  "end": 2019,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2019,
+  "end": 2020,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9546
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2020,
+  "end": 2021,
+  "size": 5,
+  "stayed": 3,
+  "stayed_share": 0.6,
+  "capital_weighted": 0.8765
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2021,
+  "end": 2022,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2022,
+  "end": 2023,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8624
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2023,
+  "end": 2024,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2024,
+  "end": 2025,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 5,
+  "start": 2025,
+  "end": 2026,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2013,
+  "end": 2014,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9456
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2014,
+  "end": 2015,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9429
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2015,
+  "end": 2016,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9556
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2016,
+  "end": 2017,
+  "size": 10,
+  "stayed": 7,
+  "stayed_share": 0.7,
+  "capital_weighted": 0.8508
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2017,
+  "end": 2018,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9695
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2018,
+  "end": 2019,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9385
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2019,
+  "end": 2020,
+  "size": 10,
+  "stayed": 7,
+  "stayed_share": 0.7,
+  "capital_weighted": 0.9196
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2020,
+  "end": 2021,
+  "size": 10,
+  "stayed": 7,
+  "stayed_share": 0.7,
+  "capital_weighted": 0.9015
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2021,
+  "end": 2022,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9742
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2022,
+  "end": 2023,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8585
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2023,
+  "end": 2024,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9403
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2024,
+  "end": 2025,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.97
+ },
+ {
+  "unit": "семья",
+  "depth": 10,
+  "start": 2025,
+  "end": 2026,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9779
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2013,
+  "end": 2014,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9288
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2014,
+  "end": 2015,
+  "size": 25,
+  "stayed": 19,
+  "stayed_share": 0.76,
+  "capital_weighted": 0.8826
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2015,
+  "end": 2016,
+  "size": 25,
+  "stayed": 20,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9097
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2016,
+  "end": 2017,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9198
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2017,
+  "end": 2018,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9518
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2018,
+  "end": 2019,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9538
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2019,
+  "end": 2020,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.963
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2020,
+  "end": 2021,
+  "size": 25,
+  "stayed": 20,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9475
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2021,
+  "end": 2022,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9747
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2022,
+  "end": 2023,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9052
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2023,
+  "end": 2024,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9607
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2024,
+  "end": 2025,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9717
+ },
+ {
+  "unit": "семья",
+  "depth": 25,
+  "start": 2025,
+  "end": 2026,
+  "size": 25,
+  "stayed": 21,
+  "stayed_share": 0.84,
+  "capital_weighted": 0.9642
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2013,
+  "end": 2014,
+  "size": 47,
+  "stayed": 42,
+  "stayed_share": 0.8936,
+  "capital_weighted": 0.9493
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2014,
+  "end": 2015,
+  "size": 48,
+  "stayed": 42,
+  "stayed_share": 0.875,
+  "capital_weighted": 0.9272
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2015,
+  "end": 2016,
+  "size": 48,
+  "stayed": 43,
+  "stayed_share": 0.8958,
+  "capital_weighted": 0.9529
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2016,
+  "end": 2017,
+  "size": 49,
+  "stayed": 43,
+  "stayed_share": 0.8776,
+  "capital_weighted": 0.9243
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2017,
+  "end": 2018,
+  "size": 49,
+  "stayed": 43,
+  "stayed_share": 0.8776,
+  "capital_weighted": 0.9499
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2018,
+  "end": 2019,
+  "size": 49,
+  "stayed": 42,
+  "stayed_share": 0.8571,
+  "capital_weighted": 0.9451
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2019,
+  "end": 2020,
+  "size": 48,
+  "stayed": 44,
+  "stayed_share": 0.9167,
+  "capital_weighted": 0.9745
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2020,
+  "end": 2021,
+  "size": 49,
+  "stayed": 45,
+  "stayed_share": 0.9184,
+  "capital_weighted": 0.9777
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2021,
+  "end": 2022,
+  "size": 49,
+  "stayed": 43,
+  "stayed_share": 0.8776,
+  "capital_weighted": 0.972
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2022,
+  "end": 2023,
+  "size": 48,
+  "stayed": 45,
+  "stayed_share": 0.9375,
+  "capital_weighted": 0.9169
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2023,
+  "end": 2024,
+  "size": 48,
+  "stayed": 44,
+  "stayed_share": 0.9167,
+  "capital_weighted": 0.9863
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2024,
+  "end": 2025,
+  "size": 50,
+  "stayed": 46,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9832
+ },
+ {
+  "unit": "семья",
+  "depth": 50,
+  "start": 2025,
+  "end": 2026,
+  "size": 50,
+  "stayed": 46,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9854
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2013,
+  "end": 2014,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2014,
+  "end": 2015,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2015,
+  "end": 2016,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2016,
+  "end": 2017,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8638
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2017,
+  "end": 2018,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2018,
+  "end": 2019,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9546
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2019,
+  "end": 2020,
+  "size": 5,
+  "stayed": 4,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9548
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2020,
+  "end": 2021,
+  "size": 5,
+  "stayed": 3,
+  "stayed_share": 0.6,
+  "capital_weighted": 0.8845
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2021,
+  "end": 2022,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2022,
+  "end": 2023,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2023,
+  "end": 2024,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2024,
+  "end": 2025,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 5,
+  "start": 2025,
+  "end": 2026,
+  "size": 5,
+  "stayed": 5,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2013,
+  "end": 2014,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9361
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2014,
+  "end": 2015,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9635
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2015,
+  "end": 2016,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2016,
+  "end": 2017,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.8585
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2017,
+  "end": 2018,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9366
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2018,
+  "end": 2019,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9341
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2019,
+  "end": 2020,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9638
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2020,
+  "end": 2021,
+  "size": 10,
+  "stayed": 8,
+  "stayed_share": 0.8,
+  "capital_weighted": 0.9251
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2021,
+  "end": 2022,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2022,
+  "end": 2023,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9692
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2023,
+  "end": 2024,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2024,
+  "end": 2025,
+  "size": 10,
+  "stayed": 9,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9708
+ },
+ {
+  "unit": "группа",
+  "depth": 10,
+  "start": 2025,
+  "end": 2026,
+  "size": 10,
+  "stayed": 10,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2013,
+  "end": 2014,
+  "size": 25,
+  "stayed": 21,
+  "stayed_share": 0.84,
+  "capital_weighted": 0.9538
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2014,
+  "end": 2015,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9615
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2015,
+  "end": 2016,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9756
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2016,
+  "end": 2017,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9758
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2017,
+  "end": 2018,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9647
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2018,
+  "end": 2019,
+  "size": 25,
+  "stayed": 24,
+  "stayed_share": 0.96,
+  "capital_weighted": 0.9712
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2019,
+  "end": 2020,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9796
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2020,
+  "end": 2021,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9758
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2021,
+  "end": 2022,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9768
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2022,
+  "end": 2023,
+  "size": 25,
+  "stayed": 23,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.9885
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2023,
+  "end": 2024,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9797
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2024,
+  "end": 2025,
+  "size": 25,
+  "stayed": 24,
+  "stayed_share": 0.96,
+  "capital_weighted": 0.9923
+ },
+ {
+  "unit": "группа",
+  "depth": 25,
+  "start": 2025,
+  "end": 2026,
+  "size": 25,
+  "stayed": 22,
+  "stayed_share": 0.88,
+  "capital_weighted": 0.9769
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2013,
+  "end": 2014,
+  "size": 36,
+  "stayed": 33,
+  "stayed_share": 0.9167,
+  "capital_weighted": 0.9865
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2014,
+  "end": 2015,
+  "size": 38,
+  "stayed": 35,
+  "stayed_share": 0.9211,
+  "capital_weighted": 0.971
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2015,
+  "end": 2016,
+  "size": 41,
+  "stayed": 37,
+  "stayed_share": 0.9024,
+  "capital_weighted": 0.9804
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2016,
+  "end": 2017,
+  "size": 41,
+  "stayed": 36,
+  "stayed_share": 0.878,
+  "capital_weighted": 0.968
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2017,
+  "end": 2018,
+  "size": 41,
+  "stayed": 36,
+  "stayed_share": 0.878,
+  "capital_weighted": 0.9559
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2018,
+  "end": 2019,
+  "size": 39,
+  "stayed": 32,
+  "stayed_share": 0.8205,
+  "capital_weighted": 0.9451
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2019,
+  "end": 2020,
+  "size": 35,
+  "stayed": 31,
+  "stayed_share": 0.8857,
+  "capital_weighted": 0.9745
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2020,
+  "end": 2021,
+  "size": 35,
+  "stayed": 32,
+  "stayed_share": 0.9143,
+  "capital_weighted": 0.9824
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2021,
+  "end": 2022,
+  "size": 35,
+  "stayed": 32,
+  "stayed_share": 0.9143,
+  "capital_weighted": 0.9743
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2022,
+  "end": 2023,
+  "size": 37,
+  "stayed": 35,
+  "stayed_share": 0.9459,
+  "capital_weighted": 0.9944
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2023,
+  "end": 2024,
+  "size": 38,
+  "stayed": 38,
+  "stayed_share": 1.0,
+  "capital_weighted": 1.0
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2024,
+  "end": 2025,
+  "size": 50,
+  "stayed": 45,
+  "stayed_share": 0.9,
+  "capital_weighted": 0.9862
+ },
+ {
+  "unit": "группа",
+  "depth": 50,
+  "start": 2025,
+  "end": 2026,
+  "size": 50,
+  "stayed": 46,
+  "stayed_share": 0.92,
+  "capital_weighted": 0.989
+ }
+]

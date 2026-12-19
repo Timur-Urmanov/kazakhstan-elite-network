@@ -1,0 +1,136 @@
+{
+ "to_state_after_2022": [
+  8,
+  32
+ ],
+ "to_state_before_2022": [
+  1,
+  21
+ ],
+ "fisher_p": 0.0707,
+ "family_share": [
+  {
+   "year": 2013,
+   "first_president_family": 0.1441,
+   "lines": 4,
+   "capital_usd_m": 3395
+  },
+  {
+   "year": 2014,
+   "first_president_family": 0.1546,
+   "lines": 2,
+   "capital_usd_m": 3600
+  },
+  {
+   "year": 2015,
+   "first_president_family": 0.1646,
+   "lines": 2,
+   "capital_usd_m": 4200
+  },
+  {
+   "year": 2016,
+   "first_president_family": 0.194,
+   "lines": 2,
+   "capital_usd_m": 4200
+  },
+  {
+   "year": 2017,
+   "first_president_family": 0.1968,
+   "lines": 2,
+   "capital_usd_m": 4400
+  },
+  {
+   "year": 2018,
+   "first_president_family": 0.2467,
+   "lines": 3,
+   "capital_usd_m": 6419
+  },
+  {
+   "year": 2019,
+   "first_president_family": 0.2237,
+   "lines": 3,
+   "capital_usd_m": 6419
+  },
+  {
+   "year": 2020,
+   "first_president_family": 0.2419,
+   "lines": 3,
+   "capital_usd_m": 6069
+  },
+  {
+   "year": 2021,
+   "first_president_family": 0.1592,
+   "lines": 3,
+   "capital_usd_m": 5995
+  },
+  {
+   "year": 2022,
+   "first_president_family": 0.2234,
+   "lines": 4,
+   "capital_usd_m": 8647
+  },
+  {
+   "year": 2023,
+   "first_president_family": 0.2456,
+   "lines": 4,
+   "capital_usd_m": 9439
+  },
+  {
+   "year": 2024,
+   "first_president_family": 0.2453,
+   "lines": 4,
+   "capital_usd_m": 10810
+  },
+  {
+   "year": 2025,
+   "first_president_family": 0.2116,
+   "lines": 4,
+   "capital_usd_m": 11460
+  },
+  {
+   "year": 2026,
+   "first_president_family": 0.2032,
+   "lines": 4,
+   "capital_usd_m": 11630
+  }
+ ],
+ "exit_by_period": {
+  "n": 649,
+  "events": 67,
+  "clusters": 101,
+  "log_likelihood": -191.108,
+  "mcfadden_r2": 0.1134,
+  "auc": 0.76,
+  "terms": [
+   {
+    "term": "константа",
+    "coef": -0.72,
+    "se": 0.293,
+    "odds_ratio": 0.487,
+    "p": 0.0141
+   },
+   {
+    "term": "размер",
+    "coef": -1.312,
+    "se": 0.313,
+    "odds_ratio": 0.269,
+    "p": 0.0
+   },
+   {
+    "term": "переходы 2019→2021",
+    "coef": -0.611,
+    "se": 0.436,
+    "odds_ratio": 0.543,
+    "p": 0.1607
+   },
+   {
+    "term": "переходы 2021→2026",
+    "coef": -0.412,
+    "se": 0.314,
+    "odds_ratio": 0.662,
+    "p": 0.1895
+   }
+  ]
+ },
+ "note": "Сделок после 2019 года найдено больше, потому что больше прочитано свежих обзоров. Сравнивать можно состав сделок, но не их число."
+}
