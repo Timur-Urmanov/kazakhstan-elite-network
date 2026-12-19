@@ -228,3 +228,14 @@ def test_halyk_2006_trace_arithmetic():
     assert round(736122100 / (899016660 - 1633610) * 100, 2) == 82.03
     assert 899016660 - 736122100 - 1633610 == 161260950 >= 11280255 * 10
     assert 39023403 - 34634779 == 4388624
+
+def test_coupon_layer():
+    C = L("coupon_privatization"); S = {x["id"] for x in L("source_dependency")["sources"]}
+    assert len(C["funds"]) >= 10 and {f["no"] for f in C["funds"]} >= {"041", "169"}
+    assert all(s in S for f in C["funds"] for s in f["sources"]) and all(e["ref"] in S for e in C["edges"]) and all(f["source"] in S for f in C["funnel"])
+    nodes = {r.split(",")[0] for r in (R/"data/elite/nodes.csv").read_text(encoding="utf-8-sig").splitlines()[1:]}
+    assert all(f["ranking_node"] in nodes for f in C["funds"] if f["ranking_node"])
+    assert any("Кулибаев" in a for a in C["absent"]) and len(C["not_linked"]) >= 3
+    assert all(h["refute"] for h in C["hypotheses"])
+    # 1,1 млрд купонов → 3,1 млрд ₸ номинала ≈ 2,8 ₸ на купон
+    assert round(3.1 / 1.1, 1) == 2.8 and round(90 / 1100 * 100) == 8
