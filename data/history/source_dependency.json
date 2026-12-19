@@ -4127,6 +4127,39 @@
    "url": "https://kase.kz/files/emitters/KZIS/kzisp_2020_rus.pdf",
    "locator": "раздел об истории",
    "depends_on": []
+  },
+  {
+   "id": "HSBK04MD",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана» на 01.04.2004 — сведения о крупных акционерах",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf",
+   "locator": "раздел о крупных акционерах (выдержка, полный текст обрезан)",
+   "depends_on": []
+  },
+  {
+   "id": "KAPKUL",
+   "title": "Kapital.kz: досье «Кулибаев Тимур Аскарович»",
+   "publisher": "Kapital.kz",
+   "published": "2020",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/dossier/kulibaev-timur",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "WIKIKULM",
+   "title": "Википедия: «Кулибаев, Тимур Аскарович», раздел «Карьера» (месяцы назначений)",
+   "publisher": "Wikipedia",
+   "published": "2024",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.m.wikipedia.org/wiki/Кулибаев,_Тимур_Аскарович",
+   "locator": "раздел «Карьера»",
+   "depends_on": []
   }
  ],
  "upstream": {

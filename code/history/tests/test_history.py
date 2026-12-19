@@ -264,3 +264,9 @@ def test_step32_early_traces():
     assert any(c["source"] == "ALMXP06R" and c["event_date"] == "1996-06-24" for c in Q)
     assert any(c["source"] == "HAL02P9" and "H-DELTA" in c["note"] for c in Q)
     assert round((53 + 241 + 287228) / 1e6, 2) == 0.29
+
+def test_step33_delta_and_careers():
+    K = L("careers_historical")
+    assert sum(1 for k in K if k["person"] == "Т. Кулибаев") >= 6
+    assert any(c["source"] == "HSBK04MD" and "Азербаева, 58" in c["note"] for c in L("historical_claims"))
+    assert any("H-OIL" in (c["note"] or "") for c in L("historical_claims"))
