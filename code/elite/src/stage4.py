@@ -1,6 +1,7 @@
 """Этап 4: обновление групп, новички, происхождение капитала, реестр должностей, школьные когорты, чувствительность."""
 from stage3 import *
 from registry import RETIRED, CUTOFF
+from annual_panel import FIRST
 import re
 # --- экономические группы. Составлены вручную по совместным активам реестра; группа не означает единого контроля
 GROUP = {}
@@ -37,8 +38,8 @@ def newcomers():
     old = {SUCCESSOR.get(n,n) for n in PANEL[2013]}; out=[]
     for i,n in enumerate(PANEL[2026]):
         if n in old: continue
-        c,w,q = NEWC.get(n,("происхождение капитала не установлено","В прочитанных источниках происхождение не описано","F26")); first = min(y for y in PANEL if n in PANEL[y])
-        out.append(dict(name=n,rank_2026=i+1,in_top50_2026=i<50,usd_m=PANEL[2026][n][0],first_listed=first,category=c,evidence=w,source_ids=q.split(),linked_to_2013_group=grp(n) in {grp(x) for x in old}))
+        c,w,q = NEWC.get(n,("происхождение капитала не установлено","В прочитанных источниках происхождение не описано","F26")); first = FIRST[n]
+        out.append(dict(name=n,rank_2026=i+1,in_top50_2026=i<50,usd_m=PANEL[2026][n][0],first_listed=first,first_listed_in_four_lists=min(y for y in PANEL if n in PANEL[y]),category=c,evidence=w,source_ids=q.split(),linked_to_2013_group=grp(n) in {grp(x) for x in old}))
     return out
 def newcomer_summary(N):
     return [dict(category=c,people=len(q:=[x for x in N if x["category"]==c]),in_top50=sum(x["in_top50_2026"] for x in q),usd_m=sum(x["usd_m"] for x in q),share_of_newcomers=round(sum(x["usd_m"] for x in q)/sum(x["usd_m"] for x in N),3),names=[x["name"] for x in q]) for c in CAT]

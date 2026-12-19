@@ -1,0 +1,255 @@
+[
+ {
+  "table": "annual_panel",
+  "fields": [
+   "position",
+   "usd_m"
+  ],
+  "rows": 775,
+  "content": "строки рейтингов почти целиком",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "capital_origins",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 93,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "centrality_by_year",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 3912,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "concentration_by_year",
+  "fields": [
+   "median_usd_m",
+   "threshold_usd_m",
+   "total_usd_m"
+  ],
+  "rows": 42,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "dedupe",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 7,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "forbes_manifest",
+  "fields": [
+   "total_usd_m"
+  ],
+  "rows": 15,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "forbes_panel",
+  "fields": [
+   "age",
+   "rank",
+   "usd_m"
+  ],
+  "rows": 225,
+  "content": "строки рейтингов почти целиком",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "former_members",
+  "fields": [
+   "peak_usd_m"
+  ],
+  "rows": 29,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "former_participants",
+  "fields": [
+   "last_position",
+   "last_usd_m",
+   "peak_usd_m",
+   "threshold_next_year"
+  ],
+  "rows": 51,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "generations_people",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 93,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "generations_summary",
+  "fields": [
+   "median_usd_m"
+  ],
+  "rows": 10,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "global_forbes_fragments",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 7,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "groups_by_date",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 101,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "independence_bounds",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 3,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "initial_capital",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 93,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "newcomer_features",
+  "fields": [
+   "rank_2026",
+   "usd_m"
+  ],
+  "rows": 49,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "newcomer_matrix",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 23,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "nodes",
+  "fields": [
+   "wealth_usd_m"
+  ],
+  "rows": 291,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "order_of_events",
+  "fields": [
+   "first_usd_m",
+   "usd_m_2026"
+  ],
+  "rows": 76,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "origin_registry",
+  "fields": [
+   "peak_usd_m"
+  ],
+  "rows": 127,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "presence",
+  "fields": [
+   "best_position",
+   "first_usd_m",
+   "last_usd_m",
+   "peak_usd_m"
+  ],
+  "rows": 341,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "resources",
+  "fields": [
+   "econ_usd_m_2026"
+  ],
+  "rows": 193,
+  "content": "отдельные оценки или расчёты по ним",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "trajectories",
+  "fields": [
+   "points"
+  ],
+  "rows": 126,
+  "content": "строки рейтингов почти целиком",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ },
+ {
+  "table": "wealth_history",
+  "fields": [
+   "usd_m"
+  ],
+  "rows": 28,
+  "content": "строки рейтингов почти целиком",
+  "owner": "Forbes Kazakhstan",
+  "license": "не лицензируется этим проектом"
+ }
+]

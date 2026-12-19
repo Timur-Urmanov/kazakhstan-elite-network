@@ -1,0 +1,659 @@
+{
+ "curves": [
+  {
+   "label": "список 2013 года",
+   "unit": "строка",
+   "people": 50,
+   "exits": 29,
+   "confirm_years": 1,
+   "curve": [
+    {
+     "after_years": 0,
+     "at_risk": 50,
+     "exits": 0,
+     "survival": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "after_years": 1,
+     "at_risk": 50,
+     "exits": 6,
+     "survival": 0.88,
+     "lo": 0.7899,
+     "hi": 0.9701
+    },
+    {
+     "after_years": 2,
+     "at_risk": 44,
+     "exits": 5,
+     "survival": 0.78,
+     "lo": 0.6652,
+     "hi": 0.8948
+    },
+    {
+     "after_years": 3,
+     "at_risk": 39,
+     "exits": 3,
+     "survival": 0.72,
+     "lo": 0.5955,
+     "hi": 0.8445
+    },
+    {
+     "after_years": 4,
+     "at_risk": 36,
+     "exits": 3,
+     "survival": 0.66,
+     "lo": 0.5287,
+     "hi": 0.7913
+    },
+    {
+     "after_years": 5,
+     "at_risk": 33,
+     "exits": 3,
+     "survival": 0.6,
+     "lo": 0.4642,
+     "hi": 0.7358
+    },
+    {
+     "after_years": 6,
+     "at_risk": 30,
+     "exits": 1,
+     "survival": 0.58,
+     "lo": 0.4432,
+     "hi": 0.7168
+    },
+    {
+     "after_years": 7,
+     "at_risk": 29,
+     "exits": 3,
+     "survival": 0.52,
+     "lo": 0.3815,
+     "hi": 0.6585
+    },
+    {
+     "after_years": 8,
+     "at_risk": 26,
+     "exits": 1,
+     "survival": 0.5,
+     "lo": 0.3614,
+     "hi": 0.6386
+    },
+    {
+     "after_years": 9,
+     "at_risk": 25,
+     "exits": 2,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 10,
+     "at_risk": 23,
+     "exits": 0,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 11,
+     "at_risk": 23,
+     "exits": 0,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 12,
+     "at_risk": 23,
+     "exits": 1,
+     "survival": 0.44,
+     "lo": 0.3024,
+     "hi": 0.5776
+    },
+    {
+     "after_years": 13,
+     "at_risk": 22,
+     "exits": 1,
+     "survival": 0.42,
+     "lo": 0.2832,
+     "hi": 0.5568
+    }
+   ]
+  },
+  {
+   "label": "список 2013 года, выход — два года подряд",
+   "unit": "строка",
+   "people": 50,
+   "exits": 28,
+   "confirm_years": 2,
+   "curve": [
+    {
+     "after_years": 0,
+     "at_risk": 50,
+     "exits": 0,
+     "survival": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "after_years": 1,
+     "at_risk": 50,
+     "exits": 5,
+     "survival": 0.9,
+     "lo": 0.8168,
+     "hi": 0.9832
+    },
+    {
+     "after_years": 2,
+     "at_risk": 45,
+     "exits": 5,
+     "survival": 0.8,
+     "lo": 0.6891,
+     "hi": 0.9109
+    },
+    {
+     "after_years": 3,
+     "at_risk": 40,
+     "exits": 3,
+     "survival": 0.74,
+     "lo": 0.6184,
+     "hi": 0.8616
+    },
+    {
+     "after_years": 4,
+     "at_risk": 37,
+     "exits": 3,
+     "survival": 0.68,
+     "lo": 0.5507,
+     "hi": 0.8093
+    },
+    {
+     "after_years": 5,
+     "at_risk": 34,
+     "exits": 3,
+     "survival": 0.62,
+     "lo": 0.4855,
+     "hi": 0.7545
+    },
+    {
+     "after_years": 6,
+     "at_risk": 31,
+     "exits": 1,
+     "survival": 0.6,
+     "lo": 0.4642,
+     "hi": 0.7358
+    },
+    {
+     "after_years": 7,
+     "at_risk": 30,
+     "exits": 3,
+     "survival": 0.54,
+     "lo": 0.4019,
+     "hi": 0.6781
+    },
+    {
+     "after_years": 8,
+     "at_risk": 27,
+     "exits": 2,
+     "survival": 0.5,
+     "lo": 0.3614,
+     "hi": 0.6386
+    },
+    {
+     "after_years": 9,
+     "at_risk": 25,
+     "exits": 2,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 10,
+     "at_risk": 23,
+     "exits": 0,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 11,
+     "at_risk": 23,
+     "exits": 0,
+     "survival": 0.46,
+     "lo": 0.3219,
+     "hi": 0.5981
+    },
+    {
+     "after_years": 12,
+     "at_risk": 23,
+     "exits": 1,
+     "survival": 0.44,
+     "lo": 0.3024,
+     "hi": 0.5776
+    },
+    {
+     "after_years": 13,
+     "at_risk": 22,
+     "exits": 0,
+     "survival": 0.44,
+     "lo": 0.3024,
+     "hi": 0.5776
+    }
+   ]
+  },
+  {
+   "label": "семьи",
+   "unit": "семья",
+   "people": 47,
+   "exits": 26,
+   "confirm_years": 1,
+   "curve": [
+    {
+     "after_years": 0,
+     "at_risk": 47,
+     "exits": 0,
+     "survival": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "after_years": 1,
+     "at_risk": 47,
+     "exits": 5,
+     "survival": 0.8936,
+     "lo": 0.8055,
+     "hi": 0.9818
+    },
+    {
+     "after_years": 2,
+     "at_risk": 42,
+     "exits": 5,
+     "survival": 0.7872,
+     "lo": 0.6702,
+     "hi": 0.9042
+    },
+    {
+     "after_years": 3,
+     "at_risk": 37,
+     "exits": 2,
+     "survival": 0.7447,
+     "lo": 0.62,
+     "hi": 0.8693
+    },
+    {
+     "after_years": 4,
+     "at_risk": 35,
+     "exits": 3,
+     "survival": 0.6809,
+     "lo": 0.5476,
+     "hi": 0.8141
+    },
+    {
+     "after_years": 5,
+     "at_risk": 32,
+     "exits": 3,
+     "survival": 0.617,
+     "lo": 0.478,
+     "hi": 0.756
+    },
+    {
+     "after_years": 6,
+     "at_risk": 29,
+     "exits": 1,
+     "survival": 0.5957,
+     "lo": 0.4554,
+     "hi": 0.736
+    },
+    {
+     "after_years": 7,
+     "at_risk": 28,
+     "exits": 3,
+     "survival": 0.5319,
+     "lo": 0.3893,
+     "hi": 0.6746
+    },
+    {
+     "after_years": 8,
+     "at_risk": 25,
+     "exits": 1,
+     "survival": 0.5106,
+     "lo": 0.3677,
+     "hi": 0.6536
+    },
+    {
+     "after_years": 9,
+     "at_risk": 24,
+     "exits": 2,
+     "survival": 0.4681,
+     "lo": 0.3254,
+     "hi": 0.6107
+    },
+    {
+     "after_years": 10,
+     "at_risk": 22,
+     "exits": 0,
+     "survival": 0.4681,
+     "lo": 0.3254,
+     "hi": 0.6107
+    },
+    {
+     "after_years": 11,
+     "at_risk": 22,
+     "exits": 0,
+     "survival": 0.4681,
+     "lo": 0.3254,
+     "hi": 0.6107
+    },
+    {
+     "after_years": 12,
+     "at_risk": 22,
+     "exits": 0,
+     "survival": 0.4681,
+     "lo": 0.3254,
+     "hi": 0.6107
+    },
+    {
+     "after_years": 13,
+     "at_risk": 22,
+     "exits": 1,
+     "survival": 0.4468,
+     "lo": 0.3047,
+     "hi": 0.5889
+    }
+   ]
+  },
+  {
+   "label": "группы",
+   "unit": "группа",
+   "people": 36,
+   "exits": 16,
+   "confirm_years": 1,
+   "curve": [
+    {
+     "after_years": 0,
+     "at_risk": 36,
+     "exits": 0,
+     "survival": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "after_years": 1,
+     "at_risk": 36,
+     "exits": 3,
+     "survival": 0.9167,
+     "lo": 0.8264,
+     "hi": 1
+    },
+    {
+     "after_years": 2,
+     "at_risk": 33,
+     "exits": 2,
+     "survival": 0.8611,
+     "lo": 0.7481,
+     "hi": 0.9741
+    },
+    {
+     "after_years": 3,
+     "at_risk": 31,
+     "exits": 1,
+     "survival": 0.8333,
+     "lo": 0.7116,
+     "hi": 0.9551
+    },
+    {
+     "after_years": 4,
+     "at_risk": 30,
+     "exits": 2,
+     "survival": 0.7778,
+     "lo": 0.642,
+     "hi": 0.9136
+    },
+    {
+     "after_years": 5,
+     "at_risk": 28,
+     "exits": 2,
+     "survival": 0.7222,
+     "lo": 0.5759,
+     "hi": 0.8685
+    },
+    {
+     "after_years": 6,
+     "at_risk": 26,
+     "exits": 1,
+     "survival": 0.6944,
+     "lo": 0.544,
+     "hi": 0.8449
+    },
+    {
+     "after_years": 7,
+     "at_risk": 25,
+     "exits": 3,
+     "survival": 0.6111,
+     "lo": 0.4519,
+     "hi": 0.7704
+    },
+    {
+     "after_years": 8,
+     "at_risk": 22,
+     "exits": 1,
+     "survival": 0.5833,
+     "lo": 0.4223,
+     "hi": 0.7444
+    },
+    {
+     "after_years": 9,
+     "at_risk": 21,
+     "exits": 1,
+     "survival": 0.5556,
+     "lo": 0.3932,
+     "hi": 0.7179
+    },
+    {
+     "after_years": 10,
+     "at_risk": 20,
+     "exits": 0,
+     "survival": 0.5556,
+     "lo": 0.3932,
+     "hi": 0.7179
+    },
+    {
+     "after_years": 11,
+     "at_risk": 20,
+     "exits": 0,
+     "survival": 0.5556,
+     "lo": 0.3932,
+     "hi": 0.7179
+    },
+    {
+     "after_years": 12,
+     "at_risk": 20,
+     "exits": 0,
+     "survival": 0.5556,
+     "lo": 0.3932,
+     "hi": 0.7179
+    },
+    {
+     "after_years": 13,
+     "at_risk": 20,
+     "exits": 0,
+     "survival": 0.5556,
+     "lo": 0.3932,
+     "hi": 0.7179
+    }
+   ]
+  },
+  {
+   "label": "вошедшие в 2014 году и позже",
+   "unit": "строка",
+   "people": 54,
+   "exits": 29,
+   "confirm_years": 1,
+   "curve": [
+    {
+     "after_years": 0,
+     "at_risk": 54,
+     "exits": 0,
+     "survival": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "after_years": 1,
+     "at_risk": 51,
+     "exits": 11,
+     "survival": 0.7843,
+     "lo": 0.6714,
+     "hi": 0.8972
+    },
+    {
+     "after_years": 2,
+     "at_risk": 37,
+     "exits": 6,
+     "survival": 0.6571,
+     "lo": 0.5244,
+     "hi": 0.7899
+    },
+    {
+     "after_years": 3,
+     "at_risk": 26,
+     "exits": 4,
+     "survival": 0.556,
+     "lo": 0.4114,
+     "hi": 0.7007
+    },
+    {
+     "after_years": 4,
+     "at_risk": 21,
+     "exits": 1,
+     "survival": 0.5296,
+     "lo": 0.3828,
+     "hi": 0.6763
+    },
+    {
+     "after_years": 5,
+     "at_risk": 19,
+     "exits": 1,
+     "survival": 0.5017,
+     "lo": 0.3528,
+     "hi": 0.6506
+    },
+    {
+     "after_years": 6,
+     "at_risk": 16,
+     "exits": 3,
+     "survival": 0.4076,
+     "lo": 0.2532,
+     "hi": 0.562
+    },
+    {
+     "after_years": 7,
+     "at_risk": 10,
+     "exits": 1,
+     "survival": 0.3669,
+     "lo": 0.2086,
+     "hi": 0.5251
+    },
+    {
+     "after_years": 8,
+     "at_risk": 8,
+     "exits": 1,
+     "survival": 0.321,
+     "lo": 0.159,
+     "hi": 0.483
+    },
+    {
+     "after_years": 9,
+     "at_risk": 7,
+     "exits": 1,
+     "survival": 0.2751,
+     "lo": 0.1132,
+     "hi": 0.437
+    },
+    {
+     "after_years": 10,
+     "at_risk": 5,
+     "exits": 0,
+     "survival": 0.2751,
+     "lo": 0.1132,
+     "hi": 0.437
+    },
+    {
+     "after_years": 11,
+     "at_risk": 2,
+     "exits": 0,
+     "survival": 0.2751,
+     "lo": 0.1132,
+     "hi": 0.437
+    },
+    {
+     "after_years": 12,
+     "at_risk": 2,
+     "exits": 0,
+     "survival": 0.2751,
+     "lo": 0.1132,
+     "hi": 0.437
+    }
+   ]
+  }
+ ],
+ "link_tests": [
+  {
+   "definition": "своя должность в органах власти",
+   "linked": 4,
+   "linked_exits": 2,
+   "unlinked": 46,
+   "unlinked_exits": 27,
+   "observed_minus_expected": -0.125,
+   "p_two_sided": 0.9374,
+   "p_holm": 1,
+   "q_bh": 0.9374
+  },
+  {
+   "definition": "плюс госкомпании",
+   "linked": 5,
+   "linked_exits": 2,
+   "unlinked": 45,
+   "unlinked_exits": 27,
+   "observed_minus_expected": -0.954,
+   "p_two_sided": 0.5784,
+   "p_holm": 1,
+   "q_bh": 0.9298
+  },
+  {
+   "definition": "плюс родня и супруги",
+   "linked": 7,
+   "linked_exits": 3,
+   "unlinked": 43,
+   "unlinked_exits": 26,
+   "observed_minus_expected": -0.903,
+   "p_two_sided": 0.6394,
+   "p_holm": 1,
+   "q_bh": 0.9298
+  },
+  {
+   "definition": "плюс совладельцы и коллеги",
+   "linked": 18,
+   "linked_exits": 11,
+   "unlinked": 32,
+   "unlinked_exits": 18,
+   "observed_minus_expected": 1.641,
+   "p_two_sided": 0.5178,
+   "p_holm": 1,
+   "q_bh": 0.9298
+  },
+  {
+   "definition": "плюс приватизация, помощь и заказы",
+   "linked": 19,
+   "linked_exits": 11,
+   "unlinked": 31,
+   "unlinked_exits": 18,
+   "observed_minus_expected": 0.812,
+   "p_two_sided": 0.7438,
+   "p_holm": 1,
+   "q_bh": 0.9298
+  }
+ ],
+ "note": "Первая кривая отсчитывается от 2013 года, а не от появления в списке. Рейтингов Forbes Kazakhstan до 2012 года не было."
+}

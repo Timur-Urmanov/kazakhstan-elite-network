@@ -8,3 +8,6 @@ __pycache__/
 .claude/
 *.local.json
 _site/
+
+# исходные рейтинги обрабатываются локально
+private/

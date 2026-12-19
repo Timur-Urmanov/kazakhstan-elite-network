@@ -1,0 +1,9 @@
+def political_definitions():
+    off = {e["source"] for e in E_ if e["layer"]=="office"}; SOE = {"Казатомпром","Самрук-Қазына","КазМунайГаз","Казахойл","КазТрансОйл","Продкорпорация"}; strict = {e["source"] for e in E_ if e["layer"]=="office" and e["target"] not in SOE}
+    kin = lambda S:S|{o for e in E_ if e["layer"] in ("kin","marriage") for s,o in ((e["source"],e["target"]),(e["target"],e["source"])) if s in S}; co = lambda S:S|{e["source"] for e in E_ if e["layer"] in ("own","mgmt") for q in E_ if q["source"] in S and q["source"]!=e["source"] and q["target"]==e["target"] and q["layer"] in ("own","mgmt") and max(e["start"],q["start"])<=min(e["last_confirmed"],q["last_confirmed"])}
+    st = {e["source"] for e in E_ if e["layer"] in ("priv","aid","procure")}|{n for n in RANK if resources_state(n)}
+    D = [("своя должность в органах власти",strict),("плюс госкомпании",off),("плюс родня и супруги",kin(off)),("плюс совладельцы и коллеги",co(kin(off))),("плюс приватизация, помощь и заказы",co(kin(off))|st)]; out=[]; B13 = list(PANEL[2013])[:50]; fin = {can(n) for n in list(PANEL[2026])[:50]}
+    for k,S in D:
+        q = [n for n in RANK if n in S]; a = [n for n in B13 if n in S]; z = [n for n in B13 if n not in S]; f = lambda L:sum(can(n) in fin for n in L)
+        out.append(dict(definition=k,people_2026=len(q),capital_share_2026=round(sum(W[n] for n in q)/TOTAL,4),linked_2013=len(a),linked_stayed=f(a),unlinked_2013=len(z),unlinked_stayed=f(z),p_two_sided=round(fisher(f(a),len(a)-f(a),f(z),len(z)-f(z)),4)))
+    return out

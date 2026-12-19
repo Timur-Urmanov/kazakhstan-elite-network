@@ -1,0 +1,1978 @@
+[
+ {
+  "edge_id": "E001",
+  "source": "Т. Кулибаев",
+  "target": "Д. Кулибаева",
+  "layer": "marriage",
+  "start": 2011,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2011,
+  "found_later": false,
+  "source_ids": [
+   "AZT11",
+   "F20",
+   "F26",
+   "FDK"
+  ]
+ },
+ {
+  "edge_id": "E002",
+  "source": "Н. Назарбаев",
+  "target": "Д. Кулибаева",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "BES",
+   "FATF"
+  ]
+ },
+ {
+  "edge_id": "E003",
+  "source": "Н. Назарбаев",
+  "target": "Д. Назарбаева",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2026,
+  "found_later": true,
+  "source_ids": [
+   "BES",
+   "KAPDN"
+  ]
+ },
+ {
+  "edge_id": "E006",
+  "source": "Д. Назарбаева",
+  "target": "Н. Алиев",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F26",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E007",
+  "source": "Б. Утемуратов",
+  "target": "А. Утемуратов",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "OBO"
+  ]
+ },
+ {
+  "edge_id": "E009",
+  "source": "Сарсеновы",
+  "target": "Карина Сарсенова",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2026,
+  "found_later": true,
+  "source_ids": [
+   "FW",
+   "WSAR"
+  ]
+ },
+ {
+  "edge_id": "E010",
+  "source": "Сарсеновы",
+  "target": "Анжела Сарсенова",
+  "layer": "marriage",
+  "start": 2023,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2023,
+  "found_later": false,
+  "source_ids": [
+   "VSAR"
+  ]
+ },
+ {
+  "edge_id": "E011",
+  "source": "Сарсеновы",
+  "target": "Софья Сарсенова",
+  "layer": "kin",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "DNUR"
+  ]
+ },
+ {
+  "edge_id": "E014",
+  "source": "Есенов",
+  "target": "А. Есім",
+  "layer": "marriage",
+  "start": 2007,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "FESI"
+  ]
+ },
+ {
+  "edge_id": "E016",
+  "source": "Ракишев",
+  "target": "Тасмагамбетов",
+  "layer": "marriage",
+  "start": 2015,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2015,
+  "found_later": false,
+  "source_ids": [
+   "IFRAK"
+  ]
+ },
+ {
+  "edge_id": "E018",
+  "source": "Каппарова",
+  "target": "Н. Каппаров",
+  "layer": "marriage",
+  "start": 2015,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "BESLG"
+  ]
+ },
+ {
+  "edge_id": "E019",
+  "source": "Досаева",
+  "target": "Е. Досаев",
+  "layer": "marriage",
+  "start": 2024,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2024,
+  "found_later": false,
+  "source_ids": [
+   "KURTO",
+   "KURLG",
+   "BESLG"
+  ]
+ },
+ {
+  "edge_id": "E020",
+  "source": "Б. Утемуратов",
+  "target": "АТФ Банк",
+  "layer": "own",
+  "start": 1995,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "FATF",
+   "KATF07"
+  ]
+ },
+ {
+  "edge_id": "E021",
+  "source": "Т. Кулибаев",
+  "target": "АТФ Банк",
+  "layer": "mgmt",
+  "start": 1995,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FATF"
+  ]
+ },
+ {
+  "edge_id": "E023",
+  "source": "Есенов",
+  "target": "АТФ Банк",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "event",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FATF",
+   "F13",
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E027",
+  "source": "Т. Кулибаев",
+  "target": "Halyk Bank",
+  "layer": "own",
+  "start": 2004,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2004,
+  "found_later": false,
+  "source_ids": [
+   "KH04",
+   "FDK"
+  ]
+ },
+ {
+  "edge_id": "E028",
+  "source": "Д. Кулибаева",
+  "target": "Halyk Bank",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "FDK"
+  ]
+ },
+ {
+  "edge_id": "E033",
+  "source": "Субханбердин",
+  "target": "Казкоммерцбанк",
+  "layer": "own",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2006,
+  "found_later": false,
+  "source_ids": [
+   "FKKB",
+   "KKKB06",
+   "IFRAK"
+  ]
+ },
+ {
+  "edge_id": "E034",
+  "source": "Жусупова",
+  "target": "Казкоммерцбанк",
+  "layer": "own",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "FKKB"
+  ]
+ },
+ {
+  "edge_id": "E035",
+  "source": "Алшинбаев",
+  "target": "Казкоммерцбанк",
+  "layer": "own",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FKKB",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E038",
+  "source": "Нуриева",
+  "target": "Казкоммерцбанк",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "FBNK",
+   "FNUR"
+  ]
+ },
+ {
+  "edge_id": "E039",
+  "source": "Ракишев",
+  "target": "Казкоммерцбанк",
+  "layer": "own",
+  "start": 2015,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2015,
+  "found_later": false,
+  "source_ids": [
+   "FBNK",
+   "AIRK"
+  ]
+ },
+ {
+  "edge_id": "E041",
+  "source": "Субханбердин",
+  "target": "Meridian Capital",
+  "layer": "own",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2017,
+  "found_later": true,
+  "source_ids": [
+   "OCC",
+   "CZM"
+  ]
+ },
+ {
+  "edge_id": "E042",
+  "source": "Алшинбаев",
+  "target": "Meridian Capital",
+  "layer": "own",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2017,
+  "found_later": true,
+  "source_ids": [
+   "OCC",
+   "CZM"
+  ]
+ },
+ {
+  "edge_id": "E043",
+  "source": "Жусупова",
+  "target": "Meridian Capital",
+  "layer": "own",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2017,
+  "found_later": true,
+  "source_ids": [
+   "OCC",
+   "CZM"
+  ]
+ },
+ {
+  "edge_id": "E046",
+  "source": "Вяч. Ким",
+  "target": "Банк Каспийский / Kaspi",
+  "layer": "own",
+  "start": 2002,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2004,
+  "found_later": false,
+  "source_ids": [
+   "FVK",
+   "KCSB11",
+   "KCSB04",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E051",
+  "source": "Смагулов",
+  "target": "Астана-Холдинг",
+  "layer": "own",
+  "start": 1993,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2010,
+  "found_later": false,
+  "source_ids": [
+   "VED10",
+   "BNEWS",
+   "TIM18"
+  ]
+ },
+ {
+  "edge_id": "E056",
+  "source": "Ракишев",
+  "target": "БТА Банк",
+  "layer": "own",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2015,
+  "found_later": false,
+  "source_ids": [
+   "FSUB",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E058",
+  "source": "Д. Назарбаева",
+  "target": "Нурбанк",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2011,
+  "found_later": false,
+  "source_ids": [
+   "KNB"
+  ]
+ },
+ {
+  "edge_id": "E059",
+  "source": "Н. Алиев",
+  "target": "Нурбанк",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2011,
+  "found_later": false,
+  "source_ids": [
+   "KNB"
+  ]
+ },
+ {
+  "edge_id": "E060",
+  "source": "Софья Сарсенова",
+  "target": "Нурбанк",
+  "layer": "own",
+  "start": 2010,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2011,
+  "found_later": false,
+  "source_ids": [
+   "KNB",
+   "FSAR"
+  ]
+ },
+ {
+  "edge_id": "E061",
+  "source": "Сарсеновы",
+  "target": "Нурбанк",
+  "layer": "own",
+  "start": 2016,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FSAR",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E062",
+  "source": "Идрисов",
+  "target": "Bank RBK",
+  "layer": "own",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2015,
+  "found_later": false,
+  "source_ids": [
+   "F15",
+   "FRBK"
+  ]
+ },
+ {
+  "edge_id": "E064",
+  "source": "Вл. Ким",
+  "target": "Bank RBK",
+  "layer": "own",
+  "start": 2017,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2018,
+  "found_later": false,
+  "source_ids": [
+   "FRBK",
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E066",
+  "source": "Байсеитов",
+  "target": "Банк ЦентрКредит",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E068",
+  "source": "Ибрагимовы",
+  "target": "Евразийский банк",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "FIBR",
+   "KEUB15"
+  ]
+ },
+ {
+  "edge_id": "E069",
+  "source": "Есенов",
+  "target": "Jusan / Alatau City Bank",
+  "layer": "own",
+  "start": 2023,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "FVK",
+   "KAPAC"
+  ]
+ },
+ {
+  "edge_id": "E070",
+  "source": "Вяч. Ким",
+  "target": "Jusan / Alatau City Bank",
+  "layer": "own",
+  "start": 2025,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "KAPAC",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E071",
+  "source": "Сарсеновы",
+  "target": "Мангистаумунайгаз",
+  "layer": "mgmt",
+  "start": 1998,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 1999,
+  "found_later": false,
+  "source_ids": [
+   "KMMG99",
+   "WSAR",
+   "FHEL",
+   "FSAR"
+  ]
+ },
+ {
+  "edge_id": "E072",
+  "source": "Вл. Ким",
+  "target": "Kazakhmys PLC",
+  "layer": "mgmt",
+  "start": 1995,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2005,
+  "found_later": false,
+  "source_ids": [
+   "KZMH",
+   "KKZ06",
+   "WKAZ"
+  ]
+ },
+ {
+  "edge_id": "E073",
+  "source": "Вл. Ким",
+  "target": "Kazakhmys PLC",
+  "layer": "own",
+  "start": 2005,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2005,
+  "found_later": false,
+  "source_ids": [
+   "KKZ06",
+   "HK11",
+   "KKZ13",
+   "WKAZ"
+  ]
+ },
+ {
+  "edge_id": "E074",
+  "source": "Новачук",
+  "target": "Kazakhmys PLC",
+  "layer": "own",
+  "start": 2005,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2005,
+  "found_later": false,
+  "source_ids": [
+   "KKZ06",
+   "HK11",
+   "WKAZ"
+  ]
+ },
+ {
+  "edge_id": "E077",
+  "source": "Вл. Ким",
+  "target": "Корпорация Казахмыс",
+  "layer": "own",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "WKAZ",
+   "KAPKZ"
+  ]
+ },
+ {
+  "edge_id": "E080",
+  "source": "Вл. Ким",
+  "target": "KAZ Minerals",
+  "layer": "own",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "WKAZ",
+   "FNOV",
+   "KZMH"
+  ]
+ },
+ {
+  "edge_id": "E081",
+  "source": "Новачук",
+  "target": "KAZ Minerals",
+  "layer": "own",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "WKAZ",
+   "FNOV",
+   "KZMH"
+  ]
+ },
+ {
+  "edge_id": "E082",
+  "source": "Ибрагимовы",
+  "target": "ERG / ENRC",
+  "layer": "own",
+  "start": 1994,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2026,
+  "found_later": true,
+  "source_ids": [
+   "WENRC",
+   "FIBR"
+  ]
+ },
+ {
+  "edge_id": "E087",
+  "source": "Нуриева",
+  "target": "Казахтелеком",
+  "layer": "own",
+  "start": 2012,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FNUR",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E090",
+  "source": "Есенов",
+  "target": "Казахтелеком",
+  "layer": "own",
+  "start": 2023,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "KURKT"
+  ]
+ },
+ {
+  "edge_id": "E092",
+  "source": "Есенов",
+  "target": "Kcell (KC Holding)",
+  "layer": "own",
+  "start": 2023,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E093",
+  "source": "Вяч. Ким",
+  "target": "Kcell (KC Holding)",
+  "layer": "own",
+  "start": 2025,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E095",
+  "source": "Есенов",
+  "target": "Казфосфат",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "FESI"
+  ]
+ },
+ {
+  "edge_id": "E097",
+  "source": "Вл. Ким",
+  "target": "Казфосфат",
+  "layer": "own",
+  "start": 2021,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "FESI"
+  ]
+ },
+ {
+  "edge_id": "E098",
+  "source": "Н. Алиев",
+  "target": "Unit Telecom",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E099",
+  "source": "Есенов",
+  "target": "Unit Telecom",
+  "layer": "own",
+  "start": 2025,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26",
+   "FTTK"
+  ]
+ },
+ {
+  "edge_id": "E103",
+  "source": "Рахимбаев",
+  "target": "Chocofamily",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E104",
+  "source": "Н. Каппаров",
+  "target": "Акцепт",
+  "layer": "mgmt",
+  "start": 1991,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK",
+   "VLDO"
+  ]
+ },
+ {
+  "edge_id": "E105",
+  "source": "Е. Досаев",
+  "target": "Акцепт",
+  "layer": "mgmt",
+  "start": 1994,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK",
+   "VLDO"
+  ]
+ },
+ {
+  "edge_id": "E106",
+  "source": "Каниев",
+  "target": "Акцепт",
+  "layer": "mgmt",
+  "start": 1997,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "INDO"
+  ]
+ },
+ {
+  "edge_id": "E107",
+  "source": "Пак",
+  "target": "Акцепт",
+  "layer": "mgmt",
+  "start": 1997,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "INDO"
+  ]
+ },
+ {
+  "edge_id": "E108",
+  "source": "Н. Каппаров",
+  "target": "Lancaster Group",
+  "layer": "own",
+  "start": 2003,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "INDO",
+   "KURTO",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E109",
+  "source": "Каниев",
+  "target": "Lancaster Group",
+  "layer": "own",
+  "start": 2003,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "INDO",
+   "KURTO",
+   "F13",
+   "F21",
+   "LANS",
+   "KURLG"
+  ]
+ },
+ {
+  "edge_id": "E110",
+  "source": "Пак",
+  "target": "Lancaster Group",
+  "layer": "own",
+  "start": 2003,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "INDO",
+   "KURTO",
+   "F13",
+   "F21"
+  ]
+ },
+ {
+  "edge_id": "E111",
+  "source": "Е. Досаев",
+  "target": "Lancaster Group",
+  "layer": "own",
+  "start": 2006,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FDOS",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E117",
+  "source": "Вяч. Ким",
+  "target": "Allur",
+  "layer": "mgmt",
+  "start": 2016,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2016,
+  "found_later": false,
+  "source_ids": [
+   "FALS",
+   "KAPAL",
+   "FVK"
+  ]
+ },
+ {
+  "edge_id": "E118",
+  "source": "Ракишев",
+  "target": "Magnum",
+  "layer": "own",
+  "start": 2017,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "FVK"
+  ]
+ },
+ {
+  "edge_id": "E119",
+  "source": "Вяч. Ким",
+  "target": "Magnum",
+  "layer": "own",
+  "start": 2017,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "FVK"
+  ]
+ },
+ {
+  "edge_id": "E120",
+  "source": "Вяч. Ким",
+  "target": "Magnum",
+  "layer": "mgmt",
+  "start": 2019,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "FVK"
+  ]
+ },
+ {
+  "edge_id": "E122",
+  "source": "Рахимбаев",
+  "target": "BI Group",
+  "layer": "own",
+  "start": 1995,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2017,
+  "found_later": true,
+  "source_ids": [
+   "FBI",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E125",
+  "source": "Клебанов",
+  "target": "ЦАТЭК",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KPAV",
+   "CAP18",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E126",
+  "source": "С. Кан",
+  "target": "ЦАТЭК",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KPAV",
+   "CAP18",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E127",
+  "source": "Амирханов",
+  "target": "ЦАТЭК",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KPAV",
+   "CAP18"
+  ]
+ },
+ {
+  "edge_id": "E131",
+  "source": "Т. Кулибаев",
+  "target": "КазАзот",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E132",
+  "source": "Идрисов",
+  "target": "КазАзот",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E134",
+  "source": "Идрисов",
+  "target": "Матен Петролеум",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F15"
+  ]
+ },
+ {
+  "edge_id": "E136",
+  "source": "Т. Кулибаев",
+  "target": "Алтыналмас",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E138",
+  "source": "Т. Кулибаев",
+  "target": "Mercury Properties",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20",
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E139",
+  "source": "Д. Кулибаева",
+  "target": "Mercury Properties",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20",
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E141",
+  "source": "Т. Кулибаев",
+  "target": "ADD Invest",
+  "layer": "own",
+  "start": 2018,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F26",
+   "F20",
+   "TENS"
+  ]
+ },
+ {
+  "edge_id": "E143",
+  "source": "Т. Кулибаев",
+  "target": "Viled",
+  "layer": "own",
+  "start": 2026,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E146",
+  "source": "Т. Кулибаев",
+  "target": "Car City",
+  "layer": "own",
+  "start": 2026,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E150",
+  "source": "Ибрагимовы",
+  "target": "Shubarkol Premium",
+  "layer": "own",
+  "start": 2024,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E151",
+  "source": "Ракишев",
+  "target": "Shubarkol Premium",
+  "layer": "own",
+  "start": 2024,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E155",
+  "source": "Арм. Байтасов",
+  "target": "Citix",
+  "layer": "own",
+  "start": 2026,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E157",
+  "source": "Арм. Байтасов",
+  "target": "Business FM",
+  "layer": "own",
+  "start": 2021,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FLAV"
+  ]
+ },
+ {
+  "edge_id": "E158",
+  "source": "Сейтжановы",
+  "target": "Саутс-Ойл",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "F20",
+   "FFAM"
+  ]
+ },
+ {
+  "edge_id": "E164",
+  "source": "Есенов",
+  "target": "Алель Агро",
+  "layer": "own",
+  "start": 2026,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "F26",
+   "FW"
+  ]
+ },
+ {
+  "edge_id": "E168",
+  "source": "Д. Назарбаева",
+  "target": "Европа плюс Казахстан",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E169",
+  "source": "Н. Алиев",
+  "target": "Европа плюс Казахстан",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F26"
+  ]
+ },
+ {
+  "edge_id": "E172",
+  "source": "Рахимбаев",
+  "target": "Quantum STEM",
+  "layer": "own",
+  "start": 2025,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "FBI2"
+  ]
+ },
+ {
+  "edge_id": "E173",
+  "source": "Каниев",
+  "target": "Quantum STEM",
+  "layer": "own",
+  "start": 2025,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FBI2",
+   "KURLG"
+  ]
+ },
+ {
+  "edge_id": "E174",
+  "source": "Н. Каппаров",
+  "target": "ПНХЗ",
+  "layer": "mgmt",
+  "start": 2000,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E175",
+  "source": "Сарсеновы",
+  "target": "ПНХЗ",
+  "layer": "own",
+  "start": 2009,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FSAR"
+  ]
+ },
+ {
+  "edge_id": "E177",
+  "source": "Д. Назарбаева",
+  "target": "Отель Думан",
+  "layer": "priv",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "FDN"
+  ]
+ },
+ {
+  "edge_id": "E178",
+  "source": "Д. Кулибаева",
+  "target": "КБТУ",
+  "layer": "priv",
+  "start": 2018,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2025,
+  "found_later": false,
+  "source_ids": [
+   "FDK",
+   "TENK"
+  ]
+ },
+ {
+  "edge_id": "E181",
+  "source": "Т. Кулибаев",
+  "target": "КазТрансОйл",
+  "layer": "office",
+  "start": 1999,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "WKUL"
+  ]
+ },
+ {
+  "edge_id": "E182",
+  "source": "Т. Кулибаев",
+  "target": "КазМунайГаз",
+  "layer": "office",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "WKUL"
+  ]
+ },
+ {
+  "edge_id": "E183",
+  "source": "Т. Кулибаев",
+  "target": "Самрук-Қазына",
+  "layer": "office",
+  "start": 2008,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "FATF"
+  ]
+ },
+ {
+  "edge_id": "E184",
+  "source": "Н. Каппаров",
+  "target": "КазТрансОйл",
+  "layer": "office",
+  "start": 1997,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E185",
+  "source": "Н. Каппаров",
+  "target": "КазТрансОйл",
+  "layer": "office",
+  "start": 2000,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E186",
+  "source": "Н. Каппаров",
+  "target": "Казахойл",
+  "layer": "office",
+  "start": 1998,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E187",
+  "source": "Н. Каппаров",
+  "target": "Минэнерго",
+  "layer": "office",
+  "start": 1999,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E188",
+  "source": "Н. Каппаров",
+  "target": "Казатомпром",
+  "layer": "office",
+  "start": 2001,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2015,
+  "found_later": true,
+  "source_ids": [
+   "RATK"
+  ]
+ },
+ {
+  "edge_id": "E192",
+  "source": "Е. Досаев",
+  "target": "Аппарат премьера",
+  "layer": "office",
+  "start": 1998,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "INDO"
+  ]
+ },
+ {
+  "edge_id": "E193",
+  "source": "Е. Досаев",
+  "target": "Минфин",
+  "layer": "office",
+  "start": 2003,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2026,
+  "found_later": true,
+  "source_ids": [
+   "KAPDO",
+   "WMF"
+  ]
+ },
+ {
+  "edge_id": "E194",
+  "source": "Е. Досаев",
+  "target": "Нацбанк",
+  "layer": "office",
+  "start": 2019,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "edge_id": "E195",
+  "source": "Е. Досаев",
+  "target": "Акимат Алматы",
+  "layer": "office",
+  "start": 2022,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "edge_id": "E196",
+  "source": "Е. Досаев",
+  "target": "Администрация президента",
+  "layer": "office",
+  "start": 2025,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPDO"
+  ]
+ },
+ {
+  "edge_id": "E198",
+  "source": "Смагулов",
+  "target": "Аппарат премьера",
+  "layer": "office",
+  "start": 1996,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "ASTGR"
+  ]
+ },
+ {
+  "edge_id": "E199",
+  "source": "Смагулов",
+  "target": "Продкорпорация",
+  "layer": "office",
+  "start": 1996,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "ASTGR"
+  ]
+ },
+ {
+  "edge_id": "E200",
+  "source": "Б. Утемуратов",
+  "target": "Администрация президента",
+  "layer": "office",
+  "start": 1999,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPUT"
+  ]
+ },
+ {
+  "edge_id": "E203",
+  "source": "Д. Назарбаева",
+  "target": "Аппарат премьера",
+  "layer": "office",
+  "start": 2015,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPDN"
+  ]
+ },
+ {
+  "edge_id": "E204",
+  "source": "Д. Назарбаева",
+  "target": "Сенат",
+  "layer": "office",
+  "start": 2016,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "KAPDN"
+  ]
+ },
+ {
+  "edge_id": "E220",
+  "source": "Рахимбаев",
+  "target": "КазАвтоЖол",
+  "layer": "procure",
+  "start": 2015,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": null,
+  "found_later": false,
+  "source_ids": [
+   "FBI2"
+  ]
+ },
+ {
+  "edge_id": "E221",
+  "source": "Рахимбаев",
+  "target": "СЭЗ Атырау",
+  "layer": "procure",
+  "start": 2026,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "KZT"
+  ]
+ },
+ {
+  "edge_id": "E279",
+  "source": "Смагулов",
+  "target": "АТФ Банк",
+  "layer": "mgmt",
+  "start": 2006,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KATF07"
+  ]
+ },
+ {
+  "edge_id": "E280",
+  "source": "Жусупова",
+  "target": "Казкоммерцбанк",
+  "layer": "mgmt",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2006,
+  "found_later": false,
+  "source_ids": [
+   "KKKB06",
+   "KCAIC11",
+   "IFRAK"
+  ]
+ },
+ {
+  "edge_id": "E281",
+  "source": "Алшинбаев",
+  "target": "Казкоммерцбанк",
+  "layer": "mgmt",
+  "start": 2004,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2006,
+  "found_later": false,
+  "source_ids": [
+   "KKKB06"
+  ]
+ },
+ {
+  "edge_id": "E283",
+  "source": "Субханбердин",
+  "target": "ЦАИК",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KCAIC07",
+   "KCAIC11",
+   "IFRAK"
+  ]
+ },
+ {
+  "edge_id": "E284",
+  "source": "Жусупова",
+  "target": "ЦАИК",
+  "layer": "own",
+  "start": 2007,
+  "start_basis": "first_evidence",
+  "timing_2013": "до",
+  "first_published": 2007,
+  "found_later": false,
+  "source_ids": [
+   "KCAIC07",
+   "KCAIC11",
+   "IFRAK"
+  ]
+ },
+ {
+  "edge_id": "E291",
+  "source": "Рахимбаев",
+  "target": "Самрук-Қазына",
+  "layer": "procure",
+  "start": 2017,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2018,
+  "found_later": false,
+  "source_ids": [
+   "FGZ18"
+  ]
+ },
+ {
+  "edge_id": "E292",
+  "source": "Т. Кулибаев",
+  "target": "КТЖ",
+  "layer": "procure",
+  "start": 2017,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2018,
+  "found_later": false,
+  "source_ids": [
+   "FGZ18"
+  ]
+ },
+ {
+  "edge_id": "E294",
+  "source": "Беловичи",
+  "target": "Акимат Алматы",
+  "layer": "procure",
+  "start": 2017,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2018,
+  "found_later": false,
+  "source_ids": [
+   "FGZ18"
+  ]
+ },
+ {
+  "edge_id": "E297",
+  "source": "Фельд",
+  "target": "Meridian Capital",
+  "layer": "own",
+  "start": 2002,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "OCC",
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E298",
+  "source": "Алшинбаев",
+  "target": "Meridian Capital",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E301",
+  "source": "С. Кан",
+  "target": "Circle Maritime",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E302",
+  "source": "Джаксыбековы",
+  "target": "Цеснабанк",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E303",
+  "source": "Джаксыбековы",
+  "target": "Администрация президента",
+  "layer": "office",
+  "start": 2017,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2017,
+  "found_later": false,
+  "source_ids": [
+   "P17B"
+  ]
+ },
+ {
+  "edge_id": "E304",
+  "source": "Жумашов",
+  "target": "Capital Partners",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E305",
+  "source": "Балушкин",
+  "target": "Азия Авто",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13",
+   "F20"
+  ]
+ },
+ {
+  "edge_id": "E306",
+  "source": "Розинов",
+  "target": "Иволга-Холдинг",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E307",
+  "source": "Даутов",
+  "target": "Homebroker",
+  "layer": "own",
+  "start": 2013,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2013,
+  "found_later": false,
+  "source_ids": [
+   "F13"
+  ]
+ },
+ {
+  "edge_id": "E339",
+  "source": "Н. Каппаров",
+  "target": "Казатомпром",
+  "layer": "office",
+  "start": 2014,
+  "start_basis": "event",
+  "timing_2013": "после",
+  "first_published": 2026,
+  "found_later": false,
+  "source_ids": [
+   "WKAP"
+  ]
+ },
+ {
+  "edge_id": "E450",
+  "source": "Т. Кулибаев",
+  "target": "Казахойл",
+  "layer": "office",
+  "start": 1997,
+  "start_basis": "event",
+  "timing_2013": "до",
+  "first_published": 2026,
+  "found_later": true,
+  "source_ids": [
+   "WKMG"
+  ]
+ },
+ {
+  "edge_id": "E476",
+  "source": "Б. Утемуратов",
+  "target": "Bank Kassa Nova",
+  "layer": "own",
+  "start": 2020,
+  "start_basis": "first_evidence",
+  "timing_2013": "неизвестно",
+  "first_published": 2020,
+  "found_later": false,
+  "source_ids": [
+   "SEC8K20"
+  ]
+ }
+]

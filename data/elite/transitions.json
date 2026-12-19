@@ -1,0 +1,3234 @@
+[
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 60,
+  "share": 0.9231
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 4,
+  "share": 0.0615
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.0154
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 4,
+  "share": 0.0615
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 47,
+  "share": 0.7231
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 10,
+  "share": 0.1538
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 4,
+  "share": 0.0615
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 11,
+  "share": 0.0564
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 144,
+  "share": 0.7385
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 33,
+  "share": 0.1692
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 7,
+  "share": 0.0359
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 32,
+  "share": 0.0988
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 237,
+  "share": 0.7315
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 12,
+  "share": 0.037
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 43,
+  "share": 0.1327
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 3,
+  "share": 0.06
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 31,
+  "share": 0.62
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 16,
+  "share": 0.32
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 3,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 9,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 51,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 32,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 30,
+  "share": 1.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 24,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 2,
+  "share": 0.0667
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 4,
+  "share": 0.1333
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 5,
+  "share": 0.0556
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 65,
+  "share": 0.7222
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 15,
+  "share": 0.1667
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 5,
+  "share": 0.0556
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 21,
+  "share": 0.14
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 101,
+  "share": 0.6733
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 28,
+  "share": 0.1867
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 33,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 16,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 3,
+  "share": 0.15
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.05
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 3,
+  "share": 0.15
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 11,
+  "share": 0.55
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 6,
+  "share": 0.3
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 5,
+  "share": 0.0833
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 45,
+  "share": 0.75
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 8,
+  "share": 0.1333
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 2,
+  "share": 0.0333
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 5,
+  "share": 0.0505
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 80,
+  "share": 0.8081
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 14,
+  "share": 0.1414
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 4,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 12,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 9,
+  "share": 0.9
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.1
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": 0.1
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 8,
+  "share": 0.8
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 1,
+  "share": 0.1
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 22,
+  "share": 0.7333
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 7,
+  "share": 0.2333
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 5,
+  "share": 0.1
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 38,
+  "share": 0.76
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 7,
+  "share": 0.14
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 3,
+  "share": 0.06
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 31,
+  "share": 0.62
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 16,
+  "share": 0.32
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "строка",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 12,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 59,
+  "share": 0.9077
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 4,
+  "share": 0.0615
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 2,
+  "share": 0.0308
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 5,
+  "share": 0.0769
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 40,
+  "share": 0.6154
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 15,
+  "share": 0.2308
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 5,
+  "share": 0.0769
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 17,
+  "share": 0.0872
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 141,
+  "share": 0.7231
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 31,
+  "share": 0.159
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 6,
+  "share": 0.0308
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0033
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 32,
+  "share": 0.1042
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 223,
+  "share": 0.7264
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 11,
+  "share": 0.0358
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 40,
+  "share": 0.1303
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 4,
+  "share": 0.093
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 23,
+  "share": 0.5349
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 16,
+  "share": 0.3721
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 3,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 7,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 52,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 30,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 28,
+  "share": 0.9333
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 2,
+  "share": 0.0667
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 20,
+  "share": 0.6667
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 3,
+  "share": 0.1
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 5,
+  "share": 0.1667
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 8,
+  "share": 0.0889
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 66,
+  "share": 0.7333
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 12,
+  "share": 0.1333
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 4,
+  "share": 0.0444
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 19,
+  "share": 0.1357
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 96,
+  "share": 0.6857
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 25,
+  "share": 0.1786
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 33,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 16,
+  "share": 0.8
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 3,
+  "share": 0.15
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.05
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 3,
+  "share": 0.15
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 9,
+  "share": 0.45
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 8,
+  "share": 0.4
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 6,
+  "share": 0.1
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 43,
+  "share": 0.7167
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 9,
+  "share": 0.15
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 2,
+  "share": 0.0333
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0106
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 6,
+  "share": 0.0638
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 73,
+  "share": 0.7766
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 14,
+  "share": 0.1489
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 3,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 12,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 10,
+  "share": 1.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 8,
+  "share": 0.8
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 2,
+  "share": 0.2
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 2,
+  "share": 0.0667
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 21,
+  "share": 0.7
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 7,
+  "share": 0.2333
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 5,
+  "share": 0.1
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 37,
+  "share": 0.74
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 8,
+  "share": 0.16
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 4,
+  "share": 0.093
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 23,
+  "share": 0.5349
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 16,
+  "share": 0.3721
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 2,
+  "share": null
+ },
+ {
+  "unit": "семья",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 11,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 60,
+  "share": 0.9231
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 4,
+  "share": 0.0615
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 1,
+  "share": 0.0154
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 3,
+  "share": 0.0462
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 49,
+  "share": 0.7538
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 12,
+  "share": 0.1846
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.0154
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": 0.0051
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 10,
+  "share": 0.0513
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 155,
+  "share": 0.7949
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 22,
+  "share": 0.1128
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 7,
+  "share": 0.0359
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0052
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 18,
+  "share": 0.0942
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 132,
+  "share": 0.6911
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 5,
+  "share": 0.0262
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 35,
+  "share": 0.1832
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 1,
+  "share": 0.0667
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 4,
+  "share": 0.2667
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 10,
+  "share": 0.6667
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 9,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 50,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 11,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 28,
+  "share": 0.9333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 21,
+  "share": 0.7
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 7,
+  "share": 0.2333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 1,
+  "share": 0.0333
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": 0.0111
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 7,
+  "share": 0.0778
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 69,
+  "share": 0.7667
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 9,
+  "share": 0.1
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 4,
+  "share": 0.0444
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 10,
+  "share": 0.1163
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 54,
+  "share": 0.6279
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 22,
+  "share": 0.2558
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "6–10",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 3,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2014–2019",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 22,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 17,
+  "share": 0.85
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 3,
+  "share": 0.15
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 2,
+  "share": 0.1
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 14,
+  "share": 0.7
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 4,
+  "share": 0.2
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 3,
+  "share": 0.05
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 48,
+  "share": 0.8
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 6,
+  "share": 0.1
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 3,
+  "share": 0.05
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 5,
+  "share": 0.119
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 28,
+  "share": 0.6667
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 9,
+  "share": 0.2143
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "топ-5",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 3,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2020–2023",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 11,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "топ-5",
+  "count": 10,
+  "share": 1.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "топ-5",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "6–10",
+  "count": 9,
+  "share": 0.9
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "11–25",
+  "count": 1,
+  "share": 0.1
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "26–50",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "6–10",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "11–25",
+  "count": 26,
+  "share": 0.8667
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "26–50",
+  "count": 4,
+  "share": 0.1333
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "51–75",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "11–25",
+  "to_state": "вне списка",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "6–10",
+  "count": 1,
+  "share": 0.02
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "11–25",
+  "count": 2,
+  "share": 0.04
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "26–50",
+  "count": 38,
+  "share": 0.76
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "51–75",
+  "count": 5,
+  "share": 0.1
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "26–50",
+  "to_state": "вне списка",
+  "count": 4,
+  "share": 0.08
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "топ-5",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "6–10",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "11–25",
+  "count": 0,
+  "share": 0.0
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "26–50",
+  "count": 1,
+  "share": 0.0667
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "51–75",
+  "count": 4,
+  "share": 0.2667
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "51–75",
+  "to_state": "вне списка",
+  "count": 10,
+  "share": 0.6667
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "11–25",
+  "count": 1,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "26–50",
+  "count": 7,
+  "share": null
+ },
+ {
+  "unit": "группа",
+  "period": "2025–2026",
+  "from_state": "вне списка",
+  "to_state": "51–75",
+  "count": 3,
+  "share": null
+ }
+]

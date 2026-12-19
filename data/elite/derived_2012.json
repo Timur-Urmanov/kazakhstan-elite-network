@@ -1,0 +1,305 @@
+{
+ "year": 2012,
+ "rows": 50,
+ "total_usd_m": 23928.0,
+ "sha256_of_normalised_rows": "d811ba47c5acd0ad7050d329e8c5f08c26b48b94b764c21b32ebdb0366869c3a",
+ "concentration": {
+  "units": 50,
+  "total_usd_m": 23928,
+  "top1": 0.1463,
+  "top5": 0.4621,
+  "top10": 0.643,
+  "hhi": 611,
+  "effective_number": 16.4,
+  "gini": 0.5959,
+  "median_usd_m": 200,
+  "threshold_usd_m": 60.0
+ },
+ "listed_and_present_later": [
+  "Алшинбаев",
+  "Амирханов",
+  "Арм. Байтасов",
+  "Б. Утемуратов",
+  "Байсеитов",
+  "Бекшенов",
+  "Вл. Ким",
+  "Вяч. Ким",
+  "Д. Кулибаева",
+  "Д. Назарбаева",
+  "Даутов",
+  "Джаксыбековы",
+  "Джунусовы",
+  "Е. Досаев",
+  "Жусупова",
+  "И. Школьник",
+  "Ибрагимовы",
+  "Идрисов",
+  "Каниев",
+  "Каппарова",
+  "Клебанов",
+  "Куанышевы",
+  "Мажибаев",
+  "Молдабеков",
+  "Мынбаев",
+  "Н. Алиев",
+  "Н. Бизаков",
+  "Новачук",
+  "Нуриева",
+  "Огай",
+  "Пак",
+  "Ракишев",
+  "Рахимбаев",
+  "Розинов",
+  "С. Кан",
+  "Сарсеновы",
+  "Сафин",
+  "Сейтжановы",
+  "Смагулов",
+  "Софья Сарсенова",
+  "Субханбердин",
+  "Т. Кулибаев",
+  "Тлеубаев",
+  "Толбасы",
+  "Фельд",
+  "Э. Ким"
+ ],
+ "listed_and_never_again": 4,
+ "retention": [
+  {
+   "year": 2013,
+   "present": 44,
+   "share": 0.88
+  },
+  {
+   "year": 2014,
+   "present": 39,
+   "share": 0.78
+  },
+  {
+   "year": 2015,
+   "present": 35,
+   "share": 0.7
+  },
+  {
+   "year": 2016,
+   "present": 32,
+   "share": 0.64
+  },
+  {
+   "year": 2017,
+   "present": 29,
+   "share": 0.58
+  },
+  {
+   "year": 2018,
+   "present": 26,
+   "share": 0.52
+  },
+  {
+   "year": 2019,
+   "present": 26,
+   "share": 0.52
+  },
+  {
+   "year": 2020,
+   "present": 26,
+   "share": 0.52
+  },
+  {
+   "year": 2021,
+   "present": 25,
+   "share": 0.5
+  },
+  {
+   "year": 2022,
+   "present": 23,
+   "share": 0.46
+  },
+  {
+   "year": 2023,
+   "present": 25,
+   "share": 0.5
+  },
+  {
+   "year": 2024,
+   "present": 23,
+   "share": 0.46
+  },
+  {
+   "year": 2025,
+   "present": 22,
+   "share": 0.44
+  },
+  {
+   "year": 2026,
+   "present": 21,
+   "share": 0.42
+  }
+ ],
+ "survival": [
+  {
+   "year": 2013,
+   "at_risk": 50,
+   "exits": 6,
+   "survival": 0.88
+  },
+  {
+   "year": 2014,
+   "at_risk": 44,
+   "exits": 5,
+   "survival": 0.78
+  },
+  {
+   "year": 2015,
+   "at_risk": 39,
+   "exits": 5,
+   "survival": 0.68
+  },
+  {
+   "year": 2016,
+   "at_risk": 34,
+   "exits": 3,
+   "survival": 0.62
+  },
+  {
+   "year": 2017,
+   "at_risk": 31,
+   "exits": 3,
+   "survival": 0.56
+  },
+  {
+   "year": 2018,
+   "at_risk": 28,
+   "exits": 3,
+   "survival": 0.5
+  },
+  {
+   "year": 2019,
+   "at_risk": 25,
+   "exits": 1,
+   "survival": 0.48
+  },
+  {
+   "year": 2020,
+   "at_risk": 24,
+   "exits": 2,
+   "survival": 0.44
+  },
+  {
+   "year": 2021,
+   "at_risk": 22,
+   "exits": 0,
+   "survival": 0.44
+  },
+  {
+   "year": 2022,
+   "at_risk": 22,
+   "exits": 2,
+   "survival": 0.4
+  },
+  {
+   "year": 2023,
+   "at_risk": 20,
+   "exits": 0,
+   "survival": 0.4
+  },
+  {
+   "year": 2024,
+   "at_risk": 20,
+   "exits": 0,
+   "survival": 0.4
+  },
+  {
+   "year": 2025,
+   "at_risk": 20,
+   "exits": 1,
+   "survival": 0.38
+  },
+  {
+   "year": 2026,
+   "at_risk": 19,
+   "exits": 1,
+   "survival": 0.36
+  }
+ ],
+ "sector_2026": {
+  "sectors": [
+   {
+    "sector": "агро",
+    "lines": 3,
+    "stayed": 0
+   },
+   {
+    "sector": "диверсифицированный",
+    "lines": 3,
+    "stayed": 3
+   },
+   {
+    "sector": "медиа",
+    "lines": 2,
+    "stayed": 1
+   },
+   {
+    "sector": "металлы",
+    "lines": 5,
+    "stayed": 4
+   },
+   {
+    "sector": "нефть и газ",
+    "lines": 8,
+    "stayed": 2
+   },
+   {
+    "sector": "строительство",
+    "lines": 3,
+    "stayed": 2
+   },
+   {
+    "sector": "торговля",
+    "lines": 3,
+    "stayed": 1
+   },
+   {
+    "sector": "финансы",
+    "lines": 20,
+    "stayed": 6
+   },
+   {
+    "sector": "энергетика",
+    "lines": 3,
+    "stayed": 2
+   }
+  ],
+  "p_permutation": 0.0964,
+  "note": "Отрасль 2012 года проставлена вручную по главному активу, названному в списке"
+ },
+ "size_model_2026": {
+  "n": 50,
+  "events": 21,
+  "clusters": null,
+  "log_likelihood": -30.382,
+  "mcfadden_r2": 0.1068,
+  "auc": 0.704,
+  "terms": [
+   {
+    "term": "константа",
+    "coef": -4.644,
+    "se": 1.766,
+    "odds_ratio": 0.01,
+    "p": 0.0085
+   },
+   {
+    "term": "log состояния",
+    "coef": 0.778,
+    "se": 0.313,
+    "odds_ratio": 2.177,
+    "p": 0.0129
+   }
+  ]
+ },
+ "billionaires": {
+  "n": 6,
+  "still_2024": 5,
+  "still_2026": 5
+ }
+}

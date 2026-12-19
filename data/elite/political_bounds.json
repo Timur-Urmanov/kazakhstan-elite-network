@@ -1,0 +1,64 @@
+[
+ {
+  "definition": "своя должность в органах власти",
+  "certain": 4,
+  "uncertain": 1,
+  "uncertain_names": [
+   "Джаксыбековы"
+  ],
+  "p_min": 1,
+  "p_max": 1,
+  "assignments": 2
+ },
+ {
+  "definition": "плюс госкомпании",
+  "certain": 5,
+  "uncertain": 1,
+  "uncertain_names": [
+   "Джаксыбековы"
+  ],
+  "p_min": 0.6507,
+  "p_max": 1,
+  "assignments": 2
+ },
+ {
+  "definition": "плюс родня и супруги",
+  "certain": 7,
+  "uncertain": 2,
+  "uncertain_names": [
+   "Джаксыбековы",
+   "Ракишев"
+  ],
+  "p_min": 0.1214,
+  "p_max": 0.4442,
+  "assignments": 4
+ },
+ {
+  "definition": "плюс совладельцы и коллеги",
+  "certain": 18,
+  "uncertain": 4,
+  "uncertain_names": [
+   "Нуриева",
+   "Есенов",
+   "Джаксыбековы",
+   "Ракишев"
+  ],
+  "p_min": 0.3883,
+  "p_max": 1,
+  "assignments": 9
+ },
+ {
+  "definition": "плюс приватизация, помощь и заказы",
+  "certain": 19,
+  "uncertain": 4,
+  "uncertain_names": [
+   "Нуриева",
+   "Есенов",
+   "Джаксыбековы",
+   "Ракишев"
+  ],
+  "p_min": 0.252,
+  "p_max": 1,
+  "assignments": 9
+ }
+]

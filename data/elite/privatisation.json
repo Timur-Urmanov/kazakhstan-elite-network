@@ -1,0 +1,397 @@
+[
+ {
+  "object": "Соколовско-Сарбайский ГОК",
+  "year": "1995",
+  "first_year": 1995,
+  "method": "управление; покупка документом не подтверждена",
+  "first_recipient": "«Айведон», связан с TWG",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "1997: 39% отозваны у «Айведона»; группа Машкевича → ENRC → ERG",
+  "owner_now": "ERG: государство, Ибрагимовы, Муталип",
+  "owner_now_kind": "участник и государство",
+  "listed_in_chain": [
+   "Ибрагимовы",
+   "Муталип"
+  ],
+  "source_ids": [
+   "CM24",
+   "ULPR"
+  ],
+  "disagreement": "Имя первого покупателя в двух источниках разное"
+ },
+ {
+  "object": "Донской ГОК, Аксуский и Актюбинский ферросплавные заводы",
+  "year": "1995–1997",
+  "first_year": 1995,
+  "method": "продажа",
+  "first_recipient": "Japan Chrome Corp.",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "группа Машкевича → ENRC → ERG",
+  "owner_now": "ERG: государство, Ибрагимовы, Муталип",
+  "owner_now_kind": "участник и государство",
+  "listed_in_chain": [
+   "Ибрагимовы",
+   "Муталип"
+  ],
+  "source_ids": [
+   "CM24",
+   "ULPR"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Павлодарский алюминиевый завод",
+  "year": "1995–1997",
+  "first_year": 1995,
+  "method": "продажа",
+  "first_recipient": "White Swan Ltd",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "ENRC → ERG",
+  "owner_now": "ERG: государство, Ибрагимовы, Муталип",
+  "owner_now_kind": "участник и государство",
+  "listed_in_chain": [
+   "Ибрагимовы",
+   "Муталип"
+  ],
+  "source_ids": [
+   "ULPR"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Карагандинский меткомбинат",
+  "year": "1995",
+  "first_year": 1995,
+  "method": "продажа",
+  "first_recipient": "Ispat, затем ArcelorMittal",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "2023: через государственную компанию",
+  "owner_now": "Qarmet: Лаврентьев",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Лаврентьев"
+  ],
+  "source_ids": [
+   "CM24",
+   "EXP2",
+   "P25",
+   "FQAR"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Жезказганцветмет, «Казахмыс»",
+  "year": "1995",
+  "first_year": 1995,
+  "method": "управление, затем 40% в счёт долгов",
+  "first_recipient": "Samsung",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "2000–2002: Вл. Ким и партнёры; 2005: биржа; 2014: раздел",
+  "owner_now": "Артыкбаев с 12.2025; KAZ Minerals — Вл. Ким",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Вл. Ким",
+   "Огай",
+   "Артыкбаев"
+  ],
+  "source_ids": [
+   "CM24",
+   "P26"
+  ],
+  "disagreement": "Как пакет перешёл от Samsung к менеджерам, источники излагают по-разному"
+ },
+ {
+  "object": "Экибастузская ГРЭС-1",
+  "year": "1996-06",
+  "first_year": 1996,
+  "method": "закрытый тендер",
+  "first_recipient": "AES",
+  "first_kind": "иностранная компания",
+  "price": "100 млн ₸ при оценке 23,8 млрд ₸",
+  "later_owners": "Kazakhmys; с 2010 года половина у государства",
+  "owner_now": "«Самрук-Энерго»",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [
+   "Вл. Ким"
+  ],
+  "source_ids": [
+   "ULPR",
+   "CM24",
+   "WGRES"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Павлодарские ТЭЦ-2 и ТЭЦ-3",
+  "year": "1996–1997",
+  "first_year": 1996,
+  "method": "аукцион",
+  "first_recipient": "CCL Oil Refinery",
+  "first_kind": "компания будущих участников",
+  "price": null,
+  "later_owners": "2000: ЦАТЭК",
+  "owner_now": "ЦАТЭК: Клебанов и С. Кан",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Клебанов",
+   "С. Кан",
+   "Амирханов"
+  ],
+  "source_ids": [
+   "WPTE",
+   "KTAM",
+   "REPC"
+  ],
+  "disagreement": "Википедия ссылается на постановление 1996 года, партнёр и сайт компании называют лето 1997-го"
+ },
+ {
+  "object": "Павлодарский НПЗ",
+  "year": "1997",
+  "first_year": 1997,
+  "method": "концессия, 87%",
+  "first_recipient": "CCL Oil Ltd, США",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "2000: возвращён государству",
+  "owner_now": "КазМунайГаз",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [
+   "Клебанов",
+   "С. Кан",
+   "Амирханов"
+  ],
+  "source_ids": [
+   "KTAM"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Шымкентский НПЗ",
+  "year": "1996–1997",
+  "first_year": 1996,
+  "method": "продажа",
+  "first_recipient": "в тексте не назван",
+  "first_kind": "не установлен",
+  "price": "$60 млн",
+  "later_owners": "PetroKazakhstan",
+  "owner_now": "нынешние доли не проверялись",
+  "owner_now_kind": "не установлен",
+  "listed_in_chain": [],
+  "source_ids": [
+   "ULPR",
+   "CM24"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Усть-Каменогорская и Шульбинская ГЭС, теплосети",
+  "year": "1997",
+  "first_year": 1997,
+  "method": "передача",
+  "first_recipient": "американская компания, в тексте не названа",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "не прослежены",
+  "owner_now": "не проверялось",
+  "owner_now_kind": "не установлен",
+  "listed_in_chain": [],
+  "source_ids": [
+   "ULPR"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Мангистаумунайгаз",
+  "year": "1997-05",
+  "first_year": 1997,
+  "method": "продажа",
+  "first_recipient": "Central Asia Petroleum",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "1998: Сарсеновы среди владельцев; 2009: продажа",
+  "owner_now": "КазМунайГаз и CNPC",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [
+   "Сарсеновы"
+  ],
+  "source_ids": [
+   "OILR",
+   "CM24"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Актобемунайгаз и Каражанбасмунай",
+  "year": "1990-е",
+  "first_year": 1990,
+  "method": "продажа",
+  "first_recipient": "CNPC и другие",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": null,
+  "owner_now": "CNPC и партнёры",
+  "owner_now_kind": "иностранная компания",
+  "listed_in_chain": [],
+  "source_ids": [
+   "CM24"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Целинный горно-химический комбинат",
+  "year": "1996",
+  "first_year": 1996,
+  "method": "управление",
+  "first_recipient": "World Wide Minerals",
+  "first_kind": "иностранная компания",
+  "price": null,
+  "later_owners": "судебные споры",
+  "owner_now": "инфраструктура разрушена",
+  "owner_now_kind": "не работает",
+  "listed_in_chain": [],
+  "source_ids": [
+   "CM24"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Бакырчик",
+  "year": "1990-е",
+  "first_year": 1990,
+  "method": "продажа",
+  "first_recipient": "прежние владельцы не названы",
+  "first_kind": "не установлен",
+  "price": null,
+  "later_owners": "Polymetal",
+  "owner_now": "Solidcore Resources",
+  "owner_now_kind": "иностранная компания",
+  "listed_in_chain": [],
+  "source_ids": [
+   "CM24"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Кентауский трансформаторный завод",
+  "year": "1994",
+  "first_year": 1994,
+  "method": "акционирование: 62% коллективу",
+  "first_recipient": "менеджмент и работники",
+  "first_kind": "менеджмент",
+  "price": null,
+  "later_owners": "11.1997: контроль купил Кожабаев",
+  "owner_now": "Alageum: Кожабаев",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Кожабаев"
+  ],
+  "source_ids": [
+   "FKTZ",
+   "FKT2"
+  ],
+  "disagreement": "Цена покупки не названа"
+ },
+ {
+  "object": "БТА Банк",
+  "year": "1998-03",
+  "first_year": 1998,
+  "method": "тендер",
+  "first_recipient": "«Астана-Холдинг»",
+  "first_kind": "местная группа",
+  "price": "$72 млн",
+  "later_owners": "2009: государство; 2014: Казкоммерцбанк и Ракишев",
+  "owner_now": "остаток у Ракишева",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Ракишев"
+  ],
+  "source_ids": [
+   "VED10",
+   "TIM18",
+   "BNEWS"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Halyk Bank",
+  "year": "2001-11",
+  "first_year": 2001,
+  "method": "тендер, 33,33%",
+  "first_recipient": "консорциум во главе с «Мангистаумунайгазом»",
+  "first_kind": "местная группа",
+  "price": "$41 млн",
+  "later_owners": "2004: группа Кулибаевых",
+  "owner_now": "Кулибаевы",
+  "owner_now_kind": "участник",
+  "listed_in_chain": [
+   "Т. Кулибаев",
+   "Д. Кулибаева"
+  ],
+  "source_ids": [
+   "KH01",
+   "KH04"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Сеть складов и баз «ТЭК-Казахстан»",
+  "year": "2001-11",
+  "first_year": 2001,
+  "method": "продажа КТЖ",
+  "first_recipient": "«ТЭК-Астана», «ТЭК-Батыс», «ТЭК-Алматы»",
+  "first_kind": "местная группа",
+  "price": null,
+  "later_owners": "Верховный суд признал сделку недействительной",
+  "owner_now": "КТЖ",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [],
+  "source_ids": [
+   "EXNG"
+  ],
+  "disagreement": "Конечные владельцы покупателей в тексте не названы"
+ },
+ {
+  "object": "КБТУ",
+  "year": "2018",
+  "first_year": 2018,
+  "method": "продажа КазМунайГазом",
+  "first_recipient": "фонд NNEF",
+  "first_kind": "участник",
+  "price": null,
+  "later_owners": "2025: передан государству",
+  "owner_now": "государство",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [
+   "Д. Кулибаева"
+  ],
+  "source_ids": [
+   "FDK",
+   "TENK"
+  ],
+  "disagreement": null
+ },
+ {
+  "object": "Отель «Думан»",
+  "year": "2014",
+  "first_year": 2014,
+  "method": "приватизация",
+  "first_recipient": "Д. Назарбаева",
+  "first_kind": "участник",
+  "price": null,
+  "later_owners": "2024: возврат",
+  "owner_now": "государство",
+  "owner_now_kind": "государство",
+  "listed_in_chain": [
+   "Д. Назарбаева"
+  ],
+  "source_ids": [
+   "FDN"
+  ],
+  "disagreement": null
+ }
+]

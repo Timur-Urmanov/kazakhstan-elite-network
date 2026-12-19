@@ -3620,6 +3620,16 @@
  },
  {
   "table": "newcomer_features",
+  "field": "first_listed_in_four_lists",
+  "types": [
+   "int"
+  ],
+  "filled": 49,
+  "rows": 49,
+  "meaning": "Служебный или расчётный показатель, см. код и отчёт"
+ },
+ {
+  "table": "newcomer_features",
   "field": "usd_m",
   "types": [
    "float"
@@ -3754,7 +3764,7 @@
   "types": [
    "str"
   ],
-  "filled": 3,
+  "filled": 5,
   "rows": 49,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
@@ -4515,8 +4525,8 @@
   "types": [
    "int"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Глубина списка, одинаковая для обоих лет"
  },
  {
@@ -4525,8 +4535,8 @@
   "types": [
    "str"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "подтверждённый факт, слабое свидетельство или модель: совпадение"
  },
  {
@@ -4535,8 +4545,8 @@
   "types": [
    "int"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Число участников"
  },
  {
@@ -4545,8 +4555,8 @@
   "types": [
    "float"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Доля в $61 833 млн"
  },
  {
@@ -4555,8 +4565,8 @@
   "types": [
    "list"
   ],
-  "filled": 13,
-  "rows": 13,
+  "filled": 14,
+  "rows": 14,
   "meaning": "Служебный или расчётный показатель, см. код и отчёт"
  },
  {

@@ -1,0 +1,122 @@
+[
+ {
+  "year": 2012,
+  "url": "https://www.lada.kz/another_news/3198-top-50-bogateyshih-lyudey-kazahstana.html",
+  "rows": 50,
+  "total_usd_m": 23928.0,
+  "sha256": "d811ba47c5acd0ad7050d329e8c5f08c26b48b94b764c21b32ebdb0366869c3a",
+  "rows_published": false
+ },
+ {
+  "year": 2013,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2013",
+  "rows": 50,
+  "total_usd_m": 23557.0,
+  "sha256": "7f9884cf302c9d0a4b0160eedaa1a68e2f0048ecccfa72cb91de8203a2e02bb2",
+  "rows_published": true
+ },
+ {
+  "year": 2014,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_lyudey_kazahstana_-_2014",
+  "rows": 50,
+  "total_usd_m": 23285.5,
+  "sha256": "55eefbcd49b9e3a6552070e2335421641a13e900167921fc2e540ca2b057511e",
+  "rows_published": true
+ },
+ {
+  "year": 2015,
+  "url": "https://forbes.kz/leader/50_bogateyshih_biznesmenov_kazahstana_-_2015/",
+  "rows": 50,
+  "total_usd_m": 25519.0,
+  "sha256": "388c705ae7e67062a8f28b18746a61c94fad16add3e7ac1a6dbdc9918c5f21e9",
+  "rows_published": true
+ },
+ {
+  "year": 2016,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2016",
+  "rows": 50,
+  "total_usd_m": 21652.0,
+  "sha256": "723015d26a2eb9a8b8a762f66508c5b9d43fc24f0df78f866b4517628ae78718",
+  "rows_published": true
+ },
+ {
+  "year": 2017,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2017",
+  "rows": 50,
+  "total_usd_m": 22355.0,
+  "sha256": "eba7d1ca52da0a96eae56e33aaa5aa4f1fad8f4bc39afe1bdfec268820a5cb67",
+  "rows_published": true
+ },
+ {
+  "year": 2018,
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_2018",
+  "rows": 50,
+  "total_usd_m": 26020.0,
+  "sha256": "6207fafa26e9850641bfbb64c374f6548908efb7e8c9c750e29c3651cfb5fe9a",
+  "rows_published": true
+ },
+ {
+  "year": 2019,
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_-_2019/amp",
+  "rows": 50,
+  "total_usd_m": 28701.0,
+  "sha256": "102659f8dfd7ed6fb938f1d88a6018f4b25f4989bb8fbb5692f83d4f1cecd659",
+  "rows_published": true
+ },
+ {
+  "year": 2020,
+  "url": null,
+  "rows": 50,
+  "total_usd_m": 25087.0,
+  "sha256": "1347cb4804a6ca4145f0b3bacbb60073450d38533bc0cf91dd4b61a3c164d0dd",
+  "rows_published": true
+ },
+ {
+  "year": 2021,
+  "url": "https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana_-_2021",
+  "rows": 50,
+  "total_usd_m": 37652.5,
+  "sha256": "2b9551d395bd7e1d26352931c0dc25ae414ce4171f558824415bd764c3b02c63",
+  "rows_published": true
+ },
+ {
+  "year": 2022,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2022",
+  "rows": 50,
+  "total_usd_m": 38703.0,
+  "sha256": "147d402444bee1c37f0dbfe9c672ed607ea786851883df3aa0f7d0be4505943a",
+  "rows_published": true
+ },
+ {
+  "year": 2023,
+  "url": "https://forbes.kz/ranking/50_bogateyshih_biznesmenov_kazahstana_-_2023",
+  "rows": 50,
+  "total_usd_m": 38431.0,
+  "sha256": "9430c88d98865c28e697cfac41d00e442e51d5489c339b767904aef6f648ac6b",
+  "rows_published": true
+ },
+ {
+  "year": 2024,
+  "url": "https://forbes.kz/ranking/75_bogateyshih_biznesmenov_kazahstana_-_2024",
+  "rows": 75,
+  "total_usd_m": 46630.0,
+  "sha256": "a05c2b8f0ae0122207badb18366993dbc39cb800724da8b0c04c4acf5dedb8ad",
+  "rows_published": true
+ },
+ {
+  "year": 2025,
+  "url": "https://forbes.kz/ranking/75-bogateyshih-biznesmenov-kazahstana-2025-401358",
+  "rows": 75,
+  "total_usd_m": 57538.0,
+  "sha256": "385e072d882fe760023b99b04c0605c2814dcd5cb5ed5f1e423b71f28e503081",
+  "rows_published": true
+ },
+ {
+  "year": 2026,
+  "url": "https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a",
+  "rows": 75,
+  "total_usd_m": 60840.0,
+  "sha256": "d2c08cfbc3d1eef6548842dec402706aa8a16998250e01311a52deb8a3dbd4bd",
+  "rows_published": true
+ }
+]

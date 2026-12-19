@@ -1,0 +1,222 @@
+[
+ {
+  "name": "Нуриева",
+  "asset": "28% Казкоммерцбанка",
+  "event": "продажа",
+  "date": "2015-12",
+  "to": "Ракишев",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "FNUP"
+  ],
+  "explains_exit": "частичное"
+ },
+ {
+  "name": "Нуриева",
+  "asset": "24,5% «Казахтелекома»",
+  "event": "продажа",
+  "date": "2016-07",
+  "to": "структура Клебанова",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "F17G",
+   "BNTK"
+  ],
+  "explains_exit": "частичное"
+ },
+ {
+  "name": "Нуриева",
+  "asset": "85,53% Midas Telecom и 18% «Мобайл Телеком-Сервис»",
+  "event": "дальнейшее не найдено",
+  "date": "после 2017",
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "F17G"
+  ],
+  "explains_exit": "нет"
+ },
+ {
+  "name": "Субханбердин",
+  "asset": "Казкоммерцбанк, 37% в 2015 году",
+  "event": "продажа",
+  "date": "2015–2017-06",
+  "to": "Ракишев, затем Halyk Bank",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "реестр"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Субханбердин",
+  "asset": "Meridian Capital",
+  "event": "назван совладельцем на 2006 год; дальнейшее не найдено",
+  "date": null,
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "OCMC"
+  ],
+  "explains_exit": "нет"
+ },
+ {
+  "name": "Алшинбаев",
+  "asset": "Meridian Capital",
+  "event": "назван совладельцем на 2006 год; после 2014 года в списке нет, стоимость не раскрыта",
+  "date": null,
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "OCMC"
+  ],
+  "explains_exit": "нет"
+ },
+ {
+  "name": "Фельд",
+  "asset": "Meridian Capital",
+  "event": "назван совладельцем на 2006 год; после 2015 года в списке нет, стоимость не раскрыта",
+  "date": null,
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "OCMC"
+  ],
+  "explains_exit": "нет"
+ },
+ {
+  "name": "Джаксыбековы",
+  "asset": "Цеснабанк",
+  "event": "государство купило проблемные кредиты на 450 млрд ₸, затем банк перешёл новому владельцу и вошёл в Jusan",
+  "date": "2018–2019",
+  "to": "будущий Jusan Bank",
+  "buyer_in_lists": false,
+  "source_ids": [
+   "CZTS"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Джаксыбековы",
+  "asset": "41,38% Банка ЦентрКредит",
+  "event": "куплено в 2017 году, продано через год",
+  "date": "2018",
+  "to": "Байсеитов и В. Ли",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "F17C",
+   "CZTS"
+  ],
+  "explains_exit": "частичное"
+ },
+ {
+  "name": "Розинов",
+  "asset": "«Иволга-Холдинг»",
+  "event": "банкротство",
+  "date": "2018",
+  "to": "«Олжа Агро» и другие компании",
+  "buyer_in_lists": false,
+  "source_ids": [
+   "IVWK"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Тлеубаев",
+  "asset": "«Алиби», Казинвестбанк",
+  "event": "пресса пишет, что холдинг идёт к банкротству; итог не прочитан",
+  "date": "2016–2017",
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "EXGR",
+   "F17C"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Молдабеков",
+  "asset": "«Казэкспортастык»",
+  "event": "пресса пишет, что холдинг идёт к банкротству; итог не прочитан",
+  "date": "к 2017",
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "EXGR",
+   "F17C"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Софья Сарсенова",
+  "asset": "Нурбанк",
+  "event": "переход к семье",
+  "date": "2016-04",
+  "to": "Сарсеновы",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "реестр"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Владислав Ким",
+  "asset": "доля в KAZ Minerals",
+  "event": "постепенная продажа",
+  "date": "к 2023",
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "F23A"
+  ],
+  "explains_exit": "частичное"
+ },
+ {
+  "name": "Амирханов",
+  "asset": "ЦАТЭК, 31%",
+  "event": "продажа",
+  "date": "2018-08",
+  "to": "Клебанов и С. Кан",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "реестр"
+  ],
+  "explains_exit": "сильное"
+ },
+ {
+  "name": "Сатыбалды",
+  "asset": "28% «Казахтелекома»",
+  "event": "безвозмездно передано государству",
+  "date": "2022",
+  "to": "государство",
+  "buyer_in_lists": false,
+  "source_ids": [
+   "F22A"
+  ],
+  "explains_exit": "сильное для 2022 года"
+ },
+ {
+  "name": "Каппарова",
+  "asset": "15% «РТС Деко»",
+  "event": "продажа",
+  "date": "2022",
+  "to": null,
+  "buyer_in_lists": null,
+  "source_ids": [
+   "F24A"
+  ],
+  "explains_exit": "нет"
+ },
+ {
+  "name": "Балушкин",
+  "asset": "«Азия Авто»",
+  "event": "9,99% получила «Цесна»",
+  "date": "2017-01",
+  "to": "Джаксыбековы",
+  "buyer_in_lists": true,
+  "source_ids": [
+   "F17C"
+  ],
+  "explains_exit": "нет"
+ }
+]

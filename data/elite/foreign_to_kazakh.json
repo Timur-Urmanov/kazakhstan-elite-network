@@ -1,0 +1,92 @@
+[
+ {
+  "object": "Жезказганцветмет, «Казахмыс»",
+  "foreign_holder": "Samsung",
+  "received": "1995–1997",
+  "kazakh_control": "Вл. Ким и партнёры",
+  "when": "2000–2002",
+  "known": "управление 35% с 2000 года и их покупка за $262 млн",
+  "missing": "условия выхода Samsung",
+  "source_ids": [
+   "RATP2",
+   "KZMPR11"
+  ]
+ },
+ {
+  "object": "ССГПО, Казхром, алюминий",
+  "foreign_holder": "Trans World Group и связанные компании",
+  "received": "1994–1997",
+  "kazakh_control": "группа Машкевича, Ибрагимова и Шодиева",
+  "when": "после 1997",
+  "known": "отзыв 39% ССГПО у «Айведона»",
+  "missing": "цена и документ перехода; с 2007 года доли раскрывались при размещении ENRC",
+  "source_ids": [
+   "CM24",
+   "USGS97"
+  ]
+ },
+ {
+  "object": "Карагандинский меткомбинат",
+  "foreign_holder": "Ispat, ArcelorMittal",
+  "received": "1995",
+  "kazakh_control": "Лаврентьев",
+  "when": "2023",
+  "known": "передача через государственную компанию с отсрочкой платежа",
+  "missing": "цена; почему выбран покупатель",
+  "source_ids": [
+   "EXP2",
+   "FQAR"
+  ]
+ },
+ {
+  "object": "Экибастузская ГРЭС-1",
+  "foreign_holder": "AES",
+  "received": "1996",
+  "kazakh_control": "Kazakhmys, затем государство",
+  "when": "до 2009, затем 2010–2014",
+  "known": "государство заплатило $681 млн за первую половину",
+  "missing": "цена покупки у AES",
+  "source_ids": [
+   "WGRES",
+   "KZMAR13"
+  ]
+ },
+ {
+  "object": "Мангистаумунайгаз",
+  "foreign_holder": "Central Asia Petroleum",
+  "received": "1997",
+  "kazakh_control": "КазМунайГаз вместе с CNPC",
+  "when": "2009",
+  "known": "сделка двух государственных компаний",
+  "missing": "цена; кто стоял за Central Asia Petroleum, документом не подтверждено",
+  "source_ids": [
+   "ZKMMG",
+   "KURMMG"
+  ]
+ },
+ {
+  "object": "Павлодарские ТЭЦ и НПЗ",
+  "foreign_holder": "CCL Oil",
+  "received": "1997",
+  "kazakh_control": "Клебанов, С. Кан, Амирханов; НПЗ — государство",
+  "when": "2000",
+  "known": "местные участники работали в проекте с начала",
+  "missing": "кому принадлежала CCL Oil",
+  "source_ids": [
+   "KTAM",
+   "REPC"
+  ]
+ },
+ {
+  "object": "Шубарколь",
+  "foreign_holder": "Global Mineral Resources",
+  "received": "1996",
+  "kazakh_control": "государство, затем частные владельцы",
+  "when": "1998 и позже",
+  "known": "договор отменён",
+  "missing": "кто получил разрез после 1998 года",
+  "source_ids": [
+   "USGS97"
+  ]
+ }
+]
