@@ -2071,11 +2071,16 @@
    "H513",
    "H514",
    "H515",
-   "H516"
+   "H516",
+   "H542",
+   "H543",
+   "H544",
+   "H545"
   ],
   "snapshots": [],
   "sources": [
    "ABILFB21",
+   "BAIG12",
    "CARAV93",
    "CRONOS24",
    "CZHR25",
@@ -2084,6 +2089,7 @@
    "FB13TOP",
    "FBINV17",
    "IMF96",
+   "KARAG95",
    "KOMM94",
    "NEWEUR7",
    "NOMAD02",
@@ -2094,6 +2100,7 @@
    "TENGBAT",
    "TOUIF",
    "U931257",
+   "USGS98",
    "WB97MP",
    "WBCAE",
    "WBPAR",
@@ -2101,7 +2108,7 @@
    "WBSALICR",
    "Z970082"
   ],
-  "independent_sources": 25,
+  "independent_sources": 28,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

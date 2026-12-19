@@ -23,7 +23,7 @@
 |---|---|---|---|
 | 1994–1997 | Покупка металлургии на займы Trans World | заём | [Высокий суд Британских Виргинских Островов](https://vg.vlex.com/vid/tykaz-chrome-corporation-ltd-793214925) (B) |
 | 1994 | Создан Евразийский банк, учредители по энциклопедии — те же люди | источник не установлен | [Википедия](https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BD%D0%BA) (D) |
-| 1999 | Суд признал недействительными займы перед Trans World на $200 млн | источник не установлен | [Геологическая служба США](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) (B) |
+| 1999 | Суд признал недействительными займы перед Trans World на $200 млн | источник не установлен | [U.S. Geological Survey](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) (B) |
 | 2002 | Евразийский банк — держатель 50–57% трёх комбинатов | источник не установлен | [Всемирный банк](https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf) (B) |
 | 2003 | Покупка ещё 31,76% алюминиевой компании у государства | источник не установлен | [ENRC / копия на KASE](https://kase.kz/files/emitters/GB_ENRC/gbenrcf9_2008e.pdf) (A) |
 | 2004–2006 | Группа даёт банку займы и депозиты: $183 млн, $69 млн, $91 млн по годам | депозиты | [ENRC / копия на KASE](https://kase.kz/files/emitters/GB_ENRC/gbenrcf9_2008e.pdf) (A) |

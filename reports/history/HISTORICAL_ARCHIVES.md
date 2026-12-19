@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 374, утверждений: 541.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 376, утверждений: 545.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 81.
-- Автоматическая выписка: 245.
-- Выдержка в поиске: 215.
+- Автоматическая выписка: 243.
+- Выдержка в поиске: 221.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -48,7 +48,7 @@
 | `KKB01` | [KAZKOMMERTSBANK OJSC: brief description](https://kase.kz/en/information/news/show/127911/) | KASE / ИРБИС, по материалам банка | 2001-01-09 | первичный документ | текст оригинала |
 | `BCC00` | [Bank CentreCredit OJSC: brief description](https://kase.kz/en/information/news/show/127586/) | KASE / ИРБИС, по материалам банка | 2000-12-18 | первичный документ | текст оригинала |
 | `HAL06` | [Проспект Halyk Bank, 2006 (облигации $300 млн, 7,75%)](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) | Halyk Savings Bank / KASE | 2006 | первичный документ | автоматическая выписка |
-| `USGS98` | [The Mineral Industry of Kazakhstan in 1998](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) | Геологическая служба США | не ранее 1999 | обзор госоргана или международной организации | автоматическая выписка |
+| `USGS98` | [USGS. The Mineral Industry of Kazakhstan in 1998](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) | U.S. Geological Survey | 1999 | обзор госоргана или международной организации | выдержка в поиске |
 | `KOM99` | [TWG попросили из Казахстана](https://www.kommersant.ru/doc/213598) | Коммерсантъ | 1999 | пресса | выдержка в поиске |
 | `NUK` | [Transnational corporations in private international law](https://www.jssidoi.org/jesi/uploads/articles/29/Nukusheva_Transnational_corporations_in_private_international_law_do_Kazakhstan_and_Russia_have_the_potential_to_take_the_lead.pdf) | Nukusheva и др., Entrepreneurship and Sustainability Issues | дата не прочитана | аналитический пересказ | выдержка в поиске |
 | `PLD99` | [Форма 10-K за 1998 год](http://sec.edgar-online.com/pld-telekom-inc/10-k-annual-report/1999/04/01/section3.aspx) | PLD Telekom / SEC EDGAR | 1999-04-01 | первичный документ | выдержка в поиске |
@@ -396,6 +396,8 @@
 | `HSBK04M7` | [Инвестиционный меморандум АО «Народный Банк Казахстана» на 01.07.2004 — сведения о крупных акционерах](https://kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf) | Народный банк / KASE | 2004-07-01 | первичный документ | выдержка в поиске |
 | `DFOAI` | [Электронный сервис финансового регулятора (ОПИ): ТОО «Корпорация „Азия-Инвест“», БИН 991040000422, рег. № 89-1904-09-ТОО](https://opi.dfo.kz/ru/archive/WebMsfoReport/not-submitted?p=723) | АРРФР / opi.dfo.kz | 2026 | обзор госоргана или международной организации | выдержка в поиске |
 | `GEOKZ07` | [Реестр контрактов на недропользование (выдержка), 2007](https://geoportal-kz.org/wp-content/uploads/tpi.pdf) | geoportal-kz.org | 2007 | обзор госоргана или международной организации | выдержка в поиске |
+| `BAIG12` | [Baigabylova N. Internationalization of production in Kazakhstan and its economic implications: the role of foreign investment and transnational corporations. Licentiate thesis](https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf) | Lund University, Department of Economic History | 2012 | аналитический пересказ | автоматическая выписка |
+| `KARAG95` | [Карагусов Ф. С. «Содержание права доверительного управления имуществом» (статья)](https://online.zakon.kz/Document/?doc_id=30061094) | Zakon.kz | 2010 | аналитический пересказ | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

@@ -280,3 +280,8 @@ def test_origin_map():
     assert O["target"]["unexplained_min_kzt_thousand"] == 2597098
     assert all(s in S for h in O["hypotheses"] for s in h["sources"]), [s for h in O["hypotheses"] for s in h["sources"] if s not in S]
     assert {h["id"] for h in O["hypotheses"]} >= {"H-ATF", "H-ACC", "H-DELTA", "H-OIL", "H-AI"} and len(O["requests"]) >= 6
+
+def test_step36_channels():
+    assert 5 + 17 + 29 + 5 == 56 and 23 + 19 + 41 + 10 == 93 and round(56 / 93 * 100) == 60
+    C = L("coupon_privatization")
+    assert any(h["id"] == "C6" for h in C["hypotheses"]) and any("канал 3" in f["step"] for f in C["funnel"])

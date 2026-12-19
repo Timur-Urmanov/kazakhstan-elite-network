@@ -325,13 +325,13 @@
   },
   {
    "id": "USGS98",
-   "title": "The Mineral Industry of Kazakhstan in 1998",
-   "publisher": "Геологическая служба США",
-   "published": "не ранее 1999",
+   "title": "USGS. The Mineral Industry of Kazakhstan in 1998",
+   "publisher": "U.S. Geological Survey",
+   "published": "1999",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "автоматическая выписка",
+   "read_as": "выдержка в поиске",
    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf",
-   "locator": "разделы о TWG и собственности",
+   "locator": "раздел о контрактах на управление",
    "depends_on": [
     "PECK98",
     "TWGPR"
@@ -4192,6 +4192,28 @@
    "read_as": "выдержка в поиске",
    "url": "https://geoportal-kz.org/wp-content/uploads/tpi.pdf",
    "locator": "строки 304–306: никель-кобальтовые месторождения",
+   "depends_on": []
+  },
+  {
+   "id": "BAIG12",
+   "title": "Baigabylova N. Internationalization of production in Kazakhstan and its economic implications: the role of foreign investment and transnational corporations. Licentiate thesis",
+   "publisher": "Lund University, Department of Economic History",
+   "published": "2012",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf",
+   "locator": "с. 29, 32 (табл. 3:2), 41–48; номера страниц по колонтитулам, ±1",
+   "depends_on": []
+  },
+  {
+   "id": "KARAG95",
+   "title": "Карагусов Ф. С. «Содержание права доверительного управления имуществом» (статья)",
+   "publisher": "Zakon.kz",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://online.zakon.kz/Document/?doc_id=30061094",
+   "locator": "абзац об Указе «О приватизации» от 23.12.1995",
    "depends_on": []
   }
  ],

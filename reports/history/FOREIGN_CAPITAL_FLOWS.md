@@ -13,10 +13,10 @@
 | Код | Откуда | Кому | Сумма | Дата | Вид | Возврат | Источник |
 |---|---|---|---|---|---|---|---|
 | `F01` | Trans World Group; какая её компания — спорно | Japan Chrome, Ivedon, Whiteswan Worldwide | сумма не названа | 1994–1997 | заём | спорно: стороны расходились, погашены ли займы | [Высокий суд Британских Виргинских Островов](https://vg.vlex.com/vid/tykaz-chrome-corporation-ltd-793214925) |
-| `F07` | Trans World Group | предприятия Trans World | $200 млн | 1999-01 | списание по суду | Верховный суд Казахстана; Trans World не признала его власть | [Геологическая служба США](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) |
+| `F07` | Trans World Group | предприятия Trans World | $200 млн | 1999-01 | списание по суду | Верховный суд Казахстана; Trans World не признала его власть | [U.S. Geological Survey](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) |
 | `F08` | Samsung | Государство | $49 млн | 1996-05 | платёж |  | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
 | `F09` | Samsung | Жезказганцветмет | $300 млн | 1996-05 | обязательство вложить | не установлено | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
-| `F10` | ЕБРР и IFC | Испат-Кармет | $473 млн | 1998 | заём | не установлено | [Геологическая служба США](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) |
+| `F10` | ЕБРР и IFC | Испат-Кармет | $473 млн | 1998 | заём | не установлено | [U.S. Geological Survey](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf) |
 | `F11` | Hurricane Kumkol Ltd., Кипр | Государство | $120 млн | 1996-08-26 | платёж |  | [PetroKazakhstan Inc. / SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1013746/000104746904020261/a2138461zex-1_2.htm) |
 | `F18` | Daewoo | Государство | сумма не названа | 1997-05 | платёж |  | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
 | `F21` | держатели еврооблигаций | Казкоммерцбанк | $100 млн | 1998 | заём | не установлено; связь с покупкой Казахтелекома не задокументирована | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
