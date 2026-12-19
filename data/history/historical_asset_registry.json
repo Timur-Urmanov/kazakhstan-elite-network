@@ -1601,7 +1601,19 @@
    "H444",
    "H447",
    "H449",
-   "H450"
+   "H450",
+   "H451",
+   "H452",
+   "H453",
+   "H454",
+   "H455",
+   "H456",
+   "H461",
+   "H462",
+   "H463",
+   "H464",
+   "H465",
+   "H466"
   ],
   "snapshots": [
    "S32",
@@ -1617,6 +1629,7 @@
   ],
   "sources": [
    "ALMXFS04",
+   "BMB06",
    "BNE06",
    "CAR01A",
    "CAR01C",
@@ -1686,7 +1699,11 @@
    "KASEL03",
    "KASEW001130",
    "KASEW040629",
+   "KASEW040706",
+   "KASEW040921",
+   "KASEW040928",
    "KASEW04AJ",
+   "KMGEP12",
    "KWR011129",
    "KWR020425",
    "MAR01",
@@ -1710,10 +1727,12 @@
    "TNG11",
    "TRD11",
    "WB18013T",
+   "WL215",
    "WL2407",
-   "WL2637"
+   "WL2637",
+   "WL3912"
   ],
-  "independent_sources": 95,
+  "independent_sources": 102,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1860,7 +1879,11 @@
    "H443",
    "H445",
    "H446",
-   "H448"
+   "H448",
+   "H457",
+   "H458",
+   "H459",
+   "H460"
   ],
   "snapshots": [],
   "sources": [
@@ -1871,11 +1894,12 @@
    "HSBK04C",
    "HSBK05P",
    "HSBK06B",
+   "IAS27NZ",
    "IFRS3EU",
    "KZIS03P",
    "NB337"
   ],
-  "independent_sources": 10,
+  "independent_sources": 11,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

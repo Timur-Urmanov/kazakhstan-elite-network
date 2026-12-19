@@ -210,3 +210,16 @@ def test_marchenko_layer_and_almex_conflicts():
     assert len(K) >= 6 and any("помощник президента" in x["role"] for x in K)
     X = L("source_conflicts"); f = {x["field"] for x in X if x["asset"] in ("almex", "halyk")}
     assert {"дата получения контроля над банком", "доля группы в банке на 30.09.2004"} <= f
+def test_halyk_2004_share_balance_closes():
+    # 01.07 → 27.09.2004: «Дельта» + «Азия-Инвест» → серия 16.09; прочие ← серия 21.09; +13 у «Алмэкса»
+    assert 4077431 + 7202837 == 11280268
+    others_0107 = 74060461 - 57432451 - 7202837 - 7156566
+    assert 13548862 - others_0107 == 11280255
+    assert 11280268 - 11280255 == 13 == 70533075 - 57432451 - 13100611
+    assert 87161072 - 13100611 == 74060461
+    # сценарии дохода (тыс. ₸)
+    assert 34729498 - 6279093 - 12454296 - 5862551 - 4093439 == 6040119
+def test_sept_2004_series_recorded():
+    c = [x for x in L("historical_claims") if x["source"] == "KASEW040921"]
+    assert any("778,78" in (x["note"] or "") for x in c) and any("ГИПОТЕЗЫ" in (x["note"] or "") for x in c)
+    E = L("halyk_ownership_graph")["edges"]; assert sum(1 for e in E if e["date"] in ("2004-09-16", "2004-09-21") and not e["known"]) == 2

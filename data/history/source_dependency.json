@@ -3401,6 +3401,94 @@
    "url": "https://en.wikipedia.org/wiki/Grigori_Marchenko",
    "locator": "карточка должностей с датами",
    "depends_on": []
+  },
+  {
+   "id": "KASEW040921",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 15–21 сентября 2004 года",
+   "publisher": "KASE",
+   "published": "2004-09-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_09150921_604b0a179b.pdf",
+   "locator": "раздел о рынке акций (HSBK), таблица торгов акциями",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040928",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 22–28 сентября 2004 года",
+   "publisher": "KASE",
+   "published": "2004-09-28",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_09220928_610ee484ac.pdf",
+   "locator": "таблица торгов акциями (HSBK)",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040706",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 30 июня – 6 июля 2004 года",
+   "publisher": "KASE",
+   "published": "2004-07-06",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_06300706_db4858ab68.pdf",
+   "locator": "таблица торгов акциями (HSBK); облигации HSBKb4",
+   "depends_on": []
+  },
+  {
+   "id": "IAS27NZ",
+   "title": "NZ IAS 27 — новозеландский эквивалент IAS 27 «Консолидированная и отдельная финансовая отчётность» (ред. 2003), п. 12–13",
+   "publisher": "External Reporting Board (NZ)",
+   "published": "2005",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.xrb.govt.nz/dmsdocument/815/",
+   "locator": "п. 13 (презумпция контроля); текст совпадает с IAS 27 (2003), но это национальный эквивалент, не оригинал IASB",
+   "depends_on": []
+  },
+  {
+   "id": "BMB06",
+   "title": "BMB Munai Inc., Form 10-KSB за год, закончившийся 31.03.2006 (раздел о связанных сторонах)",
+   "publisher": "SEC EDGAR",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883806000540/k033106.htm",
+   "locator": "примечание 18 (выдержка поисковика): изложение нормы казахстанского права о покупке акций банка на заёмные средства",
+   "depends_on": []
+  },
+  {
+   "id": "WL3912",
+   "title": "US Embassy Almaty, cable 05ALMATY3912, 31.10.2005, CONFIDENTIAL",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-10-31",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3912_a.html",
+   "locator": "выдержка поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "WL215",
+   "title": "US Embassy Almaty, cable 05ALMATY215 «Independent media outlets coveted by Nazarbayev family empire», 21.01.2005, SBU",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-01-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY215_a.html",
+   "locator": "выдержка поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "KMGEP12",
+   "title": "KazMunaiGas Exploration Production, Annual Report 2012 (сообщение на LSE), примечание о связанных сторонах",
+   "publisher": "LSE RNS",
+   "published": "2013-04-30",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.rns-pdf.londonstockexchange.com/rns/6650D_1-2013-4-30.pdf",
+   "locator": "таблица связанных сторон: депозиты и средние ставки по банкам",
+   "depends_on": []
   }
  ],
  "upstream": {

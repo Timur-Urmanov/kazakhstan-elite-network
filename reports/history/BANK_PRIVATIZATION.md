@@ -99,26 +99,37 @@
 | Народный банк | 2004-04-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2004-05 | объявленное намерение | Народный банк | акционеры банка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf4_2004_01.pdf) |
 | Народный банк | 2004-06-22 | снимок долей |  |  | — | — | [KASE](https://kase.kz/uploads/NBFR_04010407_29e2098d7e.pdf) |
+| Народный банк | 2004-06-28 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkpq3_2004.pdf) |
 | Народный банк | 2004-06-29 | покупка доли | не названы (семь прямых сделок) | не назван в источнике; по совпадению числа акций — «Алмэкс» (расчёт, не документ) | 33,75 | 29,9996 | [KASE](https://kase.kz/uploads/NBFR_06230629_2b81be96e7.pdf) |
 | Народный банк | 2004-06-30 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf) |
 | Народный банк | 2004-06-30 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf) |
 | Народный банк | 2004-07 | снимок долей |  | «Алмэкс» | 77,55 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
 | Народный банк | 2004-07-01 | снимок долей |  | ТОО «Фирма «АЛМЭКС» 58,13% (57 432 451 простая акция); НПФ банка 18,96% (100 000 простых и 18 631 504 привилегированных); «Азия-Инвест» 7,29%; «Дельта» 7,24% | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf) |
+| Народный банк | 2004-07-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf) |
+| Народный банк | 2004-07-06 | снимок долей |  |  | — | — | [KASE](https://kase.kz/uploads/NBFR_06300706_db4858ab68.pdf) |
 | Народный банк | 2004-08 | снимок долей |  | Холдинговая группа «Алмекс» | 77,6 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2004-09 | допэмиссия |  | Холдинговая группа «Алмекс» | 80,9 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2004-09 | допэмиссия |  | «Алмэкс» | 80,92 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
 | Народный банк | 2004-09 | снимок долей |  |  | — | — | [Halyk Bank / annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/j/jsc-halyk-bank_2010.pdf) |
+| Народный банк | 2004-09-16 | покупка доли | не названы | не названы (один член KASE, пять депо-счетов в серии) | 12,94 | — | [KASE](https://kase.kz/uploads/NBFR_09150921_604b0a179b.pdf) |
+| Народный банк | 2004-09-21 | покупка доли | не назван | не названы (пять депо-счетов, один член KASE) | 12,94 | — | [KASE](https://kase.kz/uploads/NBFR_09150921_604b0a179b.pdf) |
+| Народный банк | 2004-09-21 | снимок долей |  |  | — | — | [KASE](https://kase.kz/uploads/NBFR_09150921_604b0a179b.pdf) |
 | Народный банк | 2004-09-27 | допэмиссия | Народный банк | ТОО «Фирма «АЛМЭКС» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf) |
 | Народный банк | 2004-09-27 | допэмиссия | Народный банк | акционеры банка и участники открытого аукциона | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkpq3_2004.pdf) |
 | Народный банк | 2004-09-27 | снимок долей |  | ТОО «АЛМЭКС» 70 533 075 простых акций (80,92%); ТОО «Дельта» 3 079 135 (3,54%); прочие 13 548 862 (15,54%); всего 87 161 072 простые акции | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf) |
+| Народный банк | 2004-09-27 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf) |
+| Народный банк | 2004-09-28 | снимок долей |  |  | — | — | [KASE](https://kase.kz/uploads/NBFR_09220928_610ee484ac.pdf) |
 | Народный банк | 2004-12-31 | снимок долей |  |  | — | — | [Алмэкс / KASE](https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf) |
 | Народный банк | 2004-12-31 | снимок долей |  |  | — | — | [Halyk Bank](https://halykbank.com/storage/187/IPO-2006.pdf) |
 | Народный банк | 2004-12-31 | снимок долей |  |  | — | — | [Halyk Bank](https://halykbank.com/storage/187/IPO-2006.pdf) |
 | Народный банк | 2004-12-31 | снимок долей |  |  | — | — | [Halyk Bank](https://halykbank.com/storage/187/IPO-2006.pdf) |
 | Народный банк | 2005 | снимок долей |  | Фирма Алмэкс | 63,03 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf) |
 | Народный банк | 2005-01-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf) |
+| Народный банк | 2005-01-21 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY215_a.html) |
 | Народный банк | 2005-06-28 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY2407_a.html) |
 | Народный банк | 2005-07-11 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY2637_a.html) |
+| Народный банк | 2005-10-31 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY3912_a.html) |
+| Народный банк | 2006 | снимок долей |  |  | — | — | [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000924805/000103883806000540/k033106.htm) |
 | Народный банк | 2006-01-01 | снимок долей |  | АО «Холдинговая группа «АЛМЭКС» 73,83% оплаченного капитала / 82,03% голосующих акций | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf4_2006.pdf) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-03-31 | снимок долей |  | Т. Кулибаев с семьёй — бенефициары 100% «Алмэкса» (по заявлению эмитента) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
@@ -133,6 +144,7 @@
 | Народный банк | 2009-06-05 | снимок долей |  | Холдинговая группа «Алмэкс» | 54,1 | — | [Народный банк / KASE](https://kase.kz/en/news/show/1075774) |
 | Народный банк | 2009-07-21 | объявленное намерение | Национальный фонд | программы «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/news/show/1079191) |
 | Народный банк | 2010-06-18 | соглашение о вложениях | Народный банк | Самрук-Казына | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) |
+| Народный банк | 2011 | снимок долей |  |  | — | — | [LSE RNS](https://www.rns-pdf.londonstockexchange.com/rns/6650D_1-2013-4-30.pdf) |
 | Народный банк | 2011-03 | покупка доли | Самрук-Казына | Народный банк (собственные акции) и «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf) |
 | Народный банк | 2011-03-10 | объявленное намерение | Самрук-Казына | Народный банк и «Алмэкс» | — | — | [Trend](https://www.trend.az/business/economy/1843050.html) |
 | Народный банк | 2011-03-10 | объявленное намерение | «Алмэкс» | Народный банк | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html) |
