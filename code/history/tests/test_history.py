@@ -175,3 +175,16 @@ def test_indictments_are_party_positions():
         if c["source"] in ("DOJG03", "DOJG04"): assert c["claim_type"] == B3.PARTY and "позиция обвинения" in c["note"].lower()
 def test_closed_investigations_marked_closed():
     for c in L("foreign_source_families")["swiss_cases"]: assert c["status"].startswith("закрыто")
+
+
+def test_halyk_ownership_graph_sums_and_unknowns():
+    """Снимки владения складываются в 100%, залог и бенефициары не суммируются, неизвестные стороны помечены."""
+    import halyk_graph as HG
+    assert HG.check() == []
+    out = HG.output()
+    for s in out["snapshots"]:
+        assert all(r["form"] not in HG.SUMMED for r in s["extra"])
+    unk = [e for e in out["edges"] if "не установлен" in e["source"] + e["target"] or "Не установленные" in e["source"]]
+    assert unk and all(not e["known"] for e in unk)
+    page = (R / "docs/history/index.html").read_text(encoding="utf-8")
+    assert '"hg","Граф Народного"' in page and "function hg()" in page
