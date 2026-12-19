@@ -1,8 +1,8 @@
 {
- "assets": 55,
- "claims": 414,
+ "assets": 56,
+ "claims": 424,
  "first_pass_claims": 100,
- "sources": 284,
+ "sources": 288,
  "conflicts": 55,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -18,8 +18,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 201,
-  "выдержка в поиске": 132,
+  "автоматическая выписка": 207,
+  "выдержка в поиске": 136,
   "текст оригинала": 81
  },
  "first_pass_check": {
@@ -30,7 +30,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 37,
+ "assets_two_independent": 38,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -117,6 +117,7 @@
   "karag",
   "karazh",
   "karcoal",
+  "kartel",
   "kkb",
   "kkm",
   "kramds",

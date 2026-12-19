@@ -188,3 +188,9 @@ def test_halyk_ownership_graph_sums_and_unknowns():
     assert unk and all(not e["known"] for e in unk)
     page = (R / "docs/history/index.html").read_text(encoding="utf-8")
     assert '"hg","Граф Народного"' in page and "function hg()" in page
+def test_index_only_sources_marked():
+    import foreign_sources as FS
+    for k in FS.INDEX_ONLY:
+        s = B3.SRC3[k]; assert s[4] == FS.SNIP and s[6].startswith(FS.INDEX_MARK), k
+    cl = [c for c in L("historical_claims") if c.get("source") in FS.INDEX_ONLY or c.get("src") in FS.INDEX_ONLY]
+    assert cl and all("поисковому индексу" in (c.get("note") or "") for c in cl)
