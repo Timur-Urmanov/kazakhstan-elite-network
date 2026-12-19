@@ -239,3 +239,10 @@ def test_coupon_layer():
     assert all(h["refute"] for h in C["hypotheses"])
     # 1,1 млрд купонов → 3,1 млрд ₸ номинала ≈ 2,8 ₸ на купон
     assert round(3.1 / 1.1, 1) == 2.8 and round(90 / 1100 * 100) == 8
+
+def test_altynalmas_2008_shares_and_coupon_concentration():
+    assert round(13168 / 47406 * 100, 2) == 27.78 and round((13168 + 32483) / (47406 + 32483) * 100, 2) == 57.14
+    assert round(424403034 / 725032533 * 100, 1) == 58.5
+    Q = L("historical_claims")
+    assert any(c["asset"] == "altynalmas" and c["event_date"] == "2008-05" and c["stake_pct"] == 27.78 for c in Q)
+    assert any(c["source"] == "WB97MP" and "Сверено визуально" in c["note"] for c in Q)

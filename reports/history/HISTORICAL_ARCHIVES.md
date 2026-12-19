@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 347, утверждений: 508.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 355, утверждений: 520.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 81.
-- Автоматическая выписка: 233.
-- Выдержка в поиске: 194.
+- Автоматическая выписка: 237.
+- Выдержка в поиске: 202.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -350,7 +350,7 @@
 | `HSBK09M` | [Инвестиционный меморандум АО «Народный Банк Казахстана», 2009 (перечень аффилиированных организаций)](https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf) | Народный банк / KASE | 2009 | первичный документ | автоматическая выписка |
 | `CHEUG` | [Companies House: EU GUARDLINE LLP (OC308407) и назначения SPARTI INVESTMENTS B.V.](https://find-and-update.company-information.service.gov.uk/company/OC308407) | Companies House (UK) | 2026 | обзор госоргана или международной организации | автоматическая выписка |
 | `FORBESPRES` | [Пересказ досье Forbes Kazakhstan о Т. Кулибаеве в региональной прессе («Топ-50 богатейших людей Казахстана», «Ак Жайык»)](https://azh.kz/ru/news/view/10100) | Ак Жайык | 2012 | пресса | выдержка в поиске |
-| `WB97MP` | [Lieberman I., Nestor S., Desai R. (eds.). Between State and Market: Mass Privatization in Transition Economies. Глава «Kazakhstan» (K. Lorch, E. Karlova), с. 201–208](https://documents1.worldbank.org/curated/en/661531468753344945/pdf/multi0page.pdf) | World Bank / OECD | 1997-09 | обзор госоргана или международной организации | выдержка в поиске |
+| `WB97MP` | [Lieberman I., Nestor S., Desai R. (eds.). Between State and Market: Mass Privatization in Transition Economies. Глава «Kazakhstan» (K. Lorch, E. Karlova), с. 201–208](https://documents1.worldbank.org/curated/en/661531468753344945/pdf/multi0page.pdf) | World Bank / OECD | 1997-09 | обзор госоргана или международной организации | автоматическая выписка |
 | `WBSAL95` | [World Bank. Report No. P-6554-KZ: Structural Adjustment Loan US$180 million to the Republic of Kazakhstan](https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf) | World Bank | 1995-05-09 | обзор госоргана или международной организации | выдержка в поиске |
 | `WBSALICR` | [World Bank. Kazakhstan — Structural Adjustment Project: implementation completion report](https://documents1.worldbank.org/curated/en/294841568012831140/pdf/Kazakhstan-Structural-Adjustment-Project.pdf) | World Bank | 1997 | обзор госоргана или международной организации | выдержка в поиске |
 | `P931290` | [Постановление Президента РК от 23.06.1993 № 1290 «О мерах по организации инвестиционных приватизационных фондов»](https://zakon.uchet.kz/rus/history/K930001290_/23.02.1994) | zakon.uchet.kz (ИПС) | 1993-06-23 | обзор госоргана или международной организации | выдержка в поиске |
@@ -369,6 +369,14 @@
 | `NEWEUR7` | [Книга о госгарантиях по иностранным кредитам 1990-х, глава 7 (публикация на neweurasia.info)](https://www.neweurasia.info/archive/credit/07.html) | neweurasia.info | 2000 | аналитический пересказ | выдержка в поиске |
 | `TENGBAT` | [Tengrinews: справка «Раимбек Баталов»](https://tengrinews.kz/tag/раимбек_баталов/) | Tengrinews | 2026 | пресса | выдержка в поиске |
 | `FBINV17` | [Forbes Kazakhstan: «Рейтинг инвестиционных компаний Казахстана — 2017»](https://forbes.kz/articles/reyting_investitsionnyih_kompaniy_kazahstana) | Forbes Kazakhstan | 2017 | пресса | выдержка в поиске |
+| `PROGVEK` | [Архив газеты одного из ИПФ 1994–1996 годов (рубрики «Финансовый отчёт за 9 месяцев 1994 г.», «Чем же мы владеем?»)](http://progvek.com/we/article/zametki.htm) | progvek.com (сайт ныне перенаправляет на посторонний домен; не открывался) | 1995 | пресса | выдержка в поиске |
+| `NOMAD02` | [«Тайна аблязовских миллионов (часть 2)», колонка «Доживем до понедельника»](https://nomadkz.su/?a=13-200212060017) | nomad.su | 2002-12-06 | пресса | выдержка в поиске |
+| `FB13TOP` | [Forbes Kazakhstan: «50 самых богатых людей Казахстана» (2013)](https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana) | Forbes Kazakhstan | 2013 | пресса | выдержка в поиске |
+| `WBCAE` | [World Bank. Report No. 21862: Republic of Kazakhstan — Country Assistance Evaluation](https://ieg.worldbankgroup.org/sites/default/files/Data/reports/kazak_cae.pdf) | World Bank OED | 2000 | обзор госоргана или международной организации | выдержка в поиске |
+| `WBPAR` | [World Bank. Report No. 20522: Performance Audit Report — Structural Adjustment Loan 3900-KZ](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | World Bank OED | 2000 | обзор госоргана или международной организации | выдержка в поиске |
+| `DFOALMS` | [Система раскрытия информации финансового регулятора (ОПИ): аффилиированные лица АО «АК Алтыналмас» (БИН 950640000810)](https://opi.dfo.kz/p/ru/DfoObjects/objects/teaser-view/25938?RevisionId=0&ReportNodeId=14&PluginId=9b9be0e602084339b22ed1007a3c219b&ReportId=8782) | АРРФР / opi.dfo.kz | 2026 | обзор госоргана или международной организации | выдержка в поиске |
+| `NOMAD20` | [«Страсти по золоту»](https://nomad.su/?a=3-202004200035) | nomad.su | 2020-04-20 | пресса | выдержка в поиске |
+| `KURSIV24` | [Kursiv: «Под какие проценты привлекает деньги Алтыналмас»](https://kz.kursiv.media/2024-12-26/zhnb-altynalmasbondsplans/) | Kursiv | 2024-12-26 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

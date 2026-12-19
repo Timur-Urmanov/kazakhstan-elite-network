@@ -3694,9 +3694,9 @@
    "publisher": "World Bank / OECD",
    "published": "1997-09",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://documents1.worldbank.org/curated/en/661531468753344945/pdf/multi0page.pdf",
-   "locator": "с. 202–206 (PDF с. 215–220); прочитано через пересказ инструмента, нужна визуальная сверка",
+   "locator": "с. 203–208 сверены визуально по страницам PDF (19.12.2026); с. 201–202 — через пересказ",
    "depends_on": []
   },
   {
@@ -3895,6 +3895,94 @@
    "read_as": "выдержка в поиске",
    "url": "https://forbes.kz/articles/reyting_investitsionnyih_kompaniy_kazahstana",
    "locator": "раздел «АО ИД „Астана-Инвест“»",
+   "depends_on": []
+  },
+  {
+   "id": "PROGVEK",
+   "title": "Архив газеты одного из ИПФ 1994–1996 годов (рубрики «Финансовый отчёт за 9 месяцев 1994 г.», «Чем же мы владеем?»)",
+   "publisher": "progvek.com (сайт ныне перенаправляет на посторонний домен; не открывался)",
+   "published": "1995",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "http://progvek.com/we/article/zametki.htm",
+   "locator": "только выдержка поисковика; страницу не открывать",
+   "depends_on": []
+  },
+  {
+   "id": "NOMAD02",
+   "title": "«Тайна аблязовских миллионов (часть 2)», колонка «Доживем до понедельника»",
+   "publisher": "nomad.su",
+   "published": "2002-12-06",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://nomadkz.su/?a=13-200212060017",
+   "locator": "опирается на анонимную книгу; враждебный источник",
+   "depends_on": []
+  },
+  {
+   "id": "FB13TOP",
+   "title": "Forbes Kazakhstan: «50 самых богатых людей Казахстана» (2013)",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana",
+   "locator": "карточки № 6 и соседние",
+   "depends_on": []
+  },
+  {
+   "id": "WBCAE",
+   "title": "World Bank. Report No. 21862: Republic of Kazakhstan — Country Assistance Evaluation",
+   "publisher": "World Bank OED",
+   "published": "2000",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://ieg.worldbankgroup.org/sites/default/files/Data/reports/kazak_cae.pdf",
+   "locator": "п. 3.7–3.10",
+   "depends_on": []
+  },
+  {
+   "id": "WBPAR",
+   "title": "World Bank. Report No. 20522: Performance Audit Report — Structural Adjustment Loan 3900-KZ",
+   "publisher": "World Bank OED",
+   "published": "2000",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf",
+   "locator": "раздел о массовой приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "DFOALMS",
+   "title": "Система раскрытия информации финансового регулятора (ОПИ): аффилиированные лица АО «АК Алтыналмас» (БИН 950640000810)",
+   "publisher": "АРРФР / opi.dfo.kz",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://opi.dfo.kz/p/ru/DfoObjects/objects/teaser-view/25938?RevisionId=0&ReportNodeId=14&PluginId=9b9be0e602084339b22ed1007a3c219b&ReportId=8782",
+   "locator": "перечень аффилиированных лиц с датами (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "NOMAD20",
+   "title": "«Страсти по золоту»",
+   "publisher": "nomad.su",
+   "published": "2020-04-20",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://nomad.su/?a=3-202004200035",
+   "locator": "хронология владения «Алтыналмасом»",
+   "depends_on": []
+  },
+  {
+   "id": "KURSIV24",
+   "title": "Kursiv: «Под какие проценты привлекает деньги Алтыналмас»",
+   "publisher": "Kursiv",
+   "published": "2024-12-26",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kz.kursiv.media/2024-12-26/zhnb-altynalmasbondsplans/",
+   "locator": "абзацы о владельцах",
    "depends_on": []
   }
  ],
