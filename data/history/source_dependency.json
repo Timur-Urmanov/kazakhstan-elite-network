@@ -3247,6 +3247,39 @@
    "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0268.pdf",
    "locator": "п. 78–80, 99, 104–107, 134–137, 156",
    "depends_on": []
+  },
+  {
+   "id": "KASEW040629",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 23–29 июня 2004 года",
+   "publisher": "KASE",
+   "published": "2004-06-29",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_06230629_2b81be96e7.pdf",
+   "locator": "раздел о рынке акций; таблица результатов торгов акциями (HSBK)",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW04AJ",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», еженедельные выпуски 01.04–22.06.2004 (12 выпусков)",
+   "publisher": "KASE",
+   "published": "2004-06-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_04010407_29e2098d7e.pdf",
+   "locator": "таблицы результатов торгов акциями (HSBK) в выпусках NBFR_04010407, 04080414, 04150421, 04220428, 04290505, 05060512, 05130519, 05200526, 05270602, 06030608, 06090615, 06160622 (каталог kase.kz/uploads)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBKB04",
+   "title": "АО «Народный Банк Казахстана», бухгалтерский баланс (форма № 1) на 01.01.2005",
+   "publisher": "Народный банк / KASE",
+   "published": "2005-01-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf",
+   "locator": "строки «уставный капитал», «простые акции» (выдержка поисковика)",
+   "depends_on": []
   }
  ],
  "upstream": {

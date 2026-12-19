@@ -1589,7 +1589,10 @@
    "H414",
    "H415",
    "H419",
-   "H420"
+   "H420",
+   "H425",
+   "H426",
+   "H427"
   ],
   "snapshots": [
    "S32",
@@ -1642,6 +1645,7 @@
    "HSBK04P1",
    "HSBK06B",
    "HSBK07B",
+   "HSBKB04",
    "HSBKQ304",
    "II11",
    "IMFWP9896",
@@ -1669,6 +1673,8 @@
    "KASEL02",
    "KASEL03",
    "KASEW001130",
+   "KASEW040629",
+   "KASEW04AJ",
    "KWR011129",
    "KWR020425",
    "MAR01",
@@ -1693,7 +1699,7 @@
    "TRD11",
    "WB18013T"
   ],
-  "independent_sources": 87,
+  "independent_sources": 90,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1826,7 +1832,8 @@
    "H412",
    "H413",
    "H416",
-   "H417"
+   "H417",
+   "H428"
   ],
   "snapshots": [],
   "sources": [
