@@ -246,3 +246,9 @@ def test_altynalmas_2008_shares_and_coupon_concentration():
     Q = L("historical_claims")
     assert any(c["asset"] == "altynalmas" and c["event_date"] == "2008-05" and c["stake_pct"] == 27.78 for c in Q)
     assert any(c["source"] == "WB97MP" and "Сверено визуально" in c["note"] for c in Q)
+
+def test_atf_2000_shareholders_and_hatf_bound():
+    sh = [x for x in L("historical_bank_shareholders") if x["bank"] == "atf" and x["date"] == "2000-08-04"]
+    assert len(sh) == 6 and round(sum(x["share"] for x in sh), 1) == 97.6
+    assert not any("лмэкс" in x["holder"] or "Кулибаев" in x["holder"] for x in sh)
+    assert round(1.48 / 7.196878 * 100, 1) == 20.6 and round(2.96 / 7.196878 * 100) == 41

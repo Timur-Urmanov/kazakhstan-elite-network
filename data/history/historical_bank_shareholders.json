@@ -2000,5 +2000,71 @@
   "source": "KZIS03P",
   "evidence": "A",
   "note": "доля голосующих акций"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Cormoto B.V.",
+  "share": 25.0,
+  "form": "форма не установлена",
+  "category": "форма не установлена",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "Амстердам; бенефициар не раскрыт"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Финтрейд",
+  "share": 24.2,
+  "form": "форма не установлена",
+  "category": "форма не установлена",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "ОАО, Алматы; бенефициар не раскрыт"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Reson Holding AG",
+  "share": 20.5,
+  "form": "форма не установлена",
+  "category": "форма не установлена",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "Цуг; бенефициар не раскрыт"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Glencore International AG",
+  "share": 15.2,
+  "form": "прямое владение",
+  "category": "записанное владение",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "Баар, Швейцария"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Мырзакент",
+  "share": 7.6,
+  "form": "форма не установлена",
+  "category": "форма не установлена",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "ОАО, Алматы"
+ },
+ {
+  "bank": "atf",
+  "date": "2000-08-04",
+  "holder": "Kin Securities",
+  "share": 5.1,
+  "form": "форма не установлена",
+  "category": "форма не установлена",
+  "source": "KASEATF00",
+  "evidence": "B",
+  "note": "ТОО, Алматы"
  }
 ]

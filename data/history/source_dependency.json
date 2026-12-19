@@ -3984,6 +3984,72 @@
    "url": "https://kz.kursiv.media/2024-12-26/zhnb-altynalmasbondsplans/",
    "locator": "абзацы о владельцах",
    "depends_on": []
+  },
+  {
+   "id": "KASEATF00",
+   "title": "KASE / IRBIS: «AMB CJSC (Kazakhstan): brief outline» (допуск облигаций в категорию «А»)",
+   "publisher": "KASE",
+   "published": "2000-09-27",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/126058/",
+   "locator": "разделы «Capital and shareholders», финансовые показатели",
+   "depends_on": []
+  },
+  {
+   "id": "ATFFS03",
+   "title": "АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год",
+   "publisher": "АТФБанк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf",
+   "locator": "примечание 1",
+   "depends_on": []
+  },
+  {
+   "id": "ATFIM07",
+   "title": "АО «АТФБанк»: инвестиционный меморандум 2007 года, раздел «Краткая история»",
+   "publisher": "АТФБанк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf",
+   "locator": "раздел 2",
+   "depends_on": []
+  },
+  {
+   "id": "CAMEDIA13",
+   "title": "CentralAsia.media: «Кому принадлежит „Казахмыс“, добывающий золото на месторождении Бозымчак в Кыргызстане?»",
+   "publisher": "CentralAsia.media",
+   "published": "2014",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://centralasia.media/news:1066935",
+   "locator": "абзац о покупке Казпромбанка в 2001 году",
+   "depends_on": []
+  },
+  {
+   "id": "BBGUTEM",
+   "title": "Bloomberg (перепечатка): «Kazakh billionaire says he’s got nothing to hide»",
+   "publisher": "Bloomberg / Ак Жайык",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://azh.kz/en/news/view/2591",
+   "locator": "интервью Б. Утемуратова",
+   "depends_on": []
+  },
+  {
+   "id": "EXCLAT08",
+   "title": "Exclusive.kz, рубрика «Антресоли»: «Focusing on»",
+   "publisher": "Exclusive.kz",
+   "published": "2008-10-07",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://exclusive.kz/expertiza-antresoli-11302/",
+   "locator": "абзацы об АТФ; ссылки на «экспертов» и ca-oasis.info",
+   "depends_on": []
   }
  ],
  "upstream": {

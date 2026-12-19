@@ -2553,6 +2553,60 @@
    "share": 6.0,
    "date": "2003-05-26",
    "doc": "KZIS03P"
+  },
+  {
+   "source": "Cormoto B.V.",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "форма не установлена",
+   "share": 25.0,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
+  },
+  {
+   "source": "Финтрейд",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "форма не установлена",
+   "share": 24.2,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
+  },
+  {
+   "source": "Reson Holding AG",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "форма не установлена",
+   "share": 20.5,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
+  },
+  {
+   "source": "Glencore International AG",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "прямое владение",
+   "share": 15.2,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
+  },
+  {
+   "source": "Мырзакент",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "форма не установлена",
+   "share": 7.6,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
+  },
+  {
+   "source": "Kin Securities",
+   "target": "atf",
+   "layer": "акционер",
+   "form": "форма не установлена",
+   "share": 5.1,
+   "date": "2000-08-04",
+   "doc": "KASEATF00"
   }
  ],
  "nodes": [
