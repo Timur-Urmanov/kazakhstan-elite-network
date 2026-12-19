@@ -3544,6 +3544,149 @@
    "url": "https://kase.kz/en/shares/show/HSBK/",
    "locator": "раздел «Details of the splits carried out»",
    "depends_on": []
+  },
+  {
+   "id": "KULWIKI",
+   "title": "Википедия: «Кулибаев, Тимур Аскарович» (раздел «Карьера», «Сведения о доходах»)",
+   "publisher": "Wikipedia",
+   "published": "2026",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/Кулибаев,_Тимур_Аскарович",
+   "locator": "биография; утверждения без ссылок помечены отдельно",
+   "depends_on": []
+  },
+  {
+   "id": "KULTENGRI",
+   "title": "Tengrinews: «Кулибаев Тимур — предприниматель: биография»",
+   "publisher": "Tengrinews",
+   "published": "2026",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://tengrinews.kz/tag/кулибаев-тимур/",
+   "locator": "биографическая справка",
+   "depends_on": []
+  },
+  {
+   "id": "LENTAKUL",
+   "title": "Лентапедия: «Кулибаев, Тимур» (на Викитеке)",
+   "publisher": "Lenta.ru / Wikisource",
+   "published": "2018",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikisource.org/wiki/Лентапедия/Кулибаев,_Тимур",
+   "locator": "абзац о продаже АТФБанка и покупке акций Народного банка",
+   "depends_on": []
+  },
+  {
+   "id": "ATFACAD",
+   "title": "Статья «АТФБанк» (копия Википедии на dic.academic.ru)",
+   "publisher": "Academic",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://dic.academic.ru/dic.nsf/ruwiki/1276064",
+   "locator": "раздел «История»",
+   "depends_on": []
+  },
+  {
+   "id": "BAIDTG",
+   "title": "Telegram-канал «Байдильдинов. Нефть», запись 1177",
+   "publisher": "Telegram",
+   "published": "2024",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://t.me/s/baidildinovoil/1177",
+   "locator": "упоминание финансового директора АО «Алтын-Алма»",
+   "depends_on": []
+  },
+  {
+   "id": "ALMS24",
+   "title": "Инвестиционный меморандум АО «АК Алтыналмас» (облигации), 2024",
+   "publisher": "Алтыналмас / KASE",
+   "published": "2024",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMS/almsf7b1_2024.pdf",
+   "locator": "раздел об истории компании (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "ALMSAR17",
+   "title": "Годовой отчёт АО «АК Алтыналмас» за 2017 год",
+   "publisher": "Алтыналмас / KASE",
+   "published": "2018",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMS/almsp_2017_rus.pdf",
+   "locator": "раздел «История»",
+   "depends_on": []
+  },
+  {
+   "id": "P961241",
+   "title": "Постановление Правительства РК от 1996 г. № 1241 «О приватизации акционерного общества „Акбакайский горно-обогатительный комбинат“» (утратило силу 09.10.1997, № 1429)",
+   "publisher": "Әділет",
+   "published": "1996",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://adilet.zan.kz/rus/docs/P960001241_",
+   "locator": "п. 1",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESALM",
+   "title": "Forbes Kazakhstan: АО «Алтыналмас» в рейтинге 50 крупнейших частных компаний (декабрь 2018)",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2018-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/ranking/object/962",
+   "locator": "карточка компании",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESGOLD",
+   "title": "Forbes Kazakhstan: «Золотая лихорадка»",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2024",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/zolotaya_lihoradka_1",
+   "locator": "раздел о Бакырчике и «Алтыналмасе»",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK09M",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана», 2009 (перечень аффилиированных организаций)",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
+   "locator": "разд. II, п. 6, с. 17–18",
+   "depends_on": []
+  },
+  {
+   "id": "CHEUG",
+   "title": "Companies House: EU GUARDLINE LLP (OC308407) и назначения SPARTI INVESTMENTS B.V.",
+   "publisher": "Companies House (UK)",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/OC308407",
+   "locator": "карточка компании; страница назначений участника Sparti Investments B.V.",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESPRES",
+   "title": "Пересказ досье Forbes Kazakhstan о Т. Кулибаеве в региональной прессе («Топ-50 богатейших людей Казахстана», «Ак Жайык»)",
+   "publisher": "Ак Жайык",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://azh.kz/ru/news/view/10100",
+   "locator": "абзац о ТОО «Кипрос» и его дочерних компаниях",
+   "depends_on": []
   }
  ],
  "upstream": {

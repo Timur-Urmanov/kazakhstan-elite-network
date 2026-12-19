@@ -1,12 +1,12 @@
 {
- "assets": 56,
- "claims": 474,
+ "assets": 57,
+ "claims": 488,
  "first_pass_claims": 100,
- "sources": 315,
- "conflicts": 64,
+ "sources": 328,
+ "conflicts": 66,
  "conflicts_by_status": {
   "частично объяснено": 4,
-  "не разрешено": 50,
+  "не разрешено": 52,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -18,8 +18,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 230,
-  "выдержка в поиске": 163,
+  "автоматическая выписка": 232,
+  "выдержка в поиске": 175,
   "текст оригинала": 81
  },
  "first_pass_check": {
@@ -30,7 +30,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 38,
+ "assets_two_independent": 39,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -106,6 +106,7 @@
   "all",
   "almen",
   "almex",
+  "altynalmas",
   "atf",
   "atyrau",
   "balkh",
