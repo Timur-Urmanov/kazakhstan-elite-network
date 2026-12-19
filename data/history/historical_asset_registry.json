@@ -1621,7 +1621,8 @@
    "H472",
    "H473",
    "H474",
-   "H478"
+   "H478",
+   "H529"
   ],
   "snapshots": [
    "S32",
@@ -1703,6 +1704,7 @@
    "KASE991222E",
    "KASE991222T",
    "KASE99545",
+   "KASEHSBK03",
    "KASEHSBKEN",
    "KASEL00",
    "KASEL02",
@@ -1746,7 +1748,7 @@
    "WL2637",
    "WL3912"
   ],
-  "independent_sources": 108,
+  "independent_sources": 109,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -1905,12 +1907,15 @@
    "H480",
    "H486",
    "H487",
-   "H527"
+   "H527",
+   "H528",
+   "H530"
   ],
   "snapshots": [],
   "sources": [
    "ALMX06P",
    "ALMXFS04",
+   "ALMXFS04B",
    "ALMXFS05",
    "BAIDTG",
    "CB060919",
@@ -1927,7 +1932,7 @@
    "KZIS03P",
    "NB337"
   ],
-  "independent_sources": 17,
+  "independent_sources": 18,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

@@ -1,8 +1,8 @@
 {
  "assets": 58,
- "claims": 527,
+ "claims": 530,
  "first_pass_claims": 100,
- "sources": 361,
+ "sources": 363,
  "conflicts": 75,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -22,7 +22,7 @@
  "claims_undated": 16,
  "claims_by_reading": {
   "автоматическая выписка": 240,
-  "выдержка в поиске": 206,
+  "выдержка в поиске": 209,
   "текст оригинала": 81
  },
  "first_pass_check": {

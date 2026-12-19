@@ -252,3 +252,9 @@ def test_atf_2000_shareholders_and_hatf_bound():
     assert len(sh) == 6 and round(sum(x["share"] for x in sh), 1) == 97.6
     assert not any("лмэкс" in x["holder"] or "Кулибаев" in x["holder"] for x in sh)
     assert round(1.48 / 7.196878 * 100, 1) == 20.6 and round(2.96 / 7.196878 * 100) == 41
+
+def test_hacc_lower_bound():
+    eq, hal, re_, issue7 = 7226236, 5901842, 7196878, 13020620 * 100 // 1000
+    assert eq - hal == 1324394 and round(hal / eq * 100) == 82
+    assert re_ - (hal - issue7) == 2597098 and re_ > hal
+    assert any(c["source"] == "ALMXFS04B" and "2 597 098" in c["note"] and c["note"].startswith("[по поисковому индексу") for c in L("historical_claims"))

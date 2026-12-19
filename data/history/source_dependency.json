@@ -4050,6 +4050,28 @@
    "url": "https://exclusive.kz/expertiza-antresoli-11302/",
    "locator": "абзацы об АТФ; ссылки на «экспертов» и ca-oasis.info",
    "depends_on": []
+  },
+  {
+   "id": "ALMXFS04B",
+   "title": "Almex LLP: Consolidated Financial Statements 2004 — таблица ассоциированных компаний и строки баланса 2002 года",
+   "publisher": "Almex / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] прим. 11 (ассоциированные компании, графа 2002), баланс",
+   "depends_on": []
+  },
+  {
+   "id": "KASEHSBK03",
+   "title": "KASE: «ОАО „Народный Банк Казахстана“ намерено продолжать увеличение собственного и уставного капиталов»",
+   "publisher": "KASE",
+   "published": "2003-04",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/news/show/109173/",
+   "locator": "пресс-релиз банка: собственный капитал на 01.04.2003 и 01.04.2002 (казахстанские стандарты)",
+   "depends_on": []
   }
  ],
  "upstream": {
