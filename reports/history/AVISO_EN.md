@@ -18,7 +18,7 @@
 ## Revision, 20 Dec 2026
 
 - **Earlier wording.** The finding "no overlaps" referred only to company names in the project's registers.
-- **Social tie.** Under the Vienna proceedings of 2014–2015, the former chairman of the sending bank (a private person, named by role only) has been in documented contact with R. Aliyev and A. Musayev since **2010**. The Vienna court relied on recorded Skype calls from that year. Earlier dates are only asserted: "several decades" by the victims' lawyer, and 1993 by a partisan outlet that itself calls this speculation.
+- **Social tie.** Under the Vienna proceedings of 2014–2015, L. Nakhmanovich, former chairman of the sending bank (named by decision of the repository owner, as he appears in the press and court documents), has been in documented contact with R. Aliyev and A. Musayev since **2010**. The Vienna court relied on recorded Skype calls from that year. Earlier dates are only asserted: "several decades" by the victims' lawyer, and 1993 by a partisan outlet that itself calls this speculation.
 - **No financial flow.** No document shows money passing between them, and no document links the 1992 money to privatization.
 - **What these materials do not establish.** Later ties are not projected back onto 1992. The prosecution's case does not establish any crime: R. Aliyev died before trial (24 Feb 2015), and A. Musayev was acquitted in 2015.
 - **Main question.** It remains who ultimately received the 1992 money. Where it was credited (Moscow, Almaty or Vienna) does not answer that.

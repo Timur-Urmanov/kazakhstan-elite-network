@@ -22,3 +22,27 @@
 - **Graph:** a temporal graph of 61 career episodes, scanned for five patterns (P1–P5). P5, a new owner installing its own people, is the expected baseline.
 - **Densest cluster:** People's Bank (Halyk) in 1997–2002. Staff from two buyer organisations (Almex and ATF) entered the bank before the staged sale of the state stake.
 - **Every match** carries alternative explanations and a condition under which it would be refuted. A matching sequence is not evidence of collusion.
+
+## Step 45. The RR Kazakhstan JV and two metallurgical plants
+
+The RR Kazakhstan — Trade and Finance JV was a Kazakh-Austrian joint venture. In 1996 it took over management of two lead-industry plants at the same time.
+
+**Shymkent lead plant**
+
+- Output in 1995 was 31 kt against a capacity of 160 kt.
+- On 23 May 1996, management of the state's 31% stake passed to the JV by tender, with a subsequent buy-out. No price is stated.
+- Debts to state creditors totalling KZT 963.4m were deferred.
+- The plant was idle for lack of feed. In 1997 the USGS called the contract unreliable.
+- A later owner went bankrupt in 2018.
+
+**Tekeli lead-zinc combine**
+
+- In January 1996, before the JV took over, the Rehabilitation Bank lent the combine KZT 200m.
+- The JV became external manager on 28 Sep 1996.
+- By 30 Apr 1997 payables stood at KZT 1,024m and wage arrears at KZT 96m. The government terminated the contract for non-performance and returned the combine to state rehabilitation. It was later given in concession to Kazzinc.
+
+**Conclusions**
+
+- **H-DEVAL:** neither plant follows the hypothesised chain. Tekeli is the reverse case: it deteriorated under the JV's management and went back to the state.
+- **H-MGMT pattern P6, one manager running several plants:** R. Aliyev headed the JV in 1995–1996, per Wikipedia. The OCCRP biography link redirects to OCCRP's homepage and could not be read. Alternative explanations and refutation conditions are recorded alongside the pattern.
+- **Sugar ↔ metallurgy:** no documented financial flows; the two shared only leadership.

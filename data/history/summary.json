@@ -1,12 +1,12 @@
 {
- "assets": 63,
- "claims": 621,
+ "assets": 64,
+ "claims": 631,
  "first_pass_claims": 100,
- "sources": 444,
- "conflicts": 80,
+ "sources": 450,
+ "conflicts": 81,
  "conflicts_by_status": {
   "частично объяснено": 4,
-  "не разрешено": 63,
+  "не разрешено": 64,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -21,9 +21,9 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 268,
-  "выдержка в поиске": 255,
-  "текст оригинала": 98
+  "автоматическая выписка": 274,
+  "выдержка в поиске": 258,
+  "текст оригинала": 99
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -33,7 +33,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 44,
+ "assets_two_independent": 45,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -53,7 +53,7 @@
  "kept_known": 18,
  "later_in_ranking": 8,
  "later_not_first": 5,
- "started_with_management": 16,
+ "started_with_management": 17,
  "manager_became_buyer": [
   "karmet",
   "paz",
@@ -145,6 +145,7 @@
   "step",
   "sugar",
   "tco",
+  "tekeli",
   "tem",
   "tgk",
   "tobac",

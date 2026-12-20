@@ -17,7 +17,7 @@
 ## Indirect evidence
 
 - **End of 2003, Kant shareholders:** Sugar Center 40.15%, START MANAGEMENT CONSULTING LTD (Vienna) 20.22%, TERRA-Holding 19.75%, R. Aliyev 19.73%.
-  - The source is the KASE file `kantp_2003.pdf`, as reported by the repository owner. The file now returns 404, so these figures stay at hypothesis level until checked against the original.
+  - The source is the KASE file `kantp_2003.pdf`, as reported by the repository owner. The file returns 404 on KASE. According to the owner, a full extracted text of the 10-page PDF is available in another search environment, but the pages could not be checked visually, so the caveat stays.
 - **2003 → 2006:** Kant's shares concentrated in a single holder (19.73% → 99.82%). The transactions and prices are not disclosed.
 - **End of 1994:** Sugar Center was founded, together with affiliates TERRA-Holding and a Vienna firm. Source: a partisan outlet of low reliability.
 - **2007, R. Aliyev's own account:** plants were bought "for cash" and run on bank loans. He named no banks or amounts. This is a party statement.
@@ -36,3 +36,7 @@
 - **Would refute:** auctions with competing bidders at documented prices, paid from loans that were demonstrably repaid.
 
 **Caveat.** The prosecution's case in Vienna does not establish any crime. R. Aliyev died before trial, and A. Musayev was acquitted in 2015.
+
+## Step 45. Sugar ↔ metallurgy flows
+
+No financial flows between the sugar business (Sugar Center, Kant) and the metallurgical one (the RR Kazakhstan JV, the Shymkent lead plant, the Tekeli combine) appear in any document found. The two shared leadership: according to Wikipedia, R. Aliyev headed both Sugar Center and the JV in 1995–1996. A shared manager is a management tie, not a money flow.

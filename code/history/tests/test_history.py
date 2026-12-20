@@ -343,7 +343,7 @@ def test_step40_aviso_hypothesis():
     assert all(c["claim_type"] != "факт по документу" for c in Q if c["source"] in ("KOMM99AV", "KOMM99SM", "KOMM94MOD", "AQMOLA21", "INFORM16"))
     # частные лица и обвинения третьим лицам из показаний — не вносятся
     blob = json.dumps([Q, d], ensure_ascii=False)
-    for bad in ("Нахманович", "Nakhmanovich", "Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
+    for bad in ("Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
     assert all(r["result"] != "есть совпадение корня названия — требует ручной проверки, связью не считается" or r["hits"] for r in d["participants_matched"])
 def test_step41_deval_cards():
     d = L("deval_hypothesis"); S = {s["id"] for s in L("source_dependency")["sources"]}
@@ -368,7 +368,7 @@ def test_no_private_names_anywhere():
     # фамилии частных лиц из судебных материалов не должны попадать ни в данные, ни в отчёты
     for p in list((R/"data/history").glob("*.json")) + list((R/"reports/history").glob("*.md")) + [R/"docs/history/index.html"]:
         t = p.read_text(encoding="utf-8")
-        for bad in ("Kiritchenko", "Кириченко", "Куркаев", "Kurkaev", "Krukayev", "Nakhmanovich", "Нахманович", "Petron"): assert bad not in t, (p.name, bad)
+        for bad in ("Kiritchenko", "Кириченко", "Куркаев", "Kurkaev", "Krukayev", "Petron"): assert bad not in t, (p.name, bad)
 def test_step44_sugar_and_ties():
     d = L("sugar_case"); h = d["hypothesis"]
     assert h["id"] == "H-SUGAR" and h["confirm"] and h["refute"] and h["not_claimed"]
@@ -381,4 +381,14 @@ def test_step44_sugar_and_ties():
     reg = {x["id"] for x in L("hypothesis_register")}; assert {"H-AVISO", "H-DEVAL", "H-MGMT", "H-SUGAR", "H-ATF"} <= reg
     # частные лица из венского дела и банкир — только ролями
     blob = json.dumps(d, ensure_ascii=False)
-    for bad in ("Нахманович", "Nakhmanovich", "Кошляк", "Koshlyak", "Тимралиев", "Хасенов", "Zeitlinger"): assert bad not in blob, bad
+    for bad in ("Кошляк", "Koshlyak", "Тимралиев", "Хасенов", "Zeitlinger"): assert bad not in blob, bad
+def test_step45_rr_metal():
+    m = L("metal_rr"); dv = L("deval_hypothesis")
+    assert {c["asset"] for c in dv["cards"]} >= {"lead", "tekeli"} and dv["summary"]["chain_complete"] == 0
+    assert m["managers"][0]["assets"] == ["lead", "tekeli"] and m["managers"][0]["alternatives"] and m["managers"][0]["refute_if"]
+    assert "нет" in m["sugar_metal_flows"]["result"]  # потоки сахар↔металлургия не установлены
+    Q = {c["source"]: c for c in L("historical_claims") if c["asset"] in ("lead", "tekeli")}
+    assert {"P637", "P1187", "P698"} <= set(Q)
+    # управление — не собственность, цены нет
+    assert all(c["price_usd_m"] is None for c in L("historical_claims") if c["asset"] in ("lead", "tekeli") and c["mechanism"] == "управление")
+    assert L("mgmt_rotation")["counts"]["P6"] == 1

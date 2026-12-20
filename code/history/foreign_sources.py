@@ -1067,3 +1067,6 @@ B3.NEW_C3.extend([
 # ══ Шаг 44: H-SUGAR и пересмотр H-AVISO по социальным связям — модуль sugar ══
 import sugar as _SG  # noqa: E402,F401
 INDEX_ONLY = set(INDEX_ONLY) | {"KANTP03"}
+
+# ══ Шаг 45: СП «РР Казахстан» — Шымкентский свинцовый завод и Текелийский комбинат — модуль metal ══
+import metal as _MT  # noqa: E402,F401

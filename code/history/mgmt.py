@@ -74,6 +74,9 @@ REFUTE = {
 }
 
 
+P6 = []  # одна управляющая компания — несколько предприятий (заполняется модулями, например metal)
+
+
 def org_of(role):
     return [o for pat, o in ORG if re.search(pat, role)]
 
@@ -141,7 +144,7 @@ def output():
     E = episodes()
     return dict(hypothesis=HYP, episodes=E, events=[dict(asset=a, year=y, buyers=b, what=w, source=s) for a, y, b, w, s in EVENTS],
                 groups={o: dict(group=g, since=y, source=s) for o, (g, y, s) in GROUP.items()},
-                matches=M, counts=dict(Counter(m["pattern"] for m in M)),
+                matches=M, counts=dict(Counter(m["pattern"] for m in M), P6=len(P6)), single_manager_patterns=P6,
                 limits=["в выборке только люди, чьи карьеры уже собраны проектом (банки, Нацбанк, «Алмэкс», Мангистаумунайгаз); директора промышленных предприятий 1992–2005 годов почти не покрыты",
                         "годы без месяцев: «до сделки» и «в год сделки» различаются грубо",
                         "нет контрольной выборки организаций, не сменивших собственника, — частоту совпадений не с чем сравнить"])
