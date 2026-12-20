@@ -1,8 +1,8 @@
 {
- "assets": 61,
- "claims": 579,
+ "assets": 62,
+ "claims": 591,
  "first_pass_claims": 100,
- "sources": 406,
+ "sources": 415,
  "conflicts": 79,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -21,8 +21,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 252,
-  "выдержка в поиске": 234,
+  "автоматическая выписка": 258,
+  "выдержка в поиске": 240,
   "текст оригинала": 93
  },
  "first_pass_check": {
@@ -33,7 +33,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 42,
+ "assets_two_independent": 43,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -115,6 +115,7 @@
   "asiainvest",
   "atf",
   "atyrau",
+  "aviso",
   "balkh",
   "bcc",
   "borly",

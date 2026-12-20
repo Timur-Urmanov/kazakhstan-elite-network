@@ -334,3 +334,14 @@ def test_step39_rule_and_us_case():
     srcs = json.dumps(L("historical_claims"), ensure_ascii=False)
     for name in ("Куркаев", "Kurkaev", "Krukayev", "Kiritchenko", "Кириченко"):
         assert name not in srcs
+def test_step40_aviso_hypothesis():
+    d = L("aviso_hypothesis"); h = d["hypothesis"]
+    assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against"] and "не подтверждена" in h["status"]
+    Q = [c for c in L("historical_claims") if c["asset"] == "aviso"]
+    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] == "JAMES99" for c in Q)
+    # версия следствия и позиция стороны не выдаются за факт
+    assert all(c["claim_type"] != "факт по документу" for c in Q if c["source"] in ("KOMM99AV", "KOMM99SM", "KOMM94MOD", "AQMOLA21", "INFORM16"))
+    # частные лица и обвинения третьим лицам из показаний — не вносятся
+    blob = json.dumps([Q, d], ensure_ascii=False)
+    for bad in ("Нахманович", "Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
+    assert all(r["result"] != "есть совпадение корня названия — требует ручной проверки, связью не считается" or r["hits"] for r in d["participants_matched"])
