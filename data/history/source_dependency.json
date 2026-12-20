@@ -4543,7 +4543,7 @@
    "doc_class": "обзор госоргана или международной организации",
    "read_as": "выдержка в поиске",
    "url": "https://www.courtlistener.com/?q=Nakosta&type=r",
-   "locator": "строки результатов: ECF 1310 (2020) — «payments from Nakosta AG»; ECF 1161-1 (2019, закрыт) — «Nakosta Metal, which was operated by Alexander…»; ECF 1268-4 «FBI 302» — в перечне вложений, в открытом доступе не найден",
+   "locator": "строки результатов: ECF 1310 (2020) — «payments from Nakosta AG»; ECF 1161-1 (2019, закрыт) — «Nakosta Metal, which was operated by Alexander…»; ECF 1268-4 «FBI 302» с фамилией частного лица в названии — в перечне вложений, в открытом доступе не найден",
    "depends_on": []
   },
   {
@@ -4797,6 +4797,50 @@
    "read_as": "выдержка в поиске",
    "url": "https://en.trend.az/business/economy/2120069.html",
    "locator": "сообщение со ссылкой на «Новости-Казахстан»",
+   "depends_on": []
+  },
+  {
+   "id": "USMSJ20",
+   "title": "United States v. All Assets Held at Bank Julius Baer, No. 1:04-cv-00798 (D.D.C.): ходатайство П. Лазаренко о решении по счёту Bank Julius Baer (Guernsey), ECF No. 1257, 30.04.2020",
+   "publisher": "Окружной суд США по округу Колумбия / RECAP",
+   "published": "2020-04-30",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://www.courtlistener.com/docket/4201881/1257/united-states-v-all-funds-on-deposit-at/",
+   "locator": "с. 1 и сноска 1",
+   "depends_on": []
+  },
+  {
+   "id": "USCR774",
+   "title": "United States v. Lazarenko, No. 3:00-cr-00284 (N.D. Cal.): запись реестра дела к постановлению ECF No. 774 от 07.05.2004 (оправдание по части обвинений, правило 29)",
+   "publisher": "Окружной суд США, Северный округ Калифорнии / RECAP (описание; сам документ — только в PACER)",
+   "published": "2004-05-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.courtlistener.com/docket/4496111/774/united-states-v-lazarenko/",
+   "locator": "текст записи реестра",
+   "depends_on": []
+  },
+  {
+   "id": "USCR1766",
+   "title": "United States v. Lazarenko, No. 3:00-cr-00284 (N.D. Cal.): возражение юридических фирм, ECF No. 1766, 21.01.2022",
+   "publisher": "Окружной суд США, Северный округ Калифорнии / RECAP",
+   "published": "2022-01-21",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://www.courtlistener.com/docket/4496111/1766/united-states-v-lazarenko/",
+   "locator": "с. 13, сноска 5; с. 10, сноска 2",
+   "depends_on": []
+  },
+  {
+   "id": "USFJ25",
+   "title": "United States v. All Assets Held at Bank Julius Baer, No. 1:04-cv-00798 (D.D.C.): Final Judgment and Final Order of Forfeiture, ECF No. 1523, 25.09.2025",
+   "publisher": "Окружной суд США по округу Колумбия / RECAP",
+   "published": "2025-09-25",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.courtlistener.com/docket/4201881/1523/united-states-v-all-funds-on-deposit-at/",
+   "locator": "с. 1–7",
    "depends_on": []
   }
  ],

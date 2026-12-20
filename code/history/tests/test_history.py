@@ -364,3 +364,8 @@ def test_step41_mgmt_graph():
         assert m["person"] in names or not re.search(r"^[А-ЯA-Z]\. ", m["person"]), m["person"]
     blob = json.dumps(d, ensure_ascii=False)
     for bad in ("Салихов", "Сарсенов", "Крымкулов", "Гинатулин", "Абишев", "Саддики", "Бизаков"): assert bad not in blob, bad
+def test_no_private_names_anywhere():
+    # фамилии частных лиц из судебных материалов не должны попадать ни в данные, ни в отчёты
+    for p in list((R/"data/history").glob("*.json")) + list((R/"reports/history").glob("*.md")) + [R/"docs/history/index.html"]:
+        t = p.read_text(encoding="utf-8")
+        for bad in ("Kiritchenko", "Кириченко", "Куркаев", "Kurkaev", "Krukayev", "Nakhmanovich", "Нахманович", "Petron"): assert bad not in t, (p.name, bad)
