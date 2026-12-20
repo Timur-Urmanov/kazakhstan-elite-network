@@ -5117,6 +5117,39 @@
    "url": "https://zakon.uchet.kz/rus/docs/P970000890_",
    "locator": "п. 1–4",
    "depends_on": []
+  },
+  {
+   "id": "KAPITAL17",
+   "title": "«На свинцовый завод Южполиметалл не нашлось покупателя» // Kapital.kz, 05.2017",
+   "publisher": "Kapital.kz",
+   "published": "2017-05",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/economic/59586/na-svincovyj-zavod-yuzhpolimetall-ne-nashlos-pokupatelya.html",
+   "locator": "строка поисковой выдачи; торги 5 мая (год по совпадению с OTYRAR17)",
+   "depends_on": []
+  },
+  {
+   "id": "TITUS18",
+   "title": "«Отходы шымкентского свинцового завода проданы за 24 млн тенге» // titus.kz, около 2018 года",
+   "publisher": "titus.kz",
+   "published": "2018",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://titus.kz/?previd=100954",
+   "locator": "строка поисковой выдачи; страница не открылась (ошибка сервера); дата оценена по возрасту страницы — около ноября 2018",
+   "depends_on": []
+  },
+  {
+   "id": "CACI11KZ",
+   "title": "«How Glencore does what it does in Kazakhstan» // CACI Analyst, 13.04.2011",
+   "publisher": "Central Asia-Caucasus Institute",
+   "published": "2011-04-13",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/12260-analytical-articles-caci-analyst-2011-4-13-art-12260.html",
+   "locator": "строка поисковой выдачи",
+   "depends_on": []
   }
  ],
  "upstream": {

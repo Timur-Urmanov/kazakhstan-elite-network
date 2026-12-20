@@ -32,6 +32,14 @@
 - **Asset sale (Peck):** Kazzinc reportedly bought the assets in 1998 on undisclosed terms.
 - **Not established:** the price and what happened to the debts.
 
+## Yuzhpolimetall asset value at the end of the cycle (step 48, press)
+
+- **2017.** The plant's buildings (165,218 sq m) and 84.09 ha of land were offered at a starting price above ₸1.8bn. No auction took place: fewer than two bids.
+- **Comparison** (a calculation, not a fact). The 2014 bank claim was ₸11.6bn, so the starting price was about 16% of it.
+- **2018.** A 6 ha plot sold for ₸15m. According to a search snippet, the Achisai combine sold for ₸61m.
+
+This is an exit valuation, twenty years after the 1998 bankruptcy. The entry value is still not established.
+
 ## Three East Kazakhstan combines → Kazzinc (step 47, government resolutions)
 
 - **Debts.** By 29 Nov 1996 the three combines owed creditors $173.0m. Fixed assets were 49–57% worn (Resolution 1453).
@@ -42,6 +50,8 @@
 - **Main investor:** Kazastur Zinc AG (Switzerland).
 - **Kazkommertsbank** was recommended as financial manager and operator of Kazzinc. This was a management role, not ownership.
 - **Not established:** the price the investor paid, and how much of the $173m was repaid or written off.
+
+Glencore's 1997 stake differs between sources: 62.4% (USGS, Lund) vs 70% (CACI 2011). This is recorded as a conflict.
 
 This is the one case of the three where the asset split is documented by a primary source. Underpricing is not established.
 

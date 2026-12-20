@@ -405,7 +405,8 @@
    "H605",
    "H606",
    "H641",
-   "H642"
+   "H642",
+   "H645"
   ],
   "snapshots": [
    "S09",
@@ -413,6 +414,7 @@
    "S11"
   ],
   "sources": [
+   "CACI11KZ",
    "KASE04KZN",
    "KASE05KZN",
    "KDB21",
@@ -425,7 +427,7 @@
    "USGS97",
    "WB02"
   ],
-  "independent_sources": 10,
+  "independent_sources": 11,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -2404,18 +2406,22 @@
    "H636",
    "H637",
    "H638",
-   "H639"
+   "H639",
+   "H643",
+   "H644"
   ],
   "snapshots": [],
   "sources": [
+   "KAPITAL17",
    "KURSIV18B",
    "OTYRAR17",
    "PECK04SH",
    "STATYPM",
    "TENGRI16YPM",
+   "TITUS18",
    "USGS00CIS"
   ],
-  "independent_sources": 6,
+  "independent_sources": 8,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

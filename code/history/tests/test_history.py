@@ -421,3 +421,10 @@ def test_removed_surname_hashed():
             for w in set(_re.findall(r"[A-Za-z]{4,}", p.read_text(errors="ignore"))):
                 for n, h in H:
                     assert len(w) != n or hashlib.sha256(w.lower().encode()).hexdigest() != h, p.name
+
+
+def test_step48_ypm_end_value():
+    d = L("restruct_hypothesis"); c = [x for x in d["chains"] if x["case"].startswith("Шымкентский")][0]
+    st = {s["step"]: s for s in c["steps"]}
+    assert st["оценка активов в конце цикла"]["status"] == "пресса"
+    assert any(x["asset"] == "kazzinc" and "1997" in x["field"] for x in L("source_conflicts"))
