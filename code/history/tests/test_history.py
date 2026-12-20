@@ -336,7 +336,7 @@ def test_step39_rule_and_us_case():
         assert name not in srcs
 def test_step40_aviso_hypothesis():
     d = L("aviso_hypothesis"); h = d["hypothesis"]
-    assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against"] and "не подтверждена" in h["status"]
+    assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against_note"] and h["recipients"] and all(r["final"] for r in h["recipients"]) and "не подтверждена" in h["status"]
     Q = [c for c in L("historical_claims") if c["asset"] == "aviso"]
     assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] == "JAMES99" for c in Q)
     # версия следствия и позиция стороны не выдаются за факт
