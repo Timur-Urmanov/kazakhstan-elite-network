@@ -338,7 +338,7 @@ def test_step40_aviso_hypothesis():
     d = L("aviso_hypothesis"); h = d["hypothesis"]
     assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against_note"] and h["recipients"] and all(r["final"] for r in h["recipients"]) and "не подтверждена" in h["status"]
     Q = [c for c in L("historical_claims") if c["asset"] == "aviso"]
-    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] in ("JAMES99", "ECHR06NAK", "EVI127107") for c in Q)
+    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] in ("JAMES99", "ECHR06NAK", "EVI127107", "TIMEKZ14", "OTS14LG", "TENGRI15") for c in Q)
     # версия следствия и позиция стороны не выдаются за факт
     assert all(c["claim_type"] != "факт по документу" for c in Q if c["source"] in ("KOMM99AV", "KOMM99SM", "KOMM94MOD", "AQMOLA21", "INFORM16"))
     # частные лица и обвинения третьим лицам из показаний — не вносятся
@@ -369,3 +369,16 @@ def test_no_private_names_anywhere():
     for p in list((R/"data/history").glob("*.json")) + list((R/"reports/history").glob("*.md")) + [R/"docs/history/index.html"]:
         t = p.read_text(encoding="utf-8")
         for bad in ("Kiritchenko", "Кириченко", "Куркаев", "Kurkaev", "Krukayev", "Nakhmanovich", "Нахманович", "Petron"): assert bad not in t, (p.name, bad)
+def test_step44_sugar_and_ties():
+    d = L("sugar_case"); h = d["hypothesis"]
+    assert h["id"] == "H-SUGAR" and h["confirm"] and h["refute"] and h["not_claimed"]
+    assert {t["layer"] for t in d["ties"]} == {"социальная", "финансовая"}
+    # самая ранняя документированная дата социальной связи — не 1992 год
+    assert all(t["earliest_documented"] in (None, "2010") for t in d["ties"] if t["layer"] == "социальная")
+    # 1992 → приватизация: финансовая цепочка не установлена
+    assert any(t["layer"] == "финансовая" and "авизо" in t["a"] and t["status"] == "не установлено" for t in d["ties"])
+    av = L("aviso_hypothesis")["hypothesis"]; assert "revision_2026_12_20" in av
+    reg = {x["id"] for x in L("hypothesis_register")}; assert {"H-AVISO", "H-DEVAL", "H-MGMT", "H-SUGAR", "H-ATF"} <= reg
+    # частные лица из венского дела и банкир — только ролями
+    blob = json.dumps(d, ensure_ascii=False)
+    for bad in ("Нахманович", "Nakhmanovich", "Кошляк", "Koshlyak", "Тимралиев", "Хасенов", "Zeitlinger"): assert bad not in blob, bad

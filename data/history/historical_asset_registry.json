@@ -2284,7 +2284,11 @@
    "H592",
    "H593",
    "H594",
-   "H595"
+   "H595",
+   "H618",
+   "H619",
+   "H620",
+   "H621"
   ],
   "snapshots": [],
   "sources": [
@@ -2299,9 +2303,45 @@
    "KOMM99AV",
    "KOMM99SM",
    "LENTA23AV",
-   "MYRT92"
+   "MYRT92",
+   "NOMAD14",
+   "OTS14LG",
+   "TENGRI15",
+   "TIMEKZ14"
   ],
-  "independent_sources": 12,
+  "independent_sources": 16,
+  "first_holder_kind": null,
+  "first_holder_later_in_ranking": null,
+  "first_holder_kept": null,
+  "later_owner_in_ranking": null,
+  "later_owner_sources": null,
+  "periods": []
+ },
+ {
+  "id": "sugar",
+  "name": "Сахарная отрасль: «Сахарный центр», АО «Кант» (бывший Джамбульский сахарный завод)",
+  "sector": "пищевая промышленность",
+  "original_owner": "Государство",
+  "claims": [
+   "H611",
+   "H612",
+   "H613",
+   "H614",
+   "H615",
+   "H616",
+   "H617"
+  ],
+  "snapshots": [],
+  "sources": [
+   "EVI186088",
+   "KANTP03",
+   "KASE06KANT",
+   "NEWEUR07AL",
+   "NOMAD15",
+   "WIKIALIEV",
+   "ZAKON07SC"
+  ],
+  "independent_sources": 7,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

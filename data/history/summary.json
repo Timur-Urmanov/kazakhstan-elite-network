@@ -1,8 +1,8 @@
 {
- "assets": 62,
- "claims": 610,
+ "assets": 63,
+ "claims": 621,
  "first_pass_claims": 100,
- "sources": 433,
+ "sources": 444,
  "conflicts": 80,
  "conflicts_by_status": {
   "частично объяснено": 4,
@@ -21,9 +21,9 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 264,
-  "выдержка в поиске": 249,
-  "текст оригинала": 97
+  "автоматическая выписка": 268,
+  "выдержка в поиске": 255,
+  "текст оригинала": 98
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -33,7 +33,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 43,
+ "assets_two_independent": 44,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -143,6 +143,7 @@
   "sever",
   "shnos",
   "step",
+  "sugar",
   "tco",
   "tem",
   "tgk",

@@ -1,6 +1,6 @@
 # H-DEVAL и H-MGMT: стоимость предприятий и ротация управленцев, 1992–2005
 
-*Шаг 41, 20.12.2026. Предварительно, открыто для независимой проверки.*
+*Шаг 41, 20.12.2026. Предварительно, открыто для независимой проверки.* [English](DEVAL_MGMT_EN.md)
 
 - Данные: `data/history/deval_hypothesis.json`, `data/history/mgmt_rotation.json`.
 - Код: `code/history/deval.py`, `code/history/mgmt.py`.
