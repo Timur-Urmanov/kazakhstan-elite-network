@@ -32,6 +32,19 @@
 - **Asset sale (Peck):** Kazzinc reportedly bought the assets in 1998 on undisclosed terms.
 - **Not established:** the price and what happened to the debts.
 
+## Three East Kazakhstan combines → Kazzinc (step 47, government resolutions)
+
+- **Debts.** By 29 Nov 1996 the three combines owed creditors $173.0m. Fixed assets were 49–57% worn (Resolution 1453).
+- **Asset split (documented).**
+  - The new Kazzinc JSC received the combines' fixed assets and the state's subsoil rights to three deposits.
+  - The debts stayed with the founding combines.
+- **Debt settlement with the state.** The state took 14% of Kazzinc at nominal value to settle budget debts and loans from the Rehabilitation Bank and Eximbank (Resolution 890, 27 May 1997).
+- **Main investor:** Kazastur Zinc AG (Switzerland).
+- **Kazkommertsbank** was recommended as financial manager and operator of Kazzinc. This was a management role, not ownership.
+- **Not established:** the price the investor paid, and how much of the $173m was repaid or written off.
+
+This is the one case of the three where the asset split is documented by a primary source. Underpricing is not established.
+
 ## Sources cited by Peck
 
 The Interfax Mining & Metals Report (15 Jan 1999, 12 May 2000, 13 Aug 1999), ICA and KWN (19 Apr 1999) were not found in open access. They sit in paid news archives. Until they are found, the steps they support stay at "analysis" level.

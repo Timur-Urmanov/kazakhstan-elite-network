@@ -403,7 +403,9 @@
    "H603",
    "H604",
    "H605",
-   "H606"
+   "H606",
+   "H641",
+   "H642"
   ],
   "snapshots": [
    "S09",
@@ -415,13 +417,15 @@
    "KASE05KZN",
    "KDB21",
    "LUND",
+   "P1453",
    "P698",
+   "P890",
    "P951154",
    "TREND11KZN",
    "USGS97",
    "WB02"
   ],
-  "independent_sources": 8,
+  "independent_sources": 10,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",

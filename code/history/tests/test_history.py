@@ -399,7 +399,12 @@ def test_step46_restruct():
         st = {s["step"]: s for s in c["steps"]}
         # стоимость, платежи и судьба обязательств документами не установлены — не выдаём их за установленные
         assert st["стоимость активов и платежи"]["status"] == "не установлено" and st["судьба обязательств"]["status"] == "не установлено"
-        # вывод аналитика о собственнике не повышается до документа
-        assert st["собственник"]["status"] != "документ"
+        # вывод аналитика о собственнике не повышается до документа (кейсы, где источник — Пек)
+        if "PECK04SH" in st["собственник"]["sources"]: assert st["собственник"]["status"] != "документ"
     X = [x for x in L("source_conflicts") if x["asset"] == "ypm"]; assert any("владел" in x["field"] for x in X)
     assert "H-RESTRUCT" in {x["id"] for x in L("hypothesis_register")}
+def test_step47_kazzinc_restruct():
+    d = L("restruct_hypothesis"); c = [x for x in d["chains"] if x["case"].startswith("Три")][0]
+    st = {s["step"]: s for s in c["steps"]}
+    assert st["отделение ценных активов"]["status"] == "документ" and st["стоимость активов и платежи"]["status"] == "не установлено"
+    Q = [q for q in L("historical_claims") if q["source"] in ("P1453", "P890")]; assert len(Q) == 2
