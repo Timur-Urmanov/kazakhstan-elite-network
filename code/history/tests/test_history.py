@@ -408,3 +408,16 @@ def test_step47_kazzinc_restruct():
     st = {s["step"]: s for s in c["steps"]}
     assert st["отделение ценных активов"]["status"] == "документ" and st["стоимость активов и платежи"]["status"] == "не установлено"
     Q = [q for q in L("historical_claims") if q["source"] in ("P1453", "P890")]; assert len(Q) == 2
+
+
+def test_removed_surname_hashed():
+    """Фамилия, удалённая из истории по решению владельца, проверяется только по хешу, чтобы не хранить её в репозитории."""
+    import hashlib, re as _re
+    H = {(4, "7f9b8afa4d00835eadb5e352e6912edfb6edc2abc86d4a1658434315c1b8f67a")}
+    root = R
+    for d in ("data", "reports", "docs", "code"):
+        for p in (root / d).rglob("*"):
+            if not p.is_file() or p.suffix not in (".py", ".json", ".md", ".html", ".csv", ".txt"): continue
+            for w in set(_re.findall(r"[A-Za-z]{4,}", p.read_text(errors="ignore"))):
+                for n, h in H:
+                    assert len(w) != n or hashlib.sha256(w.lower().encode()).hexdigest() != h, p.name
