@@ -1070,3 +1070,6 @@ INDEX_ONLY = set(INDEX_ONLY) | {"KANTP03"}
 
 # ══ Шаг 45: СП «РР Казахстан» — Шымкентский свинцовый завод и Текелийский комбинат — модуль metal ══
 import metal as _MT  # noqa: E402,F401
+
+# ══ Шаг 46: H-RESTRUCT — модуль restruct ══
+import restruct as _RS  # noqa: E402,F401

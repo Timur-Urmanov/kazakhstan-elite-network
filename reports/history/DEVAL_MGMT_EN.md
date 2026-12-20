@@ -46,3 +46,5 @@ The RR Kazakhstan — Trade and Finance JV was a Kazakh-Austrian joint venture. 
 - **H-DEVAL:** neither plant follows the hypothesised chain. Tekeli is the reverse case: it deteriorated under the JV's management and went back to the state.
 - **H-MGMT pattern P6, one manager running several plants:** R. Aliyev headed the JV in 1995–1996, per Wikipedia. The OCCRP biography link redirects to OCCRP's homepage and could not be read. Alternative explanations and refutation conditions are recorded alongside the pattern.
 - **Sugar ↔ metallurgy:** no documented financial flows; the two shared only leadership.
+
+**Shymkent continued (step 46):** the 1998 bankruptcy, the debt-free transfer of 30% of assets to RR-KTF and the creation of Yuzhpolimetall are covered in [RESTRUCT_EN.md](RESTRUCT_EN.md).

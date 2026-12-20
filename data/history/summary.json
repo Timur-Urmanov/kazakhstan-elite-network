@@ -1,12 +1,12 @@
 {
- "assets": 64,
- "claims": 631,
+ "assets": 65,
+ "claims": 640,
  "first_pass_claims": 100,
- "sources": 450,
- "conflicts": 81,
+ "sources": 456,
+ "conflicts": 84,
  "conflicts_by_status": {
-  "частично объяснено": 4,
-  "не разрешено": 64,
+  "частично объяснено": 5,
+  "не разрешено": 66,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -21,8 +21,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 274,
-  "выдержка в поиске": 258,
+  "автоматическая выписка": 278,
+  "выдержка в поиске": 263,
   "текст оригинала": 99
  },
  "first_pass_check": {
@@ -33,7 +33,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 45,
+ "assets_two_independent": 46,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -153,6 +153,7 @@
   "uktmp",
   "uzen",
   "vost",
+  "ypm",
   "zhairem"
  ],
  "v7_not_covered": [

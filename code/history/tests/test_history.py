@@ -392,3 +392,14 @@ def test_step45_rr_metal():
     # управление — не собственность, цены нет
     assert all(c["price_usd_m"] is None for c in L("historical_claims") if c["asset"] in ("lead", "tekeli") and c["mechanism"] == "управление")
     assert L("mgmt_rotation")["counts"]["P6"] == 1
+def test_step46_restruct():
+    d = L("restruct_hypothesis"); h = d["hypothesis"]
+    assert h["id"] == "H-RESTRUCT" and h["confirm"] and h["refute"] and "не утверждает" in h["not_claimed"]
+    for c in d["chains"]:
+        st = {s["step"]: s for s in c["steps"]}
+        # стоимость, платежи и судьба обязательств документами не установлены — не выдаём их за установленные
+        assert st["стоимость активов и платежи"]["status"] == "не установлено" and st["судьба обязательств"]["status"] == "не установлено"
+        # вывод аналитика о собственнике не повышается до документа
+        assert st["собственник"]["status"] != "документ"
+    X = [x for x in L("source_conflicts") if x["asset"] == "ypm"]; assert any("владел" in x["field"] for x in X)
+    assert "H-RESTRUCT" in {x["id"] for x in L("hypothesis_register")}
