@@ -399,7 +399,11 @@
    "H037",
    "H038",
    "H329",
-   "H357"
+   "H357",
+   "H599",
+   "H600",
+   "H601",
+   "H602"
   ],
   "snapshots": [
    "S09",
@@ -407,13 +411,17 @@
    "S11"
   ],
   "sources": [
+   "KASE04KZN",
+   "KASE05KZN",
+   "KDB21",
    "LUND",
    "P698",
    "P951154",
+   "TREND11KZN",
    "USGS97",
    "WB02"
   ],
-  "independent_sources": 4,
+  "independent_sources": 8,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -769,7 +777,8 @@
    "H059",
    "H060",
    "H061",
-   "H112"
+   "H112",
+   "H598"
   ],
   "snapshots": [
    "S19",
@@ -778,11 +787,12 @@
   ],
   "sources": [
    "CCG99",
+   "KASE00HUR",
    "OECD98",
    "PKZ04",
    "SHN01"
   ],
-  "independent_sources": 3,
+  "independent_sources": 4,
   "first_holder_kind": "казахстанский",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "нет",
@@ -825,22 +835,34 @@
    "H306",
    "H307",
    "H308",
-   "H366"
+   "H366",
+   "H592",
+   "H593",
+   "H594",
+   "H595",
+   "H596",
+   "H597"
   ],
   "snapshots": [
    "S22"
   ],
   "sources": [
    "CCG99",
+   "EIA01MMG",
    "EIA02",
    "EURM98",
+   "HART09",
    "IMF98",
+   "KASE00MMGB",
    "KASE1064278",
    "KASE128059",
+   "KASE99MMG",
+   "MMGP05",
+   "MT97MMG",
    "P97936",
    "USGS97"
   ],
-  "independent_sources": 8,
+  "independent_sources": 14,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",

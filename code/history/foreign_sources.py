@@ -1044,3 +1044,6 @@ B3.NEW_C3.extend([
 
 # ══ Шаг 40: гипотеза H-AVISO (фиктивные авизо 1991–1995) — источники и утверждения в модуле aviso ══
 import aviso as _AV  # noqa: E402,F401
+
+# ══ Шаг 41: H-DEVAL и H-MGMT — модули deval и mgmt ══
+import deval as _DV  # noqa: E402,F401

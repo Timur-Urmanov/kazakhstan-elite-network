@@ -4644,6 +4644,127 @@
    "url": "https://lenta.ru/articles/2023/04/07/avizoo/",
    "locator": "строки поисковой выдачи",
    "depends_on": []
+  },
+  {
+   "id": "MT97MMG",
+   "title": "«Oil Barons Fear Kazakh Sell-Off» // The Moscow Times, 06.02.1997 (интервью руководителя Мангистаумунайгаза агентству «Панорама»)",
+   "publisher": "The Moscow Times",
+   "published": "1997-02-06",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.themoscowtimes.com/1997/02/06/oil-barons-fear-kazakh-sell-off-a312241",
+   "locator": "слова руководителя предприятия о добыче 1991–1996 годов",
+   "depends_on": []
+  },
+  {
+   "id": "KASE99MMG",
+   "title": "Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999",
+   "publisher": "KASE",
+   "published": "1999-09-29",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/news/show/84496",
+   "locator": "решение не начислять дивиденды на простые акции",
+   "depends_on": []
+  },
+  {
+   "id": "KASE00MMGB",
+   "title": "Results of annual General Meeting of OJSC «Mangistaumunajgaz» shareholders // KASE",
+   "publisher": "KASE",
+   "published": "1999",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/119118",
+   "locator": "поставки нефти 1998 года и состав совета директоров",
+   "depends_on": []
+  },
+  {
+   "id": "EIA01MMG",
+   "title": "U.S. Energy Information Administration: Kazakhstan Country Analysis Brief (копия в корпусе govdocs1)",
+   "publisher": "EIA / Министерство энергетики США",
+   "published": "2001",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html",
+   "locator": "абзац о Мангистаумунайгазе и Актюбинскмунайгазе",
+   "depends_on": []
+  },
+  {
+   "id": "MMGP05",
+   "title": "Проспект выпуска акций АО «Мангистаумунайгаз» (Актау, данные на 01.10.2005)",
+   "publisher": "Мангистаумунайгаз / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/MMGZ/mmgzf9_2006.pdf",
+   "locator": "пункты 12–16, 20, 24, 44",
+   "depends_on": []
+  },
+  {
+   "id": "HART09",
+   "title": "CNPC, KazMunaiGas to jointly acquire Mangistaumunaigas for US$3.3 billion // Hart Energy, 2009",
+   "publisher": "Hart Energy",
+   "published": "2009-04-22",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://hartenergy.com/transactions/2009-05-21-2009-04-22-148215",
+   "locator": "сообщение о сделке",
+   "depends_on": []
+  },
+  {
+   "id": "KASE00HUR",
+   "title": "Hurricane shareholders to approve the purchase of Kazakhstani refinery // KASE / ИРБИС по Reuters, 30.03.2000",
+   "publisher": "KASE",
+   "published": "2000-03-30",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/122854/",
+   "locator": "цена: $51 млн и 33% акций самой Hurricane",
+   "depends_on": []
+  },
+  {
+   "id": "KDB21",
+   "title": "«Как менялась казахстанская металлургия последние 30 лет» // Банк развития Казахстана, около 2021 года",
+   "publisher": "Банк развития Казахстана",
+   "published": "2021",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kdb.kz/pc/news/news/8887/",
+   "locator": "строки поисковой выдачи; страница не открылась",
+   "depends_on": []
+  },
+  {
+   "id": "KASE04KZN",
+   "title": "Kazzink's main produce up to 276,790 in 2003 // KASE по Reuters, 01.04.2004",
+   "publisher": "KASE / Reuters",
+   "published": "2004-04-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/152584",
+   "locator": "таблица выпуска 1996–2003 по сообщению компании",
+   "depends_on": []
+  },
+  {
+   "id": "KASE05KZN",
+   "title": "Glencore ups share in Kazakh zinc firm to 94 pct // KASE по Reuters, 07.12.2005",
+   "publisher": "KASE / Reuters",
+   "published": "2005-12-07",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/184660/",
+   "locator": "продажа 22,65% государства",
+   "depends_on": []
+  },
+  {
+   "id": "TREND11KZN",
+   "title": "Samruk-Kazyna paid $1.65 billion for 29 percent stake in Kazzinc // Trend, 15.02.2011",
+   "publisher": "Trend",
+   "published": "2011-02-15",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.trend.az/business/economy/2120069.html",
+   "locator": "сообщение со ссылкой на «Новости-Казахстан»",
+   "depends_on": []
   }
  ],
  "upstream": {

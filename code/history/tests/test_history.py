@@ -345,3 +345,22 @@ def test_step40_aviso_hypothesis():
     blob = json.dumps([Q, d], ensure_ascii=False)
     for bad in ("Нахманович", "Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
     assert all(r["result"] != "есть совпадение корня названия — требует ручной проверки, связью не считается" or r["hits"] for r in d["participants_matched"])
+def test_step41_deval_cards():
+    d = L("deval_hypothesis"); S = {s["id"] for s in L("source_dependency")["sources"]}
+    assert d["hypothesis"]["confirm"] and d["hypothesis"]["refute"] and d["cards"]
+    for c in d["cards"]:
+        assert [x["step"] for x in c["steps"]] == ["ухудшение до продажи", "заниженная цена", "восстановление после продажи", "перепродажа иностранцу с премией"], c["asset"]
+        assert all(x["status"] in ("документ", "косвенно", "не установлено", "против") and x["sources"] and set(x["sources"]) <= S for x in c["steps"]), c["asset"]
+        assert c["alternatives"] and c["comparator"]
+        assert c["chain_complete"] == all(x["status"] == "документ" for x in c["steps"])
+    # отраслевой фон обязателен и берётся из источника
+    assert all(v["source"] in S for v in d["sector_background"].values())
+def test_step41_mgmt_graph():
+    d = L("mgmt_rotation"); names = {p for p, *_ in FN.CAREER}
+    assert d["matches"] and {"P5"} <= set(d["counts"])  # контрольный (ожидаемый) паттерн присутствует
+    for m in d["matches"]:
+        assert m["alternatives"] and m["refute_if"] and len(m["sequence"]) >= 2
+        # люди — либо уже названные в проекте, либо роли
+        assert m["person"] in names or not re.search(r"^[А-ЯA-Z]\. ", m["person"]), m["person"]
+    blob = json.dumps(d, ensure_ascii=False)
+    for bad in ("Салихов", "Сарсенов", "Крымкулов", "Гинатулин", "Абишев", "Саддики", "Бизаков"): assert bad not in blob, bad

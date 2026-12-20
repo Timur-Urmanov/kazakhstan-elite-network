@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 415, утверждений: 591.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 426, утверждений: 602.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 93.
-- Автоматическая выписка: 258.
-- Выдержка в поиске: 240.
+- Автоматическая выписка: 262.
+- Выдержка в поиске: 247.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -437,6 +437,17 @@
 | `AQMOLA21` | [«Уловки из 90-х: как мошенники делали миллионы тенге из воздуха» // Aqmola News по материалу Sputnik Казахстан, 05.12.2021](https://aqmolanews.kz/ru/2021/12/05/ulovki-iz-90-h-kak-moshenniki-delali-milliony-tenge-iz-vozduha/) | Aqmola News / Sputnik Казахстан | 2021-12-05 | пресса | выдержка в поиске |
 | `INFORM16` | [Макулбеков М. «Летопись независимости: 1993 — в Казахстане появилась национальная валюта» // Казинформ, 18.10.2016](https://www.inform.kz/ru/letopis-nezavisimosti-1993-v-kazahstane-poyavilas-nacional-naya-valyuta_a2960287) | Казинформ | 2016-10-18 | аналитический пересказ | автоматическая выписка |
 | `LENTA23AV` | [«„Стране оставалось жить три месяца“. Как финансовая афера на триллионы рублей чуть не разрушила Россию» // Lenta.ru, 07.04.2023](https://lenta.ru/articles/2023/04/07/avizoo/) | Lenta.ru | 2023-04-07 | пресса | выдержка в поиске |
+| `MT97MMG` | [«Oil Barons Fear Kazakh Sell-Off» // The Moscow Times, 06.02.1997 (интервью руководителя Мангистаумунайгаза агентству «Панорама»)](https://www.themoscowtimes.com/1997/02/06/oil-barons-fear-kazakh-sell-off-a312241) | The Moscow Times | 1997-02-06 | пресса | автоматическая выписка |
+| `KASE99MMG` | [Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999](https://kase.kz/ru/news/show/84496) | KASE | 1999-09-29 | первичный документ | выдержка в поиске |
+| `KASE00MMGB` | [Results of annual General Meeting of OJSC «Mangistaumunajgaz» shareholders // KASE](https://kase.kz/en/news/show/119118) | KASE | 1999 | первичный документ | выдержка в поиске |
+| `EIA01MMG` | [U.S. Energy Information Administration: Kazakhstan Country Analysis Brief (копия в корпусе govdocs1)](https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html) | EIA / Министерство энергетики США | 2001 | обзор госоргана или международной организации | выдержка в поиске |
+| `MMGP05` | [Проспект выпуска акций АО «Мангистаумунайгаз» (Актау, данные на 01.10.2005)](https://kase.kz/files/emitters/MMGZ/mmgzf9_2006.pdf) | Мангистаумунайгаз / KASE | 2006 | первичный документ | автоматическая выписка |
+| `HART09` | [CNPC, KazMunaiGas to jointly acquire Mangistaumunaigas for US$3.3 billion // Hart Energy, 2009](https://hartenergy.com/transactions/2009-05-21-2009-04-22-148215) | Hart Energy | 2009-04-22 | пресса | выдержка в поиске |
+| `KASE00HUR` | [Hurricane shareholders to approve the purchase of Kazakhstani refinery // KASE / ИРБИС по Reuters, 30.03.2000](https://kase.kz/en/information/news/show/122854/) | KASE | 2000-03-30 | пресса | автоматическая выписка |
+| `KDB21` | [«Как менялась казахстанская металлургия последние 30 лет» // Банк развития Казахстана, около 2021 года](https://www.kdb.kz/pc/news/news/8887/) | Банк развития Казахстана | 2021 | аналитический пересказ | выдержка в поиске |
+| `KASE04KZN` | [Kazzink's main produce up to 276,790 in 2003 // KASE по Reuters, 01.04.2004](https://kase.kz/en/news/show/152584) | KASE / Reuters | 2004-04-01 | пресса | выдержка в поиске |
+| `KASE05KZN` | [Glencore ups share in Kazakh zinc firm to 94 pct // KASE по Reuters, 07.12.2005](https://kase.kz/en/information/news/show/184660/) | KASE / Reuters | 2005-12-07 | пресса | автоматическая выписка |
+| `TREND11KZN` | [Samruk-Kazyna paid $1.65 billion for 29 percent stake in Kazzinc // Trend, 15.02.2011](https://en.trend.az/business/economy/2120069.html) | Trend | 2011-02-15 | пресса | выдержка в поиске |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

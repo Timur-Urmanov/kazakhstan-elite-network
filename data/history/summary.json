@@ -1,12 +1,12 @@
 {
  "assets": 62,
- "claims": 591,
+ "claims": 602,
  "first_pass_claims": 100,
- "sources": 415,
- "conflicts": 79,
+ "sources": 426,
+ "conflicts": 80,
  "conflicts_by_status": {
   "частично объяснено": 4,
-  "не разрешено": 62,
+  "не разрешено": 63,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -21,8 +21,8 @@
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 258,
-  "выдержка в поиске": 240,
+  "автоматическая выписка": 262,
+  "выдержка в поиске": 247,
   "текст оригинала": 93
  },
  "first_pass_check": {
@@ -92,7 +92,9 @@
   "halyk",
   "karmet",
   "kazchrome",
+  "kazzinc",
   "kkb",
+  "mmg",
   "paz",
   "shnos",
   "tco",
@@ -164,7 +166,9 @@
   "atyrau",
   "bogat",
   "kazchrome",
+  "kazzinc",
   "kkb",
+  "mmg",
   "paz",
   "shnos",
   "tco",
