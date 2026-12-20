@@ -14185,6 +14185,102 @@
  },
  {
   "id": "H592",
+  "asset": "aviso",
+  "event_date": "1992-10-28",
+  "mechanism": "снимок долей",
+  "seller": null,
+  "buyer": "",
+  "stake_pct": null,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "ECHR06NAK",
+  "note": "Документ суда (изложение фактов): 28.10.1992 милиция Москвы возбудила дело о хищении около 4 млрд рублей (≈$35 млн) у Банка России по поддельным кредитовым авизо Национального банка Казахстана. 24.12.1992 заявитель — гражданин Казахстана, руководитель банка-отправителя — задержан, 28.12.1992 освобождён; 23.11.1994 обвинён в мошенничестве; 11.09.1997 арестован в Лугано, 24.04.1998 выдан России",
+  "claim_type": "факт по документу",
+  "date_precision": "день",
+  "published": "2006-03-02",
+  "doc_class": "обзор госоргана или международной организации",
+  "read_as": "автоматическая выписка",
+  "evidence": "A",
+  "check": "не перепроверено",
+  "check_source": "ECHR06NAK",
+  "is_ownership": false
+ },
+ {
+  "id": "H593",
+  "asset": "aviso",
+  "event_date": "2000-04-28",
+  "mechanism": "снимок долей",
+  "seller": null,
+  "buyer": "",
+  "stake_pct": null,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "ECHR06NAK",
+  "note": "Документ суда: 18.06.1999 дело в отношении руководителя московского банка-получателя прекращено за недостаточностью доказательств; 28.04.2000 прекращено и дело заявителя — по сообщениям, потому что его участие не доказано. По словам его адвокатов, казахстанская прокуратура прекратила своё дело в тот же день (в 1998 году они говорили — за отсутствием состава). ИТОГ: подделка авизо подтверждена экспертизой (по прессе), но ни одно лицо не осуждено, а получатели денег ни одним решением не установлены. ЕСПЧ присудил заявителю €17 500 за нарушения при содержании под стражей — это не оценка обвинения по существу",
+  "claim_type": "факт по документу",
+  "date_precision": "день",
+  "published": "2006-03-02",
+  "doc_class": "обзор госоргана или международной организации",
+  "read_as": "автоматическая выписка",
+  "evidence": "A",
+  "check": "не перепроверено",
+  "check_source": "ECHR06NAK",
+  "is_ownership": false
+ },
+ {
+  "id": "H594",
+  "asset": "aviso",
+  "event_date": "1992",
+  "mechanism": "снимок долей",
+  "seller": "банк «Столичный»",
+  "buyer": "GS Finanz- und Vermögensverwaltung (Австрия), по непроверенному пересказу",
+  "stake_pct": null,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "MYRT92",
+  "note": "НЕПРОВЕРЕННЫЙ ПЕРЕСКАЗ без автора и даты: доллары конвертированы и переведены в австрийский банк на счёт фирмы с этим названием. Ни «Коммерсант», ни ЕСПЧ названия фирмы не приводят",
+  "claim_type": "сообщение",
+  "date_precision": "год",
+  "published": "2010",
+  "doc_class": "пресса",
+  "read_as": "выдержка в поиске",
+  "evidence": "D",
+  "check": "не перепроверено",
+  "check_source": "MYRT92",
+  "is_ownership": false
+ },
+ {
+  "id": "H595",
+  "asset": "aviso",
+  "event_date": "2005-09-20",
+  "mechanism": "снимок долей",
+  "seller": null,
+  "buyer": "GS Finanz- und Vermögensverwaltung GmbH. in Liqu. (Вена, FN 127107y)",
+  "stake_pct": null,
+  "price_usd_m": null,
+  "pledged_usd_m": null,
+  "budget_usd_m": null,
+  "assumed_debt_usd_m": null,
+  "source": "EVI127107",
+  "note": "Официальный реестр Австрии: компания с таким названием существовала в Вене, ликвидирована, удалена из Firmenbuch 20.09.2005; лица и отчётность на платформе не показаны, дата регистрации не указана. СОВПАДЕНИЕ НАЗВАНИЯ с непроверенным пересказом — не установленная связь: тождество с фирмой из эпизода 1992 года не проверено",
+  "claim_type": "факт по документу",
+  "date_precision": "день",
+  "published": "2026",
+  "doc_class": "обзор госоргана или международной организации",
+  "read_as": "текст оригинала",
+  "evidence": "A",
+  "check": "прочитано в оригинале",
+  "check_source": "EVI127107",
+  "is_ownership": false
+ },
+ {
+  "id": "H596",
   "asset": "mmg",
   "event_date": "1995",
   "mechanism": "снимок долей",
@@ -14208,7 +14304,7 @@
   "is_ownership": false
  },
  {
-  "id": "H593",
+  "id": "H597",
   "asset": "mmg",
   "event_date": "1998",
   "mechanism": "снимок долей",
@@ -14232,7 +14328,7 @@
   "is_ownership": false
  },
  {
-  "id": "H594",
+  "id": "H598",
   "asset": "mmg",
   "event_date": "1998",
   "mechanism": "снимок долей",
@@ -14256,7 +14352,7 @@
   "is_ownership": false
  },
  {
-  "id": "H595",
+  "id": "H599",
   "asset": "mmg",
   "event_date": "2000",
   "mechanism": "снимок долей",
@@ -14280,7 +14376,7 @@
   "is_ownership": false
  },
  {
-  "id": "H596",
+  "id": "H600",
   "asset": "mmg",
   "event_date": "1997-09-16",
   "mechanism": "снимок долей",
@@ -14304,7 +14400,7 @@
   "is_ownership": false
  },
  {
-  "id": "H597",
+  "id": "H601",
   "asset": "mmg",
   "event_date": "2009-04",
   "mechanism": "покупка доли",
@@ -14328,7 +14424,7 @@
   "is_ownership": true
  },
  {
-  "id": "H598",
+  "id": "H602",
   "asset": "shnos",
   "event_date": "2000-03-30",
   "mechanism": "покупка доли",
@@ -14352,7 +14448,7 @@
   "is_ownership": true
  },
  {
-  "id": "H599",
+  "id": "H603",
   "asset": "kazzinc",
   "event_date": "1997",
   "mechanism": "снимок долей",
@@ -14376,7 +14472,7 @@
   "is_ownership": false
  },
  {
-  "id": "H600",
+  "id": "H604",
   "asset": "kazzinc",
   "event_date": "2003",
   "mechanism": "снимок долей",
@@ -14400,7 +14496,7 @@
   "is_ownership": false
  },
  {
-  "id": "H601",
+  "id": "H605",
   "asset": "kazzinc",
   "event_date": "2005-12-06",
   "mechanism": "покупка доли",
@@ -14424,7 +14520,7 @@
   "is_ownership": true
  },
  {
-  "id": "H602",
+  "id": "H606",
   "asset": "kazzinc",
   "event_date": "2011-02",
   "mechanism": "покупка доли",

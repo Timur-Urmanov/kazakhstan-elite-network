@@ -338,12 +338,12 @@ def test_step40_aviso_hypothesis():
     d = L("aviso_hypothesis"); h = d["hypothesis"]
     assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against_note"] and h["recipients"] and all(r["final"] for r in h["recipients"]) and "не подтверждена" in h["status"]
     Q = [c for c in L("historical_claims") if c["asset"] == "aviso"]
-    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] == "JAMES99" for c in Q)
+    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] in ("JAMES99", "ECHR06NAK", "EVI127107") for c in Q)
     # версия следствия и позиция стороны не выдаются за факт
     assert all(c["claim_type"] != "факт по документу" for c in Q if c["source"] in ("KOMM99AV", "KOMM99SM", "KOMM94MOD", "AQMOLA21", "INFORM16"))
     # частные лица и обвинения третьим лицам из показаний — не вносятся
     blob = json.dumps([Q, d], ensure_ascii=False)
-    for bad in ("Нахманович", "Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
+    for bad in ("Нахманович", "Nakhmanovich", "Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
     assert all(r["result"] != "есть совпадение корня названия — требует ручной проверки, связью не считается" or r["hits"] for r in d["participants_matched"])
 def test_step41_deval_cards():
     d = L("deval_hypothesis"); S = {s["id"] for s in L("source_dependency")["sources"]}

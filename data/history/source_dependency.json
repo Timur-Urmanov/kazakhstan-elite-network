@@ -4646,6 +4646,39 @@
    "depends_on": []
   },
   {
+   "id": "ECHR06NAK",
+   "title": "ЕСПЧ, жалоба № 55669/00 против России, постановление от 02.03.2006 (раздел «Факты»), ECHR ID 001-72633",
+   "publisher": "Европейский суд по правам человека (HUDOC; прочитано по копии Lexploria)",
+   "published": "2006-03-02",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://hudoc.echr.coe.int/eng?i=001-72633",
+   "locator": "§ 9–16, 26–27, 32, 45, 49–50",
+   "depends_on": []
+  },
+  {
+   "id": "MYRT92",
+   "title": "«Чеченские авизо» // Читальный зал Мирта (компиляция без автора и даты)",
+   "publisher": "myrt.ru",
+   "published": "2010",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "http://myrt.ru/public/892-chechenskie-avizo.html",
+   "locator": "строки поисковой выдачи; источник низкой надёжности",
+   "depends_on": []
+  },
+  {
+   "id": "EVI127107",
+   "title": "Firmenbuch Австрии: GS Finanz- und Vermögensverwaltung GmbH. in Liqu., Вена, FN 127107y",
+   "publisher": "evi.gv.at (Федеральная платформа публикаций Австрии)",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.evi.gv.at/f/127107y",
+   "locator": "карточка компании: статус «удалена», дата удаления",
+   "depends_on": []
+  },
+  {
    "id": "MT97MMG",
    "title": "«Oil Barons Fear Kazakh Sell-Off» // The Moscow Times, 06.02.1997 (интервью руководителя Мангистаумунайгаза агентству «Панорама»)",
    "publisher": "The Moscow Times",

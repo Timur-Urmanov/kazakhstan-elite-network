@@ -400,10 +400,10 @@
    "H038",
    "H329",
    "H357",
-   "H599",
-   "H600",
-   "H601",
-   "H602"
+   "H603",
+   "H604",
+   "H605",
+   "H606"
   ],
   "snapshots": [
    "S09",
@@ -778,7 +778,7 @@
    "H060",
    "H061",
    "H112",
-   "H598"
+   "H602"
   ],
   "snapshots": [
    "S19",
@@ -836,12 +836,12 @@
    "H307",
    "H308",
    "H366",
-   "H592",
-   "H593",
-   "H594",
-   "H595",
    "H596",
-   "H597"
+   "H597",
+   "H598",
+   "H599",
+   "H600",
+   "H601"
   ],
   "snapshots": [
    "S22"
@@ -2272,21 +2272,28 @@
    "H588",
    "H589",
    "H590",
-   "H591"
+   "H591",
+   "H592",
+   "H593",
+   "H594",
+   "H595"
   ],
   "snapshots": [],
   "sources": [
    "AQMOLA21",
    "CBRNBK93",
    "CBRNBK93O",
+   "ECHR06NAK",
+   "EVI127107",
    "INFORM16",
    "JAMES99",
    "KOMM94MOD",
    "KOMM99AV",
    "KOMM99SM",
-   "LENTA23AV"
+   "LENTA23AV",
+   "MYRT92"
   ],
-  "independent_sources": 9,
+  "independent_sources": 12,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
