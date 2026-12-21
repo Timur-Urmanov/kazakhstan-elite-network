@@ -592,5 +592,68 @@
   "state": "no_result",
   "reason": "найдены только агрегаты (14 предприятий на 01.01.1998; 21 по пост. № 656) и ICR 24186 без чисел в сниппете",
   "next_strategy": "прочитать WB24186 и приложения WB18013T; поиск постановлений 1996–1999 по каждому из 21 предприятия перечня P656"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "WebFetch kase.kz (hsbkf7b5_2004.pdf; news 121263, 126058, 133807)",
+  "where": "kase.kz",
+  "state": "access_blocked",
+  "reason": "хост вне разрешённых сетевых доменов сессии (ENOTFOUND)",
+  "next_strategy": "разрешить kase.kz в сетевых настройках среды либо открыть PDF вручную; искать в тексте «1,32»"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "WebFetch vedomosti.ru (NELWSJ00)",
+  "where": "www.vedomosti.ru",
+  "state": "access_blocked",
+  "reason": "хост вне разрешённых доменов",
+  "next_strategy": "разрешить домен"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "\"создана в 1999 году с оплаченным уставным капиталом 1,32 млн\"",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "точная фраза не найдена в индексе; документ hsbkf7b5_2004.pdf в выдаче есть, но без этой фразы",
+  "next_strategy": "прочитать оригинал PDF; проверить разделы «дочерние организации» (Казтелепорт) и «крупные акционеры»"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "\"Kazkommertsbank controls 32% of Halyk Bank already\"",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "заголовок MAR01 поиском не подтверждён (найдены только смежные заметки о слиянии ККБ–Халык)",
+  "next_strategy": "открыть kase.kz/en/information/news/show/129842/ напрямую"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "AMB CJSC brief outline 2000 shareholders",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "KASEATF00 поиском не подтверждён",
+  "next_strategy": "открыть kase.kz/en/news/show/126058/ напрямую"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "Almex LLP 2004 statements 7,196,878 / 5,901,842",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "файл не индексируется поиском по числам",
+  "next_strategy": "прямое чтение almxf6_2004e.pdf"
+ },
+ {
+  "agent": "H",
+  "pass": 1,
+  "query": "ещё 5 запросов для сверки ссылок (НПЦ 33 764; Ведомости/WSJ 2000; ICSID Rumeli; KAB01; Казтелепорт)",
+  "where": "WebSearch",
+  "state": "access_blocked",
+  "reason": "общий лимит WebSearch на ход исчерпан (200 вызовов на всех агентов)",
+  "next_strategy": "повторить после восстановления лимита"
  }
 ]
