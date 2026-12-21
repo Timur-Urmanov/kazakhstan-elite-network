@@ -272,7 +272,10 @@ def test_step33_delta_and_careers():
     assert any("H-OIL" in (c["note"] or "") for c in L("historical_claims"))
 
 def test_step34_asia_invest_ratio():
-    assert round(1387283180 / 1320000) == 1051
+    # шаг 71: 1,32 млн ₸ оказались капиталом Казтелепорта; расчётный признак ≈1 050 снят, исходные записи сохранены с пометкой
+    q = [c for c in L("historical_claims") if "1,32 млн" in (c["note"] or "") and c["source"] in ("HSBK04M7", "KASE991222T")]
+    assert len(q) == 2 and all("шагом 71" in c["note"] for c in q)
+    assert "снят" in next(h for h in L("almex_origin_map")["hypotheses"] if h["id"] == "H-AI")["status"]
     assert any(c["source"] == "DFOAI" and "НЕ подтверждено" in c["note"] for c in L("historical_claims"))
 
 def test_origin_map():
@@ -776,3 +779,23 @@ def test_step70_revision_matrix_queue_and_leads():
     Q=L("research_queue"); assert any(t["status"]=="открыта" for t in Q) and len({t["id"] for t in Q})==len(Q)
     P=L("research_progress"); assert P["passes"][0]["pass"]==1 and {s["state"] for s in P["failed_searches"]}<={"url_unavailable","no_result","document_absent","access_blocked"}
     for t in L("source_use_tables"): assert all(r["edge_status"] in RSN.EDGE_STATUS for r in t["rows"])
+def test_step71_verified_originals():
+    import archive_round71 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=150 and a["claims"]>=250
+    # в реестр шага 71 попали только прочитанные документы, не поисковые выдержки
+    assert all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    assert "снят" in st["H-AI"] and st["H-DOSTAR-PONDS"].startswith("не подтверждена") and "не подтверждается" in st["H-MMG-CASH"]
+    assert "Казкоммерцбанка" in st["H-NELSON-HSBK"] and st["H-GSEC-TAX"].startswith("индивидуальной налоговой льготы нет")
+    assert {"H-ALMEX-KKB-35","H-ATF-NOMINEE","H-2009-PLACEMENT-PRICE","H-AI-HOLDER","H-SUGAR-DILUTION"}<=set(st)
+    # способность платить не равна платежу; номинальное держание не равно собственности
+    o={h["id"]:h for h in L("almex_origin_map")["hypotheses"]}
+    assert "конечный плательщик не установлен" in o["H-MMG-CASH"]["status"]
+    # строгий минимум не заменён сценарием
+    assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
+    blob=json.dumps(L("historical_claims"),ensure_ascii=False)
+    for bad in ("Alshinba","Алшинбаев","Гутова"): assert bad not in blob, bad
+    U=L("unverified_leads"); assert sum(u["verification"]!="оригинал не прочитан" for u in U)>=40
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2] and len(P["rounds"])==2
+    X=[x for x in L("source_conflicts") if "цена продажи госпакета 20.11.2001" in x["field"]]; assert X and "6,09" in " ".join(X[0]["values"])

@@ -873,5 +873,972 @@
    }
   ],
   "step": 71
+ },
+ {
+  "title": "EU Guardline LLP: источники и использование (USD) (направление F2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2005-07-29 (дата начала процентов)",
+    "source_of_funds": "заём участника",
+    "holder": "Oilex N.V. (позднее Xena Investments S.à r.l.)",
+    "operation": "заём LLP, 4% сложных, до востребования",
+    "recipient": "EU Guardline LLP",
+    "asset": "денежные средства",
+    "amount": "500 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CHEUGAA10"
+   },
+   {
+    "date": "2005–2006",
+    "source_of_funds": "заём Oilex",
+    "holder": "EU Guardline LLP",
+    "operation": "покупка 79 306 паёв",
+    "recipient": "ЗПИФРИ «Compass Global Investments» (УК Compass)",
+    "asset": "паи",
+    "amount": "500 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CHEUGAA10"
+   },
+   {
+    "date": "2006-01-02",
+    "source_of_funds": "взнос участника",
+    "holder": "Sparti Investments B.V.",
+    "operation": "взнос в капитал LLP",
+    "recipient": "EU Guardline LLP",
+    "asset": "капитал",
+    "amount": "2 (£1)",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CHEUGAA10"
+   },
+   {
+    "date": "2012-07/2013-06; получено 2014",
+    "source_of_funds": "ликвидация инвестиции",
+    "holder": "фонд Compass",
+    "operation": "выплата выручки",
+    "recipient": "EU Guardline LLP",
+    "asset": "денежные средства",
+    "amount": "85 973 497,98 ₸ = 466 266,42 USD",
+    "currency": "KZT/USD",
+    "edge_status": "установлено",
+    "source": "CHEUGAA13"
+   },
+   {
+    "date": "2014",
+    "source_of_funds": "выручка",
+    "holder": "EU Guardline LLP",
+    "operation": "погашение займа (остаток прощён в 04.2014)",
+    "recipient": "Xena Investments S.à r.l.",
+    "asset": "денежные средства",
+    "amount": "≈466 266",
+    "currency": "USD",
+    "edge_status": "сценарий",
+    "source": "CHEUGAA13"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Выход акционеров Nelson Resources, 10–12.2005 (цена US$2,19162 за акцию) (направление E2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2005-10-14",
+    "source_of_funds": "LUKOIL Overseas Holding",
+    "holder": "CAIH (Кюрасао)",
+    "operation": "продажа пакета",
+    "recipient": "CAIH",
+    "asset": "172 501 884 акции Nelson (≈20%)",
+    "amount": "378,1 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GLOBE05A"
+   },
+   {
+    "date": "2005-10-14",
+    "source_of_funds": "LUKOIL Overseas Holding",
+    "holder": "Energy Investments International Ltd. (BVI)",
+    "operation": "продажа пакета",
+    "recipient": "EII",
+    "asset": "171 343 328 акций (19,9%)",
+    "amount": "375,5 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GLOBE05A"
+   },
+   {
+    "date": "2005-10-14",
+    "source_of_funds": "LUKOIL Overseas Holding",
+    "holder": "Cott Holdings Group Ltd. (Сент-Китс и Невис)",
+    "operation": "продажа пакета",
+    "recipient": "Cott",
+    "asset": "≈154,2 млн акций (17,8%)",
+    "amount": "338 млн",
+    "currency": "USD",
+    "edge_status": "расчёт",
+    "source": "GLOBE05A"
+   },
+   {
+    "date": "2005-10/12",
+    "source_of_funds": "LUKOIL Overseas Holding",
+    "holder": "Center Finance Ltd.",
+    "operation": "продажа пакета",
+    "recipient": "Center Finance Ltd.",
+    "asset": "≈68,3 млн акций (остаток до 566 393 162)",
+    "amount": "≈150 млн",
+    "currency": "USD",
+    "edge_status": "расчёт",
+    "source": "LUK051003"
+   },
+   {
+    "date": "после 2005-10",
+    "source_of_funds": "EII",
+    "holder": "владельцы EII",
+    "operation": "распределение",
+    "recipient": "неизвестно",
+    "asset": "деньги",
+    "amount": "375,5 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GLOBE05A"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "CAIH: поступления и вложения 2000–2004 (направление E2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2000-03-31/07-01",
+    "source_of_funds": "Hurricane Hydrocarbons",
+    "holder": "CAIH",
+    "operation": "оплата 88,35% ШНОС",
+    "recipient": "CAIH",
+    "asset": "деньги + 19 430 543 акции Hurricane",
+    "amount": "45,1 млн (деньги)",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "PKZ40F02"
+   },
+   {
+    "date": "2002-05",
+    "source_of_funds": "CAIH («working capital»)",
+    "holder": "CAIH",
+    "operation": "покупка 60% + вексель",
+    "recipient": "Chaparral Resources",
+    "asset": "22 925 701 акция; вексель $4 млн",
+    "amount": "12 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CAIH13D02"
+   },
+   {
+    "date": "2002-05",
+    "source_of_funds": "Казкоммерцбанк",
+    "holder": "KKM",
+    "operation": "кредит 14%",
+    "recipient": "Shell Capital ($28 млн) / KKM",
+    "asset": "кредитная линия",
+    "amount": "33 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CHAP10K02"
+   },
+   {
+    "date": "2002-12-18",
+    "source_of_funds": "публичные инвесторы",
+    "holder": "CAIH",
+    "operation": "вторичное размещение",
+    "recipient": "CAIH",
+    "asset": "8,8 млн акций Hurricane по C$13,85",
+    "amount": "≈121,9 млн",
+    "currency": "CAD",
+    "edge_status": "расчёт",
+    "source": "CAIH13DA02"
+   },
+   {
+    "date": "2004-05-17",
+    "source_of_funds": "Nelson Resources (вексель 10,5%, 1 год)",
+    "holder": "Nelson/NRL",
+    "operation": "покупка пакета Chaparral",
+    "recipient": "CAIH",
+    "asset": "22 925 701 акция, вексель, варрант",
+    "amount": "23,91 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "NEL13D04"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "КДЗ / Агромашхолдинг: источники и использование 2003–2006 (по прочитанным оригиналам) (направление B2_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2003-03-19",
+    "source_of_funds": "неизвестно",
+    "holder": "ОАО «Агромашхолдинг» (51% Банк Каспийский, 49% Сибмашхолдинг)",
+    "operation": "покупка на аукционе конкурсной массы, лоты №1 и №2",
+    "recipient": "конкурсная масса КДЗ",
+    "asset": "технологический комплекс, недвижимость, транспорт, ТМЦ",
+    "amount": "не раскрыта",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KDZ10AKAB"
+   },
+   {
+    "date": "2003-05..09",
+    "source_of_funds": "неизвестно (гипотеза: банк-акционер)",
+    "holder": "ОАО «Агромашхолдинг»",
+    "operation": "инвестиции в восстановление",
+    "recipient": "КДЗ",
+    "asset": "инфраструктура, оборудование",
+    "amount": ">4,7 млн",
+    "currency": "USD",
+    "edge_status": "сценарий",
+    "source": "KDZ10AKAB"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "БРК",
+    "holder": "БРК",
+    "operation": "заявка на финансирование (на рассмотрении)",
+    "recipient": "ОАО «Агромашхолдинг»",
+    "asset": "реконструкция дизельного завода",
+    "amount": "27 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "DBK03KDZR"
+   },
+   {
+    "date": "2004-05 →",
+    "source_of_funds": "БРК",
+    "holder": "БРК",
+    "operation": "кредитная линия на 15 лет, начало освоения",
+    "recipient": "АО «Агромашхолдинг»",
+    "asset": "проект $40 млн",
+    "amount": "лимит 20,2 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "DBK05KDZR"
+   },
+   {
+    "date": "на 2005-03-31",
+    "source_of_funds": "БРК",
+    "holder": "БРК",
+    "operation": "предэкспортное финансирование, 37 мес.",
+    "recipient": "АО «Агромашхолдинг»",
+    "asset": "экспортный кредит",
+    "amount": "4,7 млн (по договору)",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "DBK05KDZR"
+   },
+   {
+    "date": "2005–2006 (план)",
+    "source_of_funds": "БРК",
+    "holder": "БРК",
+    "operation": "вторая линия, 15 лет",
+    "recipient": "АО «Агромашхолдинг»",
+    "asset": "второй этап $20 млн",
+    "amount": "10,3–10,4 млн (план)",
+    "currency": "USD",
+    "edge_status": "сценарий",
+    "source": "DBK06KDZR"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "АО «Кант»: держатели крупных пакетов по выпискам KASE (направление G2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-07-01",
+    "source_of_funds": "неизвестно",
+    "holder": "ОАО «Сахарный центр»",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "2 811 731 акция (40,92%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT04"
+   },
+   {
+    "date": "2003-07-10",
+    "source_of_funds": "неизвестно",
+    "holder": "действующий акционер (не назван)",
+    "operation": "продажа",
+    "recipient": "новый инвестор (не назван)",
+    "asset": "19,5% акций",
+    "amount": "481,1 млн",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASEKANT03S"
+   },
+   {
+    "date": "2005-02-11",
+    "source_of_funds": "неизвестно",
+    "holder": "физическое лицо (Алматы)",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "5 489 391 акция (79,89%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT05"
+   },
+   {
+    "date": "2006-12-22",
+    "source_of_funds": "неизвестно",
+    "holder": "Р. М. Алиев",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "5 214 270 акций (75,7%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT06"
+   },
+   {
+    "date": "2007-07-01",
+    "source_of_funds": "неизвестно (основание в выписке не указано)",
+    "holder": "Д. Н. Назарбаева",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "5 214 270 акций (75,65%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT06"
+   },
+   {
+    "date": "2008-01-01",
+    "source_of_funds": "неизвестно",
+    "holder": "BEATRICE ALLIANCE LTD (Великобритания)",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "2 177 903 акции (31,6%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT06"
+   },
+   {
+    "date": "2012-01-01",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «GAS DEVELOPMENT»",
+    "operation": "владение",
+    "recipient": "—",
+    "asset": "6 889 097 акций (99,83%)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASEKANT06"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Реабилитационный банк: движение по перечню пост. № 656 (направление G2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1995-11-16",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "исключение из перечня (долг погашен, платёжеспособность восстановлена)",
+    "recipient": "—",
+    "asset": "АО «Ачполиметалл»; АО «Алматинский завод „Поршень“»",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   },
+   {
+    "date": "1996-06-25",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "исключение (сокращение кредиторской задолженности)",
+    "recipient": "—",
+    "asset": "АО «Карбид»",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   },
+   {
+    "date": "1996-09-19",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "исключение",
+    "recipient": "неизвестно",
+    "asset": "АО «Фосфохим»; АО «Петропавловский завод малолитражных двигателей»",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   },
+   {
+    "date": "1997-04-28",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "исключение + поручение продать госпакет",
+    "recipient": "покупатель неизвестен",
+    "asset": "АО «Каршахтострой» («Карагандашахтострой»)",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   },
+   {
+    "date": "1998-04-07",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "передача госпакета департаменту госимущества",
+    "recipient": "Департамент госимущества и приватизации МФ",
+    "asset": "АО «Петропавловский завод тяжёлого машиностроения»",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   },
+   {
+    "date": "1999-07-16",
+    "source_of_funds": "",
+    "holder": "Реабилитационный банк",
+    "operation": "исключение; госпакет — в коммунальную собственность Астаны",
+    "recipient": "акимат Астаны",
+    "asset": "АО «Акмоласельхозмаш»",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P656AM"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Набор пакета Алмэкса в Народном банке до 31.12.2002 (30 877 737 акций) (направление H2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "покупка на вторичном рынке",
+    "recipient": "не назван (перепродажа госпакета консорциумом?)",
+    "asset": "5 400 000 простых (9,96%)",
+    "amount": "неизвестно; 540 млн по номиналу … 1 819,5 млн по цене аукциона",
+    "currency": "KZT",
+    "edge_status": "сценарий",
+    "source": "HAL06"
+   },
+   {
+    "date": "2002-09",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "первичное размещение VII эмиссии",
+    "recipient": "Народный банк (капитал)",
+    "asset": "13 020 620 простых",
+    "amount": "1 302 062 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "покупка не у эмитента",
+    "recipient": "«прочие» держатели (−12 453 646)",
+    "asset": "12 457 117 простых",
+    "amount": "неизвестно; ≈1 246–1 370 млн при 100–110 ₸",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2002-04-26",
+    "source_of_funds": "пенсионные активы НПФ",
+    "holder": "накопительные пенсионные фонды",
+    "operation": "первичное размещение привилегированных",
+    "recipient": "Народный банк (капитал + премия)",
+    "asset": "11 000 000 прив.",
+    "amount": "1 650 000 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KWR020425R"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Рекапитализация Народного банка 2009: источники и подписчики (направление D2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2009-03-27",
+    "source_of_funds": "Самрук-Казына (государство)",
+    "holder": "Самрук-Казына",
+    "operation": "подписка",
+    "recipient": "Народный банк",
+    "asset": "259 064 909 простых акций",
+    "amount": "26 951 млн",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "HAL09A"
+   },
+   {
+    "date": "2009-05-29",
+    "source_of_funds": "Самрук-Казына (государство)",
+    "holder": "Самрук-Казына",
+    "operation": "подписка",
+    "recipient": "Народный банк",
+    "asset": "196 232 499 привилегированных",
+    "amount": "33 049 млн",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "HAL09A"
+   },
+   {
+    "date": "2009-04-25/2009-05-28",
+    "source_of_funds": "пенсионные активы клиентов НПФ (вывод)",
+    "holder": "НПФ Народного банка",
+    "operation": "подписка по преимущественному праву",
+    "recipient": "Народный банк",
+    "asset": "до 88 884 931 привилегированных по 168,42 ₸",
+    "amount": "до 14 970 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "REG090701"
+   },
+   {
+    "date": "2009-10/2009-12",
+    "source_of_funds": "неизвестно",
+    "holder": "Холдинговая группа Алмэкс",
+    "operation": "подписка",
+    "recipient": "Народный банк",
+    "asset": "≈36 259 845 простых по 104,03 ₸",
+    "amount": "≈3 772 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "REG100101"
+   },
+   {
+    "date": "2009-10/2009-12",
+    "source_of_funds": "пенсионные активы клиентов НПФ (вывод)",
+    "holder": "НПФ Народного банка",
+    "operation": "подписка",
+    "recipient": "Народный банк",
+    "asset": "≈29 000 000 простых по 104,03 ₸",
+    "amount": "≈3 017 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "REG100101"
+   },
+   {
+    "date": "2009-07/2009-12",
+    "source_of_funds": "средства группы банка",
+    "holder": "Народный банк / дочерние",
+    "operation": "выкуп собственных акций",
+    "recipient": "продавцы не раскрыты",
+    "asset": "≈23,59 млн привилегированных",
+    "amount": "≈3 600 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "HAL09A"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Госпакет 33,33%+1 (18 075 334 акции): оплата и перераспределение — что видно в документах (направление C3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-11-20",
+    "source_of_funds": "неизвестно (участники консорциума; банки — по оценке ИРБИС)",
+    "holder": "консорциум ММГ",
+    "operation": "покупка на аукционе",
+    "recipient": "республиканский бюджет",
+    "asset": "18 075 334 акции HSBK",
+    "amount": "6 090,55 млн (≈41 млн USD)",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KASE133856R"
+   },
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "Агыс ЛТД",
+    "operation": "покупка у консорциума",
+    "recipient": "консорциум ММГ",
+    "asset": "5 149 751 акция (9,50%)",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "Карат 24",
+    "operation": "покупка у консорциума",
+    "recipient": "консорциум ММГ",
+    "asset": "3 749 728 (6,92%)",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "Dakot",
+    "operation": "покупка у консорциума",
+    "recipient": "консорциум ММГ",
+    "asset": "3 749 728 (6,92%)",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "АТФБанк",
+    "operation": "покупка у консорциума",
+    "recipient": "консорциум ММГ",
+    "asset": "220 431 (0,41%)",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2002-01-01",
+    "source_of_funds": "неизвестно",
+    "holder": "Tara-Invest либо номинальный держатель",
+    "operation": "остаток госпакета",
+    "recipient": "—",
+    "asset": "5 205 696 (9,60%)",
+    "amount": "—",
+    "currency": "",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "покупка на вторичном рынке",
+    "recipient": "держатели категории «Прочие» (−12 453 646)",
+    "asset": "12 457 117 акций",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "ММГ: денежные и балансовые индикаторы вокруг сделки (направление C3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001 (год)",
+    "source_of_funds": "операционная деятельность",
+    "holder": "ММГ",
+    "operation": "объём продаж",
+    "recipient": "",
+    "asset": "",
+    "amount": "108 366 346 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KWR020814"
+   },
+   {
+    "date": "IV кв. 2001",
+    "source_of_funds": "",
+    "holder": "ММГ",
+    "operation": "чистый убыток",
+    "recipient": "",
+    "asset": "",
+    "amount": "−5 849 млн",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KWR020814"
+   },
+   {
+    "date": "2002-01-01",
+    "source_of_funds": "",
+    "holder": "группа ММГ",
+    "operation": "остаток денег",
+    "recipient": "",
+    "asset": "",
+    "amount": "392 401 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "MMGAUD03"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "",
+    "holder": "группа ММГ",
+    "operation": "поступление от выбытия инвестиций",
+    "recipient": "",
+    "asset": "",
+    "amount": "481 601 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "MMGAUD03"
+   },
+   {
+    "date": "2002-12-31",
+    "source_of_funds": "",
+    "holder": "группа ММГ",
+    "operation": "инвестиции: акций HSBK нет",
+    "recipient": "",
+    "asset": "Нурбанк 7%, КТК 1,02%, Караван",
+    "amount": "1 072 516 тыс. до обесценения",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "MMGAUD03"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "АТФБанк: капитал и выплаты акционерам 1997–2002 (проверка H-ATF) (направление A2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "за 1997",
+    "source_of_funds": "прибыль АТФ",
+    "holder": "ЗАО «АТФБ»",
+    "operation": "дивиденды",
+    "recipient": "все акционеры",
+    "asset": "деньги",
+    "amount": "137 500 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE90976"
+   },
+   {
+    "date": "за 1998",
+    "source_of_funds": "прибыль АТФ",
+    "holder": "ЗАО «АТФБ»",
+    "operation": "дивиденды (152 тыс. ₸/акцию)",
+    "recipient": "все акционеры",
+    "asset": "деньги",
+    "amount": "236 500 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE95739"
+   },
+   {
+    "date": "за 1999 / 2000-06-30",
+    "source_of_funds": "прибыль АТФ",
+    "holder": "ЗАО «АТФБ»",
+    "operation": "дивиденды, равные по сумме 5-й эмиссии акций",
+    "recipient": "все акционеры → капитал банка",
+    "asset": "деньги → акции",
+    "amount": "354 750 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE92131"
+   },
+   {
+    "date": "за 2000",
+    "source_of_funds": "прибыль АТФ",
+    "holder": "ОАО «АТФБ»",
+    "operation": "дивиденды акциями 6-й эмиссии",
+    "recipient": "акционеры",
+    "asset": "акции",
+    "amount": "400 000 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE95739"
+   },
+   {
+    "date": "2001-08-24",
+    "source_of_funds": "акции Казпромбанка, купленные акционерами АТФ",
+    "holder": "акционеры АТФБ",
+    "operation": "конвертация в 7-ю эмиссию",
+    "recipient": "ОАО «АТФБ»",
+    "asset": "акции",
+    "amount": "1 088 000 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE97933"
+   },
+   {
+    "date": "за 2001",
+    "source_of_funds": "прибыль АТФ",
+    "holder": "ОАО «АТФБанк»",
+    "operation": "дивиденды по простым — акциями 8-й эмиссии",
+    "recipient": "акционеры",
+    "asset": "акции",
+    "amount": "402 458 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE103258"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "неизвестно",
+    "holder": "Cormoto B.V., Reson Holding AG, часть пакета Финтрейда",
+    "operation": "выход из реестра",
+    "recipient": "новые казахстанские держатели",
+    "asset": "акции АТФБанка (≈41,3% + ≈270 тыс. акций)",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "KASE107415"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Алмэкс: использование средств 2001–2003 (хронология) (направление A2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-10-23",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс (50% консорциума «Бирлік»)",
+    "operation": "покупка на торгах",
+    "recipient": "Комитет госимущества",
+    "asset": "100% ЗАО «Казахинстрах»",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "HSBK04M5"
+   },
+   {
+    "date": "до 2002-01-01",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "владение",
+    "recipient": "",
+    "asset": "5 400 000 акций Народного банка (9,96%)",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASE99926"
+   },
+   {
+    "date": "к 2002-06-26",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс (через номинал АТФБанка — вывод)",
+    "operation": "владение",
+    "recipient": "",
+    "asset": "25,16% Народного банка (17 854 903 акции)",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "расчёт",
+    "source": "KASE105652"
+   },
+   {
+    "date": "2002-11/12",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "покупка акций 7-й эмиссии",
+    "recipient": "Народный банк",
+    "asset": "13,16% эмитированных акций",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KASE105652"
+   },
+   {
+    "date": "2003 (ОСА 29.04.2003)",
+    "source_of_funds": "неизвестно",
+    "holder": "Алмэкс",
+    "operation": "покупка акций 7-й эмиссии",
+    "recipient": "Народный банк",
+    "asset": "13 020 620 акций",
+    "amount": "н/д",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "HSBK04M5"
+   }
+  ],
+  "step": 71
+ },
+ {
+  "title": "Банк Каспийский: движение пакетов 2001–2003 (шт. простых акций) (направление B1_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "консорциум (структуры Сибакадембанка; казахстанские компании/АКК; Гидромашсервис)",
+    "operation": "покупка дочерних компаний ЛУКОЙЛ — держателей акций банка (по Панораме)",
+    "recipient": "ЛУКОЙЛ",
+    "asset": "~70% Банка Каспийский через ТОО/ОАО-держатели",
+    "amount": "цена не раскрыта",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "CSBN02KZM"
+   },
+   {
+    "date": "2002-01-21…04-01",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «Достар холдинг»",
+    "operation": "появление в реестре (вторичная передача; 6-я эмиссия не размещалась)",
+    "recipient": "прежний держатель не назван",
+    "asset": "392 208 акций (8,24%)",
+    "amount": "номинал 82,4 млн",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "CSBN02APR"
+   },
+   {
+    "date": "2002-04-01…10-01",
+    "source_of_funds": "неизвестно",
+    "holder": "Floodgate Holding B.V. (Делфт)",
+    "operation": "появление в реестре; пакет равен уменьшению пакета ТОО «Аякс»",
+    "recipient": "ТОО «Аякс» (вывод)",
+    "asset": "445 139 акций (8,92%)",
+    "amount": "номинал 93,5 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "CSBN02OCT"
+   },
+   {
+    "date": "2002-04-24",
+    "source_of_funds": "LG Electronics Казахстан",
+    "holder": "LG Electronics Казахстан",
+    "operation": "покупка акций при размещении",
+    "recipient": "Банк Каспийский",
+    "asset": "акции 6-й эмиссии (число не указано)",
+    "amount": "152,3 млн",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "CSBN02LG"
+   },
+   {
+    "date": "2002-10-01…12-27",
+    "source_of_funds": "неизвестно (клиент Халыка-номинала; West-Asia Financial Ltd)",
+    "holder": "Халык как номинальный держатель 754 000; WEST-ASIA FINANCIAL LTD 334 739",
+    "operation": "завершение размещения 6-й эмиссии (на 01.10.2002 оставалось 1 000 000 на эмиссионном счёте + 338 858 неразмещённых в ЦД)",
+    "recipient": "Банк Каспийский",
+    "asset": "акции 6-й эмиссии",
+    "amount": "не раскрыто",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "CSBN02DECR"
+   }
+  ],
+  "step": 71
  }
 ]
