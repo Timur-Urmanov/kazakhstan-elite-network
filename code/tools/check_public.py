@@ -5,10 +5,12 @@ P = {"токен": r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|sk-[A-Za-z0-9
 # A published source has a URL path /home/article/, not a local home directory.
 # Exclude only the exact public URL from the local-path rule; all secret/PII checks still see it.
 PUBLIC_ARTICLE = "https://www.ogj.com/home/article/17234182/oil-pipelines-on-tap-to-connect-fields-in-western-kazakhstan"
+# Public library title contains the substring sk-i-kustanaj, not an API key.
+PUBLIC_KDZ_ARTICLE = "https://elib.skolib.kz/novosti/vedenko-v-po-puti-tekhnicheskogo-progressa-omsk-i-kustanaj-kazakhstanskaya-pravda-2003-g-22-aprelya-208"
 bad = []
 for f in subprocess.run(["git", "ls-files", "-z"], cwd=R, capture_output=True, text=True).stdout.split("\0"):
     if not f or f.endswith("check_public.py"): continue
     try: t = (R/f).read_text(encoding="utf-8")
     except (UnicodeDecodeError, FileNotFoundError): continue
-    bad += [f"{f}: {k}: {m.group()[:12]}…" for k, p in P.items() for m in [re.search(p, t.replace(PUBLIC_ARTICLE, "") if k == "локальный путь" else t)] if m]
+    bad += [f"{f}: {k}: {m.group()[:12]}…" for k, p in P.items() for m in [re.search(p, t.replace(PUBLIC_ARTICLE, "") if k == "локальный путь" else t.replace(PUBLIC_KDZ_ARTICLE, "") if k == "токен" else t)] if m]
 print("\n".join(bad) or "секретов и личных данных не найдено"); sys.exit(bool(bad))
