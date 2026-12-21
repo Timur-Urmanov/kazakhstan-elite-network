@@ -797,5 +797,32 @@ def test_step71_verified_originals():
     blob=json.dumps(L("historical_claims"),ensure_ascii=False)
     for bad in ("Alshinba","Алшинбаев","Гутова"): assert bad not in blob, bad
     U=L("unverified_leads"); assert sum(u["verification"]!="оригинал не прочитан" for u in U)>=40
-    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2] and len(P["rounds"])==2
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]][:2]==[1,2] and len(P["rounds"])>=2
     X=[x for x in L("source_conflicts") if "цена продажи госпакета 20.11.2001" in x["field"]]; assert X and "6,09" in " ".join(X[0]["values"])
+
+
+def test_step72_third_pass():
+    import archive_round72 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=50 and a["claims"]>=75
+    assert all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    # один документ — один ключ: адрес API и адрес страницы KASE не порождают дубликат источника
+    ids=[re.search(r"kase\.kz/(?:api/news|ru/information/news/show)/(\d+)",s["url"]) for s in S.values()]
+    ids=[m.group(1) for m in ids if m]; new=[re.search(r"news/(\d+)",S[k]["url"]) for k in a["sources"]]
+    for m in new:
+        if m: assert ids.count(m.group(1))==1, m.group(1)
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # исправления аудита шага 71: совпадение чисел и самоописание не выдаются за установленный факт
+    assert "расчёт по совпадению" in st["H-NPF-2009-JUMP"] and "самоописание" in st["H-KUAT-CREDIT"]
+    assert "не документирована" in st["H-PONDS-LATE-ENTRY"] and "исключён" not in st["H-ISSUE5-BLOCK-2002"]
+    # номинальное держание не равно собственности; сценарий помечен как сценарий
+    assert "номинальное держание" in st["H-HALYK-CASPIAN-REGISTER"] and "не установлен" in st["H-HALYK-CASPIAN-REGISTER"]
+    assert "противоречие" in st["H-ATF-NOMINEE"] and st["H-TARA-ALMEX-2001"].startswith("опровергнута в строгой форме")
+    assert "сценарий" in st["H-2009-FLIP"]
+    h={x["id"]:x for x in L("hypothesis_register")}
+    assert "не утверждение о нарушении" in json.dumps(h["H-2009-FLIP"],ensure_ascii=False)
+    assert "H-ATF-ISSUE7-697" not in st and {"H-AKB-1999","H-RP-LATE-2001","H-ANSDELL-30","H-KZIS-NPF-TRANSFER"}<=set(st)
+    C=json.dumps(L("historical_claims"),ensure_ascii=False)
+    assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C
+    assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2,3] and len(P["rounds"])==3

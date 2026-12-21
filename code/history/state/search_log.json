@@ -1456,5 +1456,275 @@
   "state": "no_result",
   "reason": "SRC впервые упомянут 30.03.2007; по Меркурию новых к репозиторию (MERK06MEM/PRO) документов не искалось из-за бюджета",
   "next_strategy": "свидетельство о регистрации АО SRC (дата первичной регистрации) в проспекте FFIN; проспект MERK через Wayback"
+ },
+ {
+  "agent": "P3_1",
+  "pass": 3,
+  "query": "search=Народн (усечённое слово); search=Алмекс за 11.2002–2003",
+  "where": "kase.kz/api/news",
+  "state": "no_result",
+  "reason": "поиск идёт по целым словам; «Алмекс» (через е) после 2001 не встречается",
+  "next_strategy": "выгружать ленту по месяцам без search и искать локально (сделано для 01.2001–10.2002: dl/P3_1/corpus)"
+ },
+ {
+  "agent": "P3_1",
+  "pass": 3,
+  "query": "Cormoto|Reson|Кормото|Ресон; эмиссии АТФБанка 2002",
+  "where": "локальный корпус ленты KASE 01.2001–10.2002 (12 385 сообщений)",
+  "state": "no_result",
+  "reason": "кроме уже известных 92972, 94703, 94787, 95739, 97933, 100007 упоминаний нет",
+  "next_strategy": "аудированная отчётность АТФБанка за 2002; KvK по Cormoto B.V."
+ },
+ {
+  "agent": "P3_1",
+  "pass": 3,
+  "query": "выписки реестра HSBK между 01.01.2002 и 31.01.2003",
+  "where": "лента KASE",
+  "state": "document_absent",
+  "reason": "в ленте опубликованы только выписки на 01.01.2002, 31.01.2003, 01.01.2004; данные на 07.06 и 26.06.2002 даны ссылкой",
+  "next_strategy": "листинговые заключения HSBKp/HSBKp7 (04.2002, 09.2002)"
+ },
+ {
+  "agent": "P3_1",
+  "pass": 3,
+  "query": "постановление НБК № 337 от 02.09.2002 на old.adilet.zan.kz; пресса о ККБ–Алмекс 2001; 11–12.2002 и 2003 полностью",
+  "where": "—",
+  "state": "access_blocked",
+  "reason": "не выполнено: прогон остановлен по лимиту использования",
+  "next_strategy": "см. next_tasks"
+ },
+ {
+  "agent": "P3_2",
+  "pass": 3,
+  "query": "выписка из реестра Народного банка на 01.04.2010",
+  "where": "kase.kz/api/news, 01.04–31.07.2010",
+  "state": "no_result",
+  "reason": "в ленте только выписки на 01.01 и 01.07.2010",
+  "next_strategy": "годовой отчёт 2010, проспекты облигаций 2010"
+ },
+ {
+  "agent": "P3_2",
+  "pass": 3,
+  "query": "hsbkp_2009*, hsbkf6_2010_cons_e.pdf",
+  "where": "kase.kz/files/emitters/HSBK/",
+  "state": "url_unavailable",
+  "reason": "угаданные имена файлов дали 404; hsbkf6_2010_cons.pdf (рус.) скачан, но текстовый слой с нечитаемой кодировкой",
+  "next_strategy": "точные имена из листинга; читать страницы визуально"
+ },
+ {
+  "agent": "P3_2",
+  "pass": 3,
+  "query": "сообщения о размещении/покупателях, «104,03», «Алмэкс» 10–12.2009",
+  "where": "kase.kz/api/news",
+  "state": "no_result",
+  "reason": "кроме объявления 09.10.2009 сообщений нет",
+  "next_strategy": "RNS LSE за октябрь–ноябрь 2009; газеты «Казахстанская правда»"
+ },
+ {
+  "agent": "P3_2",
+  "pass": 3,
+  "query": "нормы АФН о вложениях пенсионных активов в аффилированных эмитентов 2009; покупатель привилегированных 26.04.2002",
+  "where": "—",
+  "state": "no_result",
+  "reason": "не выполнено: исчерпан лимит прогона",
+  "next_strategy": "old.adilet.zan.kz: правила инвестиционного управления пенсионными активами в редакции 2009; обзор KASE 25.04–01.05.2002"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "hsbkf6_1999/2000, hsbkf5_1999/2000/2002 и др.",
+  "where": "kase.kz/files/emitters/HSBK/",
+  "state": "document_absent",
+  "reason": "404; за 1999–2000 есть только копия Companies House (уже учтена, CHHAL00R)",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "Народн / Халык / Сберегательн, 1998",
+  "where": "API новостей KASE",
+  "state": "no_result",
+  "reason": "лента начинается с 01.12.1998; сообщений о тендере 1998 года нет",
+  "next_strategy": "«Панорама», «Деловая неделя» за 07–10.1998; постановление о тендере 1998"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "Азия-Инвест / Азия Инвест 1998–2004",
+  "where": "API новостей KASE",
+  "state": "no_result",
+  "reason": "18 сообщений, все — о пакете банка; о деятельности, учредителях, нефтепродуктах — ничего",
+  "next_strategy": "egov/stat.gov.kz по БИН 991040000422; госзакупки"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "поступление 1 387 283 180 ₸ в бюджет (госимущества, приватизации 11.1999–06.2000)",
+  "where": "API новостей KASE",
+  "state": "no_result",
+  "reason": "есть только слова председателя правления банка (Reuters 14.12.1999)",
+  "next_strategy": "отчёт об исполнении республиканского бюджета за 1999 год; отчёт Счётного комитета"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "требования Комирбанка к Азия-Инвест",
+  "where": "API новостей KASE",
+  "state": "no_result",
+  "reason": "нет упоминаний",
+  "next_strategy": "объявления ликвидационной комиссии Комирбанка 2002–2004 в «Казахстанской правде»"
+ },
+ {
+  "agent": "P3_3",
+  "pass": 3,
+  "query": "old.adilet.zan.kz — «Дельта», «Азия-Инвест»; реестры налогоплательщиков, суды",
+  "where": "—",
+  "state": "access_blocked",
+  "reason": "не выполнено: проход прерван по лимиту",
+  "next_strategy": "выполнить в следующем проходе"
+ },
+ {
+  "agent": "P3_4",
+  "pass": 3,
+  "query": "Казахинстрах, Бирлик/Бірлік/Бирлiк, госимуществ (2001-06..2002-06)",
+  "where": "kase.kz/api/news",
+  "state": "no_result",
+  "reason": "о торгах 23.10.2001 KASE не сообщала; «Бирлик» — только одноимённое ОАО из ЗКО",
+  "next_strategy": "подшивки «Панорамы»/«Казахстанской правды» 24–31.10.2001; отчёт Счётного комитета/Минфина о приватизации 2001"
+ },
+ {
+  "agent": "P3_4",
+  "pass": 3,
+  "query": "Казахинстрах (акты 1999–2002)",
+  "where": "old.adilet.zan.kz",
+  "state": "no_result",
+  "reason": "14 актов, ни одного за 1999–2002",
+  "next_strategy": "приказы Комитета госимущества (не публикуются в «Әділет»)"
+ },
+ {
+  "agent": "P3_4",
+  "pass": 3,
+  "query": "«Алтын-Алма» 1991–1999, сплошная проверка текстов",
+  "where": "old.adilet.zan.kz (dt=ГОД)",
+  "state": "no_result",
+  "reason": "только карагандинское АО (№ 1753)",
+  "next_strategy": "поиск по перечням спецэкспортёров 1992–1994 по иным словам («перечень экспортёров», «квота») с проверкой приложений; подшивки прессы"
+ },
+ {
+  "agent": "P3_4",
+  "pass": 3,
+  "query": "листинг /files/emitters/HSBK/ и списки аффилированных лиц hsbkaf_*",
+  "where": "kase.kz",
+  "state": "document_absent",
+  "reason": "каталог — 404; загрузка списков прервана по лимиту",
+  "next_strategy": "точные имена файлов hsbkaf_* 2008–2023; списки аффилированных лиц ALMS, MERK"
+ },
+ {
+  "agent": "P3_4",
+  "pass": 3,
+  "query": "листинговое заключение по CHFM с акционерами",
+  "where": "kase.kz/api/news (Химфарм, CHFM 1998–2004)",
+  "state": "no_result",
+  "reason": "«СПРАВКА» по эмитенту в ленте не публиковалась; заключение было только на странице эмитента (404)",
+  "next_strategy": "Wayback kase.kz/emitters/chfm.asp"
+ },
+ {
+  "agent": "P3_5",
+  "pass": 3,
+  "query": "Достар / Достар Маркет / Агромаш",
+  "where": "kase.kz/api/news 1998–2015",
+  "state": "no_result",
+  "reason": "«Достар» — 11 записей (все уже известны), «Достар Маркет» нет; «Агромашхолдинг» — только БРК 2005, КазАгроФинанс 2008, 2010",
+  "next_strategy": "old.adilet: решения акимата Алматы о Центральном рынке"
+ },
+ {
+  "agent": "P3_5",
+  "pass": 3,
+  "query": "файлы эмитента CSBN",
+  "where": "kase.kz/files/emitters/CSBN/",
+  "state": "document_absent",
+  "reason": "404",
+  "next_strategy": "запрос в KASE/Kaspi Bank"
+ },
+ {
+  "agent": "P3_5",
+  "pass": 3,
+  "query": "Hanwha Dostar (Naver, DART); Mercury MERK; Зелёный базар old.adilet",
+  "where": "—",
+  "state": "no_result",
+  "reason": "не выполнено: работа остановлена по лимиту использования",
+  "next_strategy": "задачи 1, 4, 5 перенести в следующий проход"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "Korinth",
+  "where": "kase.kz/api/news 1998–2015",
+  "state": "no_result",
+  "reason": "0 сообщений",
+  "next_strategy": "SEDAR+ вручную; Factiva"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "SEDAR+ поиск эмитента Nelson Resources/Nelson Gold",
+  "where": "sedarplus.ca (curl лендинг 200, сервис поиска через WebFetch — 403)",
+  "state": "access_blocked",
+  "reason": "защита от автоматизации",
+  "next_strategy": "ручной запрос пользователя в SEDAR+; библиотечные Mergent/Financial Post"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "Energy Investments International",
+  "where": "SEC EDGAR full-text 2001–2008",
+  "state": "no_result",
+  "reason": "единственный документ — NEL13D04; состава владельцев EII нет",
+  "next_strategy": "циркуляр Nelson 28.10.2005 на SEDAR+"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "Center Finance Ltd / Cott / EII",
+  "where": "13D/A LUKOIL 21.12.2005; 13D/A 14.03.2006 (EDGAR)",
+  "state": "no_result",
+  "reason": "продавцы не названы",
+  "next_strategy": "RNS 03.10.2005 «Further re Offer» (уже LUK051003); BVI registry"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "RNS Nelson (NLG) список",
+  "where": "lse.co.uk, shareprices.com, investegate (curl)",
+  "state": "access_blocked",
+  "reason": "403 / переадресация на главную, старые URL article.aspx — 404",
+  "next_strategy": "WebFetch по точным URL lse.co.uk"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "nelson gold takeover",
+  "where": "mining-journal.com",
+  "state": "access_blocked",
+  "reason": "403 для curl и WebFetch",
+  "next_strategy": "Northern Miner архив 2000"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "Dakot, Агыс, Аргыс",
+  "where": "kase.kz/api/news 2006–2015",
+  "state": "no_result",
+  "reason": "0 сообщений; при длинных периодах поиск по «Карат 24», «Тара-Инвест» становится нечётким (тысячи нерелевантных)",
+  "next_strategy": "old.adilet, госзакупки, stat.gov.kz по названию — не выполнено из-за лимита"
+ },
+ {
+  "agent": "P3_6",
+  "pass": 3,
+  "query": "кто перечислил $41 млн в бюджет",
+  "where": "лента KASE 15.11.2001–28.02.2002 (поиск «Народного банка», «Халык», «госпакет»)",
+  "state": "no_result",
+  "reason": "плательщик не назван ни в одном сообщении",
+  "next_strategy": "архив Комитета госимущества"
  }
 ]
