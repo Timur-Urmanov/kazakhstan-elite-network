@@ -655,5 +655,68 @@
   "state": "access_blocked",
   "reason": "общий лимит WebSearch на ход исчерпан (200 вызовов на всех агентов)",
   "next_strategy": "повторить после восстановления лимита"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "постановление от 10.11.1999",
+  "where": "zakon.uchet.kz, перебор номеров",
+  "state": "no_result",
+  "reason": "РАЗРЕШЕНО: найден № 1680 (P990001680_); сайт отдаёт 429 при частых запросах — нужен интервал ≥10 с",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "каталог kase.kz/files/weekly_reports/ru/2002/",
+  "where": "curl",
+  "state": "url_unavailable",
+  "reason": "листинг каталога 404; имена файлов конца декабря 2002 не угаданы",
+  "next_strategy": "варианты имён nbfr1212…/nbfr1226…; годовой обзор за 2002"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "поиск по сайту KASE ?q=",
+  "where": "kase.kz/ru/information/news/?q=",
+  "state": "no_result",
+  "reason": "параметр q игнорируется, выдаётся свежая лента",
+  "next_strategy": "перебор id новостей"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "russian.eurasianet.org/node/57751",
+  "where": "curl и WebFetch",
+  "state": "access_blocked",
+  "reason": "HTTP 403",
+  "next_strategy": "web.archive.org; англ. оригинал на eurasianet.org"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "отчётность ММГ и АТФ за 2001–2002",
+  "where": "kase.kz/files/emitters/MMGZ|ATFB/ (12 расчётных имён файлов)",
+  "state": "no_result",
+  "reason": "все имена 404; листинг каталогов недоступен",
+  "next_strategy": "узнать точные имена через поиск site:kase.kz mmgz; листинговые заключения MMGZ"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "kapital.kz/finance/119610 (воспоминания председателя правления 2000–2002)",
+  "where": "curl",
+  "state": "access_blocked",
+  "reason": "HTTP 403",
+  "next_strategy": "WebFetch/архив"
+ },
+ {
+  "agent": "C2",
+  "pass": 2,
+  "query": "пятая эмиссия Народного банка: решение собрания, отчёт об итогах размещения, цена",
+  "where": "WebSearch (1 запрос), kase.kz новости 92080–92200",
+  "state": "no_result",
+  "reason": "отдельного сообщения KASE о размещении пятой эмиссии в диапазоне не найдено",
+  "next_strategy": "перебор новостей KASE за 01–16.11.2000 (id ≈ 91700–92080); постановление НКЦБ об утверждении отчёта"
  }
 ]
