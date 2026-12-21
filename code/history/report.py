@@ -396,5 +396,10 @@ report5.bind(globals()); FILES.update(report5.FILES5())
 def dormant_report():
     return DM.report(L("dormant_hypotheses"), lk)
 FILES[O/"DORMANT_DEPOSITS.md"] = dormant_report
+import research_state as RSN
+FILES[O/"HYPOTHESIS_REVISION.md"] = lambda: RSN.revision_report(L("hypothesis_revision_matrix"))
+FILES[O/"RESEARCH_QUEUE.md"] = lambda: RSN.queue_report(L("research_queue"), L("research_progress"))
+FILES[O/"UNVERIFIED_LEADS.md"] = lambda: RSN.leads_report(L("unverified_leads"))
+FILES[O/"SOURCE_USE_TABLES.md"] = lambda: RSN.tables_report(L("source_use_tables"))
 if __name__ == "__main__":
     for p, f in FILES.items(): p.write_text(f(), encoding="utf-8"); print(p.name)

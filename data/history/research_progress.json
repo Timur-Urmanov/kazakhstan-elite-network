@@ -1,0 +1,666 @@
+{
+ "passes": [
+  {
+   "pass": 1,
+   "date": "2026-12-21",
+   "step": 70,
+   "tested": "все 80 гипотез реестра и 6 обобщающих моделей (матрица ревизии: 86 записей)",
+   "documents": "первичные документы не читались: сеть сессии была закрыта для всех архивных хостов, общий лимит поиска исчерпан; 150+ источников увидены только как поисковые выдержки",
+   "new_facts": "0 в реестре утверждений; 80 непроверенных указателей в отдельном слое",
+   "status_changes": [
+    "H-1990: «не проверяема» → «открыта» (преждевременное закрытие)",
+    "C1–C7: заглушка «см. купонный слой» заменена фактическими статусами по уже имеющимся данным слоя"
+   ],
+   "new_hypotheses": [
+    "H-ALTYN-ALMA-SURVIVAL",
+    "H-KZIS-2001-PRICE",
+    "H-NPF-BIRLIK",
+    "H-KIPROS-1992",
+    "H-TEMIR-ASTANA-SHELL",
+    "H-CASPIAN-FLOODGATE",
+    "H-PONDS-LATE-ENTRY",
+    "H-KUAT-CASPIAN-RE",
+    "H-ISSUE5-BLOCK-2002",
+    "H-TARA-ALMEX-2001",
+    "H-ISSUE5-STATE-WAIVER",
+    "H-NPF-2009-PREEMPT",
+    "H-FX-RETAIL-SHARE",
+    "H-NELSON-CAII-STAGE",
+    "H-LOVOU-CHAIN",
+    "H-IPF-EXIT",
+    "H-SUGAR-COUPON"
+   ],
+   "conflicts": "31 кандидатов из выдержек — перенос в реестр противоречий только после чтения оригиналов (проход 2)",
+   "unavailable": "все хосты (сетевой запрет сессии); см. журнал поисков",
+   "rechecked": "арифметика и логика статусов — отдельный аудит (направление H)",
+   "next": "проход 2: чтение оригиналов по всем указателям; см. очередь"
+  }
+ ],
+ "rounds": [
+  {
+   "step": 70,
+   "title": "Проход 1: полная ревизия реестра, исправление преждевременных закрытий и регистрация новых гипотез (сеть закрыта, оригиналы не читались)",
+   "sources": [],
+   "claims": 0,
+   "links": 0,
+   "status_changes": [
+    "H-1990"
+   ],
+   "new_hypotheses": [
+    "H-ALTYN-ALMA-SURVIVAL",
+    "H-KZIS-2001-PRICE",
+    "H-NPF-BIRLIK",
+    "H-KIPROS-1992",
+    "H-TEMIR-ASTANA-SHELL",
+    "H-CASPIAN-FLOODGATE",
+    "H-PONDS-LATE-ENTRY",
+    "H-KUAT-CASPIAN-RE",
+    "H-ISSUE5-BLOCK-2002",
+    "H-TARA-ALMEX-2001",
+    "H-ISSUE5-STATE-WAIVER",
+    "H-NPF-2009-PREEMPT",
+    "H-FX-RETAIL-SHARE",
+    "H-NELSON-CAII-STAGE",
+    "H-LOVOU-CHAIN",
+    "H-IPF-EXIT",
+    "H-SUGAR-COUPON"
+   ]
+  }
+ ],
+ "failed_searches": [
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "kase.kz/files/emitters/ATFB/atfbf7_2001.pdf, atfb_list02.pdf; web.archive.org; kz.kursiv.media; adilet.zan.kz; intellinews.com; opraktike.ru",
+   "where": "WebFetch / curl",
+   "state": "access_blocked",
+   "reason": "хосты вне разрешённого сетевого списка сеанса (ENOTFOUND / proxy 403); WebFetch не работал ни для одного хоста",
+   "next_strategy": "разрешить kase.kz, old.kase.kz, web.archive.org, adilet.zan.kz в настройках среды и прочитать перечисленные PDF"
+  },
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "концерн «Алтын-Алма» 1992 учредители торговля; «Алтын-Алма» постановление Кабинета Министров 1993–1995; «Алтын-Алма» сахар/зерно/металл/бартер/экспорт",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "в индексе только биографии; выдача засорена «Алтыналмас» и дистрибьютором «Алтын Алма»",
+   "next_strategy": "поиск в базе adilet по точной фразе; подшивки прессы 1992–1996; поиск по фамилиям сотрудников (Мырзахметов, Кузембаев, Боранбаев) + «Алтын-Алма»"
+  },
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "«Алтын-Алма»/«Алмэкс» среди учредителей Алматинского торгово-финансового банка 1995",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "учредители поимённо в открытом индексе не названы",
+   "next_strategy": "atfbf7_2001.pdf; лицензионное дело НБРК"
+  },
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "Холдинговая группа АЛМЭКС БИН / дата первичной регистрации",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "агрегаторы не выдали карточку",
+   "next_strategy": "stat.gov.kz по наименованию; kompra.kz"
+  },
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "«921240000165»",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "точный поиск пуст; карточки найдены по названию",
+   "next_strategy": "egov-справка"
+  },
+  {
+   "agent": "A",
+   "pass": 1,
+   "query": "kzisf5_2003 «Бирлiк»; Казахинстрах 2001 тендер цена; Кузембаев/Мырзахметов «Алтын-Алма»",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит поисковых запросов (200 на все агенты)",
+   "next_strategy": "повторить после пополнения лимита"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "любые WebFetch/curl (kase.kz, old.kase.kz, nomad.su, arirang.ru, sedaily.com, mk.co.kr, dart.fss.or.kr, kiep.go.kr, web.archive.org, ide.go.jp, dl.kotra.or.kr, kaznu.kz, wiki-зеркала)",
+   "where": "сеть сеанса",
+   "state": "access_blocked",
+   "reason": "сетевой allowlist сеанса не пропускает эти хосты (ENOTFOUND / proxy 403); web.archive.org запрещён для WebFetch",
+   "next_strategy": "разрешить хосты в настройках среды и прочитать оригиналы по списку decisive_documents; до этого все новые источники — только сниппеты"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "WebSearch после 21-го запроса",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит 200 поисков на ход (делится между агентами)",
+   "next_strategy": "повторить в следующем ходе запросы из next_tasks"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "\"Достар-Капитал\" Темирбанк акционер 2000; \"Достар-Капитал\" ЗАО/ОАО/ТОО 1999–2001",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "название встречается только в уже учтённом обзоре KASE; найдено лишь ТОО 2017 года",
+   "next_strategy": "стат. регистр ликвидированных юрлиц; листинговое дело TEBN; nomad.su 2002"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "한화에너지 카자흐스탄 도스타 합작 주유소 1995 (자본금, 지분); 철수/매각/청산 1997–1999",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "найдена одна статья Seoul Economic Daily; данных о вкладе местной стороны и о выходе нет",
+   "next_strategy": "DART 사업보고서 Hanwha Energy 1996–1998; Naver News Library (매일경제/한국경제 1995.04); BigKinds"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "채유리 도스타르 한화 합작 주유소 1992",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "корейская пресса индексирует только публикации 2020-х (Caspian Group, 고려인협회)",
+   "next_strategy": "варианты транскрипции 최유리/차이 유리/유리 채; Naver News Library 1990–1996 «고려인 복싱 코치»"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "ТОО Меркурий Алматы Цхай 1990-е торговля; БИН 991140003420",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только агрегаторы одноимённых фирм",
+   "next_strategy": "найти БИН эмитента MERK в проспекте MERK06PRO и запросить историческую справку"
+  },
+  {
+   "agent": "B1",
+   "pass": 1,
+   "query": "Юрий Цхай 1991 кооператив внешнеторговая фирма бокс",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "биосправки повторяют «1992 — возглавил Достар»; ранних (1988–1991) кооперативов не найдено",
+   "next_strategy": "«Корё ильбо»/«Ленин кичи» 1990–1993; G. Kim 2009 (GKIM09); книга library-koresaram.com «Цхай Юрий Андреевич — лидер, политик, спортсмен»"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "kz.kursiv.media/2020-11-30/kto-vladeet-zelenym-bazarom; zakon.kz 6507239; nur.kz 1877185",
+   "where": "WebFetch",
+   "state": "access_blocked",
+   "reason": "хосты вне разрешённой сети сеанса (ENOTFOUND); после трёх отказов загрузки прекращены",
+   "next_strategy": "разрешить хосты прессы и архива в настройках сети и перечитать оригиналы всех B2_* источников"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "приватизация Центрального (Зелёного) рынка Алматы 1990-е: покупатель, цена, АО, горкомимущество (4 формулировки)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "открытая пресса не содержит сведений; попадаются другие рынки (Barys IV, Никольский, Султан-Корган)",
+   "next_strategy": "Госархив Алматы: решения главы горадминистрации 1993–1997; подшивки «Вечерний Алматы», «Панорама» 1996–2000"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "adilet: решения акима Алматы 1996–1998 о Центральном рынке",
+   "where": "WebSearch (adilet.zan.kz)",
+   "state": "no_result",
+   "reason": "ненормативные акты акимата 1990-х в Әділет не публикуются",
+   "next_strategy": "архивный запрос"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "Первомайские пруды: рыбхоз/совхоз, первый приватизатор, суд",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только популярные статьи и карточки ТОО",
+   "next_strategy": "запрос в Госкорпорацию по кадастровым номерам; сюжет КТК 30.09.2020"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "КДЗ: цена аукциона 19.03.2003, конкурсный управляющий (2 формулировки)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "цена не публиковалась в индексируемых источниках",
+   "next_strategy": "подшивка «Костанайских новостей» за март 2003; архив БРК (ТЭО проекта)"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "Глобал Фарм: первоначальные инвестиции и учредители 2000 (kapital.kz «Лекарство для отрасли»)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "поиск вернул нерелевантные страницы",
+   "next_strategy": "DART: отчёты Hanseo Pharm 2001–2004 о зарубежной дочерней компании"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "ранняя торговля Достара 1991–1997: товары, контрагенты",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только биографические обобщения",
+   "next_strategy": "полный текст интервью arirang 2003; корейская пресса (한화 카자흐스탄 도스타르)"
+  },
+  {
+   "agent": "B2",
+   "pass": 1,
+   "query": "Достар Сауда / Д-Маркет суд 2011; цена покупки КДЗ (повтор)",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпана общая квота WebSearch на ход (200 вызовов)",
+   "next_strategy": "повторить после восстановления квоты"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "любая загрузка страниц (adilet.zan.kz, zakon.uchet.kz, kase.kz, caravan.kz, exclusive.kz, eurasianet)",
+   "where": "WebFetch / curl через прокси",
+   "state": "access_blocked",
+   "reason": "сетевые настройки сессии не разрешают эти хосты (ENOTFOUND; прокси 403 connect_rejected для kase.kz); все новые источники прочитаны только как сниппеты поиска",
+   "next_strategy": "разрешить хосты kase.kz, old.kase.kz, adilet.zan.kz, zakon.uchet.kz, caravan.kz, exclusive.kz, russian.eurasianet.org, panoramakz.com, web.archive.org в настройках сети и перечитать источники из списка sources"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "текст постановления от 10.11.1999 «О приватизации части государственного пакета акций… Народный Сберегательный Банк»",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "в выдаче только пересказ KASE; номер постановления не найден",
+   "next_strategy": "перебор adilet P9900016xx–P9900017xx за 10.11.1999; continent-online по дате"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "ТОО «Дельта» 1998 тендер 10% Народного банка цена победитель",
+   "where": "WebSearch (extended)",
+   "state": "no_result",
+   "reason": "итоги тендера 1998 в открытых источниках не индексируются",
+   "next_strategy": "KASE news id ≈ 110000–113000 (08–11.1998); Панорама 1998 № 30–45; постановления 1998 о результатах"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "«Азия-Инвест» корпорация учредители директор Комирбанк консорциум",
+   "where": "WebSearch (extended)",
+   "state": "no_result",
+   "reason": "только одноимённые российские/узбекские компании",
+   "next_strategy": "БИН 991040000422 в kompra/adata/statsnet; проспекты Комирбанка на KASE (files/emitters/KOMB?)"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "Дакот / Карат-24 / Агыс / Tara-Invest учредители",
+   "where": "WebSearch (extended)",
+   "state": "no_result",
+   "reason": "нерелевантная выдача (РФ)",
+   "next_strategy": "поиск по латинским написаниям и БИН через агрегаторы; KASE news 134480 полный текст"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "Казкоммерцбанк кредиты под залог акций Народного банка 32% продлены/погашены 2001–2002",
+   "where": "WebSearch (extended, рус. и англ.)",
+   "state": "no_result",
+   "reason": "кроме уже учтённых KASE 129842/133746 ничего; отчётность ККБ в выдаче без нужных примечаний",
+   "next_strategy": "прочитать kkgbf6_2001/2002 (аудит), kkgb_memo_350.pdf, проспекты Kazkommerts International 2001–2003: разделы Related parties, Collateral, Top borrowers"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "условия оплаты/гарантийный взнос/договор купли-продажи аукциона 20.11.2001",
+   "where": "WebSearch (extended)",
+   "state": "no_result",
+   "reason": "не опубликовано в индексируемых источниках",
+   "next_strategy": "полные тексты пост. № 464/1315; информационное сообщение Комитета госимущества в «Казахстанской правде» 10–11.2001"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "Eurasianet «Решающий выбор Казахстана»; англоязычная пресса об аукционе (RFE/RL, Jamestown)",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит поисковых запросов на ход (200 на всех агентов)",
+   "next_strategy": "повторить после восстановления лимита"
+  },
+  {
+   "agent": "C",
+   "pass": 1,
+   "query": "задачи (5) World Bank/IMF/EBRD/IFC о приватизации Халыка и (4) проспекты еврооблигаций ККБ; H-KORINTH-2000 (SEDAR, WSJ)",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "не выполнены: лимит поиска исчерпан после ~20 запросов",
+   "next_strategy": "IMF Country Report 1999–2002 (Kazakhstan: Selected Issues; FSAP 2000/2004), World Bank Financial Sector Adjustment Loan docs, EBRD Strategy 2000/2002; SEDAR Nelson Gold 2000"
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "WebFetch любых первичных URL (kase.kz, imf.org, elibrary.imf.org, documents1.worldbank.org, prg.kz, web.archive.org)",
+   "where": "WebFetch",
+   "state": "access_blocked",
+   "reason": "Хосты не входят в разрешённые домены сети сессии (ENOTFOUND); web.archive.org отклонён инструментом. Ни один оригинал в этом прогоне не прочитан — все новые источники read_as=snippet.",
+   "next_strategy": "Разрешить в настройках среды: kase.kz, old.kase.kz, www.imf.org, www.elibrary.imf.org, documents1.worldbank.org, nationalbank.kz, adilet.zan.kz, zakon.uchet.kz, continent-online.com, halykbank.com, find-and-update.company-information.service.gov.uk; затем повторить список decisive_documents."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "WebSearch после ~22 запросов",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "Исчерпан общий лимит 200 поисковых вызовов на всех агентов хода.",
+   "next_strategy": "Повторить 3 невыполненных запроса: цена размещения префов 2002; аудит 1999 (KASE 124992); сделки НПФ с HSBKp1 в 05–06.2009."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "суммы возмещения НБК банкам по конвертации депозитов 1999 (ККБ, БТА, система)",
+   "where": "WebSearch (ru/en, 4 формулировки)",
+   "state": "no_result",
+   "reason": "Открытые сниппеты содержат только правила и пресс-релизы без сумм.",
+   "next_strategy": "Годовой отчёт НБК 1999; МСФО-отчётность ККБ/БТА 1999; проспект еврооблигаций ККБ 2000; IMF SM/CR 2000 Selected Issues (март 2000)."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "отчёт об исполнении республиканского бюджета 1997/1998: компенсация вкладов Народному сбербанку 3,3 млрд ₸",
+   "where": "WebSearch (3 формулировки)",
+   "state": "no_result",
+   "reason": "Найдены только закон о бюджете и постановление №1737 (назначение).",
+   "next_strategy": "adilet: постановления Парламента 1998 ‘Об утверждении отчёта об исполнении республиканского бюджета за 1997 год’; закон от 27.11.1997 об изменениях в бюджет 1997 (проверить, секвестрирована ли строка); Казправда 1998."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "IMF 1999–2000 о Halyk Savings Bank (рекапитализация, ГЦБ, приватизация)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "Только каталог и PIN 99/73; LOI 22.11.1999 найден по URL, но не прочитан.",
+   "next_strategy": "Прочитать https://www.imf.org/external/NP/LOI/1999/112299.HTM и Selected Issues 03.2000 после разрешения хоста."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "подписчики привилегированных акций HSBK 2009 по преимущественному праву; покупки НПФ",
+   "where": "WebSearch (3 формулировки)",
+   "state": "no_result",
+   "reason": "Сниппеты подтверждают только сделку Самрук-Казына и срок преимущественного права.",
+   "next_strategy": "Отчётность 2009 прим. Share capital; отчёт об итогах размещения; NBPF отчётность 2009."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "ст. 34 Указа №2235 — освобождение дохода по ГЦБ",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "Найдены карточки документа без текста нормы.",
+   "next_strategy": "Прочитать continent-online doc_id=1003504 (ред. 16.07.1999)."
+  },
+  {
+   "agent": "D",
+   "pass": 1,
+   "query": "Halyk — кредитование Пенсионного фонда, комиссии за выплату пенсий 1996–1999",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "Нет открытых сниппетов с цифрами.",
+   "next_strategy": "WB SP 0104; IMF 98/84 с. 81 (уже в реестре); отчётность 1997–1999."
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "WebFetch/curl любых первичных URL (kase.kz, sec.gov, lse.co.uk, web.archive.org, mining-journal.com, northernminer.com, archives.mees.com, petroleumnews.com)",
+   "where": "все",
+   "state": "access_blocked",
+   "reason": "сетевая политика сеанса: connect_rejected 403 / ENOTFOUND",
+   "next_strategy": "разрешить хосты в настройках среды либо выполнить загрузку вне сеанса; список URL — в sources"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "«Nelson Gold» Korinth «Central Asian Industrial Holdings» subscription 2000; «Korinth Trade» Halyk shareholder",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "Korinth в индексируемых текстах не встречается (кроме уже учтённого WSJ)",
+   "next_strategy": "SEDAR+ material change reports Nelson Gold 03–10.2000; Factiva/ProQuest (Dow Jones Newswires 11.10.2000)"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "Nelson Resources 2002 annual report «advances from shareholders»; AIM admission document 2004 principal shareholders",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "выдача забита одноимённой австралийской Nelson Resources (ASX: NES)",
+   "next_strategy": "SEDAR+ напрямую; investegate.co.uk архив NLG 2004; добавлять «Bermuda» «Alibekmola»"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "ТОО «Дельта» нефтепродукты 1998 Казахойл; «Корпорация Азия-Инвест» нефтепродукты 1999–2001; Дельта Гаппаров АНПЗ/ШНОС давальческая нефть; adilet постановления с ТОО «Дельта»; «TransOil Investments» Гаппаров",
+   "where": "WebSearch (5 запросов, рус./англ.)",
+   "state": "no_result",
+   "reason": "нет индексируемых упоминаний торговой деятельности; много омонимов («Дельта», «Азия-Инвест» РФ)",
+   "next_strategy": "проспекты HSBK 2000–2002 (сведения об акционерах ≥5% с их финпоказателями); Панорама/Деловая неделя 1998–1999 по тендеру 10%; запрос в НАО ГК по БИН 991040000422 и по Дельте"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "sec.gov Halyk loan Hurricane/PetroKazakhstan/Chaparral/Caspian Services/Transmeridian",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "поиск возвращает только фондовые N-Q с евробондами Халыка",
+   "next_strategy": "EDGAR full-text (с 2001) по «Halyk» в 10-K Chaparral 2002–2005, Transmeridian 2003–2007, Caspian Services 2005–2010, BMB Munai; 40-F PetroKazakhstan 2001–2004"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "Мангистаумунайгаз 2001: инвестиции в акции Народного банка, 9 мес. 2001; состав консорциума и источник оплаты",
+   "where": "WebSearch (рус./англ.)",
+   "state": "no_result",
+   "reason": "состав консорциума и доли в сети не раскрыты",
+   "next_strategy": "kase.kz/files/emitters/MMGZ (годовая отчётность 2001, прим. об инвестициях и их выбытии); KASE news 11–12.2001 по MMGZ; Панорама №31/2002 полностью"
+  },
+  {
+   "agent": "E",
+   "pass": 1,
+   "query": "Kazakhoil bonds 2000 consultant; Halyk 1998 tender Delta Reuters",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит WebSearch (200 на всех агентов)",
+   "next_strategy": "повторить после восстановления лимита"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "EU GUARDLINE LLP officers / Sparti appointments",
+   "where": "find-and-update.company-information.service.gov.uk",
+   "state": "access_blocked",
+   "reason": "Хост вне разрешённых сетевых доменов сессии (WebFetch: ENOTFOUND; прокси: HTTP 403)",
+   "next_strategy": "Разрешить хост либо использовать API Companies House; запросить LLP288a/b и отчёты LLP"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Sparti Investments B.V.; Cormoto B.V.; Lovou B.V.",
+   "where": "opencorporates.com, drimble.nl, kvk.nl",
+   "state": "access_blocked",
+   "reason": "Хост вне разрешённых сетевых доменов сессии (WebFetch: ENOTFOUND; прокси: HTTP 403)",
+   "next_strategy": "Разрешить хосты; купить KvK uittreksel + historie по 34150886 и 33173162"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Проспект GDR 2006 (IPO-2006.pdf), проспекты kase.kz",
+   "where": "halykbank.com, kase.kz",
+   "state": "access_blocked",
+   "reason": "Хост вне разрешённых сетевых доменов сессии (WebFetch: ENOTFOUND; прокси: HTTP 403)",
+   "next_strategy": "Уже извлечено ранее (HAL06/HALIPO06/HSBK04C/HAL04E); дословные цитаты раздела Principal Shareholders снять при открытом доступе"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "web.archive.org (любые)",
+   "where": "web.archive.org",
+   "state": "access_blocked",
+   "reason": "WebFetch не может обращаться к хосту",
+   "next_strategy": "—"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "memorialc.public.lu, zefix.ch, offshoreleaks.icij.org, icsid.worldbank.org, bailii.org, sec.gov, italaw.com",
+   "where": "—",
+   "state": "access_blocked",
+   "reason": "Хост вне разрешённых сетевых доменов сессии (WebFetch: ENOTFOUND; прокси: HTTP 403)",
+   "next_strategy": "Разрешить хосты"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "\"Sparti Investments B.V.\" KvK / \"34150886\"",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "в индексе только одноимённые чужие компании (Sparta и т.п.)",
+   "next_strategy": "прямой запрос KvK"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "\"Cormoto B.V.\" Amsterdam (4 формулировки, рус./англ./нидерл.)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "имя встречается только в exclusive.kz и сводке KASE; в агрегаторах KvK отсутствует",
+   "next_strategy": "проверить написание по оригиналу сводки KASE 27.09.2000 и проспектам АТФ; KvK-поиск с исключёнными; варианты Cormato/Kormoto/Cormoto Holding"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "\"Reson Holding AG\" Verwaltungsrat/Liquidator",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "нет в индексе",
+   "next_strategy": "e-periodica SHAB полнотекст (EPRESON) — выписать имена органов 1997–2006 и проверить их другие мандаты"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Dianetline / Дианетлайн Казтелепорт СП",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "название не встречается",
+   "next_strategy": "установить точное название СП по KTPHIST; газеты 1994–1995"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Kulibayev / Utemuratov Companies House officer 1995–2005",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только PSC-запись 2016 (Kaz Cam Centre); поисковик не индексирует поиск по лицам",
+   "next_strategy": "прямой officer search в Companies House с датой рождения (09.1966; 11.1957)"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Altyn-Alma / Almex в судебных решениях (EWHC, Jersey, rechtspraak)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только биографические пересказы",
+   "next_strategy": "BAILII/Jersey Law/rechtspraak.nl прямой поиск «Almex», «Kulibayev», «Halyk»"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "ICIJ Offshore Leaks: Almex",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "узел не найден в выдаче",
+   "next_strategy": "прямой поиск в базе"
+  },
+  {
+   "agent": "F",
+   "pass": 1,
+   "query": "Kaspy Stroi Service Aktau Ltd; Meridian/Trinitron (Белиз), Jonquil Group",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит WebSearch (200 вызовов на всех агентов)",
+   "next_strategy": "повторить после восстановления лимита"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "WebFetch любых URL (countrystudies.us, kase.kz, adilet.zan.kz, documents1.worldbank.org, web.archive.org); curl через прокси",
+   "where": "сеть сессии",
+   "state": "access_blocked",
+   "reason": "хосты вне разрешённого списка сети сессии (ENOTFOUND / прокси 403); web.archive.org не разрешён инструментом. Все источники направления G прочитаны только как сниппеты поиска",
+   "next_strategy": "разрешить хосты в настройках среды либо повторить загрузку в сессии с открытой сетью; первоочерёдно: countrystudies.us/kazakstan/30.htm, WB24186, kase.kz/files/emitters/KANT/, nv.kz/2008/04/16/6809/, centrasia.org/newsA.php?st=1088368260"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "4 запроса: «Бутя-капитал стрижет купоны» (детали); скупка купонов 1994–1995; авизо в мемуарах руководителей Нацбанка/Генпрокуратуры РК; итоги Агентства по реорганизации предприятий",
+   "where": "WebSearch",
+   "state": "access_blocked",
+   "reason": "исчерпан общий лимит поиска (200 запросов на всех агентов); запросы не выполнены — это НЕ отрицательный результат",
+   "next_strategy": "повторить дословно после восстановления лимита"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "АИФРИ «Южный» / «Алматы»: регистрация, Алмэкс (3 формулировки)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "единственное упоминание — меморандум Народного банка 2009 (уже в проекте); выдачу забивает парк «Южный»",
+   "next_strategy": "поиск по БИН в kgd.gov.kz / adata.kz / stat.gov.kz; фамилия руководителя (Сагдиева Р. М.) + адрес Розыбакиева, 97"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "перечень 169/170 ИПФ, итоги купонных аукционов, фонды банков (Центркредит, Туранбанк, Алембанк, Народный банк, Астана-холдинг)",
+   "where": "WebSearch (ru, en)",
+   "state": "no_result",
+   "reason": "в выдаче только нормативные акты 1993–1995 и ответы госорганов гражданам; реестр в сети не опубликован",
+   "next_strategy": "ответы Комгосимущества гражданам (online.zakon.kz, автор А. Алехова) содержат номера фондов и правопреемников — собрать их серией запросов «инвестиционного фонда № NNN правопреемник»; архив ГКИ"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "приватизация Джамбульского/Алматинского/Бурундайского/Меркенского сахарных заводов 1994–1996; постановления правительства о сахарных заводах",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "актов и сообщений 1990-х в выдаче нет; только пресса 2007–2020",
+   "next_strategy": "документы эмитентов KASE (KANT; проверить тикеры «Алматы Канты», «Коксу-Шекер»); «Панорама»/«Деловая неделя» 1995–1997"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "вторичный рынок купонов / скупка (en)",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "исследования упоминают только неторгуемость; количественных данных об обороте нет",
+   "next_strategy": "Kaser 1997 (RIIA), с. 33; HIID/USAID отчёты по программе; пресса 1994–1995"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "авизо с участием Казахстана в «Коммерсанте» 1992–1993",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "найденные статьи — о российских эпизодах; новых казахстанских эпизодов нет",
+   "next_strategy": "казахстанская пресса 1993–1994; отчёты Генпрокуратуры РК"
+  },
+  {
+   "agent": "G",
+   "pass": 1,
+   "query": "перечень исходов по предприятиям Реабилитационного банка / ARA",
+   "where": "WebSearch (ru, en)",
+   "state": "no_result",
+   "reason": "найдены только агрегаты (14 предприятий на 01.01.1998; 21 по пост. № 656) и ICR 24186 без чисел в сниппете",
+   "next_strategy": "прочитать WB24186 и приложения WB18013T; поиск постановлений 1996–1999 по каждому из 21 предприятия перечня P656"
+  }
+ ]
+}

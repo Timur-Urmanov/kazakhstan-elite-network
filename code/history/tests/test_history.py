@@ -750,3 +750,29 @@ def test_step69_temir_nominee():
     assert "H-TEMIR-DOSTAR-NOMINEE" in {h["id"] for h in o["hypotheses"]}
     assert len(r.sources)==8 and len(r.links)==7
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+def test_step70_revision_matrix_queue_and_leads():
+    import research_state as RSN
+    reg=L("hypothesis_register"); M=L("hypothesis_revision_matrix"); models=L("accumulation_hypotheses")["hypotheses"]
+    # каждая гипотеза реестра и каждая модель — ровно одна карточка ревизии
+    assert [x["id"] for x in M]==[h["id"] for h in reg]+[h["id"] for h in models] and len({x["id"] for x in M})==len(M)>=86
+    for x in M:
+        assert x["confirm_if"] and x["refute_if"] and x["alternatives"] and x["decisive_documents"] and x["recommended_status"].startswith(("оставить","изменить")), x["id"]
+        assert x["premature_closure"].startswith(("нет","да")), x["id"]
+    st={h["id"]:h["status"] for h in reg}
+    # отсутствие документов не закрывает гипотезу; заглушек статуса не осталось
+    assert st["H-1990"].startswith("открыта") and not any(s=="см. купонный слой" or "не проверяема" in s for s in st.values())
+    new={x["id"] for x in M if x["new_in_run"]}; assert {"H-ISSUE5-BLOCK-2002","H-NPF-2009-PREEMPT","H-TEMIR-ASTANA-SHELL","H-ALTYN-ALMA-SURVIVAL"}<=new<=set(st)
+    for x in M:
+        if x["new_in_run"]:
+            e=x["extended"]; assert all(e.get(k) for k in ("observation","period","actors","confirm","refute","limits")) and 1<=e["priority"]<=5, x["id"]
+    # указатели не попадают в реестр утверждений и не подменяют источники
+    U=L("unverified_leads"); S={s["id"] for s in L("source_dependency")["sources"]}
+    assert U and all(u["limits"] and u["source"]["url"].startswith("http") for u in U)
+    SD={s["id"]:s for s in L("source_dependency")["sources"]}
+    # ключ указателя либо новый, либо тот же уже учтённый документ (тот же адрес); прочитанным оригиналом указатель не становится
+    for u in U:
+        k=u["source"]["key"]
+        if u["verification"]=="оригинал не прочитан" and k in SD: assert SD[k]["url"]==u["source"]["url"], u["id"]
+    Q=L("research_queue"); assert any(t["status"]=="открыта" for t in Q) and len({t["id"] for t in Q})==len(Q)
+    P=L("research_progress"); assert P["passes"][0]["pass"]==1 and {s["state"] for s in P["failed_searches"]}<={"url_unavailable","no_result","document_absent","access_blocked"}
+    for t in L("source_use_tables"): assert all(r["edge_status"] in RSN.EDGE_STATUS for r in t["rows"])
