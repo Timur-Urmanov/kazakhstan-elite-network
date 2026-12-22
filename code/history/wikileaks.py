@@ -6,7 +6,7 @@
 """
 import research_state as RSN
 
-CLASSES = {"D1": "слова участника события", "D2": "названный осведомлённый источник", "D3": "оценка автора депеши", "D4": "пересказ открытых источников", "D5": "слух или источник не установлен"}
+CLASSES = {"D1": "слова участника события", "D2": "названный осведомлённый источник", "D3": "оценка автора депеши", "D4": "пересказ открытых источников", "D5": "слух или источник не установлен", "DOC": "документ, а не депеша"}
 RELATIONS = ("подтверждает", "ослабляет", "противоречит", "новое", "указатель")
 
 
@@ -21,7 +21,13 @@ def data(claims, register):
         assert not e["event_date"] or e["event_date"][:4] <= docs[e["source"]]["date"][:4], e
     note = {}
     for c in claims: note.setdefault(c["source"], []).append(c)
+    known = {c["id"]: c["source"] for c in claims}
+    known = {c["id"]: c["source"] for c in claims}
+    known = {c["id"]: c["source"] for c in claims}
     for e in d["evidence"]:  # каждое свидетельство есть в общем реестре утверждений
+        if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
+        if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
+        if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
         hit = [c["id"] for c in note.get(e["source"], []) if e["statement"][:60] in (c["note"] or "")]
         assert hit, (e["source"], e["statement"][:80]); e["claim"] = hit[0]
     for e in d["edges"] + d["actors"]: assert e["source"] in docs, e

@@ -835,13 +835,13 @@
 
 **Статус:** Документированы пересечения в КТО/КМГ и встречные кадровые переходы 05.01.2004; личное покровительство не доказано; шаг 83: самое раннее документированное пересечение — КазТрансОйл, 03.05.2000; для 1983–1999 годов общего места работы или фирмы не найдено; М. Абдрахманов до КазТрансОйла работал в МВД, Минсвязи, «Казсвязьтехнике» и Arna-Sprint; источники упоминают также его кооператив (после 1988) и период в «Казахтелекоме» без дат; отсутствие упоминаний знакомства не исключает.
 
-**Подтвердит:** Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами. Шаг 83: отчётность и меморандумы KazTransCom, биографии, постановление № 591.
+**Подтвердит:** Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами. Шаг 83: отчётность и меморандумы KazTransCom, биографии, постановление № 591. Шаг 86: Т. Кулибаев сказал послу, что сам привёл С. Буркитбаева в КазМунайГаз (D1, 2008). Это другая связь, не с М. Абдрахмановым.
 
 **Опровергнет или ограничит:** Назначения по компетенции и опыту без вмешательства сети.
 
 Не утверждается, что Кулибаев назначил Артыгалина; не объединять Анвара и Мурата Абдрахмановых.
 
-Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf); [Forbes Kazakhstan](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490).
+Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf); [Forbes Kazakhstan](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1121_a.html).
 
 ### H-KTC-PRIV
 Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.
@@ -861,13 +861,13 @@
 
 **Статус:** SPA, корпоративные права и финансирование Lovou документированы; связь Visor с Кулибаевым оспаривается. Выход Telia 2018 с убытком; цена не раскрыта..
 
-**Подтвердит:** Документы реестров Нидерландов и ОАЭ, обеспечительный пакет, договора расчётов и урегулирования, сопоставление всех утверждений.
+**Подтвердит:** Документы реестров Нидерландов и ОАЭ, обеспечительный пакет, договора расчётов и урегулирования, сопоставление всех утверждений. Шаг 86: КазМунайГаз продал KazTransCom в 2002–2006 годах, покупатель не назван (D4).
 
 **Опровергнет или ограничит:** Независимые контролирующие лица и рыночное финансирование; отсутствие связи с Кулибаевым.
 
 Не выводить ребро владения Кулибаев–Visor; не приписывать лицам нарушение без доказательств.
 
-Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/).
+Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1210_a.html).
 
 ### H-KTC-CONTRACT
 Проверить, сохраняли ли закупки бывшего государственного собственника экономическую стоимость KazTransCom после приватизации.

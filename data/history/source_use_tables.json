@@ -6389,5 +6389,356 @@
    }
   ],
   "step": 85
+ },
+ {
+  "title": "Заём Handoxx — MERIX: подтверждённая часть (направление координатора)",
+  "note": "Относится к 2007 году; пакет акций у MERIX — уже на 01.01.2007.",
+  "rows": [
+   {
+    "date": "2007",
+    "source_of_funds": "фонд Handoxx (по словам стороны А. Тику, деньги Oilex NV и EII)",
+    "holder": "фонд Handoxx",
+    "operation": "заём, позже под 6,5% годовых",
+    "recipient": "MERIX International Ventures Ltd",
+    "asset": "",
+    "amount": "283 000 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "PE_TIKU_REPLY VITOLPE18"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Заявленное (D5) движение денег после продажи Nelson, 2005–2006: по заявлению М. Аблязова, не установлено (направление P17_A)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2006-05-09",
+    "source_of_funds": "продажа 20% Nelson",
+    "holder": "Handoxx Investments Ltd. (в переводе — возможно, ошибка вместо EII)",
+    "operation": "поступление",
+    "recipient": "Handoxx Investments Ltd.",
+    "asset": "деньги",
+    "amount": 375985896,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006-05-05",
+    "source_of_funds": "продажа 8,5% Nelson",
+    "holder": "Center Finance Corp.",
+    "operation": "перевод",
+    "recipient": "Handoxx Investments Ltd.",
+    "asset": "деньги",
+    "amount": 116212624,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006-05-10",
+    "source_of_funds": "Center Finance; Darley Investments Services",
+    "holder": "Oilex N.V.",
+    "operation": "перевод",
+    "recipient": "Handoxx Investments Ltd.",
+    "asset": "деньги",
+    "amount": 90305246,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006-08-07",
+    "source_of_funds": "Center Finance; Darley Investments Services",
+    "holder": "Oilex N.V.",
+    "operation": "перевод",
+    "recipient": "Handoxx Investments Ltd.",
+    "asset": "деньги",
+    "amount": 17190000,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006",
+    "source_of_funds": "Handoxx Investments Ltd.",
+    "holder": "Handoxx Investments Ltd.",
+    "operation": "заём (по описи приложений)",
+    "recipient": "MERIX International Ventures Ltd.",
+    "asset": "деньги",
+    "amount": 300000000,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006",
+    "source_of_funds": "та же группа средств",
+    "holder": "АО «Halyk Finance» (посредник)",
+    "operation": "покупка на подставных лиц (по утверждению)",
+    "recipient": "не названы",
+    "asset": "акции Народного банка",
+    "amount": 110000000,
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "GIF5529087"
+   },
+   {
+    "date": "2006-10/2007-01",
+    "source_of_funds": "неизвестно; заём Handoxx — предположение",
+    "holder": "Я. А. Цхай",
+    "operation": "переход пакета",
+    "recipient": "MERIX International Ventures Ltd.",
+    "asset": "68 860 770 простых акций HSBK",
+    "amount": null,
+    "currency": null,
+    "edge_status": "сценарий",
+    "source": "WL07AS293"
+   },
+   {
+    "date": "1998/2004",
+    "source_of_funds": "в прочитанных депешах и письмах не названы",
+    "holder": "",
+    "operation": "девять покупок акций",
+    "recipient": "",
+    "asset": "акции Народного банка",
+    "amount": null,
+    "currency": null,
+    "edge_status": "неизвестно",
+    "source": "WL2637"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Нефтяной контур: события до 20.11.2001 (направление P17_B)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1990-е, конец",
+    "source_of_funds": "неизвестно",
+    "holder": "У. Рэмзи; группы двух банков",
+    "operation": "переговоры о проекте Nelson",
+    "recipient": "",
+    "asset": "Nelson",
+    "amount": "",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "GIF5520859"
+   },
+   {
+    "date": "2001-11-05",
+    "source_of_funds": "неизвестно",
+    "holder": "ТЭК-Алматы; ТЭК-Астана; ТЭК-Батыс",
+    "operation": "покупка топливных баз",
+    "recipient": "КТЖ",
+    "asset": "топливные базы",
+    "amount": "230 000 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "ORDATEK23B"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Нефтяной контур: 21.11.2001 — 06.2004 (направление P17_B)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2003",
+    "source_of_funds": "CNPC",
+    "holder": "CNPC",
+    "operation": "покупка 25,12%",
+    "recipient": "государство",
+    "asset": "Актобемунайгаз",
+    "amount": "150 000 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "WL06"
+   },
+   {
+    "date": "2002/2006",
+    "source_of_funds": "неизвестно",
+    "holder": "покупатели не названы",
+    "operation": "покупка непрофильных активов",
+    "recipient": "КазМунайГаз",
+    "asset": "KazTransCom; КазСтройСервис; KarakudukMunay; KazakhstanCaspiShelf",
+    "amount": "",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "WL08AS1210"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Поздние поступления: для ранних покупок не использовать (направление P17_B)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2007-06",
+    "source_of_funds": "неизвестно",
+    "holder": "Т. Кулибаев",
+    "operation": "приобретение 50% (позиция юристов)",
+    "recipient": "продавец не назван",
+    "asset": "КазСтройСервис",
+    "amount": "",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "ICIJ24VIS"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Телеком: движение денег и счетов, названное в депешах (направление P17_CF)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1996",
+    "source_of_funds": "ОАО «Казахтелеком»",
+    "holder": "Казпочтабанк",
+    "operation": "перевод всех счетов",
+    "recipient": "Казкоммерцбанк",
+    "asset": "остатки на счетах",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "WL08AS1309"
+   },
+   {
+    "date": "1997–1998",
+    "source_of_funds": "займы (кредитор не назван), погашение за счёт тарифов",
+    "holder": "ОАО «Казахтелеком»",
+    "operation": "закупка оборудования",
+    "recipient": "Daewoo",
+    "asset": "оборудование связи",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "WL08AS1309"
+   },
+   {
+    "date": "2004-09-03",
+    "source_of_funds": "VimpelCom",
+    "holder": "владелец Limnotex Developments (не назван)",
+    "operation": "покупка KaR-Tel",
+    "recipient": "неизвестно",
+    "asset": "100% KaR-Tel",
+    "amount": "350 000 000",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "WL09AS1432"
+   },
+   {
+    "date": "2006-04",
+    "source_of_funds": "ОАО «Казахтелеком»",
+    "holder": "Wireless Technology Corporation и другие продавцы",
+    "operation": "покупка долей",
+    "recipient": "продавцы (названа одна)",
+    "asset": "100% MTS, 50% «Алтела», 54% «Нурсата»",
+    "amount": "220 000 000",
+    "currency": "USD",
+    "edge_status": "сценарий",
+    "source": "WL06A1444"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Легализация 2001 года и аукцион Народного банка (направление P17_D)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-06/2001-07",
+    "source_of_funds": "собственные деньги граждан",
+    "holder": "2 928 граждан",
+    "operation": "зачисление на спецсчета",
+    "recipient": "19 банков",
+    "asset": "деньги",
+    "amount": 480217001,
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "WL06 KARAVAN010717"
+   },
+   {
+    "date": "2001-11-20",
+    "source_of_funds": "неизвестно",
+    "holder": "покупатель",
+    "operation": "оплата на аукционе",
+    "recipient": "государство",
+    "asset": "33,33% Народного банка",
+    "amount": 41000000,
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE133856"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Выплата «Бутя-Капитал» (направление P17_D)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-12",
+    "source_of_funds": "имущество фонда либо деньги основателя (спорно)",
+    "holder": "Бутя-Капитал",
+    "operation": "распределение при ликвидации",
+    "recipient": "около 500 тыс. акционеров",
+    "asset": "деньги",
+    "amount": 1200000000,
+    "currency": "KZT",
+    "edge_status": "сценарий",
+    "source": "WL06AS585"
+   }
+  ],
+  "step": 86
+ },
+ {
+  "title": "Казахстанские покупки за рубежом: что известно об источнике денег (направление P17_E)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2003-11/2004-01",
+    "source_of_funds": "неизвестно",
+    "holder": "Çukurova и казахстанская нефтяная компания (не названа)",
+    "operation": "проигравшая заявка",
+    "recipient": "Управление по приватизации Турции",
+    "asset": "≈66% Tüpraş",
+    "amount": "объявлено «более 1,3 млрд», не уплачено",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "WL04IS90"
+   },
+   {
+    "date": "2006",
+    "source_of_funds": "«КазТрансГаз» (государственный); позднее займы Credit Suisse 50 млн, «КазМунайГаза» 57 млн, Bank of Georgia 10,3 млн",
+    "holder": "«КазТрансГаз-Тбилиси»",
+    "operation": "покупка и долг",
+    "recipient": "",
+    "asset": "газовые сети Тбилиси",
+    "amount": "12 млн",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "WL09TB529"
+   },
+   {
+    "date": "2007",
+    "source_of_funds": "Bank Austria Creditanstalt",
+    "holder": "",
+    "operation": "покупка",
+    "recipient": "продавцы АТФБанка (в депеше не названы)",
+    "asset": "АТФБанк",
+    "amount": "1 450 млн",
+    "currency": "EUR",
+    "edge_status": "установлено",
+    "source": "WL08VI1848"
+   }
+  ],
+  "step": 86
  }
 ]

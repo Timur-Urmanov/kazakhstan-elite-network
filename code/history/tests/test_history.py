@@ -1161,3 +1161,25 @@ def test_step85_deals_2004():
     assert st["H-ALMEX-2004-RESALE-FUNDING"].startswith("открыта") and "не доказана" in st["H-ALMEX-2004-RESALE-FUNDING"]
     assert st["H-ALMEX-2004-BUYERS-FLEMING-NEOWICE"].startswith("открыта") and st["H-HALYK-2004-BLOCK-RETURN"].startswith("открыта")
     assert "ИСПРАВЛЕНО" in {c["id"]:c for c in C}["H472"]["note"]
+
+
+def test_step86_wikileaks():
+    w=L("wikileaks_evidence"); C={c["id"]:c for c in L("historical_claims")}; st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    docs={d["key"]:d for d in w["documents"]}; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    # депеша — свидетельство, а не первичный документ и не раскрытие владения
+    for c in C.values():
+        if c["source"].startswith(("WL","GIF")) and c["source"] in docs:
+            assert S[c["source"]]["doc_class"]=="свидетельство участника" and c["evidence"] in "CD" and c["stake_pct"] is None and c["claim_type"]!="факт",c["id"]
+    for e in w["evidence"]: assert e["claim"] in C and (e["quote"] or S[e["source"]]["read_as"]!="текст оригинала" or e["source"]=="WL09AS147"),e["claim"]
+    # архив не назвал плательщика ни по одной из девяти покупок
+    assert len(w["nine_deals"])==9 and all(x["says"].startswith("Ничего") for x in w["nine_deals"])
+    # обвинение стоит рядом с ответами: отказ финполиции и слова стороны А. Тику
+    src={c["source"] for c in C.values()}
+    assert {"GIF5529087","PRAVO100319","PE_TIKU_REPLY","VITOLPE18"}<=src
+    assert all("обвинение" in (c["note"] or "").lower() or "противник" in (c["note"] or "").lower() for c in C.values() if c["source"]=="GIF5529087")
+    # заём 2007 года моложе пакета у MERIX (01.01.2007) и не выдан за оплату
+    assert "ослаблена датой" in st["H-MERIX-HANDOXX-LOAN"] and C["H2405"]["event_date"]=="2007-01-01"
+    assert 1.59<110e6/68860770<1.61
+    # собеседник, которого депеша просит не раскрывать, не назван
+    tx=json.dumps(w,ensure_ascii=False)+" ".join(c["note"] or "" for c in C.values())
+    assert "Jonagan" not in tx and "Джонаган" not in tx
