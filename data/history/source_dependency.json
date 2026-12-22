@@ -18551,7 +18551,7 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://www.neweurasia.info/archive/book/kleptocratia/part3.htm",
-   "locator": "ч. I (part1, part1_1), ч. III (part3: Мангистаумунайгаз, «Тимур Кулибаев» и Народный банк), ч. IV (part4, part4_2)",
+   "locator": "ч. I (part1, part1_1), ч. III (part3: Мангистаумунайгаз, «Тимур Кулибаев» и Народный банк), ч. IV (part4, part4_2), приложения (хроника, publ2)",
    "depends_on": []
   },
   {
@@ -18689,8 +18689,8 @@
   {
    "id": "INBKUL",
    "title": "Досье: Тимур Аскарович Кулибаев",
-   "publisher": "inbusiness.kz",
-   "published": "2026-12-22",
+   "publisher": "inbusiness.kz (страница от 17.01.2022, позже дополнена)",
+   "published": "2022-01-17",
    "doc_class": "аналитический пересказ",
    "read_as": "текст оригинала",
    "url": "https://inbusiness.kz/ru/appointment/dose-timur-askarovich-kulibaev",
@@ -18893,6 +18893,28 @@
    "read_as": "текст оригинала",
    "url": "https://mail.neweurasia.info/images/stories/Documents/DAT/torg_21.pdf",
    "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "BOROV0003",
+   "title": "Казахстанский след в деле о гибели Артема Боровика (Н. Фомин, В. Пузанов)",
+   "publisher": "neweurasia (архив)",
+   "published": "2000-03-10",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.neweurasia.info/archive/2000/tribuna/03_10_11kz.htm",
+   "locator": "абзац о двух зятьях и нефтегазовой отрасли",
+   "depends_on": []
+  },
+  {
+   "id": "ISAEV010322",
+   "title": "Наследный Принц (А. Исаев)",
+   "publisher": "«Центральноазиатский бюллетень», сайт neweurasia",
+   "published": "2001-03-22",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.neweurasia.info/archive/2001/analitica/03_22_222.htm",
+   "locator": "гл. первая: «Акцепт», «Алтын-Алма», акции Народного банка",
    "depends_on": []
   }
  ],
