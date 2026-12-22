@@ -845,15 +845,22 @@ def test_step73_fourth_pass():
     a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
     assert len(a["sources"])>=100 and a["claims"]>=160 and all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
     st={h["id"]:h["status"] for h in L("hypothesis_register")}; C=json.dumps(L("historical_claims"),ensure_ascii=False)
-    # банк сам назвал долю «Алмэкса»; вывод о переходе всего госпакета в номинал АТФ снят
-    assert "32,93%" in st["H-ATF-NOMINEE"] and "Следовательно, весь перепроданный госпакет" not in C
+    # клиент номинала АТФБанка не назван: ни одна из двух расшифровок блока не выдаётся за установленную
+    assert "32,93%" in st["H-ATF-NOMINEE"] and "клиент не назван" in st["H-ATF-NOMINEE"] and "не разрешено" in st["H-ATF-NOMINEE"]
+    stale=[w for w in ("Следовательно, весь перепроданный госпакет","после выпуска ≈239 530") if w in C]; assert stale==[]  # не сравниваем мегабайтную строку в самом assert: pytest зависает на diff
+    assert 18075334-220431==17854903
     # дата списка не датирует контроль над «Кипросом»: он не установлен и не опровергнут
     assert "не установлен и не опровергнут" in st["H-KIPROS-2001"]
     # пенсионный фонд в 2001 году не был дочерним
     h={x["id"]:x for x in L("hypothesis_register")}
-    assert "дочернего пенсионного фонда" not in json.dumps(h["H-NPF-BIRLIK"],ensure_ascii=False) and "после выпуска ≈239 530" not in C
+    assert "дочернего пенсионного фонда" not in json.dumps(h["H-NPF-BIRLIK"],ensure_ascii=False)
     # нефтяные каналы: спред — расчёт, сверхдоход не объявляется
-    assert "сверхдоход не подтверждается" in st["H-OIL-PROJECT"] and "не подтверждена" in st["H-ANSDELL-30"]
+    assert "сверхдоход не подтверждён и не исключён" in st["H-OIL-PROJECT"] and "не подтверждена" in st["H-ANSDELL-30"]
     # сравнение 120 ₸ с балансом не выдаётся за доказательство занижения; мотив 7-й эмиссии не доказан
-    assert "не доказан" in st["H-ISSUE5-STATE-WAIVER"] and "мотив эмиссии — нет" in st["H-CAPITAL-GAP-2002"]
+    assert "не доказан" in st["H-ISSUE5-STATE-WAIVER"] and st["H-CAPITAL-GAP-2002"].startswith("ослаблена")
+    bad=[c["id"] for c in L("historical_claims") if "Нехватка капитала — установленный мотив" in (c.get("note") or "")]; assert bad==[]
     assert [p["pass"] for p in L("research_progress")["passes"]][:4]==[1,2,3,4]
+    # аудит шага 73: у каждого обновления статуса есть источник; лимит кредита не выдаётся за выдачу
+    R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round73.json",encoding="utf-8"))
+    assert all(u["sources"] for u in R["hyp_updates"])
+    mt=next(t for t in L("source_use_tables") if "МунайТасу" in t["title"]); assert "лимит" in mt["rows"][0]["amount"] and "не раскрыта" in mt["rows"][2]["amount"]
