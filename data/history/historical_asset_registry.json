@@ -4257,7 +4257,15 @@
    "H2794",
    "H2795",
    "H2796",
-   "H2797"
+   "H2797",
+   "H2798",
+   "H2799",
+   "H2800",
+   "H2801",
+   "H2802",
+   "H2803",
+   "H2804",
+   "H2805"
   ],
   "snapshots": [],
   "sources": [
@@ -4741,6 +4749,7 @@
    "KASE109874",
    "KASE109922",
    "KASE109924",
+   "KASE110061",
    "KASE110338",
    "KASE110783",
    "KASE110903",
@@ -5297,6 +5306,7 @@
    "P991382",
    "P991680",
    "PANIGORO10",
+   "PANOR00_03",
    "PANOR00_04",
    "PANOR00_08",
    "PANOR00_09",
@@ -5534,7 +5544,7 @@
    "ZRKBANK04",
    "ZRKPEN02"
   ],
-  "independent_sources": 1244,
+  "independent_sources": 1246,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

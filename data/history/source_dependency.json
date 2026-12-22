@@ -20104,6 +20104,28 @@
    "url": "https://panoramakz.com/archiv/2009/04.htm",
    "locator": "текст номера, статья",
    "depends_on": []
+  },
+  {
+   "id": "PANOR00_03",
+   "title": "Прокуратура Алматы о «Латур Альянс Банке» — «Панорама» № 3 за 2000 год",
+   "publisher": "«Панорама» (Алматы)",
+   "published": "2000-01-21",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2000/03.htm",
+   "locator": "текст номера, статья",
+   "depends_on": []
+  },
+  {
+   "id": "KASE110061",
+   "title": "Изменения в составе Правления ОАО «Темiрбанк»",
+   "publisher": "KASE, по письму банка",
+   "published": "2003-06-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/110061",
+   "locator": "поле body",
+   "depends_on": []
   }
  ],
  "upstream": {
