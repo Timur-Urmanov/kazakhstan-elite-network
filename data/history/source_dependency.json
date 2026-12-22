@@ -19171,17 +19171,6 @@
    "depends_on": []
   },
   {
-   "id": "U2721",
-   "title": "Указ Президента РК № 2721 «О приватизации»",
-   "publisher": "Президент РК",
-   "published": "1995-12-23",
-   "doc_class": "обзор госоргана или международной организации",
-   "read_as": "текст оригинала",
-   "url": "https://old.adilet.zan.kz/rus/docs/U950002721_",
-   "locator": "ст. 13, 19 (текст с поправками)",
-   "depends_on": []
-  },
-  {
    "id": "KASE89239",
    "title": "Казахстан получил в январе-апреле 2000 года от приватизации 6,4 млрд тенге",
    "publisher": "Reuters, перепечатка KASE",
@@ -19288,7 +19277,7 @@
    "doc_class": "обзор госоргана или международной организации",
    "read_as": "текст оригинала",
    "url": "https://old.adilet.zan.kz/rus/archive/docs/U950002721_/02.03.2001",
-   "locator": "ст. 19 п. 1–3; ст. 20 п. 1",
+   "locator": "ст. 19, п. 2–5 (те же нормы — в первой редакции 1995 года)",
    "depends_on": []
   },
   {
@@ -19299,17 +19288,6 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/information/news/show/98139",
-   "locator": "текст сообщения",
-   "depends_on": []
-  },
-  {
-   "id": "KASE97891",
-   "title": "Э. Утепов о претендентах на госпакет",
-   "publisher": "Reuters",
-   "published": "2001-10-04",
-   "doc_class": "пресса",
-   "read_as": "текст оригинала",
-   "url": "https://kase.kz/ru/information/news/show/97891",
    "locator": "текст сообщения",
    "depends_on": []
   },
@@ -19575,6 +19553,28 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/information/news/show/154273",
    "locator": "текст сообщения",
+   "depends_on": []
+  },
+  {
+   "id": "KASE88627",
+   "title": "Казахстан получил от приватизации в 1 квартале 2000 года 6,3 млрд тенге",
+   "publisher": "Reuters, перепечатка KASE",
+   "published": "2000-05-19",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/88627",
+   "locator": "поле body",
+   "depends_on": []
+  },
+  {
+   "id": "KASE96404",
+   "title": "Reuters о результатах легализации денег в Казахстане",
+   "publisher": "Reuters, перепечатка KASE",
+   "published": "2001-07-17",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/96404",
+   "locator": "поле body",
    "depends_on": []
   }
  ],

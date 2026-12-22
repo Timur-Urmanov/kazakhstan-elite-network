@@ -1245,3 +1245,5 @@ def test_step90_payment_traces():
     h=[c for c in C if c["source"]=="KASE161485"]; assert len(h)==1 and "Цель займа не названа" in h[0]["note"] and "до объявления аукциона" in h[0]["note"]
     # продажи активов «КазМунайГаза», найденные этим проходом, прошли позже обеих покупок 2004 года
     k=[c for c in C if c["source"]=="KASE165025"]; assert k and all(c["event_date"]>"2004-09-27" for c in k)
+    # четвёртая эмиссия: одни права государства (1 к 5) — 4,82 млн; прежняя разбивка «4,7 млн чужих прав» была невозможна
+    assert 24107000//5==4821400 and 5311324-602400<4821400 and "целиком чужие" in next(c["note"] for c in C if c["source"]=="KN86021" and "4,82" in (c["note"] or ""))
