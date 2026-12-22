@@ -424,11 +424,11 @@
   },
   {
    "id": "WB20522",
-   "title": "Отчёт № 20522",
+   "title": "Отчёт № 20522: Performance Audit Report, SAL и FSAL",
    "publisher": "Всемирный банк",
-   "published": "дата не прочитана",
+   "published": "2000-06-07",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf",
    "locator": "лицензии банков по годам",
    "depends_on": []
@@ -13690,6 +13690,61 @@
    "read_as": "текст оригинала",
    "url": "https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzOTY4YWRpcXprY3g/document?format=pdf&download=0",
    "locator": "с. 1–3, пп. 3, 8 (с. 2 прочитана визуально)",
+   "depends_on": []
+  },
+  {
+   "id": "IFC11574",
+   "title": "IFC: карточка проекта ABN AMRO Bank Kazakhstan",
+   "publisher": "IFC",
+   "published": "дата не указана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/11574/",
+   "locator": "описание проекта: состав акционеров",
+   "depends_on": []
+  },
+  {
+   "id": "CHKSS_AA11",
+   "title": "KazStroyService Limited, отчётность за 2011 год",
+   "publisher": "KazStroyService Limited / Companies House",
+   "published": "2012-07-20",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzA2MTEzNTM2NWFkaXF6a2N4/document?format=pdf&download=0",
+   "locator": "прим. 15: верхняя материнская компания",
+   "depends_on": []
+  },
+  {
+   "id": "CHKSS_88_2",
+   "title": "KazStroyService PLC: форма 88(2), размещение акций",
+   "publisher": "Companies House",
+   "published": "2007-12-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzNDE5YWRpcXprY3g/document?format=pdf&download=0",
+   "locator": "дата 19.12.2007; 400 акций по 6 875 фунтов; Oilex Investments Limited",
+   "depends_on": []
+  },
+  {
+   "id": "KASE81771",
+   "title": "KASE: официальное уведомление Казкоммерцбанка о слиянии с Народным банком",
+   "publisher": "KASE",
+   "published": "1999-04-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/81771",
+   "locator": "текст целиком",
+   "depends_on": []
+  },
+  {
+   "id": "KASE81774",
+   "title": "Reuters / KASE: правительство рассматривает объединение Народного банка и Казкоммерцбанка",
+   "publisher": "KASE",
+   "published": "1999-04-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/81774",
+   "locator": "текст целиком",
    "depends_on": []
   }
  ],

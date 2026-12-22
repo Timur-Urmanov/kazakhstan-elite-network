@@ -890,3 +890,24 @@ def test_step74_fifth_pass():
     assert all(u["sources"] for u in R["hyp_updates"])
     loi=[c for c in C if c["source"] in ("IMFLOI99","IMFLOI99R")]; assert len(loi)==2 and all("отклонил прямой запрос" in c["note"] for c in loi)
     assert [p["pass"] for p in L("research_progress")["passes"]][:5]==[1,2,3,4,5]
+
+def test_step74_audit():
+    """Поправки независимого аудита шага 74: все 180 утверждений сверены с документами."""
+    import re
+    C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}; N=lambda k:" ".join(c["note"] for c in C if c["source"]==k)
+    # однофамилец с 7,21% не смешивается с В. К. Кимом
+    assert "однофамильцем В. К. Кима" in " ".join(c["note"] or "" for c in C)
+    # CITIC купила компанию-владельца, а не долю в Каражанбасмунае
+    assert "все акции Nations Energy" in N("CITICRES07")
+    # число и дата размещения — из формы 88(2); 400 × 6 875 = 2 750 000
+    assert 400*6875==2750000 and "400 акций" in N("CHKSS_88_2") and "не заполнены" in N("CHKSS_88_3")
+    # время переговоров о слиянии неясно; дата публикации не выдаётся за дату события
+    assert all(not c["event_date"] for c in C if c["source"]=="WB21607" and "continuing talks" in (c["note"] or ""))
+    # статья OGJ не считается двумя подтверждениями
+    assert len([c for c in C if c["source"]=="OGJ970721"])==1
+    # ослабленные формулировки статусов
+    assert "не согласуется с актом 1990 года" in st["H-TSKHAI-CASPIAN"] and "опровергнута" not in st["H-TSKHAI-CASPIAN"]
+    assert "не доказано" in st["H-CASPIAN-FLOODGATE"] and "ровно на норме" in st["H-CAPITAL-GAP-2002"]
+    # почтовые адреса компаний и номера кредитных договоров в реестр не попадают
+    T=json.dumps(C,ensure_ascii=False)+json.dumps(L("source_conflicts"),ensure_ascii=False)
+    assert not re.search(r"Orlyplein|Grote Markt|KS 01-06-20|№ 646",T)

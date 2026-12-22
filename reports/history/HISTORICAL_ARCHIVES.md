@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1226, утверждений: 1779.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1231, утверждений: 1783.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 623.
-- Автоматическая выписка: 872.
-- Выдержка в поиске: 284.
+- Текст оригинала: 626.
+- Автоматическая выписка: 875.
+- Выдержка в поиске: 282.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -56,7 +56,7 @@
 | `JAM98T` | [Kazakhtelecom in favorable telecommunications deal](https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/) | Jamestown Foundation | 1998-10-09 | пресса | выдержка в поиске |
 | `CCG99W` | [Country Commercial Guide FY2000, глава VIII](https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html) | Посольство США / Госдепартамент | 1999-07 | обзор госоргана или международной организации | выдержка в поиске |
 | `IMF97` | [Staff Country Report 97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml) | МВФ | 1997 | обзор госоргана или международной организации | выдержка в поиске |
-| `WB20522` | [Отчёт № 20522](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
+| `WB20522` | [Отчёт № 20522: Performance Audit Report, SAL и FSAL](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | 2000-06-07 | обзор госоргана или международной организации | автоматическая выписка |
 | `P6554` | [President's Report P-6554-KZ](https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf) | Всемирный банк | 1995 | обзор госоргана или международной организации | выдержка в поиске |
 | `WB728` | [Обзор банковских кризисов переходных стран](https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
 | `FKZ12` | [Казахстанские банки: кто есть кто](https://forbes.kz/articles/kazahstanskie_banki_kto_est_kto) | Forbes Kazakhstan | 2012 | пресса | выдержка в поиске |
@@ -1248,6 +1248,11 @@
 | `CHKSS_AA09` | [KazStroyService Limited, консолидированная отчётность группы за 2009 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzAyMzI4MzAzN2FkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2010-09-14 | первичный документ | текст оригинала |
 | `CHKSS_AA10` | [KazStroyService Limited, консолидированная отчётность группы за 2010 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzAzNjcwNjMyNmFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2011-05-06 | первичный документ | текст оригинала |
 | `CHKSS_88_3` | [KazStroyService PLC, форма 88(3) — сведения о договоре, по которому размещены акции не за деньги](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzOTY4YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2008-02-12 | первичный документ | текст оригинала |
+| `IFC11574` | [IFC: карточка проекта ABN AMRO Bank Kazakhstan](https://disclosures.ifc.org/project-detail/SPI/11574/) | IFC | дата не указана | обзор госоргана или международной организации | автоматическая выписка |
+| `CHKSS_AA11` | [KazStroyService Limited, отчётность за 2011 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzA2MTEzNTM2NWFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2012-07-20 | первичный документ | текст оригинала |
+| `CHKSS_88_2` | [KazStroyService PLC: форма 88(2), размещение акций](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzNDE5YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2007-12-19 | первичный документ | текст оригинала |
+| `KASE81771` | [KASE: официальное уведомление Казкоммерцбанка о слиянии с Народным банком](https://kase.kz/ru/information/news/show/81771) | KASE | 1999-04-01 | пресса | текст оригинала |
+| `KASE81774` | [Reuters / KASE: правительство рассматривает объединение Народного банка и Казкоммерцбанка](https://kase.kz/ru/information/news/show/81774) | KASE | 1999-04-01 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

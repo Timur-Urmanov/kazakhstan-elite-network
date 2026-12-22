@@ -1878,8 +1878,8 @@
   ],
   [
    "2006-01-02",
-   "Sparti Investments B.V. (KvK 34150886; Grote Markt 21, Almere)",
-   "Oilex NV (Van Engelenweg 21A, Curaçao)",
+   "Sparti Investments B.V. (KvK 34150886; Алмере)",
+   "Oilex NV (Кюрасао)",
    "CHEUG288A",
    "Оба назначены designated members EU Guardline LLP с 02.01.2006 (формы LLP288a подписаны 02.01.2006, поданы 20.02.2006 через Cornhill Secretaries Ltd). В списке участников Companies House второй участник показан уже под поздним именем Xena Investments S.à r.l. Ограничение: Членство — не доля и не платёж. Отождествление Sparti с дочерней компанией «Алмэкса» опирается на совпадение названия и номера KvK 34150886 с раскрытиями «Алмэкса», а не на реестр KvK. Гипотезы: H-SPARTI, H-XENA-SPARTI.",
    "FACT",
@@ -1935,7 +1935,7 @@
    "Sparti Investments B.V.",
    "—",
    "OC_NL",
-   "OpenCorporates (зеркало KvK): Sparti Investments B.V., № 34150886, статус Inactive, адрес Orlyplein 10, 21st floor, Amsterdam; в Companies House у Sparti одно назначение (EU Guardline). Ограничение: Агрегатор; даты учреждения/прекращения, директора и акционер не показаны (нужна выписка KvK). Гипотезы: H-SPARTI.",
+   "OpenCorporates (зеркало KvK): Sparti Investments B.V., № 34150886, статус Inactive, адрес в Амстердаме; в Companies House у Sparti одно назначение (EU Guardline). Ограничение: Агрегатор; даты учреждения/прекращения, директора и акционер не показаны (нужна выписка KvK). Гипотезы: H-SPARTI.",
    "FACT",
    "almex"
   ],
@@ -1980,7 +1980,7 @@
    "Sparti Investments B.V.",
    "EU Guardline LLP",
    "CHEUGLLCH02S",
-   "Форма LLCH02 (подана электронно 21.09.2011): данные участника Sparti Investments B.V. с 24.06.2010 — 21 Grote Markt 21, Almere, 1315JA; реестр — Нидерланды; регистрационный номер 34150886. Это первичный британский документ, из которого происходит номер KvK. Ограничение: Номер заявлен самим LLP; не выписка KvK. Адрес Almere в 2010 отличается от нынешнего адреса в зеркале KvK (Orlyplein 10, Amsterdam). Гипотезы: H-SPARTI, H-XENA-SPARTI.",
+   "Форма LLCH02 (подана электронно 21.09.2011): данные участника Sparti Investments B.V. с 24.06.2010 — адрес в Алмере; реестр — Нидерланды; регистрационный номер 34150886. Это первичный британский документ, из которого происходит номер KvK. Ограничение: Номер заявлен самим LLP; не выписка KvK. Адрес Almere в 2010 отличается от нынешнего адреса в зеркале KvK (Амстердам). Гипотезы: H-SPARTI, H-XENA-SPARTI.",
    "FACT",
    "almex"
   ],
@@ -5283,7 +5283,7 @@
    "asset": "almex",
    "field": "Название и форма Oilex",
    "values": [
-    "Oilex NV, Van Engelenweg 21A (CHEUG288A)",
+    "Oilex NV (CHEUG288A)",
     "OILEX B.V., Van Engelenweg 23, рег. № 89743 (MEMOILEX09)"
    ],
    "sources": [
@@ -5311,10 +5311,10 @@
   },
   {
    "asset": "almex",
-   "field": "Адрес Sparti",
+   "field": "город регистрации Sparti",
    "values": [
-    "Grote Markt 21, Almere (2006, 2010 — Companies House)",
-    "Orlyplein 10, 21st floor, Amsterdam (зеркало KvK, 2026)"
+    "Алмере (2006, 2010 — Companies House)",
+    "Амстердам (зеркало KvK, 2026)"
    ],
    "sources": [
     "CHEUGLLCH02S",
