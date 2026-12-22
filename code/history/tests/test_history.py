@@ -1247,3 +1247,17 @@ def test_step90_payment_traces():
     k=[c for c in C if c["source"]=="KASE165025"]; assert k and all(c["event_date"]>"2004-09-27" for c in k)
     # четвёртая эмиссия: одни права государства (1 к 5) — 4,82 млн; прежняя разбивка «4,7 млн чужих прав» была невозможна
     assert 24107000//5==4821400 and 5311324-602400<4821400 and "целиком чужие" in next(c["note"] for c in C if c["source"]=="KN86021" and "4,82" in (c["note"] or ""))
+
+
+def test_step91_panorama():
+    C=L("historical_claims"); st={x["id"]:x["status"] for x in L("hypothesis_register")}
+    G=lambda k: [c for c in C if c["source"]==k]
+    # совпадение имени не выдаётся за доказанное тождество, руководитель — за собственника
+    d=[c for c in G("PANOR97_22") if "Джоламан" in (c["note"] or "")]; assert len(d)==1 and "не доказано" in d[0]["note"] and "Должность — не доля" in d[0]["note"]
+    assert st["H-DELTA"].startswith("открыта") and "тождество не доказано" in st["H-DELTA"] and "не названы" in st["H-DELTA"]
+    # доверительное управление не записано покупкой
+    a=[c for c in G("PANOR99_25") if "52,9%" in (c["note"] or "")]; assert a and any("Управление — не собственность" in c["note"] for c in a)
+    # скидка на нефть — расчёт, без получателя разницы
+    assert round((112-59)/112*100)==47 and round((176-134)/176*100)==24 and any("Покупатели не названы" in c["note"] for c in G("PANOR00_08"))
+    # единичное имя покупателя 1998 года оставлено противоречием
+    assert any("Новая инвестиционная компания" in str(x.get("values")) or "Новая инвестиционная компания" in str(x) for x in L("source_conflicts"))
