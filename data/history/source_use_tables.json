@@ -6869,5 +6869,60 @@
    }
   ],
   "step": 88
+ },
+ {
+  "title": "Нефтяные фирмы из статьи 2001 года: что показывают документы",
+  "note": "Статья пишет, что деньги этих фирм шли на акции Народного банка. Документы подтверждают сами фирмы и торговлю нефтью, но ни одного платежа за акции в них нет.",
+  "rows": [
+   {
+    "date": "2000-02-02",
+    "source_of_funds": "неизвестно",
+    "holder": "Transoil Investments Pte Ltd",
+    "operation": "учреждена в Сингапуре",
+    "recipient": "—",
+    "asset": "фирма",
+    "amount": null,
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "ACRA200000885K"
+   },
+   {
+    "date": "1998-10-06",
+    "source_of_funds": "неизвестно",
+    "holder": "Euro-Asian Oil Company Inc.",
+    "operation": "учреждена на Британских Виргинских островах",
+    "recipient": "—",
+    "asset": "фирма",
+    "amount": null,
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "ICIJEAO"
+   },
+   {
+    "date": "2000-03-04",
+    "source_of_funds": "нефть в счёт роялти",
+    "holder": "«Мунай-Импэкс»",
+    "operation": "продажа государственной нефти",
+    "recipient": "бюджет",
+    "asset": "нефть",
+    "amount": null,
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "P353ROYALTY"
+   },
+   {
+    "date": "2001-04-13",
+    "source_of_funds": "три фирмы (по статье)",
+    "holder": "не назван",
+    "operation": "покупка акций",
+    "recipient": "не назван",
+    "asset": "акции Народного банка",
+    "amount": null,
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "ISAEV010413"
+   }
+  ],
+  "step": 89
  }
 ]
