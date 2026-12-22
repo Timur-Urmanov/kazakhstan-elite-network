@@ -22,13 +22,9 @@ def data(claims, register):
     note = {}
     for c in claims: note.setdefault(c["source"], []).append(c)
     known = {c["id"]: c["source"] for c in claims}
-    known = {c["id"]: c["source"] for c in claims}
-    known = {c["id"]: c["source"] for c in claims}
     for e in d["evidence"]:  # каждое свидетельство есть в общем реестре утверждений
         if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
-        if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
-        if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
-        hit = [c["id"] for c in note.get(e["source"], []) if e["statement"][:60] in (c["note"] or "")]
+        hit = [c["id"] for c in note.get(e["source"], []) if e["statement"] in (c["note"] or "")]
         assert hit, (e["source"], e["statement"][:80]); e["claim"] = hit[0]
     for e in d["edges"] + d["actors"]: assert e["source"] in docs, e
     d["class_labels"] = CLASSES; d["counts"] = {k: sum(e["class"] == k for e in d["evidence"]) for k in CLASSES}

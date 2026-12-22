@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1664, утверждений: 2556.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1664, утверждений: 2557.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,8 +15,8 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 1154.
-- Автоматическая выписка: 1104.
+- Текст оригинала: 1153.
+- Автоматическая выписка: 1106.
 - Выдержка в поиске: 298.
 
 ## Источники
@@ -1641,7 +1641,6 @@
 | `WL09AS675` | [09ASTANA675: KAZAKHSTAN CASPIAN TRANSPORTATION SYSTEM INFRASTRUCTURE INVESTMENTS](https://wikileaks.org/plusd/cables/09ASTANA675_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2009-04-22 | свидетельство участника | текст оригинала |
 | `WL09AS430` | [09ASTANA430: KAZAKHSTAN: THE HIGH-FLYING MARABAYEV BROTHERS ARE A FORCE IN THE ENERGY INDUSTRY](https://wikileaks.org/plusd/cables/09ASTANA430_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2009-03-11 | свидетельство участника | текст оригинала |
 | `ORDATEK23B` | [Fuel Bases at Reduced Price: KTZ Calculated Damage from Privatization…](https://en.orda.kz/fuel-bases-at-reduced-price-ktz-calculated-damage-from-privatization-of-strategic-facilities-by-kulibayev-3102/) | Orda.kz | 2023 | пресса | автоматическая выписка |
-| `WL09AS147` | [09ASTANA147: KAZAKHSTAN: ENTREPRENEUR NURLAN KAPPAROV DESCRIBES ECONOMIC SITUATION, BUSINESS OPPORTUNITIES](https://wikileaks.org/plusd/cables/09ASTANA147_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2009-01-26 | свидетельство участника | текст оригинала |
 | `WL06A886` | [06ALMATY886: CHEVRON'S EURASIA MANAGER OFFERS INSIGHT INTO CPC DEADLOCK](https://wikileaks.org/plusd/cables/06ALMATY886_a.html) | Посольство США в Алматы, депеша, опубликована WikiLeaks | 2006-03-07 | свидетельство участника | текст оригинала |
 | `WL08AS1309` | [08ASTANA1309: KAZAKHSTAN - BURKITBAYEV SURPRISE CHOICE AS NEW KMG HEAD ](https://wikileaks.org/plusd/cables/08ASTANA1309_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2008-07-21 | свидетельство участника | текст оригинала |
 | `P1388_96` | [Постановление Правительства РК от 14.11.1996 № 1388 о продаже госпакета АО «Казпочтабанк»](https://zakon.uchet.kz/rus/docs/P960001388_) | Правительство РК | 1996-11-14 | первичный документ | автоматическая выписка |
@@ -1686,6 +1685,7 @@
 | `KASE96166` | [«В Казахстане на 3 июля легализовано 21,512 млрд тенге»](https://kase.kz/ru/news/show/96166) | Reuters, лента KASE | 2001-07-04 | пресса | текст оригинала |
 | `WL06A603` | [06ALMATY603: KAZAKHSTAN: LUKOIL, CHINESE BIDDING FOR "NATIONS ENERGY"](https://wikileaks.org/plusd/cables/06ALMATY603_a.html) | Посольство США в Алматы, депеша, опубликована WikiLeaks | 2006-02-14 | свидетельство участника | текст оригинала |
 | `WL09AS170` | [09ASTANA170: KAZAKHSTAN ECONOMIC AND ENERGY UPDATE, JANUARY 4 - JANUARY 17, 2009](https://wikileaks.org/plusd/cables/09ASTANA170_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2009-01-28 | свидетельство участника | автоматическая выписка |
+| `WL09AS2099` | [Kazakhstan: Kapparov — биографическая справка (09ASTANA2099)](https://wikileaks.org/plusd/cables/09ASTANA2099_a.html) | Посольство США в Астане, депеша, опубликована WikiLeaks | 2009-11-30 | свидетельство участника | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

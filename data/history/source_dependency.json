@@ -18016,17 +18016,6 @@
    "depends_on": []
   },
   {
-   "id": "WL09AS147",
-   "title": "09ASTANA147: KAZAKHSTAN: ENTREPRENEUR NURLAN KAPPAROV DESCRIBES ECONOMIC SITUATION, BUSINESS OPPORTUNITIES",
-   "publisher": "Посольство США в Астане, депеша, опубликована WikiLeaks",
-   "published": "2009-01-26",
-   "doc_class": "свидетельство участника",
-   "read_as": "текст оригинала",
-   "url": "https://wikileaks.org/plusd/cables/09ASTANA147_a.html",
-   "locator": "¶4",
-   "depends_on": []
-  },
-  {
    "id": "WL06A886",
    "title": "06ALMATY886: CHEVRON'S EURASIA MANAGER OFFERS INSIGHT INTO CPC DEADLOCK",
    "publisher": "Посольство США в Алматы, депеша, опубликована WikiLeaks",
@@ -18508,6 +18497,17 @@
    "read_as": "автоматическая выписка",
    "url": "https://wikileaks.org/plusd/cables/09ASTANA170_a.html",
    "locator": "¶10",
+   "depends_on": []
+  },
+  {
+   "id": "WL09AS2099",
+   "title": "Kazakhstan: Kapparov — биографическая справка (09ASTANA2099)",
+   "publisher": "Посольство США в Астане, депеша, опубликована WikiLeaks",
+   "published": "2009-11-30",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA2099_a.html",
+   "locator": "¶7F",
    "depends_on": []
   }
  ],
