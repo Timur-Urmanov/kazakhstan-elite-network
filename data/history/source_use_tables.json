@@ -6080,5 +6080,314 @@
    }
   ],
   "step": 83
+ },
+ {
+  "title": "Сентябрь 2004 года: деньги и акции вокруг восьмого выпуска; дальнейший путь пакета (направление P15_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-09-16",
+    "source_of_funds": "не установлен",
+    "holder": "счёт-посредник (по расчёту «Алмэкс»)",
+    "operation": "покупка двумя прямыми сделками",
+    "recipient": "два счёта продавцов (по балансу — «Дельта» и «Азия-Инвест»)",
+    "asset": "простые акции Народного банка, 11 280 268",
+    "amount": "≈2 550 469",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KASEW040921"
+   },
+   {
+    "date": "2004-09-21",
+    "source_of_funds": "не установлен",
+    "holder": "Fleming Holdings Group Inc.",
+    "operation": "покупка по 790,64 ₸",
+    "recipient": "счёт-посредник (по расчёту «Алмэкс»)",
+    "asset": "простые акции Народного банка, 6 780 000",
+    "amount": "≈5 360 539",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KASEW040921"
+   },
+   {
+    "date": "2004-09-21",
+    "source_of_funds": "не установлен",
+    "holder": "NEOWICE LLP",
+    "operation": "покупка по 760,92 ₸",
+    "recipient": "счёт-посредник (по расчёту «Алмэкс»)",
+    "asset": "простые акции Народного банка, 4 500 255",
+    "amount": "≈3 424 334",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KASEW040921"
+   },
+   {
+    "date": "2004-09-27",
+    "source_of_funds": "выручка серии 21.09 (≈6 234 млн ₸ сверх покупки 16.09)",
+    "holder": "ТОО «Фирма «Алмэкс»",
+    "operation": "оплата восьмого выпуска",
+    "recipient": "Народный банк Казахстана",
+    "asset": "простые акции Народного банка, 13 100 611",
+    "amount": "5 862 551",
+    "currency": "тыс. KZT",
+    "edge_status": "сценарий",
+    "source": "HSBK04C"
+   },
+   {
+    "date": "2004-09-21",
+    "source_of_funds": "происхождение денег покупателей",
+    "holder": "Fleming Holdings Group Inc.; NEOWICE LLP",
+    "operation": "финансирование покупки",
+    "recipient": "",
+    "asset": "",
+    "amount": "≈8 784 873",
+    "currency": "тыс. KZT",
+    "edge_status": "неизвестно",
+    "source": "HAL05P"
+   },
+   {
+    "date": "2005-09-05",
+    "source_of_funds": "не установлен",
+    "holder": "Я. А. Цхай",
+    "operation": "переход пакета (не через сделки такого размера на KASE)",
+    "recipient": "вероятно Fleming Holdings Group Inc. и часть NEOWICE",
+    "asset": "простые акции Народного банка, 68 860 770 после дробления",
+    "amount": "цена не раскрыта",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HSBKRAZM05B"
+   },
+   {
+    "date": "2007-01-01",
+    "source_of_funds": "не установлен",
+    "holder": "MERIX International Ventures Ltd",
+    "operation": "переход пакета 01.10.2006–01.01.2007",
+    "recipient": "Я. А. Цхай — прежний держатель",
+    "asset": "простые акции Народного банка, 68 860 770",
+    "amount": "цена не раскрыта",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KASE1015526"
+   }
+  ],
+  "step": 85
+ },
+ {
+  "title": "Сделка 29.06.2004: деньги и акции (направление P15_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «Фирма „АЛМЭКС“»",
+    "operation": "покупка на KASE, семь прямых сделок",
+    "recipient": "продавцы не названы",
+    "asset": "простые акции Народного банка, 25 054 714",
+    "amount": "4 093 439",
+    "currency": "тыс. KZT",
+    "edge_status": "неизвестно",
+    "source": "KASE157264"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "ТОО «Агыс»",
+    "operation": "выбытие пакета",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 5 149 751",
+    "amount": "841 366",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALNPC04AR"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "Dakot",
+    "operation": "выбытие пакета",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 3 749 728",
+    "amount": "612 631",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "«Карат 24»",
+    "operation": "выбытие пакета",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 3 749 728",
+    "amount": "612 631",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "остаток госпакета (Tara-Invest — вероятно)",
+    "operation": "выбытие пакета",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 5 205 696",
+    "amount": "850 507",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR02"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "АТФБанк",
+    "operation": "выбытие пакета",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 3 629 811",
+    "amount": "593 039",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR03"
+   },
+   {
+    "date": "2004-06-29",
+    "source_of_funds": "",
+    "holder": "покупатели акций АТФБанка в 2003 году, не названы",
+    "operation": "выбытие пакетов 1 500 000 и 2 070 000",
+    "recipient": "ТОО «Фирма „АЛМЭКС“»",
+    "asset": "простые акции Народного банка, 3 570 000",
+    "amount": "583 267",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "HALAR03"
+   }
+  ],
+  "step": 85
+ },
+ {
+  "title": "Деньги Nelson / EII против покупок акций банка: порядок дат (направление P15_3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1998",
+    "source_of_funds": "не раскрыт",
+    "holder": "ТОО «Дельта»",
+    "operation": "тендер, третья эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "3 012 000 акций",
+    "amount": "≈600 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KN81430"
+   },
+   {
+    "date": "1999-12-01",
+    "source_of_funds": "не раскрыт",
+    "holder": "ТОО «Дельта»",
+    "operation": "четвёртая эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "5 311 324 акции",
+    "amount": "748,9 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KN86021"
+   },
+   {
+    "date": "до 2000-01-25",
+    "source_of_funds": "не раскрыт",
+    "holder": "ТОО «Дельта»",
+    "operation": "прочая покупка",
+    "recipient": "не назван",
+    "asset": "714 337 акций",
+    "amount": "≤≈100,7 млн при цене 141 ₸",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASEL00"
+   },
+   {
+    "date": "2000-10",
+    "source_of_funds": "не раскрыт",
+    "holder": "Korinth",
+    "operation": "подписка",
+    "recipient": "Nelson Gold",
+    "asset": "≈148,8 млн акций",
+    "amount": "≈7,4–7,6 млн",
+    "currency": "USD",
+    "edge_status": "расчёт",
+    "source": "WSJ001010"
+   },
+   {
+    "date": "2002-12-31",
+    "source_of_funds": "акционеры Nelson (не названы)",
+    "holder": "—",
+    "operation": "аванс",
+    "recipient": "Nelson Resources",
+    "asset": "аванс",
+    "amount": "13,71 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "NELRNS04"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "держатели варрантов (не названы)",
+    "holder": "—",
+    "operation": "исполнение варрантов, частично зачётом аванса",
+    "recipient": "Nelson Resources",
+    "asset": "акции Nelson",
+    "amount": "20,8 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "NELRNS04"
+   },
+   {
+    "date": "2000–2004",
+    "source_of_funds": "Nelson Resources",
+    "holder": "EII",
+    "operation": "дивиденды",
+    "recipient": "EII",
+    "asset": "—",
+    "amount": "не найдены",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "NELRNS04"
+   },
+   {
+    "date": "2004-04 – 2004-10",
+    "source_of_funds": "не раскрыт",
+    "holder": "М. Абуов",
+    "operation": "отчуждение 30% «Алмэкса»",
+    "recipient": "не назван",
+    "asset": "30% ТОО",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "HAL04M"
+   },
+   {
+    "date": "2005-10-14",
+    "source_of_funds": "ЛУКОЙЛ",
+    "holder": "EII",
+    "operation": "продажа",
+    "recipient": "EII",
+    "asset": "171 343 328 акций Nelson",
+    "amount": "375,5 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "NELRNS05"
+   },
+   {
+    "date": "после 2005-10-14",
+    "source_of_funds": "EII",
+    "holder": "—",
+    "operation": "распределение акционерам EII или покупка акций банка",
+    "recipient": "—",
+    "asset": "—",
+    "amount": "не найдено",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "NELRNS05"
+   }
+  ],
+  "step": 85
  }
 ]

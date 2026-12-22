@@ -4435,5 +4435,167 @@
   "state": "no_result",
   "reason": "403",
   "next_strategy": "не обходить"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "NEOWICE LLP OC304810: участники, отчётность",
+  "where": "find-and-update.company-information.service.gov.uk",
+  "state": "document_absent",
+  "reason": "карточка 404; в поиске ликвидированных только даты и номер, отчёт недоступен",
+  "next_strategy": "запрос в архив Companies House"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "Fleming Holdings Group Inc.",
+  "where": "WebSearch; offshoreleaks.icij.org",
+  "state": "no_result",
+  "reason": "поиск пуст; база ICIJ ответила кодом 202 без данных, проверку не обходили",
+  "next_strategy": "проверить базу ICIJ вручную; реестр BVI (платно)"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "структура портфелей НПФ с акциями HSBK на 01.09–01.11.2004",
+  "where": "сообщения АФН в ленте KASE",
+  "state": "no_result",
+  "reason": "публиковались только общие суммы",
+  "next_strategy": "не приоритетно: пакет объяснён двумя собственниками"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "объяснения регулятора и прессы о ценах 16–21.09.2004",
+  "where": "лента KASE 08.2004–03.2005, WebSearch",
+  "state": "no_result",
+  "reason": "кроме текстов ИРБИС и KASE ничего; Fitch, S&P и Moody’s в ленте о сделках не пишут",
+  "next_strategy": "газеты «Панорама», «Деловая неделя» за 24.09 и 01.10.2004"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "редакция закона о банках на сентябрь 2004 года",
+  "where": "old.adilet.zan.kz (30.12.2003 и без даты)",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "подобрать дату редакции по списку поправок"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "отчётность АТФБанка: atfbf5_2004, atfbf6_2004, atfbfq2_2004, atfbfq3_2004, atfbp_2004, atfbe2_b4_list",
+  "where": "https://kase.kz/files/emitters/ATFB/",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026; часть файлов есть в поисковой выдаче, содержания выдержки не дают",
+  "next_strategy": "запрос в KASE или правопреемнику банка: портфель на 30.06.2004"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "оферта «Алмэкса» акционерам Народного банка, июль–август 2004",
+  "where": "лента KASE 06.2004–03.2005 (локальный корпус), WebSearch",
+  "state": "no_result",
+  "reason": "сообщений нет",
+  "next_strategy": "подшивки «Казахстанской правды» и «Егемен Қазақстан» за 30.06–31.07.2004"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "согласие АФН «Алмэксу» на рост доли в 2004 году; «Алмэкс» в актах",
+  "where": "old.adilet.zan.kz, поиск по тексту",
+  "state": "no_result",
+  "reason": "в выдаче только акты 2009 года и позже; индивидуальные решения не публиковались",
+  "next_strategy": "запрос в архив АФН / Нацбанка: уведомление по ст. 25 и дело банковского холдинга"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "«Агыс», Dakot, «Карат 24», Tara-Invest — сделки и продажи 2003 – 06.2005",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "только реестры Народного банка и АТФБанка",
+  "next_strategy": "регистрационные дела Минюста"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "кредиты ККБ, БТА, АТФБанка или зарубежных банков «Алмэксу» под $30 млн; дивиденды и продажа активов 2003–2004",
+  "where": "реестр проекта, лента KASE 2004 – 06.2005, документы банка 2004 года",
+  "state": "no_result",
+  "reason": "договоров и сумм нет; «Химфарм» и «Казахинстрах» на 2004–2005 годы ещё у «Алмэкса», КаР-Тел продан в 2002 году за номинальную плату",
+  "next_strategy": "отчётность материнской компании «Алмэкс», отдельно от группы"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "RNS Nelson 2004–2005 (годовые итоги, Holdings, Lukoil Update)",
+  "where": "lse.co.uk, proactiveinvestors.co.uk",
+  "state": "access_blocked",
+  "reason": "403; не обходилось",
+  "next_strategy": "запрос в архив RNS / London Stock Exchange"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "статьи Nelson 2005 года по старым адресам, найденным поиском",
+  "where": "investegate.co.uk",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026",
+  "next_strategy": "искать по новому формату адресов или запросить у Investegate"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "информационные циркуляры и годовые отчёты Nelson 2000–2005 с таблицей крупных акционеров",
+  "where": "WebSearch (6 запросов), EDGAR (карточка CIK 1290358)",
+  "state": "no_result",
+  "reason": "в EDGAR у Nelson только Form 3 от 19.05.2004; SEDAR 2000–2005 не индексируется",
+  "next_strategy": "запрос копий в SEDAR+/Ontario Securities Commission: циркуляр к собранию 10.06.2005 и документ допуска на AIM, 07.2004"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "доля Nelson и акционеры в 13D CAIH 2002, 10-K Chaparral за 2002, заключении BMO",
+  "where": "SEC через WebFetch",
+  "state": "no_result",
+  "reason": "прочитаны первые ≈100 тыс. знаков двух длинных файлов; о владельцах EII/Korinth там ничего",
+  "next_strategy": "дочитать хвосты только при новой наводке"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "иск продавцов акций 2002 года в Высоком суде Лондона",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "решение не найдено",
+  "next_strategy": "Find Case Law, картотека Chancery / Commercial Court 2009–2013"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "учредители ТОО «Дельта», оборот 1998–2002",
+  "where": "KASE API (32 сообщения), WebSearch",
+  "state": "no_result",
+  "reason": "есть только строки реестров акционеров и должности",
+  "next_strategy": "архив Минюста РК / департамента юстиции Алматы"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "преемник М. Абуова в «Дельте» и биография Р. Гаппарова",
+  "where": "KASE API; chfmf9_2003.pdf, kzisf9_2003/2004.pdf",
+  "state": "url_unavailable",
+  "reason": "файлы проспектов отвечают 404; в новостях только совет «Казахинстраха» 2005 года",
+  "next_strategy": "запросить проспект «Химфарма» 2003 года у KASE"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "статья нефтяного обозрения о Nelson и совете банка (2001)",
+  "where": "nefte.ru/oilworld/kazah17.htm",
+  "state": "url_unavailable",
+  "reason": "404; пересказ Лентапедии содержит непроверенные утверждения о частном лице — не использован",
+  "next_strategy": "не продолжать"
  }
 ]

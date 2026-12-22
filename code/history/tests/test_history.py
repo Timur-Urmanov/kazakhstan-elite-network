@@ -1142,3 +1142,17 @@ def test_step84_overview():
     assert all(k in C for r in o["chain"] for k in r["claims"]) and len(o["chain"])==9
     assert round(4077431+7202837)==11280268 and 11280268-11280255==13 and 70533075-13100611-57432451==13
     assert "29.10.1999" in C["H1417"]["note"] and "начинается 29.01.2002" not in C["H1417"]["note"]
+
+
+def test_step85_deals_2004():
+    C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}; tx=" ".join(c["note"] or "" for c in C)
+    # собственники пакета и цена серии 21.09.2004
+    assert 6780000+4500255==11280255 and round((6780000*790.64+4500255*760.92)/11280255,2)==778.78
+    assert 68860770+43941780==10*11280255
+    assert "Fleming" in tx and "NEOWICE" in tx
+    # июньский блок = госпакет 2001 года + акции АТФБанка 7-й эмиссии; семь пакетов — предположение
+    assert 18075334+6979380==25054714==5149751+5205696+2*3749728+3629811+2070000+1500000
+    # расчёт не выдан за документ: стороны и оплата остаются открытыми
+    assert st["H-ALMEX-2004-RESALE-FUNDING"].startswith("открыта") and "не доказана" in st["H-ALMEX-2004-RESALE-FUNDING"]
+    assert st["H-ALMEX-2004-BUYERS-FLEMING-NEOWICE"].startswith("открыта") and st["H-HALYK-2004-BLOCK-RETURN"].startswith("открыта")
+    assert "ИСПРАВЛЕНО" in {c["id"]:c for c in C}["H472"]["note"]
