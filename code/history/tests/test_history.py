@@ -1150,8 +1150,13 @@ def test_step85_deals_2004():
     assert 6780000+4500255==11280255 and round((6780000*790.64+4500255*760.92)/11280255,2)==778.78
     assert 68860770+43941780==10*11280255
     assert "Fleming" in tx and "NEOWICE" in tx
-    # июньский блок = госпакет 2001 года + акции АТФБанка 7-й эмиссии; семь пакетов — предположение
-    assert 18075334+6979380==25054714==5149751+5205696+2*3749728+3629811+2070000+1500000
+    # июньский блок = госпакет 2001 года + акции АТФБанка 7-й эмиссии; «семь пакетов на семь сделок» аудит не подтвердил
+    assert 18075334+6979380==25054714
+    r=json.loads((pathlib.Path(__file__).parents[1]/"state/round85.json").read_text(encoding="utf-8"))
+    assert "не подтверждено" in {u["id"]:u for u in r["hyp_updates"]}["H-ALMEX-2004-JUNE-BLOCK"]["basis_add"]
+    assert "ровно семь слагаемых, как и сделок" not in tx and "предположительно Fleming" in json.dumps(L("source_use_tables"),ensure_ascii=False)
+    # довод о числах не выдан за имена; закон ограничивал размер покупки, а не заёмные деньги
+    assert "не запрещала платить заёмными" in tx
     # расчёт не выдан за документ: стороны и оплата остаются открытыми
     assert st["H-ALMEX-2004-RESALE-FUNDING"].startswith("открыта") and "не доказана" in st["H-ALMEX-2004-RESALE-FUNDING"]
     assert st["H-ALMEX-2004-BUYERS-FLEMING-NEOWICE"].startswith("открыта") and st["H-HALYK-2004-BLOCK-RETURN"].startswith("открыта")

@@ -17717,6 +17717,50 @@
    "url": "https://kase.kz/api/news/1009221",
    "locator": "таблица держателей",
    "depends_on": []
+  },
+  {
+   "id": "KASE161412",
+   "title": "Итоги торгов KASE 21.09.2004",
+   "publisher": "KASE",
+   "published": "2004-09-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/api/news/161412",
+   "locator": "дневная таблица",
+   "depends_on": []
+  },
+  {
+   "id": "KASE161185",
+   "title": "Итоги торгов KASE 16.09.2004",
+   "publisher": "KASE",
+   "published": "2004-09-16",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/api/news/161185",
+   "locator": "дневная таблица",
+   "depends_on": []
+  },
+  {
+   "id": "ZRKBANK04",
+   "title": "Закон о банках и банковской деятельности, редакция закона от 10.07.2003 № 483",
+   "publisher": "Әділет",
+   "published": "2003-07-10",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/archive/docs/Z950002444_/10.07.2003",
+   "locator": "ст. 16 п. 3",
+   "depends_on": []
+  },
+  {
+   "id": "KASE157635",
+   "title": "Объём купли-продажи НЦБ на KASE в июне 2004 года",
+   "publisher": "KASE / ИРБИС",
+   "published": "2004-07-07",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/157635",
+   "locator": "структура оборота",
+   "depends_on": []
   }
  ],
  "upstream": {
