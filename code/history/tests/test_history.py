@@ -1059,4 +1059,6 @@ def test_step79_pledged_shares():
     h=st["H-ISSUE5-BLOCK-2002"]; assert h.startswith("ослаблена") and "имена не названы" in h
     # оплата эмиссии этими кредитами документом не показана
     r=next(x for x in R["tables"][0]["rows"] if "оплата акций" in x["operation"]); assert r["edge_status"]=="неизвестно"
-    assert "(вывод)" in st["H-HALYK-KKB-MERGER-TRACK"] and round(212/2120*100,6)==10 and any('212 млн' in v for x in R['conflicts'] for v in x['values'])
+    assert "(вывод; в статье 2001 года переговоры не упомянуты)" in st["H-HALYK-KKB-MERGER-TRACK"] and round(212/2120*100,6)==10 and any('212 млн' in v for x in R['conflicts'] for v in x['values'])
+    # взнос опирается на объявление продавца, а не на ноябрьское сообщение Reuters
+    assert 'KASE95380' in R['conflicts'][1]['sources'] and not any('KASE98711' in c[4] for c in R['claims'])
