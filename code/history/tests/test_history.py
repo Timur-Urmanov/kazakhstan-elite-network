@@ -1043,6 +1043,10 @@ def test_step78_related_borrowers():
     assert "отсутствие раскрытия кредита не исключает" in st["H-ALMEX-2002-TARA-ROLLUP"]
     # заёмщик не назван: обе версии остаются открытыми
     for k in ("H-K3-RELATED-SUBSIDIARY","H-K3-RELATED-COMMONDIR"): assert st[k].startswith("открыта") and "не назван" in st[k]
+    # проверка сумм скорее против версии о дочерних компаниях: половина разницы портфелей уже больше 15,3% капитала
+    assert 84454522-80965522==3489000 and round(3489000/2/10702516*100,1)==16.3 and "скорее против" in st["H-K3-RELATED-SUBSIDIARY"]
+    # займы «сторонам с общими директорами» почти равны займам КазМунайГазу
+    assert 4622491-1841014==2781477 and any("2 781 477" in c[4] for c in R["claims"])
     # риск на одного заёмщика не может превышать совокупный: противоречие сохранено
     assert any("25,37%" in v for x in R["conflicts"] for v in x["values"])
     assert [r for t in R["tables"] for r in t["rows"] if r["operation"]=="кредит на покупку акций" and r["edge_status"]=="неизвестно"]
