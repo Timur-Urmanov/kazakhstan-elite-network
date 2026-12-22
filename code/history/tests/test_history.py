@@ -828,7 +828,7 @@ def test_step72_third_pass():
     C=json.dumps(L("historical_claims"),ensure_ascii=False)
     assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C
     assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
-    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2,3] and len(P["rounds"])==3
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]][:3]==[1,2,3] and len(P["rounds"])>=3
 
 
 def test_step73_merges_keep_history():
@@ -838,3 +838,22 @@ def test_step73_merges_keep_history():
     assert len(mg)>=22 and all(v in reg and v not in mg and reg[i]["status"] for i,v in mg.items())
     assert all(M[i]["merged_into"]==v and M[i]["merge_reason"] for i,v in mg.items())
     Q=L("research_queue"); assert all(t.get("result") for t in Q if t["status"]!="открыта")
+
+
+def test_step73_fourth_pass():
+    import archive_round73 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=100 and a["claims"]>=160 and all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}; C=json.dumps(L("historical_claims"),ensure_ascii=False)
+    # банк сам назвал долю «Алмэкса»; вывод о переходе всего госпакета в номинал АТФ снят
+    assert "32,93%" in st["H-ATF-NOMINEE"] and "Следовательно, весь перепроданный госпакет" not in C
+    # дата списка не датирует контроль над «Кипросом»: он не установлен и не опровергнут
+    assert "не установлен и не опровергнут" in st["H-KIPROS-2001"]
+    # пенсионный фонд в 2001 году не был дочерним
+    h={x["id"]:x for x in L("hypothesis_register")}
+    assert "дочернего пенсионного фонда" not in json.dumps(h["H-NPF-BIRLIK"],ensure_ascii=False) and "после выпуска ≈239 530" not in C
+    # нефтяные каналы: спред — расчёт, сверхдоход не объявляется
+    assert "сверхдоход не подтверждается" in st["H-OIL-PROJECT"] and "не подтверждена" in st["H-ANSDELL-30"]
+    # сравнение 120 ₸ с балансом не выдаётся за доказательство занижения; мотив 7-й эмиссии не доказан
+    assert "не доказан" in st["H-ISSUE5-STATE-WAIVER"] and "мотив эмиссии — нет" in st["H-CAPITAL-GAP-2002"]
+    assert [p["pass"] for p in L("research_progress")["passes"]][:4]==[1,2,3,4]
