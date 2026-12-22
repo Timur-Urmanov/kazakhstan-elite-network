@@ -69,3 +69,23 @@
 | 5 | [MERK](https://web.archive.org/web/*/kase.kz/files/emitters/MERK/*) | любые за 2003–2007 | «Меркурий» (семья Цхая): капитал, кредиты, история |
 | 6 | [CSBN](https://web.archive.org/web/*/kase.kz/files/emitters/CSBN/*) | csbnf9_2004.pdf, csbnf7b7_2008.pdf | Банк Каспийский: акционеры, связь с группой Цхая |
 | 7 | [MMGZ](https://web.archive.org/web/*/kase.kz/files/emitters/MMGZ/*) | mmgzp_list.pdf, отчётность за 2001 | «Мангистаумунайгаз»: вклад в покупку госпакета |
+
+Один запрос по папке: архив отвечает простым текстовым списком сохранённых файлов (дата снимка, адрес, размер). Пустая страница означает, что рабочих копий нет.
+
+- [ALMX](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/ALMX/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [KZIS](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/KZIS/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [ATFB](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/ATFB/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [MERK](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/MERK/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [KKGB](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/KKGB/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [CSBN](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/CSBN/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+- [MMGZ](https://web.archive.org/cdx/search/cdx?url=kase.kz/files/emitters/MMGZ/&matchType=prefix&filter=statuscode:200&collapse=urlkey&fl=timestamp,original,length)
+
+Прямые адреса главных файлов (архив сам выберет ближайший снимок):
+
+- [almxf9b1_2006.pdf](https://web.archive.org/web/2010/http://www.kase.kz/files/emitters/ALMX/almxf9b1_2006.pdf)
+- [almxf6_2004e.pdf](https://web.archive.org/web/2010/http://www.kase.kz/files/emitters/ALMX/almxf6_2004e.pdf)
+- [kzisf5_2003.pdf](https://web.archive.org/web/2010/http://www.kase.kz/files/emitters/KZIS/kzisf5_2003.pdf)
+- [atfbf7_2001.pdf](https://web.archive.org/web/2010/http://www.kase.kz/files/emitters/ATFB/atfbf7_2001.pdf)
+- [atfb_list02.pdf](https://web.archive.org/web/2010/http://www.kase.kz/files/emitters/ATFB/atfb_list02.pdf)
+
+Пресса о раннем концерне: [nomad.su, 29.04.2002](https://web.archive.org/web/2002*/nomad.su*).
