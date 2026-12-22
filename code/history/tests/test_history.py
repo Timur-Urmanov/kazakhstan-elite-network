@@ -1115,9 +1115,12 @@ def test_step83_networks_and_baylanys():
     assert (994623+1012)%5==0 and (994623+1012)+gov==1032345
     # покупатели пакета КМГ и цена
     assert 1450*714936//1000==1036657 and round(1725453/(714936+2*237516),2)==1.45
-    assert "подтверждена" in st["H-KTC-SPLIT"]
+    assert "подтверждено примечанием" in st["H-KTC-SPLIT"] and "только Родник" not in st["H-KTC-SPLIT"]
     # приобретение «Байланыса» и владение «Родником» не выданы за установленные
     rows=[r for t in R["tables"] for r in t["rows"] if "≈96" in r["operation"]]; assert rows and all(r["edge_status"]=="неизвестно" for r in rows)
     assert "не показано" in st["H-RODNIK-ALMEX-CIRCLE"] and "неизвестны" in st["H-BAYLANYS-PRIVATE-PRE2001"]
+    # рост закупок у ASTEL не приписан М. Абдрахманову; владение ASTEL не перенесено раньше 31.12.2006
+    assert "ослаблена" in st["H-ASTEL-KTC-TURNOVER"]
+    own=[c for c in R["claims"] if "47,5% ASTEL" in c[4]]; assert len(own)==1 and own[0][0]=="2006-12-31" and "назад не переносить" in own[0][4]
     # медсанчасть «Байланыс» не смешана с павлодарским ОАО
     assert all("медсанчасть" in c[4] for c in R["claims"] if "МСЧ" in c[4])

@@ -17332,6 +17332,94 @@
    "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2003.pdf",
    "locator": "баланс, с. 2; прим. 1",
    "depends_on": []
+  },
+  {
+   "id": "KZTKFIN02",
+   "title": "ОАО «Казахтелеком»: аудированная отчётность за 2002 год (Deloitte & Touche)",
+   "publisher": "«Казахтелеком» (файл KASE)",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KZTK/kztkf6_2002.pdf",
+   "locator": "прим. 19, с. 21; скан, OCR",
+   "depends_on": []
+  },
+  {
+   "id": "ASTLFIN05",
+   "title": "Консолидированная отчётность АО «ASTEL» за 2005 год",
+   "publisher": "АО «ASTEL» (файл KASE)",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/ASTL/astlf_2005.pdf",
+   "locator": "прим. 29.1 (оплата акций), 29.6 (гарантия)",
+   "depends_on": []
+  },
+  {
+   "id": "KTCFIN04",
+   "title": "АО «KazTransCom»: аудированная отчётность за 2004 год (KPMG)",
+   "publisher": "KazTransCom (файл KASE)",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2004.pdf",
+   "locator": "с. 5 (акционеры); с. 17, прим. 18 (капитал)",
+   "depends_on": []
+  },
+  {
+   "id": "PP405",
+   "title": "Постановление Правительства РК от 12.04.1999 № 405 (первоначальная редакция), перечень госпакетов",
+   "publisher": "Әділет, архивная редакция",
+   "published": "1999-04-12",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/archive/docs/P990000405_/12.04.1999",
+   "locator": "прил. 2, строки 139 и 261",
+   "depends_on": []
+  },
+  {
+   "id": "PP1400",
+   "title": "Постановление Правительства РК от 17.09.1999 № 1400 (первоначальная редакция)",
+   "publisher": "Әділет, архивная редакция",
+   "published": "1999-09-17",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/archive/docs/P990001400_/17.09.1999",
+   "locator": "п. 2",
+   "depends_on": []
+  },
+  {
+   "id": "TTCAR21",
+   "title": "АО «Транстелеком»: годовой отчёт за 2021 год",
+   "publisher": "АО «Транстелеком» (файл KASE)",
+   "published": "2022",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/TCOM/tcomp_2021_rus.pdf",
+   "locator": "прим. 1 (акционеры)",
+   "depends_on": []
+  },
+  {
+   "id": "TTCSK15",
+   "title": "Business establishes contact with the state",
+   "publisher": "Самрук-Қазына",
+   "published": "2015",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://sk.kz/press-center/news/55344/?lang=en",
+   "locator": "двухэтапный конкурс; оценка PwC 6,8 млрд ₸",
+   "depends_on": []
+  },
+  {
+   "id": "DBABD25",
+   "title": "Digital Business: интервью с М. Абдрахмановым",
+   "publisher": "Digital Business",
+   "published": "2025-10-12",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://digitalbusiness.kz/2025-10-12/kak-murat-abdrahmanov-zarabotal-millioni-dollarov-na-startapah/",
+   "locator": "рассказ о работе и кооперативе конца 1980-х",
+   "depends_on": []
   }
  ],
  "upstream": {

@@ -1562,6 +1562,14 @@
   "TTC15T": "C",
   "TTCINB18": "C",
   "ASTLAR16": "A",
-  "KTCFIN03": "A"
+  "KTCFIN03": "A",
+  "KZTKFIN02": "A",
+  "ASTLFIN05": "A",
+  "KTCFIN04": "A",
+  "PP405": "B",
+  "PP1400": "B",
+  "TTCAR21": "A",
+  "TTCSK15": "B",
+  "DBABD25": "C"
  }
 }
