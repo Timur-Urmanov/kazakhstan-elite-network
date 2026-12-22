@@ -198,9 +198,9 @@
    "publisher": "МВФ",
    "published": "1996",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml",
-   "locator": "раздел о приватизации",
+   "locator": "с. 9, 36, 38–39, табл. 22; полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   },
   {
@@ -417,9 +417,9 @@
    "publisher": "МВФ",
    "published": "1997",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml",
-   "locator": "раздел о банках",
+   "locator": "с. 19, 33; приложение I, с. 63–70; полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   },
   {
@@ -2108,22 +2108,22 @@
    "id": "KAK23",
    "title": "История создания Halyk Bank. Часть 1 — воспоминания З. Какимжанова (председатель правления в 1994–1997 годах)",
    "publisher": "Kapital.kz",
-   "published": "2023",
+   "published": "2023-09-25",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html",
-   "locator": "интервью; поздние воспоминания",
+   "locator": "интервью, поздние воспоминания; полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   },
   {
    "id": "SAI23",
    "title": "История создания Halyk Bank. Часть 2: Операция «приватизация» — воспоминания А. Сайденова (председатель правления в 2000–2002 годах)",
    "publisher": "Kapital.kz",
-   "published": "2023",
+   "published": "2023-10-17",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html",
-   "locator": "интервью; поздние воспоминания",
+   "locator": "интервью, поздние воспоминания; полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   },
   {
@@ -6783,7 +6783,7 @@
    "publisher": "Kazakhstan Today, со ссылкой на Минфин / Caravan",
    "published": "2001-11-20",
    "doc_class": "пресса",
-   "read_as": "автоматическая выписка",
+   "read_as": "текст оригинала",
    "url": "https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/",
    "locator": "точная цена в тенге, старт, участники",
    "depends_on": [
@@ -16193,7 +16193,7 @@
    "id": "UP94N1655",
    "title": "Указ Президента РК от 13.04.1994 № 1655 о Государственной комиссии по поддержке и развитию предпринимательства (состав в ред. Указа от 19.05.1995 № 2290)",
    "publisher": "Президент РК / ИПС «Әділет»",
-   "published": "1994-04-13",
+   "published": "1995-05-19",
    "doc_class": "первичный документ",
    "read_as": "текст оригинала",
    "url": "https://old.adilet.zan.kz/rus/docs/U940001655_",
@@ -16473,6 +16473,17 @@
    "read_as": "текст оригинала",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20050331002245&dcmNo=1087650",
    "locator": "прим. о нерыночных акциях, сноска (Ⅱ)",
+   "depends_on": []
+  },
+  {
+   "id": "EUR03RU",
+   "title": "Решающий выбор Казахстана (А. Кусаинов)",
+   "publisher": "Eurasianet",
+   "published": "2003-01-14",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://russian.eurasianet.org/node/57751",
+   "locator": "раздел «Восстание предпринимательской элиты»; полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   }
  ],

@@ -990,3 +990,42 @@ def test_step76_seventh_pass():
     # владельцы 2005 года не переносятся на даты сделок
     assert "на даты сделок не раскрыты" in st["C6"]
     for x in R["conflicts"]: assert len(x["values"])==len(x["sources"])>=2
+
+
+def test_step76_audit():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round76.json",encoding="utf-8")); C=R["claims"]; T=R["tables"]
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}; text=json.dumps(R,ensure_ascii=False)
+    assert "дата по агенту" not in text and "Поле даты события" not in text and "HAL04EHIST" not in text
+    # реестр «Казахмыса» датирован биржей 01.01.2004; доли сходятся с числом акций после погашения
+    r=next(c for c in C if c[3]=="KASE156272"); assert r[0]=="2004-01-01"
+    assert round(5437773/21119461*100,2)==25.75 and round(1072461/21119461*100,2)==5.08
+    # поправка о лимитах вступила в силу за несколько дней до размещения, а не за месяц
+    n=next(c for c in C if c[3]=="NKCB11" and "№ 320" in c[4]); assert "27.09.2002" in n[4] and "за месяц" not in n[4]
+    # фонд — первичный покупатель по отчёту банка, но прохождение всего пакета через биржу не доказано
+    s=st["H-NPF-SELF-HOLD"]; assert "прямо называет фонд" in s and "не доказано" in s
+    # программа 1995 года считает выкуп целесообразным, а не требует его
+    assert "целесообразн" in st["H-HALYK-1994-NONSTATE"] and "требует выкупить" not in st["H-HALYK-1994-NONSTATE"]
+    # широкая строка бюджета — не довод против: приватизация и иные доходы посчитаны раздельно
+    assert "не противоречит" in st["H-MMG-CASH"]
+    # номинал списанных акций — не уплаченная цена; источник денег брокера не подтверждён
+    row=next(x for x in T[0]["rows"] if x["amount"].startswith("884 076 000")); assert "цена выкупа неизвестна" in row["amount"] and row["source_of_funds"]=="неизвестно"
+    assert "не подтверждены" in T[0]["rows"][0]["source_of_funds"] and all(x["operation"] for x in T[3]["rows"])
+
+
+def test_step77_owner_documents():
+    import archive_round77 as r
+    S={s["id"]:s for s in L("source_dependency")["sources"]}; st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round77.json",encoding="utf-8")); C=R["claims"]
+    # прежние поисковые выдержки заменены прочитанными текстами; происхождение файла указано
+    for k in ("KAK23","SAI23","IMF96","IMF97","KZT01AUC","EUR03RU"): assert S[k]["read_as"]=="текст оригинала",k
+    # 49% у «других банков» — слова одного свидетеля; имён и цены нет
+    h=st["H-HALYK-1994-NONSTATE"]; assert "одного свидетеля" in h and "документом доля не подтверждена" in h and "не показана" in h
+    m=st["H-HALYK-KKB-MERGER-TRACK"]; assert m.startswith("открыта") and "не доказано" in m
+    # слова о полученной сумме не превращены в доказательство платежа
+    c=next(x for x in C if "Мы получили ту сумму" in x[4]); assert "платёж ими не подтверждается" in c[4]
+    # предположение автора статьи о связях победителя не выдано за факт
+    e=next(x for x in C if x[3]=="EUR03RU"); assert "фактом здесь не считается" in e[4] and e[5]=="PRESSR"
+    # день торгов: вторник, а не суббота
+    import datetime as d
+    assert d.date(2001,11,20).weekday()==1 and d.date(2001,11,17).weekday()==5
+    assert round(8/172*100,1)==4.7

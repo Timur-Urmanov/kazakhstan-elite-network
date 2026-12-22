@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1479, утверждений: 2149.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1480, утверждений: 2167.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 864.
-- Автоматическая выписка: 999.
-- Выдержка в поиске: 286.
+- Текст оригинала: 887.
+- Автоматическая выписка: 998.
+- Выдержка в поиске: 282.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -38,7 +38,7 @@
 | `CCG99` | [Country Commercial Guide: Kazakhstan, FY 2000](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) | Посольство США / Госдепартамент | 1999-07 | обзор госоргана или международной организации | автоматическая выписка |
 | `USGS97` | [The Mineral Industry of Kazakhstan — 1997](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf) | Геологическая служба США | 1999 | обзор госоргана или международной организации | автоматическая выписка |
 | `IMF98` | [Recent Economic Developments, 98/84](https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml) | МВФ | 1998-09-23 | обзор госоргана или международной организации | выдержка в поиске |
-| `IMF96` | [Recent Economic Developments, 96/22](https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml) | МВФ | 1996 | обзор госоргана или международной организации | выдержка в поиске |
+| `IMF96` | [Recent Economic Developments, 96/22](https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml) | МВФ | 1996 | обзор госоргана или международной организации | текст оригинала |
 | `OECD98` | [Caspian Oil and Gas](https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/05/caspian-oil-and-gas_g1gh19d6/9789264180970-en.pdf) | МЭА / ОЭСР | 1998 | обзор госоргана или международной организации | выдержка в поиске |
 | `EURM98` | [Kazakhstan builds its local markets](https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/) | Euromoney | 1998-04-01 | пресса | выдержка в поиске |
 | `JAM98` | [Kazakhstan takes first steps toward blue chips sale](https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/) | Jamestown Foundation | 1998-04-28 | пресса | выдержка в поиске |
@@ -55,7 +55,7 @@
 | `TCP98` | [Kazaktelecom 30% stake to be sold by bank](https://www.telecompaper.com/news/kazaktelecom-30-stake-to-be-sold-by-bank--141513) | Telecompaper | 1998-06-21 | пресса | выдержка в поиске |
 | `JAM98T` | [Kazakhtelecom in favorable telecommunications deal](https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/) | Jamestown Foundation | 1998-10-09 | пресса | выдержка в поиске |
 | `CCG99W` | [Country Commercial Guide FY2000, глава VIII](https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html) | Посольство США / Госдепартамент | 1999-07 | обзор госоргана или международной организации | выдержка в поиске |
-| `IMF97` | [Staff Country Report 97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml) | МВФ | 1997 | обзор госоргана или международной организации | выдержка в поиске |
+| `IMF97` | [Staff Country Report 97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml) | МВФ | 1997 | обзор госоргана или международной организации | текст оригинала |
 | `WB20522` | [Отчёт № 20522: Performance Audit Report, SAL и FSAL](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | 2000-06-07 | обзор госоргана или международной организации | автоматическая выписка |
 | `P6554` | [President's Report P-6554-KZ](https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf) | Всемирный банк | 1995 | обзор госоргана или международной организации | выдержка в поиске |
 | `WB728` | [Обзор банковских кризисов переходных стран](https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
@@ -206,8 +206,8 @@
 | `MIGA09` | [ATF Bank JSC — гарантия MIGA $190 млн по займу UniCredit Bank Austria $200 млн](https://www.miga.org/project/atf-bank-jsc) | MIGA (группа Всемирного банка) | 2009 | обзор госоргана или международной организации | выдержка в поиске |
 | `MDY10` | [Moody's downgrades ATF Bank's ratings (гарантия UniCredit по более чем 40% портфеля)](https://kase.kz/en/information/news/show/1112518) | KASE / Moody's | 2010 | пресса | выдержка в поиске |
 | `P916` | [Постановление Кабинета Министров РК от 04.07.1995 № 916 «Об Акционерном Народном Сберегательном Банке Казахстана»](https://zakon.uchet.kz/rus/docs/P950000916_) | Правительство РК / zakon.uchet.kz | 1995-07-04 | обзор госоргана или международной организации | автоматическая выписка |
-| `KAK23` | [История создания Halyk Bank. Часть 1 — воспоминания З. Какимжанова (председатель правления в 1994–1997 годах)](https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html) | Kapital.kz | 2023 | пресса | выдержка в поиске |
-| `SAI23` | [История создания Halyk Bank. Часть 2: Операция «приватизация» — воспоминания А. Сайденова (председатель правления в 2000–2002 годах)](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) | Kapital.kz | 2023 | пресса | выдержка в поиске |
+| `KAK23` | [История создания Halyk Bank. Часть 1 — воспоминания З. Какимжанова (председатель правления в 1994–1997 годах)](https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html) | Kapital.kz | 2023-09-25 | пресса | текст оригинала |
+| `SAI23` | [История создания Halyk Bank. Часть 2: Операция «приватизация» — воспоминания А. Сайденова (председатель правления в 2000–2002 годах)](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) | Kapital.kz | 2023-10-17 | пресса | текст оригинала |
 | `KASE121137` | [Kazakhstan sold 16.7% in Halyk Bank (Reuters)](https://kase.kz/en/news/show/121137) | KASE / ИРБИС | 1999-12-14 | пресса | выдержка в поиске |
 | `KASE121263` | [16.7% shares of Halyk Savings Bank of Kazakhstan was sold at the closed tender (пресс-релиз Комитета по приватизации)](https://kase.kz/en/news/show/121263) | KASE | 1999-12-22 | пресса | выдержка в поиске |
 | `CAR01A` | [Тендер по продаже госпакета акций Народного банка будет перенесён (стартовая цена 2,12 млрд ₸)](https://www.caravan.kz/?p=167014) | Караван / Kz-today | 2001-06-27 | пресса | выдержка в поиске |
@@ -625,7 +625,7 @@
 | `VISOR03KZT` | [VISOR планирует вложить в Химфарм до $20 млн](https://www.caravan.kz/news/kompaniya-visor-investment-solutions-planiruet-vlozhit-v-oao-khimfarm-do-20-mln-185740/) | Kazakhstan Today / Caravan | 2003 | пресса | автоматическая выписка |
 | `VISOR13INT` | [Айдан Карибжанов: Кулибаев не владеет Визором](https://lsm.kz/archive-ajdan-karibzhanov-kulibaev-ne-vladeet-vizorom) | LS, интервью | 2013 | пресса | автоматическая выписка |
 | `GAPP14` | [30 апреля — календарь Казинформа](https://www.inform.kz/ru/30-aprelya-kalendar-kazinforma-daty-sobytiya-imena_a2653758) | Казинформ | 2014-04-30 | пресса | автоматическая выписка |
-| `KZT01AUC` | [Победитель аукциона по продаже госпакета Халык](https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/) | Kazakhstan Today, со ссылкой на Минфин / Caravan | 2001-11-20 | пресса | автоматическая выписка |
+| `KZT01AUC` | [Победитель аукциона по продаже госпакета Халык](https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/) | Kazakhstan Today, со ссылкой на Минфин / Caravan | 2001-11-20 | пресса | текст оригинала |
 | `IRBIS01AUC` | [Акционеры Народного банка могут использовать высокую цену продажи ГПА](https://kase.kz/ru/information/news/show/98820/) | ИРБИС для Панорамы / KASE | 2001-11-22 | пресса | автоматическая выписка |
 | `KWR01MMG` | [Week of stock market of Kazakhstan, Dec 27 2001–Jan 9 2002](https://old.kase.kz/files/weekly_reports/en/2001/nbfr12270109.pdf) | ИРБИС / KASE | 2002-01-09 | пресса | автоматическая выписка |
 | `CHFM12SP` | [S&P: рейтинг Химфарм](https://kase.kz/ru/information/news/show/1170201/) | Standard & Poor’s / KASE | 2012 | пресса | автоматическая выписка |
@@ -1475,7 +1475,7 @@
 | `GOV96N826` | [Постановление Правительства РК от 28.06.1996 № 826 «Об уставном фонде и внутреннем регламенте Народного Банка Казахстана»](https://old.adilet.zan.kz/rus/docs/P960000826_) | Правительство РК / ИПС «Әділет» | 1996-06-28 | первичный документ | текст оригинала |
 | `KM95N1158L` | [Постановление КМ РК от 22.08.1995 № 1158 «О реализации государственных пакетов акций акционерных банков» (в ред. от 08.02.1996 № 180)](https://old.adilet.zan.kz/rus/docs/P950001158_) | Кабинет Министров РК / ИПС «Әділет» | 1995-08-22 | первичный документ | текст оригинала |
 | `KM95TUR` | [Постановление КМ РК о реализации государственного пакета акций Туранбанка (04.08.1995, № 1075)](https://old.adilet.zan.kz/rus/docs/P950001075_) | Кабинет Министров РК / ИПС «Әділет» | 1995-08-04 | первичный документ | текст оригинала |
-| `UP94N1655` | [Указ Президента РК от 13.04.1994 № 1655 о Государственной комиссии по поддержке и развитию предпринимательства (состав в ред. Указа от 19.05.1995 № 2290)](https://old.adilet.zan.kz/rus/docs/U940001655_) | Президент РК / ИПС «Әділет» | 1994-04-13 | первичный документ | текст оригинала |
+| `UP94N1655` | [Указ Президента РК от 13.04.1994 № 1655 о Государственной комиссии по поддержке и развитию предпринимательства (состав в ред. Указа от 19.05.1995 № 2290)](https://old.adilet.zan.kz/rus/docs/U940001655_) | Президент РК / ИПС «Әділет» | 1995-05-19 | первичный документ | текст оригинала |
 | `GOV03N926` | [Постановление Правительства РК от 12.09.2003 № 926 «Об Индикативном плане социально-экономического развития РК на 2004–2006 годы»](https://old.adilet.zan.kz/rus/docs/P030000926_) | Правительство РК / ИПС «Әділет» | 2003-09-12 | первичный документ | текст оригинала |
 | `KASE80780` | [ОАО «Темiрбанк»: решения внеочередного собрания акционеров 12.12.1998](https://kase.kz/api/news/80780?language=ru) | KASE / ИРБИС | 1999-01-06 | первичный документ | текст оригинала |
 | `KASE82336` | [ОАО «Темiрбанк»: итоги годового собрания 23.04.1999](https://kase.kz/api/news/82336?language=ru) | KASE / ИРБИС | 1999-05-12 | первичный документ | текст оригинала |
@@ -1501,6 +1501,7 @@
 | `P66SCTA2002` | [Аудиторский отчёт Samsung C&T за 2002 год (приложение к годовому отчёту)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20030331000927&dcmNo=567170) | Samsung C&T (삼성물산), система DART | 2003-03-31 | первичный документ | текст оригинала |
 | `P66SCTA2003` | [Аудиторский отчёт Samsung C&T за 2003 год (приложение к годовому отчёту)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20040330001940&dcmNo=769956) | Samsung C&T (삼성물산), система DART | 2004-03-30 | первичный документ | текст оригинала |
 | `P66SCTC2004` | [Аудиторский отчёт по сводной отчётности Samsung C&T за 2004 год](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20050331002245&dcmNo=1087650) | Samsung C&T (삼성물산), система DART | 2005-04-29 | первичный документ | текст оригинала |
+| `EUR03RU` | [Решающий выбор Казахстана (А. Кусаинов)](https://russian.eurasianet.org/node/57751) | Eurasianet | 2003-01-14 | аналитический пересказ | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

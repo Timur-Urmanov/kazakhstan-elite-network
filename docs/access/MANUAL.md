@@ -5,19 +5,20 @@
 
 **Как передать:** сохраните страницу в PDF (Печать → Сохранить как PDF) или скачайте файл и приложите его в чат. Укажите адрес страницы и дату.
 
+**Уже получено 22.12.2026** (шаг 77): «Капитал», части 1 и 2; «Караван» 170449; Eurasianet, русская версия; доклады МВФ 96/22 и 97/67. Повторно открывать не нужно.
+
 ## 1. Капча или проверка браузера
 
 | № | Ресурс | Что искать | Зачем |
 |---|---|---|---|
-| 1 | «Караван», caravan.kz | Статьи `https://www.caravan.kz/?p=166534`, `166966`, `167014`, `167036`, `167135`, `167174`, `167717`, `168496`; [167081](https://www.caravan.kz/news/startovaya-cena-gospaketa-akcijj-narodnogo-banka-budet-peresmotrena-v-storonu-ego-uvelicheniya-minfin-rk-167081/); [170449](https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/) | 2001 год: залог акций у Казкоммерцбанка, аукцион, консорциум. По поисковой выдержке, в 166534 говорится о продлении кредитов под залог акций |
-| 2 | «Капитал», kapital.kz | «История создания Halyk Bank»: [часть 1](https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html), [часть 2](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) и продолжения | Воспоминания о 1994 годе и о приватизации 1998–2001 годов |
-| 3 | Eurasianet | [Kazakhstan's Critical Choice](https://www.eurasianet.org/node/67818), [русская версия](https://russian.eurasianet.org/node/57751) | Соперничество за Народный банк в 2001 году |
-| 4 | SEDAR+, sedarplus.ca (Канада) | Nelson Resources, Nelson Gold: material change reports 2000, отчётность 2000–2004, directors' circular 10.2005; Hurricane Hydrocarbons до 2002 | Кто стоял за Korinth и Energy Investments International |
-| 5 | ICIJ, offshoreleaks.icij.org | Ansdell Development, Central Asia Petroleum, Dakot, Oilex Investments, Mercury Development Group, KazStroyService Holding, Madoc Capital, Silver Spirit, Osalia Invest, Palixol, Blooming Market Estate | Участники офшорных держателей. Это указатель, а не доказательство |
-| 6 | Реестр Люксембурга, lbr.lu | Xena Investments (B150797), Mercury Munai (B89063) | Участники и отчётность |
-| 7 | Реестр кантона Цуг, zg.chregister.ch | Reson Holding AG (CHE-100.849.705), Reson AG, Caspian Investments AG | Директора и история |
-| 8 | Суды: bailii.org, caselaw.nationalarchives.gov.uk, italaw.com, uitspraken.rechtspraak.nl | Mangistaumunaigaz, Central Asia Petroleum, Ansdell, Floodgate, Cormoto, Sparti | Состав участников в судебных документах |
-| 9 | Репозиторий Georgetown | S. Gretsky (2014), *To Break the Bank* | Диссертация о банках Казахстана |
+| 1 | «Караван», caravan.kz | Статьи `https://www.caravan.kz/?p=166534`, `166966`, `167014`, `167036`, `167135`, `167174`, `167717`, `168496`; [167081](https://www.caravan.kz/news/startovaya-cena-gospaketa-akcijj-narodnogo-banka-budet-peresmotrena-v-storonu-ego-uvelicheniya-minfin-rk-167081/) | 2001 год: залог акций у Казкоммерцбанка, аукцион, консорциум. По поисковой выдержке, в 166534 говорится о продлении кредитов под залог акций |
+| 2 | «Капитал», kapital.kz | Часть 3 и следующие части серии «История создания Halyk Bank» (поиск по сайту) | Воспоминания руководителей 2002–2004 годов: 7-я эмиссия и приход «Алмэкса» |
+| 3 | SEDAR+, sedarplus.ca (Канада) | Nelson Resources, Nelson Gold: material change reports 2000, отчётность 2000–2004, directors' circular 10.2005; Hurricane Hydrocarbons до 2002 | Кто стоял за Korinth и Energy Investments International |
+| 4 | ICIJ, offshoreleaks.icij.org | Ansdell Development, Central Asia Petroleum, Dakot, Oilex Investments, Mercury Development Group, KazStroyService Holding, Madoc Capital, Silver Spirit, Osalia Invest, Palixol, Blooming Market Estate | Участники офшорных держателей. Это указатель, а не доказательство |
+| 5 | Реестр Люксембурга, lbr.lu | Xena Investments (B150797), Mercury Munai (B89063) | Участники и отчётность |
+| 6 | Реестр кантона Цуг, zg.chregister.ch | Reson Holding AG (CHE-100.849.705), Reson AG, Caspian Investments AG | Директора и история |
+| 7 | Суды: bailii.org, caselaw.nationalarchives.gov.uk, italaw.com, uitspraken.rechtspraak.nl | Mangistaumunaigaz, Central Asia Petroleum, Ansdell, Floodgate, Cormoto, Sparti | Состав участников в судебных документах |
+| 8 | Репозиторий Georgetown | S. Gretsky (2014), *To Break the Bank* | Диссертация о банках Казахстана |
 
 ## 2. Регистрация или вход (бесплатно)
 
@@ -35,7 +36,6 @@
 |---|---|---|
 | 1 | SEC, sec.gov: KazakhGold, форма CB/A от 06.07.2010 (0000891092-10-002760) и 27.06.2011 (0001208646-11-000277) | Слова «Floodgate» и «Vasilkovskoye». Автоматически документ обрывается раньше |
 | 2 | kvk.nl, бесплатный поиск | Cuprum Holding B.V.: номер KvK и дата основания |
-| 3 | МВФ, elibrary.imf.org | Доклады [96/22](https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml) и [97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml): Народный банк в 1994–1996 годах |
 
 ## 4. Официальный запрос (скачать негде)
 
