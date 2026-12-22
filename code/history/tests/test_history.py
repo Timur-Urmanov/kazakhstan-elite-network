@@ -1029,6 +1029,10 @@ def test_step77_owner_documents():
     import datetime as d
     assert d.date(2001,11,20).weekday()==1 and d.date(2001,11,17).weekday()==5
     assert round(8/172*100,1)==4.7
+    # таблица 19 МВФ: впервые предложены 1 268 из 1 781, а 756 — впервые предложенные и проданные; описка текста не повторена
+    k=next(x for x in C if "1 268" in x[4]); assert 1268+389+124==1781 and 756+312==1068 and "расходится" in k[4]
+    # раскрытие собственников по воспоминаниям — указатель для поиска, а не доказательство
+    assert any("а не доказательство" in x[4] and x[3]=="SAI23" for x in C)
 
 
 def test_step78_related_borrowers():
