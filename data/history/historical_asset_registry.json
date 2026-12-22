@@ -4120,7 +4120,13 @@
    "H2657",
    "H2658",
    "H2659",
-   "H2660"
+   "H2660",
+   "H2661",
+   "H2662",
+   "H2663",
+   "H2664",
+   "H2665",
+   "H2666"
   ],
   "snapshots": [],
   "sources": [
@@ -4443,6 +4449,7 @@
    "IAS27NZ",
    "ICIJ24VIS",
    "ICIJEAO",
+   "ICIJEAOBAH",
    "ICIJNAFTEX",
    "ICSID08R",
    "ICSIDKZ",
@@ -5063,6 +5070,7 @@
    "P113MUNAI",
    "P1233",
    "P1388_96",
+   "P1723",
    "P353ROYALTY",
    "P405KMI",
    "P559",
@@ -5309,7 +5317,7 @@
    "ZRKBANK04",
    "ZRKPEN02"
   ],
-  "independent_sources": 1156,
+  "independent_sources": 1158,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

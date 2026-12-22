@@ -1716,8 +1716,8 @@
   "KASE129842": "C",
   "NEU000422": "C",
   "ACRA200000885K": "B",
-  "ICIJEAO": "A",
-  "ICIJNAFTEX": "A",
+  "ICIJEAO": "D",
+  "ICIJNAFTEX": "D",
   "P650MUNAI": "B",
   "P113MUNAI": "B",
   "P353ROYALTY": "B",
@@ -1725,7 +1725,9 @@
   "CHAP10K03": "A",
   "CHAP10K00": "A",
   "LENTAPED": "C",
-  "KASE123413": "D",
-  "KASEW0012": "B"
+  "KASE123413": "C",
+  "KASEW0012": "A",
+  "ICIJEAOBAH": "D",
+  "P1723": "B"
  }
 }
