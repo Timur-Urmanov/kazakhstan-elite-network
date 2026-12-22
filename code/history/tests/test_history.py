@@ -1046,3 +1046,13 @@ def test_step78_related_borrowers():
     # риск на одного заёмщика не может превышать совокупный: противоречие сохранено
     assert any("25,37%" in v for x in R["conflicts"] for v in x["values"])
     assert [r for t in R["tables"] for r in t["rows"] if r["operation"]=="кредит на покупку акций" and r["edge_status"]=="неизвестно"]
+
+
+def test_step79_pledged_shares():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round79.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # пять заёмщиков и пять компаний за депозитарием — совпадение числа, а не тождество: 5 × 5% < 28%
+    assert 5*5<28 and any("не тождество" in c[4] for c in R["claims"])
+    h=st["H-ISSUE5-BLOCK-2002"]; assert h.startswith("ослаблена") and "имена не названы" in h
+    # оплата эмиссии этими кредитами документом не показана
+    r=next(x for x in R["tables"][0]["rows"] if "оплата акций" in x["operation"]); assert r["edge_status"]=="неизвестно"
+    assert "(вывод)" in st["H-HALYK-KKB-MERGER-TRACK"] and round(221/2120*100,1)==10.4

@@ -3671,7 +3671,12 @@
    "H2208",
    "H2209",
    "H2210",
-   "H2211"
+   "H2211",
+   "H2212",
+   "H2213",
+   "H2214",
+   "H2215",
+   "H2216"
   ],
   "snapshots": [],
   "sources": [
@@ -3729,6 +3734,7 @@
    "CAIHPKZ0411",
    "CAIHPKZ0411B",
    "CAIHSPA04",
+   "CAR01KKB",
    "CB060919",
    "CEC99HD",
    "CELLT09AR",
@@ -4613,7 +4619,7 @@
    "ZRKBANK03",
    "ZRKPEN02"
   ],
-  "independent_sources": 910,
+  "independent_sources": 911,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

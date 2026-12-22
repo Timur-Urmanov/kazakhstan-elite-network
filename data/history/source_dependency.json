@@ -16606,6 +16606,17 @@
    "url": "https://kase.kz/ru/information/news/show/1006370",
    "locator": "полный текст (API новостей KASE)",
    "depends_on": []
+  },
+  {
+   "id": "CAR01KKB",
+   "title": "Казкоммерцбанк намерен подать заявку на участие в тендере по продаже госпакета акций Народного банка «под самый занавес»",
+   "publisher": "Kazakhstan Today / Караван",
+   "published": "2001-06-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.caravan.kz/news/kazkommercbank-nameren-podat-zayavku-na-uchastie-v-tendere-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pod-samyjj-zanaves-predsedatel-soveta-direkto-166534/",
+   "locator": "полный текст, файл владельца проекта от 22.12.2026",
+   "depends_on": []
   }
  ],
  "upstream": {

@@ -5,13 +5,13 @@
 
 **Как передать:** сохраните страницу в PDF (Печать → Сохранить как PDF) или скачайте файл и приложите его в чат. Укажите адрес страницы и дату.
 
-**Уже получено 22.12.2026** (шаг 77): «Капитал», части 1 и 2; «Караван» 170449; Eurasianet, русская версия; доклады МВФ 96/22 и 97/67. Повторно открывать не нужно.
+**Уже получено 22.12.2026** (шаг 77): «Капитал», части 1 и 2; «Караван» 170449; Eurasianet, русская версия; доклады МВФ 96/22 и 97/67; «Караван» 166534 (шаг 79). Повторно открывать не нужно.
 
 ## 1. Капча или проверка браузера
 
 | № | Ресурс | Что искать | Зачем |
 |---|---|---|---|
-| 1 | «Караван», caravan.kz | Статьи `https://www.caravan.kz/?p=166534`, `166966`, `167014`, `167036`, `167135`, `167174`, `167717`, `168496`; [167081](https://www.caravan.kz/news/startovaya-cena-gospaketa-akcijj-narodnogo-banka-budet-peresmotrena-v-storonu-ego-uvelicheniya-minfin-rk-167081/) | 2001 год: залог акций у Казкоммерцбанка, аукцион, консорциум. По поисковой выдержке, в 166534 говорится о продлении кредитов под залог акций |
+| 1 | «Караван», caravan.kz | Статьи `https://www.caravan.kz/?p=166966`, `167014`, `167036`, `167135`, `167174`, `167717`, `168496`; [167081](https://www.caravan.kz/news/startovaya-cena-gospaketa-akcijj-narodnogo-banka-budet-peresmotrena-v-storonu-ego-uvelicheniya-minfin-rk-167081/) | 2001 год: залог акций у Казкоммерцбанка, перенос тендера, состав консорциумов |
 | 2 | «Капитал», kapital.kz | Часть 3 и следующие части серии «История создания Halyk Bank» (поиск по сайту) | Воспоминания руководителей 2002–2004 годов: 7-я эмиссия и приход «Алмэкса» |
 | 3 | SEDAR+, sedarplus.ca (Канада) | Nelson Resources, Nelson Gold: material change reports 2000, отчётность 2000–2004, directors' circular 10.2005; Hurricane Hydrocarbons до 2002 | Кто стоял за Korinth и Energy Investments International |
 | 4 | ICIJ, offshoreleaks.icij.org | Ansdell Development, Central Asia Petroleum, Dakot, Oilex Investments, Mercury Development Group, KazStroyService Holding, Madoc Capital, Silver Spirit, Osalia Invest, Palixol, Blooming Market Estate | Участники офшорных держателей. Это указатель, а не доказательство |
