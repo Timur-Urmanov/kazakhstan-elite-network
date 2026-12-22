@@ -67,7 +67,9 @@
   "status_rationale": "Шесть последовательных срезов реестра 08.2000–01.2002 без изменений; изменения — только в 2002.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ALM",
@@ -109,7 +111,9 @@
   "status_rationale": "Новых данных нет; гипотеза, вероятно, порождена сходством названий.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ACC",
@@ -162,7 +166,9 @@
   "status_rationale": "Цены сделок не раскрыты.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KZIS",
@@ -213,7 +219,9 @@
   "status_rationale": "Дополнительно: сделка 2003 не дала Алмэксу выручки.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KARTEL",
@@ -258,7 +266,9 @@
   "status_rationale": "Оригинал award перечитан по разделам о покупателях и цене; новых данных о платежах Алмэксу нет.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DELTA",
@@ -337,7 +347,9 @@
   "status_rationale": "KN81430, KN86021, KN87432",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-OIL",
@@ -409,7 +421,9 @@
   "status_rationale": "поиск по ленте KASE без результата",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-AI",
@@ -491,7 +505,9 @@
   "status_rationale": "плательщик не установлен",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-1990",
@@ -563,7 +579,9 @@
   "status_rationale": "Повторный, более полный отрицательный результат; основан на отсутствии документов — закрывать нельзя.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-FOREIGN-PAIR",
@@ -605,7 +623,9 @@
   "status_rationale": "Не исследовалась (файлы KZIS/ALMX недоступны).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-SPARTI",
@@ -666,7 +686,9 @@
   "status_rationale": "Новые документы сужают гипотезу (EU Guardline — не канал финансирования: USD 0,5 млн, деньги не Sparti), но о периоде до 2004 ничего не сообщают.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CHFM-PERIMETER",
@@ -712,7 +734,9 @@
   "status_rationale": "Установлены цена госпакета и структура реестра 2003; владение Алмэкса первичной выпиской не подтверждено и не опровергнуто (номинальное держание).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-MMG-CASH",
@@ -803,7 +827,9 @@
   "status_rationale": "Новые тексты усиливают транзитную трактовку, но плательщика не называют.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KORINTH-2000",
@@ -871,7 +897,9 @@
   "status_rationale": "Идентификация не продвинулась; SEDAR+ недоступен (403).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NELSON-HSBK",
@@ -939,7 +967,9 @@
   "status_rationale": "Все открытые первичные документы называют кредитором/гарантом ККБ или BNP; Halyk не найден",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NELSON-EII-TRACE",
@@ -1008,7 +1038,9 @@
   "status_rationale": "Движение денег после продавцов не документировано.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-XENA-SPARTI",
@@ -1080,7 +1112,9 @@
   "status_rationale": "Первичная отчётность Companies House раскрывает экономическое содержание связи",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KIPROS-2001",
@@ -1125,7 +1159,9 @@
   "status_rationale": "Не исследовалась (лимит).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ALTYN-TARAZ",
@@ -1169,7 +1205,9 @@
   "status_rationale": "Не исследовалась (лимит).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-RAKHIMZHAN-ID",
@@ -1230,7 +1268,9 @@
   "status_rationale": "Новых идентификаторов нет.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CONSORTIUM-NET",
@@ -1313,7 +1353,9 @@
   "status_rationale": "Реестровые сообщения KASE прочитаны в оригинале; идентификаторы ТОО по-прежнему отсутствуют.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-MERCURY-SUCCESSION",
@@ -1369,7 +1411,9 @@
   "status_rationale": "Новых первичных документов не получено (сеть к kase.kz закрыта); добавить оговорку о множественности одноимённых ТОО.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NELSON-ADVANCE",
@@ -1419,7 +1463,9 @@
   "status_rationale": "Отчётность Nelson 2000–2002 недоступна: SEDAR+ 403, агрегаторы RNS/релизов 403/404.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-MERCURY-CREDIT",
@@ -1470,7 +1516,9 @@
   "status_rationale": "Новых данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-MERCURY-TSKHAI",
@@ -1516,7 +1564,9 @@
   "status_rationale": "Без изменений.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-TSKHAI-CASPIAN",
@@ -1597,7 +1647,9 @@
   "status_rationale": "Добавлен механизм квази-казначейских держателей; оплата по-прежнему не документирована.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-HANWHA",
@@ -1667,7 +1719,9 @@
   "status_rationale": "SED96HD, MK96HD прочитаны в оригинале; новых данных о вкладе нет.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-MARKETS",
@@ -1743,7 +1797,9 @@
   "status_rationale": "Оригиналы прочитаны; форумная копия суда 2011 г. недоступна (403); решений акимата 1990-х не найдено.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-PHARMA",
@@ -1806,7 +1862,9 @@
   "status_rationale": "Новый независимый (корейский) источник суммы взноса партнёра; первичного раскрытия долей нет (DART недоступен из среды).",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-SOCIAL-CAPITAL",
@@ -1850,7 +1908,9 @@
   "status_rationale": "Новых количественных данных нет.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-PONDS",
@@ -1918,7 +1978,9 @@
   "status_rationale": "См. H-PONDS-LATE-ENTRY.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-SEVEN-RIVERS",
@@ -1964,7 +2026,9 @@
   "status_rationale": "Данных о периоде до 2007 не найдено.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DOSTAR-LG",
@@ -2005,7 +2069,9 @@
   "status_rationale": "Без изменений.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CASPIAN-LOGYCOM",
@@ -2046,7 +2112,9 @@
   "status_rationale": "Без изменений; поздняя ветка.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-HALYK-CASPIAN-REGISTER",
@@ -2107,7 +2175,9 @@
   "status_rationale": "Собственная позиция Халыка маловероятна; происхождение и выход пакета датированы и оценены.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-AGROMASH-ASSET-REHAB",
@@ -2166,7 +2236,9 @@
   "status_rationale": "Оригиналы прочитаны; новое — предэкспортный кредит БРК $4,7 млн и хронология «инвестиции раньше кредита».",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KUAT-CREDIT",
@@ -2240,7 +2312,9 @@
   "status_rationale": "Новые оригиналы подтверждают рамку 2002–2005 и «выкуп менеджментом», но не добавляют первичных данных о капитале; версия «выход в 2009» объясняется природой реестровой записи об учредителях АО и не подтверждена.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-TEMIR-DOSTAR-NOMINEE",
@@ -2313,7 +2387,9 @@
   "status_rationale": "Первичные выписки реестра 2000–2002 и сообщение о размещении 12.2002.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ALTYN-ALMA-SURVIVAL",
@@ -2396,7 +2472,9 @@
    "priority": 2,
    "agent": "A",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KZIS-2001-PRICE",
@@ -2480,7 +2558,9 @@
    "priority": 2,
    "agent": "A",
    "step": 70
-  }
+  },
+  "merged_into": "H-KZIS",
+  "merge_reason": "содержание перенесено в статус H-KZIS (использование средств; цена не установлена)"
  },
  {
   "id": "H-NPF-BIRLIK",
@@ -2566,7 +2646,9 @@
    "priority": 2,
    "agent": "A",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KIPROS-1992",
@@ -2645,7 +2727,9 @@
    "priority": 3,
    "agent": "A",
    "step": 70
-  }
+  },
+  "merged_into": "H-KIPROS-2001",
+  "merge_reason": "опора — префикс БИН при трёх расходящихся датах; из одновременности не следует принадлежность к одному кругу. Остаётся вопросом о дате регистрации"
  },
  {
   "id": "H-TEMIR-ASTANA-BLOCK",
@@ -2725,7 +2809,9 @@
    "priority": 2,
    "agent": "B1",
    "step": 70
-  }
+  },
+  "merged_into": "H-TEMIR-DOSTAR-NOMINEE",
+  "merge_reason": "зеркальная альтернатива H-TEMIR-DOSTAR-NOMINEE: одна запись с двумя вариантами объяснения"
  },
  {
   "id": "H-CASPIAN-FLOODGATE",
@@ -2809,7 +2895,9 @@
    "priority": 2,
    "agent": "B1",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-PONDS-LATE-ENTRY",
@@ -2897,7 +2985,9 @@
    "priority": 3,
    "agent": "B2",
    "step": 70
-  }
+  },
+  "merged_into": "H-DOSTAR-PONDS",
+  "merge_reason": "отрицание H-DOSTAR-PONDS: одна запись о дате входа"
  },
  {
   "id": "H-KUAT-CASPIAN-RE",
@@ -2992,7 +3082,9 @@
    "priority": 3,
    "agent": "B2",
    "step": 70
-  }
+  },
+  "merged_into": "H-KUAT-CREDIT",
+  "merge_reason": "подпункт H-KUAT-CREDIT; для 2002–2003 неверна по построению (одноимённое ТОО зарегистрировано 15.01.2004)"
  },
  {
   "id": "H-ISSUE5-BLOCK-2002",
@@ -3091,7 +3183,9 @@
    "priority": 1,
    "agent": "C",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-TARA-ALMEX-2001",
@@ -3181,7 +3275,9 @@
    "priority": 2,
    "agent": "C",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ISSUE5-STATE-WAIVER",
@@ -3266,7 +3362,9 @@
    "priority": 2,
    "agent": "C",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NELSON-CAII-STAGE",
@@ -3351,7 +3449,9 @@
    "priority": 3,
    "agent": "E",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-LOVOU-CHAIN",
@@ -3434,7 +3534,9 @@
    "priority": 3,
    "agent": "F",
    "step": 70
-  }
+  },
+  "merged_into": "H-KTC-VISOR",
+  "merge_reason": "Подпункт H-KTC-VISOR."
  },
  {
   "id": "H-IPF-EXIT",
@@ -3519,7 +3621,9 @@
    "priority": 2,
    "agent": "G",
    "step": 70
-  }
+  },
+  "merged_into": "C1",
+  "merge_reason": "В нынешнем виде не опровергается (все фонды, 1996–2005). Задать выборку (N фондов, M пакетов) и долю, при которой тезис считается неверным; иначе — вариант C1."
  },
  {
   "id": "H-SUGAR-COUPON",
@@ -3600,7 +3704,9 @@
    "priority": 2,
    "agent": "G",
    "step": 70
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ATF-NOMINEE",
@@ -3692,7 +3798,9 @@
    "priority": 2,
    "agent": "A2",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ATF-EXIT-2002",
@@ -3777,7 +3885,9 @@
    "priority": 3,
    "agent": "A2",
    "step": 71
-  }
+  },
+  "merged_into": "H-ATF",
+  "merge_reason": "Совпадает с единственным открытым вариантом H-ATF («выход в 2002») — слить как подпункт. Продавцы (Cormoto, Reson) не отождествлены с участниками Алмэкса: деньги продавцов ≠ капитал Алмэкса; без этого звена гипотеза не о происхождении капитала."
  },
  {
   "id": "H-HANWHA-DOSTAR-GELIOS",
@@ -3857,7 +3967,9 @@
    "priority": 4,
    "agent": "B1_2",
    "step": 71
-  }
+  },
+  "merged_into": "H-DOSTAR-HANWHA",
+  "merge_reason": "основание — только слово «Достар» в названии ЗАО; самостоятельной проверки не имеет до появления регистрационных данных"
  },
  {
   "id": "H-PONDS-FOREIGN-PARTNER",
@@ -3936,7 +4048,9 @@
    "priority": 4,
    "agent": "B2_2",
    "step": 71
-  }
+  },
+  "merged_into": "H-DOSTAR-PONDS",
+  "merge_reason": "то же утверждение о позднем входе; к раннему накоплению не относится"
  },
  {
   "id": "H-AGROMASH-BANK-FUNDED",
@@ -4024,7 +4138,9 @@
    "priority": 3,
    "agent": "B2_2",
    "step": 71
-  }
+  },
+  "merged_into": "H-AGROMASH-ASSET-REHAB",
+  "merge_reason": "подпункт H-AGROMASH-ASSET-REHAB; доля банка 51% его отчётностью не подтверждается"
  },
  {
   "id": "H-ALMEX-AI-ADDRESS",
@@ -4109,7 +4225,9 @@
    "priority": 2,
    "agent": "C2",
    "step": 71
-  }
+  },
+  "merged_into": "H-AI",
+  "merge_reason": "Адрес — факт на 01.01.2002; «один круг управления» и «тот же контроль до 2004» — вывод из адреса (отождествление по адресу). Оставить как признак внутри H-AI, не как отдельную гипотезу."
  },
  {
   "id": "H-ALMEX-KKB-35",
@@ -4223,7 +4341,9 @@
    "priority": 1,
    "agent": "C3",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-EII-HALYK-BOARD",
@@ -4317,7 +4437,9 @@
    "priority": 2,
    "agent": "E2",
    "step": 71
-  }
+  },
+  "merged_into": "H-NELSON-EII-TRACE",
+  "merge_reason": "директорская связь уже учтена в H-NELSON-EII-TRACE; получатель выручки по документам — компания EII; доли владения известны только из прессы"
  },
  {
   "id": "H-CAIH-KKB-FUNDS",
@@ -4394,7 +4516,9 @@
    "priority": 3,
    "agent": "E2",
    "step": 71
-  }
+  },
+  "merged_into": "H-NELSON-ADVANCE",
+  "merge_reason": "Альтернатива внутри H-NELSON-ADVANCE. Наличие $45,1 млн в 03–07.2000 — способность платить, не платёж; опровержение: 13D/проспект с иным источником средств."
  },
  {
   "id": "H-GUARDLINE-COMPASS",
@@ -4493,7 +4617,9 @@
    "priority": 4,
    "agent": "F2",
    "step": 71
-  }
+  },
+  "merged_into": "H-XENA-SPARTI",
+  "merge_reason": "дубль нынешнего статуса H-XENA-SPARTI; по отчётности LLP заём дала компания Oilex/Xena"
  },
  {
   "id": "H-SUGAR-DILUTION",
@@ -4580,7 +4706,9 @@
    "priority": 2,
    "agent": "G2",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-AI-HOLDER",
@@ -4669,7 +4797,9 @@
    "priority": 2,
    "agent": "H2",
    "step": 71
-  }
+  },
+  "merged_into": "H-AI",
+  "merge_reason": "Первая половина (единственный записанный держатель) — уже факт; вторая («банки финансировали/гарантировали») ничем не подкреплена. Слить в H-AI. См. H-AKB-1999 о составе консорциума."
  },
  {
   "id": "H-ALMEX-DEFERRED",
@@ -4745,7 +4875,9 @@
    "priority": 2,
    "agent": "H",
    "step": 71
-  }
+  },
+  "merged_into": "H-FOREIGN-PAIR",
+  "merge_reason": "Пересекается с H-FOREIGN-PAIR и H-ACC (та же зарубежная пара 1 957 198). Слить как вариант объяснения обязательств."
  },
  {
   "id": "H-ALMEX-2002-TARA-ROLLUP",
@@ -4831,7 +4963,9 @@
    "limits": "арифметика по округлённым долям",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-AKB-1999",
@@ -4913,7 +5047,9 @@
    "limits": "идентификация по названию — недостаточна",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KZIS-NPF-TRANSFER",
@@ -4997,7 +5133,9 @@
    "limits": "Расчёт, а не раскрытие.",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CASPIAN-SELFHELD",
@@ -5080,7 +5218,9 @@
    "limits": "тождество «Ойл Сервис»/«OIL SERVICES» не проверено",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CASPIAN-TWO-PRICE",
@@ -5161,7 +5301,9 @@
    "limits": "расчёт",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ATF-HALYK-CROSS",
@@ -5245,7 +5387,9 @@
    "limits": "Не доказывает общий контроль; пороговые выписки.",
    "priority": 2,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ANSDELL-30",
@@ -5326,7 +5470,9 @@
    "limits": "Основано на двух сообщениях ленты.",
    "priority": 3,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C6",
@@ -5375,7 +5521,9 @@
   "status_rationale": "Явный статус вместо заглушки; гипотезу развести с C7.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C7",
@@ -5436,7 +5584,9 @@
   "status_rationale": "В сессии 21.12.2026 новых данных не получено (веб-загрузка недоступна).",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C1",
@@ -5506,7 +5656,9 @@
   "status_rationale": "оригиналы подтвердили цифры концентрации, но все количественные данные о пакетах фондов — миноритарные доли",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C2",
@@ -5562,7 +5714,9 @@
   "status_rationale": "новых свидетельств массовой скупки нет; найдено нормативное объяснение возможной путаницы",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C3",
@@ -5621,7 +5775,9 @@
   "status_rationale": "два первичных документа (P960246, WB24186) подтверждают основную часть; P950871 подтверждает ограничение",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C4",
@@ -5687,7 +5843,9 @@
   "status_rationale": "чтение оригиналов не дало ни одного случая перехода портфеля фонда к банку",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "C5",
@@ -5742,7 +5900,9 @@
   "status_rationale": "единственный решающий документ (дата первичной регистрации и правопредшественник) недоступен; закон об АИФРИ ограничивает публичность таких фондов",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-AVISO",
@@ -5803,7 +5963,9 @@
   "status_rationale": "целевой поиск выполнен (WebSearch + лента KASE) — нулевой результат; это не опровержение",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DEVAL",
@@ -5865,7 +6027,9 @@
   "status_rationale": "новых данных «за» нет",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-MGMT",
@@ -5920,7 +6084,9 @@
   "status_rationale": "Новых проверяемых данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-SUGAR",
@@ -5994,7 +6160,9 @@
   "status_rationale": "сведения прессы о 2006–2012 сверены с сообщениями KASE; ранний период не раскрыт",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-RESTRUCT",
@@ -6070,7 +6238,9 @@
   "status_rationale": "оригинал ICR дал новый знаменатель и исходы, но не связал их с конкретными покупателями",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DORMANT",
@@ -6139,7 +6309,9 @@
   "status_rationale": "Чистый вклад списания после возвратов остаётся неизвестным.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-COMP",
@@ -6202,7 +6374,9 @@
   "status_rationale": "Исполнение бюджета 1997 по-прежнему не найдено.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-PREDEBT",
@@ -6263,7 +6437,9 @@
   "status_rationale": "Новых первичных данных нет; добавлена альтернатива инфляционного обесценения, которую следует проверять по ИПЦ 1992–1995 и остаткам вкладов.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-PENSION-AGENT",
@@ -6329,7 +6505,9 @@
   "status_rationale": "Закрыт пробел «фактические комиссии неизвестны».",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-GSEC-TAX",
@@ -6385,7 +6563,9 @@
   "status_rationale": "Текст нормы прочитан.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-FX-HEDGE",
@@ -6457,7 +6637,9 @@
   "status_rationale": "Сумм по другим банкам и системе по-прежнему нет.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-TRADE-FUND",
@@ -6501,7 +6683,9 @@
   "status_rationale": "Отраслевой агрегат без заёмщиков",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-FOUNDERS",
@@ -6554,7 +6738,9 @@
   "status_rationale": "Существенное уточнение по временной оси: учреждение 01.1998 — до приватизации; значит НПФ — унаследованный, а не созданный новыми владельцами актив; это следует явно отразить в статусе.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-OIL-PROJECT",
@@ -6599,7 +6785,9 @@
   "status_rationale": "В этом проходе не исследовалась (лимит).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-OIL-NOTES",
@@ -6643,7 +6831,9 @@
   "status_rationale": "В этом проходе не исследовалась (лимит).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-POST-RESTRUCT",
@@ -6698,7 +6888,9 @@
   "status_rationale": "Знак чистого эффекта не установлен.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-OIL-BONDS",
@@ -6746,7 +6938,9 @@
   "status_rationale": "Роль подтверждена, доход не измерен",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPC",
@@ -6789,7 +6983,9 @@
   "status_rationale": "Корректно.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CARD-INFRA",
@@ -6834,7 +7030,9 @@
   "status_rationale": "Без изменений.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-POST-REFINANCE",
@@ -6878,7 +7076,9 @@
   "status_rationale": "Малый масштаб (≈151 млн ₸) — низкая значимость для вопроса о капитале; приоритет низкий.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPC-STAKE",
@@ -6921,7 +7121,9 @@
   "status_rationale": "X92 снят; X93 (25,14 против 25,01/25,00) остаётся технической неточностью отчётов банка",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPC-COMPETITION",
@@ -6963,7 +7165,9 @@
   "status_rationale": "Без изменений.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-DIANETLINE",
@@ -7007,7 +7211,9 @@
   "status_rationale": "Безрезультатный поиск; имя иностранного участника остаётся неизвестным.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-TELECOM",
@@ -7049,7 +7255,9 @@
   "status_rationale": "Зарубежных структур не выявлено; новых данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-VENTURE-JV",
@@ -7091,7 +7299,9 @@
   "status_rationale": "Запрос по миноритарию 1,1% не выполнен: исчерпан общий лимит поиска.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ALMATY-VC",
@@ -7132,7 +7342,9 @@
   "status_rationale": "Новых данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-ABG-TELECOM",
@@ -7174,7 +7386,9 @@
   "status_rationale": "Новых данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-CAREER-NET",
@@ -7216,7 +7430,9 @@
   "status_rationale": "НОВЫЙ смежный указатель (сниппет Eurasianet/RFE/RL): продавцы активов Telia 2012 [частное лицо] и [частное лицо] ранее работали в Народном банке при председателе Масимове — относится к сети банка 1997–2000, но не к данной тройке; не меняет статус.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KTC-PRIV",
@@ -7261,7 +7477,9 @@
   "status_rationale": "В зарубежных реестрах новых данных по 2005 году не найдено; направление F не добавило фактов.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KTC-VISOR",
@@ -7321,7 +7539,9 @@
   "status_rationale": "Раскрытие эмитента прочитано в оригинале; версии относятся к разным датам, а не противоречат друг другу.",
   "reviewed_in_pass": 2,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KTC-CONTRACT",
@@ -7364,7 +7584,9 @@
   "status_rationale": "Зарубежные реестры к этой гипотезе не относятся; поиск не проводился за исчерпанием лимита.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-KTC-HALYK-CREDIT",
@@ -7406,7 +7628,9 @@
   "status_rationale": "Новых первичных данных нет.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-SELF-HOLD",
@@ -7472,7 +7696,9 @@
   "status_rationale": "Механизм IV квартала 2009 теперь описан по биржевым данным.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-COMMISSION",
@@ -7527,7 +7753,9 @@
   "status_rationale": "Добавлен ряд 2007–2009; вклад переоценки акций банка в базу комиссии не раскрыт.",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-2009-JUMP",
@@ -7602,7 +7830,9 @@
   "status_rationale": "Новых документов о подписчике нет; источник 12,06 млн простых в I квартале 2009 не найден (в марте оборот HSBK на KASE всего 861,5 тыс. USD).",
   "reviewed_in_pass": 3,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-2009-PREEMPT",
@@ -7695,7 +7925,9 @@
    "priority": 1,
    "agent": "D",
    "step": 70
-  }
+  },
+  "merged_into": "H-NPF-2009-JUMP",
+  "merge_reason": "Вопрос (JUMP) и ответ (PREEMPT) — одна запись. «За счёт пенсионных активов» реестром не показано (держатель — фонд)."
  },
  {
   "id": "H-FX-RETAIL-SHARE",
@@ -7776,7 +8008,9 @@
    "priority": 2,
    "agent": "D",
    "step": 70
-  }
+  },
+  "merged_into": "H-FX-HEDGE",
+  "merge_reason": "Подпункт H-FX-HEDGE; проверяется долей банка во вкладах населения по данным НБК за 1999."
  },
  {
   "id": "H-NPF-2009-SWAP",
@@ -7875,7 +8109,9 @@
    "priority": 2,
    "agent": "D2",
    "step": 71
-  }
+  },
+  "merged_into": "H-NPF-SELF-HOLD",
+  "merge_reason": "Подпункт кластера НПФ-2009. Период: сокращение пакета фонда — IV кв., выкуп группой — «II полугодие»; после P3_2 дата и цена (29.10.2009, 168,42 ₸) установлены, стороны — нет. Вопрос о «результате вкладчиков» допустим только как вопрос."
  },
  {
   "id": "H-2009-PLACEMENT-PRICE",
@@ -7971,7 +8207,9 @@
    "priority": 1,
    "agent": "D2",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-RP-KMG-2002",
@@ -8059,7 +8297,9 @@
    "priority": 2,
    "agent": "H2",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-RP-LOANS-2002",
@@ -8144,7 +8384,9 @@
    "priority": 1,
    "agent": "H",
    "step": 71
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-NPF-PREF-2002",
@@ -8227,7 +8469,9 @@
    "priority": 2,
    "agent": "H",
    "step": 71
-  }
+  },
+  "merged_into": "H-NPF-SELF-HOLD",
+  "merge_reason": "дубль H-NPF-SELF-HOLD: первичное размещение 2002 уже в его статусе; версия о продавце, получившем премию, не подтвердилась"
  },
  {
   "id": "H-KTC-SPLIT",
@@ -8305,7 +8549,9 @@
    "priority": 4,
    "agent": "H",
    "step": 71
-  }
+  },
+  "merged_into": "H-KTC-PRIV",
+  "merge_reason": "подпункт H-KTC-PRIV; вне основной линии"
  },
  {
   "id": "H-2009-RESALE",
@@ -8418,7 +8664,9 @@
    "limits": "Расчётный сценарий; не утверждение о нарушении или ущербе.",
    "priority": 1,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H-RP-LATE-2001",
@@ -8506,7 +8754,9 @@
    "limits": "расчётная; состав не раскрыт",
    "priority": 1,
    "step": 72
-  }
+  },
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H1",
@@ -8552,7 +8802,9 @@
   "status_rationale": "Сформулировать как два утверждения: (а) основные активы групп — приватизированные; (б) стоимость создана дисконтом приватизации. (б) требует цен и оценок.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H2",
@@ -8596,7 +8848,9 @@
   "status_rationale": "O12 перевести из «contradicts» в «gap»: иначе модель ослаблена только отсутствием документов.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H3",
@@ -8640,7 +8894,9 @@
   "status_rationale": "Недоопределена: одно наблюдение.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H4",
@@ -8683,7 +8939,9 @@
   "status_rationale": "Зависит от исхода C7; развести «иностранные деньги» и «иностранная оболочка».",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H5",
@@ -8727,7 +8985,9 @@
   "status_rationale": "Недоопределена: нет измеримого критерия.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  },
  {
   "id": "H6",
@@ -8770,6 +9030,8 @@
   "status_rationale": "Переформулировать в проверяемую матрицу «отрасль × доминирующий механизм» с критерием доминирования.",
   "reviewed_in_pass": 1,
   "new_in_run": false,
-  "extended": null
+  "extended": null,
+  "merged_into": null,
+  "merge_reason": null
  }
 ]

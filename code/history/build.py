@@ -120,8 +120,8 @@ def main():
         ("hypothesis_register", [dict(id=h[0], text=h[1], status=h[2], module="origins") for h in OR.HYP] + [dict(id=h[0], text=h[1], status=RSN.COUPON_STATUS.get(h[0], "см. купонный слой"), module="coupon") for h in CP.HYP]
             + [dict(id=x["id"], text=x["text"], status=x.get("status", "открыта"), module=m) for m, x in (("aviso", AV.HYP), ("deval", DV.HYP), ("mgmt", MG.HYP), ("sugar", SG.HYP), ("restruct", RS.HYP))] + [dict(id=x["id"], text=x["text"], status=x["status"], module="dormant") for x in DM.HYPOTHESES]),
         ("eurasian_bank_track", dict(steps=[dict(date=d, what=w, source=s, claim_type=t) for d, w, s, t in HS.EUB_TRACK], offshore_holders=[dict(name=n, jurisdiction=j, status=st) for n, j, st in HS.OFFSHORE], world_bank_table_date=None)))
+    reg = RSN.mark_merged(dict(out)["hypothesis_register"])
     for n, d in out: save(n, d)
-    reg = dict(out)["hypothesis_register"]
     for n, d in (("hypothesis_revision_matrix", RSN.matrix(reg, hypotheses()["hypotheses"])), ("research_queue", RSN.queue()), ("research_progress", RSN.progress()), ("source_use_tables", RSN.tables()), ("unverified_leads", RSN.leads())): save(n, d)
     return summary(Q, A, X, F)
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))

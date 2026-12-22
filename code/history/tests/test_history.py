@@ -829,3 +829,12 @@ def test_step72_third_pass():
     assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C
     assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
     P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2,3] and len(P["rounds"])==3
+
+
+def test_step73_merges_keep_history():
+    reg={h["id"]:h for h in L("hypothesis_register")}; M={x["id"]:x for x in L("hypothesis_revision_matrix")}
+    mg={i:h["merged_into"] for i,h in reg.items() if h.get("merged_into")}
+    # подпункт остаётся в реестре со своим статусом и ссылается на самостоятельную гипотезу, без цепочек
+    assert len(mg)>=22 and all(v in reg and v not in mg and reg[i]["status"] for i,v in mg.items())
+    assert all(M[i]["merged_into"]==v and M[i]["merge_reason"] for i,v in mg.items())
+    Q=L("research_queue"); assert all(t.get("result") for t in Q if t["status"]!="открыта")
