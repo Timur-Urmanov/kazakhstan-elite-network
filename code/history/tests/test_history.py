@@ -867,3 +867,26 @@ def test_step73_fourth_pass():
     # вторая граница — условная: все акции не ниже номинала; первая не меняется
     T=L("almex_origin_map")["target"]; assert T["unexplained_if_all_at_par_kzt_thousand"]==7196878-(5901842-3087774)==4382810 and "не подтверждена" in T["note"]
     x=next(c for c in L("source_conflicts") if c["field"]=="цена госпакета 2001 года"); assert x["status"]=="разрешено расчётом" and len(x["values"])==2
+
+
+def test_step74_fifth_pass():
+    import archive_round74 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=130 and a["claims"]>=175 and all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    # документы с сайтов, ответивших отказом, в шаг не входят
+    assert [k for k in a["sources"] if any(h in S[k]["url"] for h in ("imf.org","sec.gov","jamestown.org","web.archive.org"))]==[]
+    C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # тендер 16,7% — 10.12.1999; 01.12.1999 остаётся датой завершения 4-й эмиссии
+    assert [c["id"] for c in C if c["source"] in ("KASE991222T","KASE121263R") and c["event_date"]=="1999-12-01"]==[]
+    assert any(c["source"]=="KASE991222E" and c["event_date"]=="1999-12-01" for c in C)
+    # баланс счетов — расчёт, продавец не назван; снятие залога — слова руководителя, а не документ
+    assert "не названы" in st["H-ALMEX-2001-NOMINEE-SOURCE"] and "по словам" in st["H-ISSUE5-BLOCK-2002"]
+    assert 5312000<=round(0.24*54226000)-7671832<=5400000
+    # контроль над CAP по отчётности 2006–2007 годов не переносится на 2001 год; связанность 2007 года не объяснена
+    assert "не переносится" in st["H-CAP-CONTROL"] and "основание связанности не названо" in st["H-KSS-HALYK"]
+    # нормативы выполнялись до эмиссий 2002 года
+    assert "уже на 01.03.2002" in st["H-CAPITAL-GAP-2002"]
+    R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round74.json",encoding="utf-8"))
+    assert all(u["sources"] for u in R["hyp_updates"])
+    loi=[c for c in C if c["source"] in ("IMFLOI99","IMFLOI99R")]; assert len(loi)==2 and all("отклонил прямой запрос" in c["note"] for c in loi)
+    assert [p["pass"] for p in L("research_progress")["passes"]][:5]==[1,2,3,4,5]
