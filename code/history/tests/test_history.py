@@ -1279,3 +1279,8 @@ def test_step92_guarantees_and_reviews():
     assert "на 1993–2004 годы её переносить нельзя" in G("FORB19RAH") and any("слух" in (c["note"] or "").lower() and "Дельта" in c["note"] for c in C if c["source"]=="NOMADKR02")
     # обвинение без решения суда не выдано за установленное
     assert "отрицал" in G("FBIS_940913") and -(-41_000_000//800_000)==52
+    # вывод ограничен известными покупателями: банки 1994 года (H2150) не названы
+    h=st["H-GUARANTEED-CREDIT-1990S"]; assert "известных покупателей" in h and "списки неполные" in h and "H2150" in G("R940186")
+    # торговый долг «Казконтракта» не стоит в таблице кредитов под гарантии; медь задержали, а не вывезли
+    assert all(x.get("source")!="U984184" for t in json.loads((R/"code/history/state/round92.json").read_text(encoding="utf-8"))["tables"] for x in t["rows"])
+    assert "пытались вывезти" in G("FBIS_941122")
