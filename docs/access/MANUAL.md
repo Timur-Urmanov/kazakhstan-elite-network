@@ -55,3 +55,17 @@
 - `KZIS`: kzis_list, kzisf_2002, kzisf5_2003, kzisf8_2004
 - `CSBN`: csbnf5_2002, csbnf9_190803, csbnf9_2004
 - `MMGZ` mmgzp_list, `KZMS` kzmsf9_2006e, `TEBN` tebnf9e1_2010, `BTAS` btasf6_1999, `KANT` kant_list
+
+## Веб-архив: файлы, снятые с сайта KASE
+
+Из рабочей среды архив 22.12.2026 ответил 429 (слишком много запросов); лимит не обходим. В обычном браузере ссылка открывает список сохранённых файлов папки. Есть ли там нужный файл, не проверено.
+
+| № | Папка | Какие файлы искать | Зачем |
+|---|---|---|---|
+| 1 | [ALMX](https://web.archive.org/web/*/kase.kz/files/emitters/ALMX/*) | almxf9b1_2006.pdf, almxf6_2004e.pdf, almxf6_2005e.pdf | проспект и отчётность самого «Алмэкса»: история, займы, происхождение прибыли |
+| 2 | [KZIS](https://web.archive.org/web/*/kase.kz/files/emitters/KZIS/*) | kzisf5_2003.pdf, kzisf9_2004.pdf, kzis_list.pdf | «Казахинстрах»: цена и дата покупки в 2001 году, участники «Алмэкса» |
+| 3 | [ATFB](https://web.archive.org/web/*/kase.kz/files/emitters/ATFB/*) | atfbf7_2001.pdf, atfb_list02.pdf, atfbp_list.pdf, atfbf5_2002.pdf | АТФБанк: учредители, акционеры, крупные заёмщики 2001–2002 |
+| 4 | [KKGB](https://web.archive.org/web/*/kase.kz/files/emitters/KKGB/*) | kkgbf6_2001.pdf, kkgbf7_2002.pdf, kkgbf5_2002.pdf | Казкоммерцбанк: кредиты под залог акций Народного банка |
+| 5 | [MERK](https://web.archive.org/web/*/kase.kz/files/emitters/MERK/*) | любые за 2003–2007 | «Меркурий» (семья Цхая): капитал, кредиты, история |
+| 6 | [CSBN](https://web.archive.org/web/*/kase.kz/files/emitters/CSBN/*) | csbnf9_2004.pdf, csbnf7b7_2008.pdf | Банк Каспийский: акционеры, связь с группой Цхая |
+| 7 | [MMGZ](https://web.archive.org/web/*/kase.kz/files/emitters/MMGZ/*) | mmgzp_list.pdf, отчётность за 2001 | «Мангистаумунайгаз»: вклад в покупку госпакета |
