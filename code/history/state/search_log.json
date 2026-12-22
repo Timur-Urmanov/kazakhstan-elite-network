@@ -4930,5 +4930,167 @@
   "state": "url_unavailable",
   "reason": "сайт отвечает ошибкой 520, копии в веб-архиве нет",
   "next_strategy": "Public Eye; Генпрокуратура"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "учредители «Сахарного центра», «РР Казахстан», «Алтын-Алмы», «Акцепта» (полнотекст «Әділет», 1994–1999)",
+  "where": "old.adilet.zan.kz",
+  "state": "no_result",
+  "reason": "акты называют фирмы как управляющих, учредителей не раскрывают",
+  "next_strategy": "архив регистраций Минюста РК"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "слова Р. Алиева о совместных делах с Т. Кулибаевым; текст книги «Крёстный тесть»",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "законно доступного полного текста не найдено; пиратские копии не использовались",
+  "next_strategy": "библиотечный экземпляр, указатель имён"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "Eurasianet «Kazakhstan’s Critical Choice», Jamestown 07.1998, Caravan.kz, IWPR",
+  "where": "прямой запрос",
+  "state": "no_result",
+  "reason": "не обходилось",
+  "next_strategy": "запрос редакции или P18_3"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "Нурбанк: акционеры 1999–2001",
+  "where": "KASE, новости 1998–2001",
+  "state": "no_result",
+  "reason": "банк в листинге позже; первая выписка — на 26.12.2002",
+  "next_strategy": "Нацбанк РК"
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Полный текст статьи Kusainov: EurasiaNet отвечает 403, не обходилось",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Судебные решения Австрии, Мальты, Германии о происхождении денег: отдельным поиском не проверялись, времени не хватило",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Судьба «Сахарного центра» и «Канта» после 2007 года: один запрос, по теме ничего",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Ответы Т. Кулибаева Р. Алиеву о делах или активах: не найдено",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Реестр Нурбанка на ноябрь 2001 года: на KASE самый ранний найденный — 26.12.2002",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Umbetalieva 2001 и 2002: текст не найден",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "GIF 960133, 5539802: сервер не ответил, прочитаны только начала (363118 читан по копии S/dl/P17B)",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "оглавления архива neweurasia.info 1998–2001",
+  "where": "neweurasia.info",
+  "state": "no_result",
+  "reason": "заглушки; страницы найдены через поиск и ссылки",
+  "next_strategy": "поиск по фамилиям"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "статьи Jamestown о «Караване» 1998–1999; IWPR Kazak Media Battle; EurasiaNet; НГ 21.11.2001",
+  "where": "jamestown.org, iwpr.net, eurasianet.org, ng.ru",
+  "state": "no_result",
+  "reason": "отказ сервера, не обходился",
+  "next_strategy": "читать из библиотеки"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "zonakz.net 2004 и 2009 о Кулибаеве и Алиеве",
+  "where": "zonakz.net",
+  "state": "no_result",
+  "reason": "страницы сняты",
+  "next_strategy": "нет"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "общая фирма, соучредительство, заём или залог между структурами двух зятьёв 1989–2001",
+  "where": "все просмотренные источники",
+  "state": "no_result",
+  "reason": "ни одного утверждения",
+  "next_strategy": "учредительные документы"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "«КазМедИмпорт», ФКСНТР, «РР Казахстан» и Кулибаев вместе",
+  "where": "просмотренные статьи",
+  "state": "no_result",
+  "reason": "«РР Казахстан» и СП «Нур» — только у Алиева; «Алтын-Алма» — только у Кулибаева",
+  "next_strategy": "архив Минюста"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "Olcott, Cummings, Peck, Schatz о двух группах в 1997–2002",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "полных страниц в открытом доступе не нашлось",
+  "next_strategy": "библиотека"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "«Панорама», «Деловая неделя», «Начнём с понедельника», «Время по» 1998–2001 о группах",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "открытых номеров не нашлось; только цитаты в обзорах",
+  "next_strategy": "Национальная библиотека РК"
  }
 ]

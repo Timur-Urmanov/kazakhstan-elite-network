@@ -1183,3 +1183,23 @@ def test_step86_wikileaks():
     # собеседник, которого депеша просит не раскрывать, не назван
     tx=json.dumps(w,ensure_ascii=False)+" ".join(c["note"] or "" for c in C.values())
     assert "Jonagan" not in tx and "Джонаган" not in tx
+
+
+def test_step87_aliyev_kulibayev_components():
+    d=L("alliance_components"); C={c["id"]:c for c in L("historical_claims")}; st={h["id"]:h["status"] for h in L("hypothesis_register")}; K={c["id"]:c for c in d["components"]}
+    # пять частей отдельно; документа об общем владении или финансировании нет — подтверждать их нельзя
+    assert list(K)==["K1","K2","K3","K4","K5"] and K["K3"]["earliest"]==K["K4"]["earliest"]=="не установлено"
+    assert not any(c["verdict"].startswith(("подтвержд","установ")) for c in d["components"])
+    assert st[d["hypothesis"]].startswith("открыта") and "K3 и K4 — документов нет" in st[d["hypothesis"]]
+    # дата события и дата документа различаются, конфликт не позднее 1998/1999 года
+    assert min(x["date"] for x in d["conflict"])=="1998-07" and all(x["doc"]>=x["date"][:4] for x in d["conflict"])
+    for e in d["evidence"]: assert e["claim"] in C and e["limits"],e["claim"]
+    # заём Казкоммерцбанка 1999 года — утверждение книги, а не факт; альтернатива с займами 2000 года названа
+    k=[c for c in C.values() if c["source"]=="KLEPTO01" and c["event_date"]=="1999-12-10"]
+    assert len(k)==1 and k[0]["claim_type"]!="факт" and "H2212" in k[0]["note"] and k[0]["stake_pct"] is None and k[0]["evidence"]=="C"
+    assert st["H-AI-KKB-CREDIT-1999"].startswith("открыта") and "без договора" in st["H-AI-KKB-CREDIT-1999"]
+    rows=[r for t in L("source_use_tables") for r in t["rows"] if "KLEPTO01" in r["source"]]
+    assert rows and all(r["edge_status"] in ("сценарий","неизвестно") for r in rows)
+    assert abs(1387283180/11695659000-0.12)<0.005
+    # номера банковского счёта и паспорта из газеты в открытые данные не попадают
+    tx=json.dumps([C,d],ensure_ascii=False); assert "35877" not in tx and "0000001" not in tx
