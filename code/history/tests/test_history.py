@@ -1029,3 +1029,16 @@ def test_step77_owner_documents():
     import datetime as d
     assert d.date(2001,11,20).weekday()==1 and d.date(2001,11,17).weekday()==5
     assert round(8/172*100,1)==4.7
+
+
+def test_step78_related_borrowers():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round78.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # риск = доля капитала × капитал, млн ₸
+    assert round(0.153*10702.516)==1637 and round(0.093*21121.620)==1964
+    # отсутствие раскрытия не доказывает отсутствия кредита
+    assert "отсутствие раскрытия кредита не исключает" in st["H-ALMEX-2002-TARA-ROLLUP"]
+    # заёмщик не назван: обе версии остаются открытыми
+    for k in ("H-K3-RELATED-SUBSIDIARY","H-K3-RELATED-COMMONDIR"): assert st[k].startswith("открыта") and "не назван" in st[k]
+    # риск на одного заёмщика не может превышать совокупный: противоречие сохранено
+    assert any("25,37%" in v for x in R["conflicts"] for v in x["values"])
+    assert [r for t in R["tables"] for r in t["rows"] if r["operation"]=="кредит на покупку акций" and r["edge_status"]=="неизвестно"]
