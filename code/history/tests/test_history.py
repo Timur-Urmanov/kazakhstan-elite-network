@@ -936,3 +936,16 @@ def test_step75_sixth_pass():
     assert [p["pass"] for p in L("research_progress")["passes"]][:6]==[1,2,3,4,5,6]
     assert not __import__("re").search(r"Scharlooweg|Azerbaev Street|Zenkova Street",json.dumps(C,ensure_ascii=False))
 
+
+def test_step75_audit_part1():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round75.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    by=lambda k,d: next(c[4] for c in R["claims"] if c[3]==k and c[0]==d)
+    # погашение кредита Казкоммерцбанка: источник денег назван самим отчётом
+    assert "BNP Paribas / KBC" in by("CHAP10K05","2005-07-01") and "BNP Paribas" in st["H-NELSON-HSBK"]
+    # срок платежа за госпакет не сужается квартальными итогами
+    assert "ноября 2001 — января 2002" not in st["H-MMG-CASH"] and "срок не установлен" in st["H-MMG-CASH"]
+    # собственная отчётность компании второго владельца не называет
+    assert "его владельцем не называет" in st["H-KSS-HALYK"]
+    assert "маловероятно" in st["H-AI"] and "Almaty Merchant Bank" in st["H-CONSORTIUM-NET"]
+    assert not __import__("re").search("3086/10|линии № 250",json.dumps(R,ensure_ascii=False))
+    assert not [c for c in R["claims"] if "$450 млн" in c[4] and "рогноз" not in c[4]]

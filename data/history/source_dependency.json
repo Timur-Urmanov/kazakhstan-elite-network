@@ -13804,13 +13804,13 @@
   },
   {
    "id": "TMEXLOAN01",
-   "title": "Bank Loan Agreement № 3086/10 между ОАО «Банк „Каспийский“» и ДОАО «Caspi Neft TME» (ex. 10.10 к SB-2/A Transmeridian)",
+   "title": "Bank Loan Agreement между ОАО «Банк „Каспийский“» и ДОАО «Caspi Neft TME» (ex. 10.10 к SB-2/A Transmeridian)",
    "publisher": "SEC EDGAR / Transmeridian Exploration Inc.",
    "published": "2001-08-23",
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://www.sec.gov/Archives/edgar/data/1132645/000089155401505660/d27066_ex10-10.txt",
-   "locator": "прочитано через WebFetch, прямой запрос отклонён (403); преамбула; пп. 1.2, 1.5, 4.2.3; приложения — договоры залога № 3086/10-03 и уступки № 3086/10-02",
+   "locator": "прочитано через WebFetch, прямой запрос отклонён (403); преамбула; пп. 1.2, 1.5, 4.2.3; приложения — договоры залога и уступки",
    "depends_on": []
   },
   {
@@ -13837,7 +13837,7 @@
   },
   {
    "id": "CHAPKKB02A",
-   "title": "Additional agreement к кредитной линии № 250, 06.06.2002 (ex. 10.3 к 10-Q Chaparral)",
+   "title": "Additional agreement к кредитной линии, 06.06.2002 (ex. 10.3 к 10-Q Chaparral)",
    "publisher": "SEC EDGAR / Chaparral Resources Inc.",
    "published": "2002-06-06",
    "doc_class": "первичный документ",
