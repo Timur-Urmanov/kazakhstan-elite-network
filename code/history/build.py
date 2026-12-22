@@ -55,8 +55,13 @@ def conflicts(Q):
     for i, x in enumerate(out, 1): x["id"] = f"X{i:02d}"
     return out
 def _indep(src):
+    # independent(a, b) означает непересечение {a}∪roots(a) и {b}∪roots(b); поэтому достаточно копить объединение, а не сравнивать попарно
+    cl = {t: roots(t) | {t} for t in src}
     for s in src:
-        g = [s]; [g.append(t) for t in src if all(independent(t, u) for u in g)]; yield g
+        g, used = [s], set(cl[s])
+        for t in src:
+            if used.isdisjoint(cl[t]): g.append(t); used |= cl[t]
+        yield g
 def snapshots():
     return [dict(id=f"S{i:02d}", asset=a, date=d, holders=[dict(holder=h, share=v[0], kind=v[1]) for h, v in hs.items()], total_known=round(sum(v[0] for v in hs.values()), 2), source=s, note=n or None) for i, (a, d, hs, s, n) in enumerate(FN.SNAP, 1)]
 def registry(Q, SN):
