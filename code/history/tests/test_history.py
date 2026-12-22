@@ -1072,3 +1072,5 @@ def test_step80_june_tender():
     assert any("Не доказательство" in c[4] and "неподтвержденным" in c[4] for c in R["claims"]) and not next(u for u in R["hyp_updates"] if u["id"]=="H-TEMIR-ASTANA-BLOCK").get("status")
     assert st["H-ALMATYKUS-GROUP"].startswith("открыта") and "не показано" in st["H-CONSORTIUM-NET"]
     assert all(r["edge_status"]=="неизвестно" for r in R["tables"][0]["rows"] if "взноса" in r["operation"])
+    # главный довод против: состав «Казахстанского инвестора» сократился к ноябрю
+    assert "состав менялся" in R["new_hyps"][0]["evidence_against"][0] and {"Казкоммерцбанк"}<={r["holder"] for r in R["tables"][0]["rows"]}
