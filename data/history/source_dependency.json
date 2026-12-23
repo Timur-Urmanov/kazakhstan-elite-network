@@ -26088,6 +26088,83 @@
    "url": "https://journal.uii.ac.id/IUSTUM/article/download/4902/4340/8023",
    "locator": "раздел о решении Верховного суда Индонезии № 33 K/N/1999",
    "depends_on": []
+  },
+  {
+   "id": "R6A_FBIS950724",
+   "title": "«Alem Bank: Break the Bank?» (В. Дудкова), перевод статьи «Экспресс-К» от 13.07.1995",
+   "publisher": "FBIS Daily Report: Central Eurasia, № 95-141-S",
+   "published": "1995-07-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archive.org/details/micro_IA1176916_0559",
+   "locator": "Казахстан, с. 55; прочитано по местной распознанной копии",
+   "depends_on": []
+  },
+  {
+   "id": "R6A_PANOR00_14",
+   "title": "Включение акций ОАО «Алматы Кус» в список биржи — «Панорама» № 14 за 2000 год",
+   "publisher": "«Панорама» (Алматы)",
+   "published": "2000-04-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2000/14.htm",
+   "locator": "прочитано по местной копии; адрес составлен по образцу соседних номеров, отдельно не открывался",
+   "depends_on": []
+  },
+  {
+   "id": "R6_DAZ930116",
+   "title": "Bank beginnt Devisengeschäfte (КазТАГ)",
+   "publisher": "газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров",
+   "published": "1993-01-16",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archiv.daz.asia/media/DAZ_1993-01-16_%E2%84%963.pdf",
+   "locator": "№ 3, с. 2",
+   "depends_on": []
+  },
+  {
+   "id": "R6_DAZ931106",
+   "title": "Пересказ выступления председателя КНБ о преступности и банках (E. Schnapp)",
+   "publisher": "газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров",
+   "published": "1993-11-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archiv.daz.asia/media/DAZ_1993-11-06_%E2%84%9645.pdf",
+   "locator": "№ 45, с. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "R6_DAZ940514S",
+   "title": "Ein Beispiel des Unternehmertums (КазТАГ)",
+   "publisher": "газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров",
+   "published": "1994-05-14",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archiv.daz.asia/media/DAZ_1994-05-14_%E2%84%9620.pdf",
+   "locator": "№ 20, с. 1",
+   "depends_on": []
+  },
+  {
+   "id": "R6_DAZ940625",
+   "title": "Kasachstan muß eigene hochwertige Landtechnik produzieren; сообщение КазТАГ о переговорах с Саксонией",
+   "publisher": "газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров",
+   "published": "1994-06-25",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archiv.daz.asia/media/DAZ_1994-06-25_%E2%84%9626.pdf",
+   "locator": "№ 26, с. 1",
+   "depends_on": []
+  },
+  {
+   "id": "R6_DAZ950318",
+   "title": "Промышленные метаморфозы. Беседа с министром промышленности и торговли Г. Штойком (И. Корецкий)",
+   "publisher": "газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров",
+   "published": "1995-03-18",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archiv.daz.asia/media/DAZ_1995-03-18_%E2%84%9611.pdf",
+   "locator": "№ 11, с. 5",
+   "depends_on": []
   }
  ],
  "upstream": {

@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 2353, утверждений: 3689.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 2360, утверждений: 3698.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,7 +15,7 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 2115.
+- Текст оригинала: 2124.
 - Автоматическая выписка: 1247.
 - Выдержка в поиске: 327.
 
@@ -2375,6 +2375,13 @@
 | `R5_MEIOC02` | [MEI Euro Finance Limited, US$100,000,000 notes: Offering Circular (12.03.2002), с отчётностью Medco Energi на 30.09.2001](https://www.medcoenergi.com/uploads/offerings/69/mei_euro_2002-100.pdf) | MEI Euro Finance / P.T. Medco Energi Internasional Tbk | 2002-03-12 | первичный документ | текст оригинала |
 | `R5_MEIOC03` | [MEI Euro Finance Limited, US$250,000,000 notes: Offering Circular (15.05.2003)](https://www.medcoenergi.com/uploads/offerings/68/mei_euro_finance_limited-250.pdf) | MEI Euro Finance / P.T. Medco Energi Internasional Tbk | 2003-05-15 | первичный документ | текст оригинала |
 | `R5_UII02` | [S. Anisah. Personal Guarantee dan Corporate Guarantee dalam Putusan Peradilan Niaga — Jurnal Hukum No. 19, vol. 9](https://journal.uii.ac.id/IUSTUM/article/download/4902/4340/8023) | Universitas Islam Indonesia | 2002-02 | аналитический пересказ | текст оригинала |
+| `R6A_FBIS950724` | [«Alem Bank: Break the Bank?» (В. Дудкова), перевод статьи «Экспресс-К» от 13.07.1995](https://archive.org/details/micro_IA1176916_0559) | FBIS Daily Report: Central Eurasia, № 95-141-S | 1995-07-24 | пресса | текст оригинала |
+| `R6A_PANOR00_14` | [Включение акций ОАО «Алматы Кус» в список биржи — «Панорама» № 14 за 2000 год](https://panoramakz.com/archiv/2000/14.htm) | «Панорама» (Алматы) | 2000-04-07 | пресса | текст оригинала |
+| `R6_DAZ930116` | [Bank beginnt Devisengeschäfte (КазТАГ)](https://archiv.daz.asia/media/DAZ_1993-01-16_%E2%84%963.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-01-16 | пресса | текст оригинала |
+| `R6_DAZ931106` | [Пересказ выступления председателя КНБ о преступности и банках (E. Schnapp)](https://archiv.daz.asia/media/DAZ_1993-11-06_%E2%84%9645.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-11-06 | пресса | текст оригинала |
+| `R6_DAZ940514S` | [Ein Beispiel des Unternehmertums (КазТАГ)](https://archiv.daz.asia/media/DAZ_1994-05-14_%E2%84%9620.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1994-05-14 | пресса | текст оригинала |
+| `R6_DAZ940625` | [Kasachstan muß eigene hochwertige Landtechnik produzieren; сообщение КазТАГ о переговорах с Саксонией](https://archiv.daz.asia/media/DAZ_1994-06-25_%E2%84%9626.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1994-06-25 | пресса | текст оригинала |
+| `R6_DAZ950318` | [Промышленные метаморфозы. Беседа с министром промышленности и торговли Г. Штойком (И. Корецкий)](https://archiv.daz.asia/media/DAZ_1995-03-18_%E2%84%9611.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1995-03-18 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
