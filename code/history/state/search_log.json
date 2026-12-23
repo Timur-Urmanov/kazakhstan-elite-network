@@ -11266,5 +11266,131 @@
   "state": "no_result",
   "reason": "указаны должности, но не выдвинувший акционер",
   "next_strategy": "протоколы собраний и бюллетени кумулятивного голосования"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "аудит и годовой отчёт «Мангистаумунайгаза» за 2000 и 2001 годы",
+  "where": "список файлов эмитента и 12 вероятных адресов на kase.kz",
+  "state": "document_absent",
+  "reason": "в списке самые ранние файлы — за 2003 год; пробные адреса дали 404",
+  "next_strategy": "запрос в архив KASE и в компанию"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "Medco / Central Asia Petroleum: кредит 1997 года, Credit Suisse, Deutsche Bank, ABN AMRO, залог акций",
+  "where": "WebSearch, обычный режим",
+  "state": "no_result",
+  "reason": "только посторонние сделки",
+  "next_strategy": "проспекты бумаг Rekasaran; подшивки International Financing Review"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "BPPN / IBRA, Setdco, Medco, Central Asia Petroleum, залог",
+  "where": "WebSearch, обычный режим",
+  "state": "no_result",
+  "reason": "документов о долге или залоге нет",
+  "next_strategy": "архив IBRA в Минфине Индонезии"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "Taleta Oil Trading FZE; Lordwill Trading",
+  "where": "WebSearch, два запроса",
+  "state": "no_result",
+  "reason": "фирмы не упомянуты",
+  "next_strategy": "реестр свободной зоны ОАЭ, торговый реестр по Lordwill"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "ТОО «БКВ Групп», Алматы",
+  "where": "WebSearch, обычный режим",
+  "state": "no_result",
+  "reason": "фирма не упомянута",
+  "next_strategy": "справка о регистрации юридического лица"
+ },
+ {
+  "agent": "P34_R1",
+  "pass": 34,
+  "query": "ТОО «Фининвест», «ФПГ ВЭК», «Ойл Сервис Компани», владельцы",
+  "where": "WebSearch, один общий запрос",
+  "state": "no_result",
+  "reason": "владельцы 2005–2008 годов не названы; отдельно по «ACC International Trade» и «Caspian Industries» не искали",
+  "next_strategy": "справки о регистрации с историей участников"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "учредители и брокеры «Казахстанской биржи нефти и газа»",
+  "where": "веб-поиск, «Панорама» 1996–1998, американские сводки прессы 1995",
+  "state": "no_result",
+  "reason": "только сам акт о создании и указ о товарных биржах",
+  "next_strategy": "устав и реестр Минюста; «Казахстанская правда», август–декабрь 1995"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "обзоры BISNIS о внешней торговле Казахстана",
+  "where": "webarchive.library.unt.edu",
+  "state": "access_blocked",
+  "reason": "robots.txt запрещает автоматическое чтение",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "WT/ACC/KAZ — вопросник о государственной торговле",
+  "where": "docs.wto.org; wto.hse.ru",
+  "state": "access_blocked",
+  "reason": "у ВТО запрет в robots.txt; у второго сайта robots.txt не получен из-за сбоя",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "постановления № 305 (14.04.1993) и № 1093 (03.10.1994)",
+  "where": "adilet.zan.kz, tengrinews.kz",
+  "state": "url_unavailable",
+  "reason": "adilet не ответил, tengrinews перенаправляет на главную",
+  "next_strategy": "сборник актов САПП 1993–1994 в библиотеке"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "Kazakhstanimpex, Kazmetallexport, Kazintermetall, Kazvneshmash",
+  "where": "веб-поиск, американские сводки прессы 1992–1996",
+  "state": "no_result",
+  "reason": "по этим именам — только биографии двух сотрудников «Казметаллэкспорта»",
+  "next_strategy": "искать по прежним именам: «Казвнешмаш», «Тиреу», «Курылыс»"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "United World Trade v. Mangyshlakneft, 821 F. Supp. 1405",
+  "where": "openjurist, justia, courtlistener, findlaw",
+  "state": "access_blocked",
+  "reason": "отказ 403 или проверка на человека",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "регламенты ЕС по феррохрому из Казахстана 797/93 и 2717/93",
+  "where": "eur-lex.europa.eu",
+  "state": "access_blocked",
+  "reason": "сайт выдал проверку",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P34_R2",
+  "pass": 34,
+  "query": "Marc Rich, Glencore, Vitol как покупатели казахстанского сырья",
+  "where": "американские сводки прессы 1992–1996",
+  "state": "no_result",
+  "reason": "в просмотренных строках о Казахстане нет",
+  "next_strategy": "отраслевые Metal Bulletin и Platts за 1993–1995"
  }
 ]

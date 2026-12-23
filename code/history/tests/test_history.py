@@ -1546,3 +1546,18 @@ def test_step103_open_tasks_sixth_pass():
     assert "сам справочник не прочитан" in N["H2948"] and "решения суда мы не видели" in N["H2589"]
     q={t["id"]:t for t in L("research_queue")} if (R/"data/history/research_queue.json").exists() else None
     assert q is None or q["T085"]["status"]=="выполнена"
+
+
+def test_step104_open_tasks_seventh_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3786<int(c["id"][1:])<=3786+18])==18
+    # фраза о торговом доме в Германии — утверждение авторов, а не биография
+    x=next(v for v in N.values() if "первые уроки бизнеса" in v and "Т. Кулибаев — в Германии" in v); assert x.startswith("[D5]") and "повтор не считается вторым источником" in x and "а не установленная должность" in x
+    # рассказ о первом миллионе не превращён в источник капитала банка
+    x=next(v for v in N.values() if "первый миллион долларов" in v and "Утемуратов" in v and "цинк" in v); assert "статья не говорит" in x and "путь в капитал банка не показан" in x
+    assert "ни один источник не говорит" in H["H-ATF"]["status"] and "не показано" in H["H-MMG-CASH"]["status"]
+    # приказ № 48 — выдержка; кандидаты не выданы за созданные компании
+    x=next(v for v in N.values() if "№ 48 от 27 сентября 1993" in v); assert x.startswith("[D4]") and "сам приказ не прочитан" in x and "подготовить предложения" in x
+    # расчёты владельца с компанией
+    assert 40200290+280639481+2826723+719182+22466900==346852576
+    assert "ни участия, ни неучастия" in N["H1423"]
