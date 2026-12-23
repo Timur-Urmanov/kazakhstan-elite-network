@@ -1644,3 +1644,22 @@ def test_step108_open_tasks_eleventh_pass():
     # вкладчики владели частью банка до июля 1998 года
     assert round(2999990/17000000*100,1)==17.6
     assert "не найдено" in H["H-DELTA"]["status"] and "не установлено" in H["H-AI"]["status"]
+
+
+def test_step109_open_tasks_twelfth_pass():
+    import datetime as _dt
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    new=[c for c in C if 3888<int(c["id"][1:])<=3888+22]; assert len(new)==22
+    # общее правило не выдаётся за именную льготу, причина освобождения не додумана
+    x=next(c["note"] for c in new if "№ 914" in c["note"] and "20%" in c["note"]); assert "Причина исключения в тексте не названа" in x
+    assert (_dt.date(1994,2,21)-_dt.date(1993,12,13)).days==70 and any("70 дней" in c["note"] for c in new)
+    # какой абзац отменил указ № 1792, не установлено
+    y=next(c["note"] for c in new if "№ 1792" in c["note"].split("Ограничение")[0]); assert "не установлено" in y
+    assert "это и есть запрет льгот" not in N["H3732"] and "Списка компаний в нём нет" in N["H3734"] and "не прочитаны" not in N["H3734"]
+    # две разные фразы двух отчётов не смешаны
+    a=next(c for c in new if "политическом покровительстве" in c["note"]); b=next(c for c in new if "считали непрозрачной" in c["note"])
+    assert a["source"]!=b["source"] and "не к победителю" not in b["note"] and "чужого мнения" in b["note"]
+    assert round(5.6+2.6+20.0,1)==28.2 and round(35/280*100,1)==12.5
+    # воспоминание 2026 года не внесено
+    assert not [c for c in new if "SAWIKIN" in c["source"]]
+    assert "не подтверждена" in H["H-HALYK-STRATEGIC-TARGET"]["status"]
