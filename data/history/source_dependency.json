@@ -22570,6 +22570,50 @@
    "depends_on": []
   },
   {
+   "id": "KASE88144",
+   "title": "Reuters / ИРБИС о ТОО «Богатырь Аксесс Комир» и «Комирбанке»",
+   "publisher": "Reuters / KASE",
+   "published": "2000-04-20",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/88144",
+   "locator": "первый абзац",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1175830",
+   "title": "Единый регистратор стал новым регистратором Народного банка",
+   "publisher": "KASE",
+   "published": "2012-10-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1175830",
+   "locator": "заголовок и первый абзац",
+   "depends_on": []
+  },
+  {
+   "id": "INBBALAP",
+   "title": "Е. Балапанов: справка",
+   "publisher": "inbusiness.kz",
+   "published": "дата не указана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://inbusiness.kz/ru/appointment/dose-balapanov-erik-zhumahanovich",
+   "locator": "послужной список",
+   "depends_on": []
+  },
+  {
+   "id": "MRPTAB",
+   "title": "Таблица расчётных показателей по годам",
+   "publisher": "mybuh.kz",
+   "published": "дата не указана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://mybuh.kz/mrp/",
+   "locator": "строки 1999–2001 годов; таблица неофициальная",
+   "depends_on": []
+  },
+  {
    "id": "KASE88306",
    "title": "Проспект шестой эмиссии ОАО «Комирбанк»: обмен акций «Латур Альянс Банка»",
    "publisher": "KASE",
@@ -22595,7 +22639,7 @@
    "id": "PANOR03_33",
    "title": "Нацбанк о ликвидационной комиссии «Комирбанка» — «Панорама» № 33 за 2003 год",
    "publisher": "«Панорама» (Алматы)",
-   "published": "2003-08-28",
+   "published": "2003-08-29",
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2003/33.htm",
@@ -22606,7 +22650,7 @@
    "id": "PANOR03_32",
    "title": "Уголовное дело о векселях и гарантиях «Комирбанка» — «Панорама» № 32 за 2003 год",
    "publisher": "«Панорама» (Алматы)",
-   "published": "2003-08-21",
+   "published": "2003-08-22",
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2003/32.htm",
@@ -22665,7 +22709,7 @@
    "doc_class": "обзор госоргана или международной организации",
    "read_as": "текст оригинала",
    "url": "https://zakon.uchet.kz/rus/docs/V1600013710",
-   "locator": "пп. 1, 30, 31, 51",
+   "locator": "пп. 1, 30, 31, 45, 57",
    "depends_on": []
   },
   {
