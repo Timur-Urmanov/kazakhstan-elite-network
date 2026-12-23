@@ -4879,7 +4879,12 @@
    "H3419",
    "H3420",
    "H3421",
-   "H3422"
+   "H3422",
+   "H3423",
+   "H3424",
+   "H3425",
+   "H3426",
+   "H3427"
   ],
   "snapshots": [],
   "sources": [
@@ -5810,7 +5815,8 @@
    "KR1_KLIMKIN",
    "KR1_NETBOOK",
    "KR1_P931251",
-   "KR1_P951395",
+   "KR1_PAN0041",
+   "KR1_PAN0308",
    "KR1_SAREK",
    "KR2_ADB28243",
    "KR2_CREDIT03",
@@ -5935,6 +5941,9 @@
    "KRL5_PAN9906",
    "KRL5_USGS98",
    "KRL5_WTP451",
+   "KRL6_P980371",
+   "KRL6_PAN0018",
+   "KRL6_PAN0635",
    "KR_PAN9640",
    "KR_U1257N",
    "KSLIB_TSK",
@@ -6549,7 +6558,7 @@
    "ZRKBANK97",
    "ZRKPEN02"
   ],
-  "independent_sources": 1636,
+  "independent_sources": 1640,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
