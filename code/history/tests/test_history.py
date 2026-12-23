@@ -1397,7 +1397,13 @@ def test_step97_kramds():
     # чужие кредиты и гарантии отделены от кредитов банка
     assert all(x["group"]!="кредит КРАМДС-банка" for x in d["registers"]["loans"] if "Туранбанк" in x["lender"] or "«Триал»" in x["borrower"])
     # потеря банка, выгода заёмщика и стоимость актива — разные строки
-    kinds={x["what"]:x["kind"] for x in d["money"]}; assert kinds["Убыточные кредиты, 10.1996"]=="потеря" and kinds["Кредиты работникам под акции банка"]=="выгода" and kinds["Здания, построенные банком"]=="стоимость актива"
+    kinds={x["what"]:x["kind"] for x in d["money"]}; assert kinds["Убыточные кредиты, 10.1996"]=="потеря" and kinds["Кредиты работникам под акции банка"]=="выгода" and kinds["Здания, построенные банком"]=="стоимость актива" and "нельзя" in kinds["Часть кредита «Актурбо», взятая на бюджет"]
+    # правки аудита: счёт заводов, взыскание, очередь выплат, доли плохих кредитов
+    from collections import Counter
+    pl=Counter(x["mark"] for x in d["registers"]["plants"]); assert sum(pl.values())==37 and pl["документа нет"]==24 and pl["долги остались на старом обществе"]==1 and pl["взял госбанк"]==2
+    assert round(3627.2-51.4-2049.2,1)==1526.6 and "1,4%" not in K.infographic(d) and any(x["document"].startswith("Инструкция Нацбанка № 122") for x in d["registers"]["norms"])
+    assert not any(x["enterprise"]=="Кустанайхимволокно" and "выделен по" in x["holding"] for x in d["registers"]["assets"])
+    assert "Деньги корпорации" in [v["title"] for v in d["graph"]["views"]] and not any("jc" in (e["from"],e["to"]) for e in d["graph"]["views"][0]["edges"])
     # расчёты
     assert round(6332.5*.676)==4281 and round(1600/.6)==2667 and round(1696.6/1810.9*100,1)==93.7 and round(1760/136.04)==13 and round(1760/70.12)==25
     assert [round(100*(1-K.real_burden(x))) for x in (1160.3,60.4,28.6)]==[8,62,78] and round(K.saved_interest(76,93,0,1))==71 and round(K.saved_interest(76,45,0,1))==34
