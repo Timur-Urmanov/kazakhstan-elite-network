@@ -1297,6 +1297,10 @@ def test_step93_strategic_target():
     assert {m["id"] for m in d["models"]}=={"M0","M1","M2","M3","M4","M5","M6"} and "не результат" in next(m for m in d["models"] if m["id"]=="M4")["verdict"]
     # ранние покупатели не приписаны Т. Кулибаеву
     assert all(x["kulibayev_link"]=="не показана" for x in d["deals"] if x["date"]<"2001-12")
+    # правки аудита: снятые доводы не вернулись, должность не выдана за владение, вывод не сильнее данных
+    assert "не подтверждена и не опровергнута" in next(m for m in d["models"] if m["id"]=="M2")["verdict"] and "H541" not in {x["ref"] for x in d["matrix"]}
+    assert "ни одна не называет обе должности сразу" in d["findings"][1] and "110 ₸" in d["findings"][5] and "≈53%" in d["findings"][2]
+    assert {n["id"] for n in d["nodes"] if n["critical"]=="необходимо"}=={"DILUTE","NBK337"}
     # расчёты: цена к балансу и упущенная доля
     pb={(x["date"],x["buyer"]):x["pb_nsbu"] for x in d["deals"]}
     assert pb[("2002-12-11","«Алмэкс»")]==0.61 and pb[("2001-11-20","консорциум Мангистаумунайгаза")]==2.25 and pb[("2001-12","«Алмэкс»")] is None

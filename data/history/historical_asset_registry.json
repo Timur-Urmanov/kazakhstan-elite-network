@@ -4453,7 +4453,10 @@
    "H2990",
    "H2991",
    "H2992",
-   "H2993"
+   "H2993",
+   "H2994",
+   "H2998",
+   "H2999"
   ],
   "snapshots": [],
   "sources": [
@@ -6484,7 +6487,10 @@
    "H526",
    "H546",
    "H558",
-   "H679"
+   "H679",
+   "H2995",
+   "H2996",
+   "H2997"
   ],
   "snapshots": [],
   "sources": [
@@ -6499,16 +6505,18 @@
    "EPRESON",
    "EXCLAT08",
    "FKZ12",
+   "HAL04E",
    "KASEATF00",
    "KAZB",
    "MDY10",
    "MIGA09",
+   "P950957",
    "SP07",
    "UC07",
    "WATF",
    "ZGRESON"
   ],
-  "independent_sources": 18,
+  "independent_sources": 20,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
