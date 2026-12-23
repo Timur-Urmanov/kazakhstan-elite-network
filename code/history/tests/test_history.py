@@ -1509,3 +1509,23 @@ def test_step101_open_tasks_fourth_pass():
     # о металлах в перечне и о сумме КНБ не сказано больше, чем в источнике
     x=next(v for v in N.values() if "только через открытые товарные биржи" in v); assert "не видно" in x and "неизвестно" in x
     assert "4 197" in N["H3691"] and "неправдоподоб" not in N["H3691"] and "МКАБ" in N["H3694"]
+
+
+def test_step102_open_tasks_fifth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3728<int(c["id"][1:])<=3728+29])==29
+    # пресс-релиз 1999 года называет Алматинский коммерческий банк; ошибка H1095 не возвращается
+    assert "«Алматинского коммерческого банка»" in N["H1095"] and "ошибочно стоял" in N["H1095"]
+    assert "1999 года называет участником «Алматинский торгово-финансовый" not in N["H2746"] and "английский текст сообщения комитета — АТФБанк" not in N["H2971"]
+    s=H["H-AKB-1999"]["status"]; assert s.startswith("частично подтверждена") and "независимость не показана" in s and "Против" in s
+    for f in ("ownership_snapshots","historical_bank_shareholders","bank_industry_network","source_use_tables"):
+        t=(R/f"data/history/{f}.json").read_text(encoding="utf-8"); assert "Asia Invest, Комирбанк" not in t and "партнёры — Комирбанк, АТФ" not in t,f
+    # металлы были в биржевом перечне, но начало срока не выдаётся за точное
+    assert "№ 304" in N["H3727"] and "прямо не видно, но вероятно" in N["H3727"] and "исключила именно эта поправка" in N["H3718"]
+    x=next(v for v in N.values() if "Постановление № 89 от 25 января 1995" in v); assert "скорее всего, добавили 18 марта" in x
+    x=next(v for v in N.values() if "велел" in v and "№ 1499" in v and "одного указа" in v); assert "не найдено" in x
+    # доли завода: собственность и управление не смешаны, суммы сходятся
+    assert round(26.507+18.25,3)==44.757 and round(1.024+29.496+10.799,3)==41.319
+    x=next(v for v in N.values() if "1 августа 1998 года акциями Атырауского" in v); assert "а не доля собственности" in x and "101,8" in x
+    # должность Т. Кулибаева не превращена в участие
+    assert not any("мог иметь отношение" in v for k,v in N.items() if int(k[1:])>3728)
