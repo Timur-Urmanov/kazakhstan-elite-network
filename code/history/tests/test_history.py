@@ -1529,3 +1529,20 @@ def test_step102_open_tasks_fifth_pass():
     x=next(v for v in N.values() if "1 августа 1998 года акциями Атырауского" in v); assert "а не доля собственности" in x and "101,8" in x
     # должность Т. Кулибаева не превращена в участие
     assert not any("мог иметь отношение" in v for k,v in N.items() if int(k[1:])>3728)
+
+
+def test_step103_open_tasks_sixth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3757<int(c["id"][1:])<=3757+29])==29
+    # проценты за год равны 13% от остатка на КОНЕЦ года, поэтому дату долга они не показывают
+    assert round(23754272*.13)==3088055 and round(24395496*.13)==3171414 and round(23543081*.13)==3060601
+    x=next(v for v in N.values() if "проценты посчитали назад" in v); assert "отсюда не видно" in x and "долг, возникший в декабре, дал бы ту же сумму" in x
+    s=H["H-MMG-CASH"]["status"]; assert "не видно: проценты считали с остатка на конец года" in s and "для 2001 года таких данных нет" in s and "Платёж за акции банка не найден" in s
+    assert "2002 год маловероятен" in N["H3710"] and "не установлено" in N["H3710"]
+    # авансы связаны с кругом владельца только на конец 2003 года
+    x=next(v for v in N.values() if "44 941 263" in v and "36 474 264" in v and "8 330 329" in v); assert 36474264+8330329+76629==44881222==44941263-60041 and "на 2001 год переносить нельзя" in x
+    # госпакет «Канта»: процент газеты не сходится с её же числами
+    assert round(88462/900000*100,2)==9.83 and round((890171-88462)/900000*100,2)==89.08
+    assert "сам справочник не прочитан" in N["H2948"] and "решения суда мы не видели" in N["H2589"]
+    q={t["id"]:t for t in L("research_queue")} if (R/"data/history/research_queue.json").exists() else None
+    assert q is None or q["T085"]["status"]=="выполнена"
