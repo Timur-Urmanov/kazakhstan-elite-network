@@ -1350,5 +1350,16 @@ def test_step95_network():
     assert 12_453_646+155_579-11_680-140_428==12_457_117==17_857_117-5_400_000 and 5_205_696+5_700_774+1_547_176==12_453_646
     assert 36_150_666-18_075_334==18_075_334-2 and 9_037_661+6>0.25*36_150_666>9_037_661+5
     assert next(m for m in d["moves"] if m["date"]=="2000-01-25" and m["holder"]=="«Дельта»")["pct"]==24.99
+    # замечания аудита: известен только год раскрытия — раньше конца года связь не считается раскрытой
+    assert not next(x for x in d["snapshots"]["2002-01-01"] if E[x["id"]]["type"]=="общий адрес")["known"]
+    # возможный переход акций не нарисован как координация; соперничающая версия и слабость ранней связи видны
+    assert not any(e["from"]=="five" and e["to"]=="almex" for e in E.values()) and "для Казкоммерцбанка" in d["answer"] and "30% «Алмэкса»" in d["answer"]
+    assert "лучше других" not in next(m for m in d["models"] if m["model"]=="M4")["verdict"]
+    # «Агыс», «Карат 24», Dakot и АТФБанк — внутри бывшего госпакета; без них строки на 01.01.2002 дают весь выпуск
+    inner=("«Агыс»","«Карат 24»","Dakot","АТФБанк")
+    assert sum(m["shares"] for m in d["moves"] if m["date"]=="2002-01-01" and m["holder"] not in inner)==54_225_999
+    C={c["id"]:c for c in L("historical_claims")}
+    assert "один адрес с банком (" not in C["H1153"]["note"].split("Исправлено")[0] and "участника консорциума 1999 года" in C["H3032"]["note"]
+    assert "КомирБанк" in C["H3005"]["note"]
     # выбор модели не сделан
     assert {m["model"] for m in d["models"]}=={"M1","M2","M3","M4","M5"} and "не доказан и не опровергнут" in d["answer"].lower()

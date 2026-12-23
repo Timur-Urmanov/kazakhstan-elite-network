@@ -11,7 +11,7 @@ TYPES = ("владение", "конечное владение", "управл�
 STRENGTH = ("документ", "слова участника", "утверждение стороны", "расчёт", "спорно", "косвенное", "предположение")
 SOLID = ("документ", "слова участника")
 MODELS = ("M1", "M2", "M3", "M4", "M5")
-STATUS = ("выполнено подтверждено", "подтверждения не найдено", "не требовалось", "норма не прочитана", "не применимо")
+STATUS = ("выполнено подтверждено", "выполнено частично", "подтверждения не найдено", "не требовалось", "норма не прочитана", "не применимо")
 KIND = ("человек", "фирма", "банк", "государство", "держатели", "акт")
 
 
@@ -31,7 +31,7 @@ def state_at(d, date, solid_only=False):
         # конец не назван: связь показана только на последнюю дату свидетельства
         if not b and hi(e["last_seen"]) < lo(date): continue
         if solid_only and e["strength"] not in SOLID: continue
-        out.append(dict(e, known=lo(e["disclosed"]) <= hi(date), exact=bool(a and b)))
+        out.append(dict(e, known=hi(e["disclosed"]) <= hi(date), exact=bool(a and b)))
     return out
 
 
@@ -113,3 +113,47 @@ def page(d):
     slim = dict(step=d["step"], date=d["date"], dates=d["dates"], nodes=d["nodes"], snapshots=d["snapshots"], sources=d["sources"], date_notes=d["date_notes"],
                 edges=[{k: e[k] for k in ("id", "from", "to", "type", "valid_from", "valid_to", "last_seen", "disclosed", "strength", "quote", "limits", "source")} for e in d["edges"]])
     return (RSN.ST / "network_page.html").read_text(encoding="utf-8").replace("/*DATA*/null", json.dumps(slim, ensure_ascii=False).replace("</", "<\\/"))
+
+
+# --- инфографика: шесть дат рядом, доказанное и предположения разными линиями
+IN = {"kul": (165, 42, "Т. Кулибаев"), "almex": (85, 112, "«Алмэкс»"), "delta": (264, 206, "«Дельта»"), "asia": (385, 112, "«Азия-Инвест»"), "atf": (508, 112, "АТФБанк"), "abu": (75, 256, "М. Абуов"), "sat": (500, 236, "К. Сатылганов"), "halyk": (290, 306, "Народный банк"), "gov": (100, 374, "Государство"), "dep": (470, 374, "Счёт депозитария")}
+IH = {"almex": "«Алмэкс»", "delta": "«Дельта»", "asia": "«Азия-Инвест»", "gov": "Государство"}
+IP = [("2000-02-11", "2000-01-25", "Большинство у государства"), ("2000-12-31", "2000-12-31", "24% у пяти неназванных компаний"), ("2002-01-01", "2002-01-01", "Появляется «Алмэкс»: у трёх фирм 39,18%"), ("2002-06-26", "", "Три фирмы вместе — около 62,2% голосов"), ("2003-04-01", "2003-04-01", "У трёх фирм один адрес"), ("2004-09-27", "2004-09-27", "Банк признал связь двух фирм")]
+IC = {"владение": "#0f6b5c", "конечное владение": "#0f6b5c", "управление": "#2f6fd6", "представительство": "#7c57e0", "официальная аффилированность": "#b93a2b", "общий адрес": "#6b7780", "предполагаемая координация": "#6b7780"}
+
+
+def infographic(d):
+    E = {e["id"]: e for e in d["edges"]}; W, H, G, T = 580, 470, 24, 190; out = []
+    for i, (t, md, cap) in enumerate(IP):
+        x0, y0 = 40 + i % 3 * (W + G), T + i // 3 * (H + G); p = [f'<g transform="translate({x0},{y0})"><rect width="{W}" height="{H}" rx="14" fill="#fff" stroke="#d9dedb"/><text x="20" y="34" class="h">{".".join(reversed(t.split("-")))}</text><text x="142" y="34" class="c">{cap}</text><g transform="translate(0,52)">']
+        ed = [(E[s["id"]]) for s in state_at(d, t)]; ed = [e for e in ed if e["from"] in IN and e["to"] in IN]; on = {"halyk"} | {k for e in ed for k in (e["from"], e["to"])}; pair = {}
+        lines = {}
+        for e in ed:
+            k = (e["from"], e["to"], e["type"]); lines[k] = lines.get(k, False) or e["strength"] in SOLID
+        for (a, b, ty), solid in lines.items():
+            k = tuple(sorted((a, b))); n = pair[k] = pair.get(k, -1) + 1; (ax, ay), (bx, by) = IN[a][:2], IN[b][:2]; dx, dy = bx - ax, by - ay; L = (dx * dx + dy * dy) ** .5; o = (n + 1) // 2 * (1 if n % 2 else -1) * 9
+            ox, oy = -dy / L * o, dx / L * o
+            p.append(f'<line x1="{ax + ox:.0f}" y1="{ay + oy:.0f}" x2="{bx + ox:.0f}" y2="{by + oy:.0f}" stroke="{IC[ty]}" stroke-width="2.6"' + ('' if solid else ' stroke-dasharray="7 6"') + '/>')
+        for k, (x, y, name) in IN.items():
+            if k not in on: continue
+            m = next((m for m in d["moves"] if md and m["date"] == md and m["holder"].startswith(IH.get(k, "Центральный депозитарий"))), None) if k in IH or k == "dep" else None
+            sub = f"{m['pct']:g}".replace(".", ",") + "%" if m else ("клиенты не названы" if k == "dep" else ""); person = k in ("kul", "abu", "sat"); w = max(len(name), len(sub)) * 8.3 + 24; h = 44 if sub else 32
+            if k == "dep" and m: name, sub = ("Пять компаний" if "пять" in m["holder"] else name), sub + ", имён нет"; w = 150
+            fill = "#0f6b5c" if k == "halyk" else "#fff" if person else "#eef3f1"; ink = "#fff" if k == "halyk" else "#152b2f"
+            p.append(f'<rect x="{x - w / 2:.0f}" y="{y - h / 2:.0f}" width="{w:.0f}" height="{h}" rx="{16 if person else 7}" fill="{fill}" stroke="#152b2f"/><text x="{x}" y="{y + (-3 if sub else 5)}" text-anchor="middle" class="n" fill="{ink}">{name}</text>' + (f'<text x="{x}" y="{y + 14}" text-anchor="middle" class="s">{sub}</text>' if sub else ""))
+        out.append("".join(p) + "</g></g>")
+    leg, x = [], 40
+    for name, c, dash in (("акции или доли", "#0f6b5c", 0), ("должность", "#2f6fd6", 0), ("номинальный держатель, представитель", "#7c57e0", 0), ("связь признал банк", "#b93a2b", 0), ("общий адрес (контроля не доказывает)", "#6b7780", 1), ("версии источников расходятся", "#2f6fd6", 1)):
+        leg.append(f'<line x1="{x}" y1="158" x2="{x + 34}" y2="158" stroke="{c}" stroke-width="3"' + (' stroke-dasharray="7 6"' if dash else "") + f'/><text x="{x + 42}" y="163" class="l">{name}</text>'); x += 42 + len(name) * 8.1 + 30
+    w, h = 40 * 2 + 3 * W + 2 * G, T + 2 * H + G + 92
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Связи акционеров и руководителей Народного банка на шесть дат"><style>text{{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#152b2f}}.t{{font-size:36px;font-weight:700}}.u{{font-size:19px;fill:#44565a}}.h{{font-size:20px;font-weight:700}}.c{{font-size:17px}}.n{{font-size:14px;font-weight:600}}.s{{font-size:13px;fill:#44565a}}.l{{font-size:15px}}.n[fill="#fff"]{{fill:#fff}}</style><rect width="{w}" height="{h}" fill="#f6f7f5"/><text x="40" y="62" class="t">Народный банк: кто был связан с кем на шесть дат</text><text x="40" y="100" class="u">Сплошная линия — документ или слова участника. Пунктир — косвенный признак или спорная запись.</text><text x="40" y="127" class="u">До 2002 года общий хозяин «Дельты», «Азия-Инвест» и «Алмэкса» документами не показан. Владелец «Азия-Инвест» не известен ни на одну дату.</text>{"".join(leg)}{"".join(out)}<text x="40" y="{h - 52}" class="l">Проценты — от размещённых простых акций; на 27.09.2004 — без выкупленных банком. На 26.06.2002 — расчёт голосов: «Алмэкс» 32,93%, две другие 29,25%. Показаны не все держатели акций.</text><text x="40" y="{h - 26}" class="l">Источники: реестры, проспекты и отчёты банка, сообщения биржи KASE. Полный граф с цитатами — страница «Кто с кем был связан вокруг Народного банка».</text></svg>\n'''
+
+
+def report_audit(d):
+    a = RSN.load("audit95"); c = a["counts"]; f = lambda s: str(s).replace("|", "/").replace("\n", " ")
+    r = ["# Независимый аудит шага 95", "", f"Проверена версия {a['commit']}, {a['date']}. Замечаний: ошибок {c['ERR']}, неточностей {c['WARN']}, пропусков {c['ADD']}. Ниже — что было, что стало и почему. Номера в квадратных скобках относятся к проверенной версии.", "", "## Попытка опровергнуть модель единого центра", ""] + [f"- {x}" for x in a["refutation"]]
+    for part in dict.fromkeys(x["part"] for x in a["items"]):
+        for lv, name in (("ERR", "ошибки"), ("WARN", "неточности"), ("ADD", "пропуски")):
+            it = [x for x in a["items"] if x["part"] == part and x["level"] == lv]
+            if it: r += ["", f"## {part}: {name} ({len(it)})", ""] + [f"- **{f(x['where'])}.** " + (f"Было: {f(x['old'])} " if x["old"] else "") + f"Стало: {f(x['new'])} Почему: {f(x['why'])} Решение: {x['decision']}." for x in it]
+    return "\n".join(r + ["", "## Что проверено и что осталось", ""] + [f"- {x}" for x in a["notes"]]) + "\n"
