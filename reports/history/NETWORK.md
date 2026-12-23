@@ -407,6 +407,38 @@
 | приказы о кадрах Народного банка 1997–1998 (Масимов, Сагдиева, Джоламан, Шамурадов) | архив банка, архив Правительства | кто предложил кандидатов; работал ли Б. Джоламан в банке в дни тендера |
 | договор купли-продажи 100% ТуранАлема, март–апрель 1998 | Комитет госимущества | прямое сравнение: были ли покупатели связаны с Е. Татишевым |
 
+## Файлы для ручной проверки
+
+Эти адреса автоматически не открылись или закрыты для программ. Их можно проверить вручную, в том числе через https://web.archive.org и https://web-arhive.ru. Если архив показывает страницу, это ещё не значит, что сам файл сохранился: его надо открыть.
+
+- https://kase.kz/files/emitters/HSBK/hsbkp_2001.pdf
+- https://kase.kz/files/emitters/HSBK/hsbkf9p7_2002.pdf
+- https://kase.kz/files/emitters/ATKT/atktf7_2016.pdf
+- https://kase.kz/files/emitters/KZIS/kzisf9_2003.pdf
+- https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf
+- http://infogeo.ru/metalls/news/?act=show&news=44006
+- https://kase.kz/files/emitters/CHFM/chfmf9_2003.pdf
+- https://kase.kz/files/emitters/ALMX/almxf9b1_2006.pdf
+- https://kase.kz/files/emitters/ALMX/almxf6_2005e.pdf
+- https://www.caravan.kz/news/oao-bankturanalem-ne-budet-prinimat-uchastie-v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-predsedatel-pravleniya-tatishev-166964/
+- https://kase.kz/files/emitters/KKGB/kkgbf5_2000.pdf
+- https://kase.kz/files/emitters/ALMX/almxf6_2002.pdf
+- https://kase.kz/files/emitters/ALMX/almxf6_2002e.pdf
+- https://kase.kz/files/emitters/ALMX/almxf6_2003e.pdf
+- https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf
+- https://kase.kz/files/emitters/ATFB/atfbf5_2002.pdf
+- https://kase.kz/files/emitters/ATFB/atfbf6_2002.pdf
+- https://kase.kz/files/emitters/ATFB/atfbp_2002.pdf
+- https://kase.kz/files/emitters/KKGB/kkgbf6_2002.pdf
+- https://adilet.zan.kz/rus/archive/docs/Z950002444_
+- https://adilet.zan.kz/rus/archive/docs/V010001611_/25.06.2001
+- https://adilet.zan.kz/rus/archive/docs/Z030000415_
+- https://adilet.zan.kz/rus/docs/V980000650_
+- https://kapital.kz/dossier/masimov-karim
+- https://kapital.kz/dossier/kapparov-nurlan
+- https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html
+- https://nomadkz.su/?a=2-200203170100
+
 ## Исправления прежних шагов
 
 - Е. Баймуратов возглавлял Алматинский коммерческий банк, а не АТФБанк: ошибка была в `banks3.py` и в разборе кадров `mgmt.py`. Довод «люди АТФБанка пришли в банк» из-за этого был завышен на одного человека.
