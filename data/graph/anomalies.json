@@ -2,10 +2,11 @@
  {
   "rule": "broker",
   "key": "broker:alliance_bank",
-  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 31 записях (медиана первых 50 — 36)",
+  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 32 записях (медиана первых 50 — 37)",
   "edges": [
    "G0da9d7554b",
    "G10f0f3d9ff",
+   "G192b8ff03b",
    "G293fa33724",
    "G4198b1922f",
    "G475b29ae25",
@@ -74,7 +75,7 @@
  {
   "rule": "broker",
   "key": "broker:centraldep",
-  "what": "Центральный депозитарий: место 9 по посредничеству при 35 записях (медиана первых 50 — 36)",
+  "what": "Центральный депозитарий: место 13 по посредничеству при 35 записях (медиана первых 50 — 37)",
   "edges": [
    "G0070728f1a",
    "G0b170c64d3",
@@ -121,6 +122,17 @@
   ],
   "subjects": [
    "floodgate_holding_b_v"
+  ]
+ },
+ {
+  "rule": "short_lived",
+  "key": "short_lived:gsm_kazakhstan",
+  "what": "GSM Казахстан: участвует в сделке не позже чем через два года после учреждения",
+  "edges": [
+   "Gb455f94997"
+  ],
+  "subjects": [
+   "gsm_kazakhstan"
   ]
  },
  {
@@ -364,6 +376,19 @@
    "H2612",
    "H1415"
   ]
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:enrc_ipo_investors:2007-12-12:3100",
+  "what": "Инвесторы размещения ENRC 2007 года: покупка 3100 млн долларов, 2007-12-12; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G74a5488964"
+  ],
+  "subjects": [
+   "enrc_ipo_investors"
+  ],
+  "price_usd_m": 3100.0,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -720,6 +745,19 @@
   "price_usd_m": 260.0,
   "found_usd_m": 0,
   "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:jenington:2009-08:254",
+  "what": "Jenington: покупка 254 млн долларов, 2009-08; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ge263042e8d"
+  ],
+  "subjects": [
+   "jenington"
+  ],
+  "price_usd_m": 254.0,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -1535,6 +1573,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:karison_ag:2005-08-08:26",
+  "what": "Karison AG: покупка 26 млн долларов, 2005-08-08; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G78a7ec28e3"
+  ],
+  "subjects": [
+   "karison_ag"
+  ],
+  "price_usd_m": 26.3,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:tau_power:1997-10:24",
   "what": "Tau Power B.V.: покупка 24 млн долларов, 1997-10; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1665,6 +1716,19 @@
    "amros"
   ],
   "price_usd_m": 14.97,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:atf:2004:12",
+  "what": "АТФБанк: покупка 12 млн долларов, 2004; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G1b98fd6ef8"
+  ],
+  "subjects": [
+   "atf"
+  ],
+  "price_usd_m": 11.765,
   "found_usd_m": 0
  },
  {
@@ -1942,6 +2006,18 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:arna:1994-2001",
+  "what": "ЗАО «Арна»: между 1994 и 2001 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G5e6ff7166a",
+   "Ge02aedd3cc"
+  ],
+  "subjects": [
+   "arna"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:asia_invest_nickel:2008-2012",
   "what": "Азия-Инвест (никелевый проект): между 2008 и 2012 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2207,6 +2283,19 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:bekem_metals:2005-2008",
+  "what": "Bekem Metals: между 2005 и 2008 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G44c20779f2",
+   "G475e00aa72",
+   "G72d2ddff75"
+  ],
+  "subjects": [
+   "bekem_metals"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:bi_group:1995-2003",
   "what": "BI Group: между 1995 и 2003 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2259,6 +2348,18 @@
   ],
   "subjects": [
    "bogatyr_akses_komir"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:caih:2002-2005",
+  "what": "Central Asian Industrial Holdings: между 2002 и 2005 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G211c89dfbc",
+   "G5109b65479"
+  ],
+  "subjects": [
+   "caih"
   ]
  },
  {
@@ -2970,6 +3071,18 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:kazstroyservice:2008-2024",
+  "what": "КазСтройСервис: между 2008 и 2024 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G8c54e6c8b6",
+   "Gc653af7da4"
+  ],
+  "subjects": [
+   "kazstroyservice"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:kaztranscom:2001-2004",
   "what": "KazTransCom: между 2001 и 2004 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -3047,10 +3160,13 @@
   "key": "history_gap:kazzinc:2002-2005",
   "what": "Казцинк: между 2002 и 2005 годом владельцы не показаны ни одной записью",
   "edges": [
+   "G11b4973d31",
    "G22510ad7c0",
    "G6488859650",
+   "G6e5c1a10bd",
    "G78a57292de",
-   "Gc1d1911567"
+   "Gc1d1911567",
+   "Ge213580da8"
   ],
   "subjects": [
    "kazzinc"
@@ -3059,11 +3175,11 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:kazzinc:2005-2010",
-  "what": "Казцинк: между 2005 и 2010 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:kazzinc:2006-2010",
+  "what": "Казцинк: между 2006 и 2010 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G2b34b2ebc9",
-   "Gc1d1911567"
+   "G11b4973d31",
+   "G2b34b2ebc9"
   ],
   "subjects": [
    "kazzinc"
@@ -3626,6 +3742,7 @@
   "what": "Усть-Каменогорский титано-магниевый: между 1998 и 2001 годом владельцы не показаны ни одной записью",
   "edges": [
    "G21ef670496",
+   "G3b5b944013",
    "G7aebb8b914",
    "G9b8971bcda"
   ],

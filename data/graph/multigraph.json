@@ -3932,6 +3932,57 @@
    "id": "G395434b23e"
   },
   {
+   "source_id": "a_tiku",
+   "target_id": "vitol",
+   "relation_type": "jv",
+   "date_from": "2009",
+   "date_to": "2021",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_FTMVITOL"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4630"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "event_ids": [
+    "text:H4630"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "через Ingma Holding B.V., доли не названы",
+   "id": "G59a92f3f13"
+  },
+  {
    "source_id": "a_tungushbaev",
    "target_id": "astel",
    "relation_type": "own",
@@ -6640,6 +6691,45 @@
    ],
    "note": "Покупка новых акций дочернего банка на кредиты самого БТА ($300 млн), чтобы банк не получил контроль: суд квалифицировал это как обман банка",
    "id": "Gb4d3d3132d"
+  },
+  {
+   "source_id": "abn_amro",
+   "target_id": "ktz",
+   "relation_type": "loan",
+   "date_from": "2003-12-19",
+   "date_to": "2003-12-19",
+   "transaction_date": "2003-12-19",
+   "amount": 32400000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE154196"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4679"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4679"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "8 лет, LIBOR плюс 0,13%, гарантия Эксимбанка США",
+   "id": "Gd96724db3a"
   },
   {
    "source_id": "abn_amro",
@@ -12968,6 +13058,45 @@
    "id": "G7eba6d1bd0"
   },
   {
+   "source_id": "aitas_sauda",
+   "target_id": "ukpf",
+   "relation_type": "acquire",
+   "date_from": "2004-11-24",
+   "date_to": "2004-11-24",
+   "transaction_date": "2004-11-24",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 86.85,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE165313"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4676"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4676"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "процент простых акций; куплены и все привилегированные",
+   "id": "Gdce141dc41"
+  },
+  {
    "source_id": "ak_nar",
    "target_id": "kkb",
    "relation_type": "joint",
@@ -14402,6 +14531,45 @@
    "id": "Gff470d34dc"
   },
   {
+   "source_id": "alautransgaz",
+   "target_id": "ttg_group",
+   "relation_type": "sale",
+   "date_from": "2001",
+   "date_to": "2001",
+   "transaction_date": "2001",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_OC_TTG"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4573"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4573"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "796 цистерн; цена не названа",
+   "id": "G66758d2d4d"
+  },
+  {
    "source_id": "alem_bank",
    "target_id": "alem_international",
    "relation_type": "found",
@@ -15088,8 +15256,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H637"
@@ -15097,7 +15265,7 @@
    "hypothesis_id": [],
    "asset": null,
    "cash": true,
-   "value_tier": "C",
+   "value_tier": "B",
    "shown_years": [],
    "event_ids": [
     "text:H637"
@@ -15185,6 +15353,45 @@
    ],
    "note": "организатор объединения, по собственному пресс-релизу",
    "id": "G71c6343aa6"
+  },
+  {
+   "source_id": "alloy_2000",
+   "target_id": "considar",
+   "relation_type": "affiliate",
+   "date_from": "2001-11-09",
+   "date_to": "2001-11-09",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FR0128226"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4649"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4649"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "предварительный вывод ведомства для расчёта пошлины",
+   "id": "G88bec053c6"
   },
   {
    "source_id": "alma_impex",
@@ -24752,6 +24959,84 @@
    "id": "Gb6fef22615"
   },
   {
+   "source_id": "aluminium_kz",
+   "target_id": "pavlodar_tec1",
+   "relation_type": "own",
+   "date_from": "1998-07-31",
+   "date_to": "1998-07-31",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118X_PAN98_29"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4643"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1998
+   ],
+   "event_ids": [
+    "text:H4643"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "газета: «ныне подразделение АО \"АК\"»; источник S118X_PAN98_29",
+   "id": "G29be00e388"
+  },
+  {
+   "source_id": "aluminium_kz",
+   "target_id": "pavlodar_tec1",
+   "relation_type": "own",
+   "date_from": "1999-01-22",
+   "date_to": "1999-10-29",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117GW_PAN99_03"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4591"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1999
+   ],
+   "event_ids": [
+    "text:H4591"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "названо собственником; позже в составе общества",
+   "id": "G2c7042f553"
+  },
+  {
    "source_id": "alyans_kapital",
    "target_id": "kartel",
    "relation_type": "suspected",
@@ -25063,8 +25348,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H637"
@@ -25102,8 +25387,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H637"
@@ -29389,6 +29674,45 @@
   },
   {
    "source_id": "astana_motors",
+   "target_id": "atf",
+   "relation_type": "own",
+   "date_from": "2006-12-31",
+   "date_to": "2006-12-31",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 5.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4642"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4642"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "база не указана",
+   "id": "G4dcf13068d"
+  },
+  {
+   "source_id": "astana_motors",
    "target_id": "taxi_park_3",
    "relation_type": "manage",
    "date_from": "1996",
@@ -30583,6 +30907,45 @@
    "source_id": "atf",
    "target_id": "apogey_bank",
    "relation_type": "acquire",
+   "date_from": "2002-01",
+   "date_to": "2002-03",
+   "transaction_date": "2002-01",
+   "amount": 522700000.0,
+   "currency": "KZT",
+   "ownership_pct": 92.9,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4624"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2002
+   ],
+   "event_ids": [
+    "text:H4624"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "89,7% и ещё 3,2% акций",
+   "id": "Gcb8fec00ae"
+  },
+  {
+   "source_id": "atf",
+   "target_id": "apogey_bank",
+   "relation_type": "acquire",
    "date_from": "2002-05-17",
    "date_to": "2002-05-17",
    "transaction_date": "2002-05-17",
@@ -30658,6 +31021,84 @@
    ],
    "note": "связанное лицо; сумма отдельно не видна",
    "id": "G4975f8dbb3"
+  },
+  {
+   "source_id": "atf",
+   "target_id": "bank_sibir_omsk",
+   "relation_type": "acquire",
+   "date_from": "2005-11",
+   "date_to": "2005-11",
+   "transaction_date": "2005-11",
+   "amount": 58700000.0,
+   "currency": "KZT",
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4624"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4624"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "покупка всех акций",
+   "id": "Ge31f26ee92"
+  },
+  {
+   "source_id": "atf",
+   "target_id": "energobank_kg",
+   "relation_type": "acquire",
+   "date_from": "2004",
+   "date_to": "2006",
+   "transaction_date": "2004",
+   "amount": 1600000000.0,
+   "currency": "KZT",
+   "ownership_pct": 94.2,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4624"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4624"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "все вложения; 34,4% в 2004 году, затем до 94,2%",
+   "id": "G1b98fd6ef8"
   },
   {
    "source_id": "atf",
@@ -31655,6 +32096,45 @@
    ],
    "note": "связанное лицо; сумма отдельно не видна",
    "id": "G084304d79b"
+  },
+  {
+   "source_id": "atf",
+   "target_id": "sohibkorbank",
+   "relation_type": "acquire",
+   "date_from": "2006",
+   "date_to": "2007",
+   "transaction_date": "2006",
+   "amount": 389600000.0,
+   "currency": "KZT",
+   "ownership_pct": 75.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4624"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4624"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "126 млн и 263,6 млн тенге",
+   "id": "Gf24d95fbb7"
   },
   {
    "source_id": "atf",
@@ -33481,6 +33961,45 @@
    ],
    "note": "избран председателем совета директоров",
    "id": "Gabb294c9f4"
+  },
+  {
+   "source_id": "b_cherdabaev",
+   "target_id": "mb_invest",
+   "relation_type": "own",
+   "date_from": "2004-06-03",
+   "date_to": "2004-06-03",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 33.33,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BMB04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4593"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4593"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "участник ТОО, тогда BMB Munai LLC",
+   "id": "G6b605758a6"
   },
   {
    "source_id": "b_cherdabaev",
@@ -35787,6 +36306,45 @@
    "id": "G651265b874"
   },
   {
+   "source_id": "b_zhunus",
+   "target_id": "theta_inv",
+   "relation_type": "sale",
+   "date_from": "2009-09-02",
+   "date_to": "2009-09-02",
+   "transaction_date": "2009-09-02",
+   "amount": 2500000.0,
+   "currency": "USD",
+   "ownership_pct": 28.6,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC3374"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4620"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2009
+   ],
+   "event_ids": [
+    "text:H4620"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "минимальная цена доли в Kazakhstan Kagazy PLC",
+   "id": "G35436a715c"
+  },
+  {
    "source_id": "baden_w_rttembergische_bank",
    "target_id": "rekasaran",
    "relation_type": "loan",
@@ -36293,6 +36851,45 @@
    ],
    "note": "без доли через MB-Invest",
    "id": "Gb3e59167fa"
+  },
+  {
+   "source_id": "baiseitov",
+   "target_id": "mb_invest",
+   "relation_type": "own",
+   "date_from": "2004-06-03",
+   "date_to": "2004-06-03",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 33.34,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BMB04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4593"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4593"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "участник ТОО, тогда BMB Munai LLC",
+   "id": "G68acdc95d1"
   },
   {
    "source_id": "baiseitov",
@@ -38275,6 +38872,45 @@
   },
   {
    "source_id": "bekem_metals",
+   "target_id": "condesa_pacific",
+   "relation_type": "acquire",
+   "date_from": "2005-01-28",
+   "date_to": "2005-01-28",
+   "transaction_date": "2005-01-28",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BEKEM04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4597"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4597"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "за 35 млн своих акций; тогда EMPS Research",
+   "id": "G52b57feadf"
+  },
+  {
+   "source_id": "bekem_metals",
    "target_id": "kazakh_metals_inc",
    "relation_type": "acquire",
    "date_from": "2005-10-24",
@@ -38637,18 +39273,18 @@
   },
   {
    "source_id": "big_sky_energy",
-   "target_id": "big_sky_energy_kazakhstan",
-   "relation_type": "acquire",
-   "date_from": "2004-01",
-   "date_to": "2004-01",
-   "transaction_date": "2004-01",
+   "target_id": "big_sky_energy_atyrau",
+   "relation_type": "own",
+   "date_from": "2004-05-11",
+   "date_to": "2004-05-11",
+   "transaction_date": "",
    "amount": null,
    "currency": null,
-   "ownership_pct": 100.0,
+   "ownership_pct": 75.0,
    "group_amount": null,
    "group_currency": null,
    "evidence_ids": [
-    "S117T_BSKY05"
+    "S117W_VECTOR04"
    ],
    "evidence_type": "A",
    "modality": "fact",
@@ -38656,23 +39292,140 @@
    "tier": "A",
    "independent_sources": 1,
    "claim_ids": [
-    "H4507"
+    "H4596"
    ],
    "hypothesis_id": [],
    "asset": null,
-   "cash": false,
+   "cash": true,
    "value_tier": "A",
    "shown_years": [
     2004
    ],
    "event_ids": [
-    "text:H4507"
+    "text:H4596"
    ],
    "tables": [
     "claims_text"
    ],
-   "note": "обмен акциями",
-   "id": "G02cfcb2e4b"
+   "note": "тогда China Energy Ventures",
+   "id": "Gfba0cc4e72"
+  },
+  {
+   "source_id": "big_sky_energy",
+   "target_id": "big_sky_energy_kazakhstan",
+   "relation_type": "acquire",
+   "date_from": "2004-01-12",
+   "date_to": "2004-01-12",
+   "transaction_date": "2004-01-12",
+   "amount": 2288000.0,
+   "currency": "USD",
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_CEV0405"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4595"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4595"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "8 млн своих акций; заменяет связь из H4507",
+   "id": "G118566e0b0"
+  },
+  {
+   "source_id": "big_sky_energy_atyrau",
+   "target_id": "lorgate_management",
+   "relation_type": "payment",
+   "date_from": "2004-05-10",
+   "date_to": "2004-05-10",
+   "transaction_date": "2004-05-10",
+   "amount": 570000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_VECTOR04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4596"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4596"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "выкуп права требования по займу",
+   "id": "G22e4cf9afc"
+  },
+  {
+   "source_id": "big_sky_energy_atyrau",
+   "target_id": "vector_energy_west",
+   "relation_type": "acquire",
+   "date_from": "2004-04-10",
+   "date_to": "2004-05-11",
+   "transaction_date": "2004-04-10",
+   "amount": 4430000.0,
+   "currency": "USD",
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_VECTOR04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4596"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4596"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "договор 10 апреля, выплачено к 11 мая",
+   "id": "G1856dfab4f"
   },
   {
    "source_id": "big_sky_energy_kazakhstan",
@@ -40136,6 +40889,45 @@
    "id": "G6da4e4051b"
   },
   {
+   "source_id": "bp",
+   "target_id": "north_caspian_project",
+   "relation_type": "own",
+   "date_from": "2001-09-05",
+   "date_to": "2001-09-05",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 9.52,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_ECON0109"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4670"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4670"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля до выхода, по агентству",
+   "id": "G1df12c7643"
+  },
+  {
    "source_id": "bramex_management",
    "target_id": "caspi_neft_tme",
    "relation_type": "invest",
@@ -40173,6 +40965,45 @@
    ],
    "note": "плата за право получить 50%",
    "id": "Gea2489464e"
+  },
+  {
+   "source_id": "brisa_equities",
+   "target_id": "bekem_metals",
+   "relation_type": "own",
+   "date_from": "2005-04-11",
+   "date_to": "2005-04-11",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 54.8,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BEKEM04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4609"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4609"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "21 млн акций",
+   "id": "G72d2ddff75"
   },
   {
    "source_id": "brk",
@@ -40251,6 +41082,45 @@
    ],
    "note": "одобрен общий заём банков на 10 млн; доля не названа",
    "id": "Gd356b27732"
+  },
+  {
+   "source_id": "brk",
+   "target_id": "ttg_group",
+   "relation_type": "loan",
+   "date_from": "2002",
+   "date_to": "2002",
+   "transaction_date": "2002",
+   "amount": 11.7,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_OC_TTG"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4573"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2002
+   ],
+   "event_ids": [
+    "text:H4573"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "на 300 цистерн",
+   "id": "Gd3f56a579b"
   },
   {
    "source_id": "brk",
@@ -41248,6 +42118,45 @@
    ],
    "note": "11 280 255 акций по 778,78 ₸ — ГИПОТЕЗА о продавце",
    "id": "G40152d83e6"
+  },
+  {
+   "source_id": "caic",
+   "target_id": "caih",
+   "relation_type": "own",
+   "date_from": "2000-03-13",
+   "date_to": "2000-03-13",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_NELSON00"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4612"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4612"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "владелец назван в релизе контрагента",
+   "id": "G0c6f2a18d1"
   },
   {
    "source_id": "caic",
@@ -42493,6 +43402,45 @@
    ],
    "note": "платёж: акции НПЗ вместе с обязательствами",
    "id": "Gda3f77f1c9"
+  },
+  {
+   "source_id": "caih",
+   "target_id": "kkb",
+   "relation_type": "affiliate",
+   "date_from": "2000-03-13",
+   "date_to": "2000-03-13",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_NELSON00"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4612"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4612"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "в релизе названа связанной с банком",
+   "id": "G967c98ab72"
   },
   {
    "source_id": "caih",
@@ -46447,6 +47395,45 @@
    "id": "G811d061816"
   },
   {
+   "source_id": "caspian_services_group",
+   "target_id": "bmb_munai",
+   "relation_type": "loan",
+   "date_from": "2003-09-10",
+   "date_to": "2003-11-26",
+   "transaction_date": "2003-09-10",
+   "amount": 500000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117T_BMBSB2"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4520"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4520"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "под 16,5% годовых; возвращён",
+   "id": "G8338e4b674"
+  },
+  {
    "source_id": "catco_trust",
    "target_id": "aluminium_kz",
    "relation_type": "own",
@@ -46788,6 +47775,48 @@
    ],
    "note": "имущество Павлодарской ТЭЦ-3, со слов ЦАТЭК",
    "id": "Ga1c3086687"
+  },
+  {
+   "source_id": "ccl_oil",
+   "target_id": "pnhz",
+   "relation_type": "manage",
+   "date_from": "1997-05-07",
+   "date_to": "2000-07-18",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_SCC122"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4623"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1997,
+    1998,
+    1999,
+    2000
+   ],
+   "event_ids": [
+    "text:H4623"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "управление пакетом 87,9%; стороны в публикации обезличены",
+   "id": "Gf18fefb929"
   },
   {
    "source_id": "celltrion_pharm",
@@ -48485,6 +49514,84 @@
    ],
    "note": "на 2001–2004 не переносить",
    "id": "G60b2e25136"
+  },
+  {
+   "source_id": "cha_yk",
+   "target_id": "perry",
+   "relation_type": "sale",
+   "date_from": "2006-12",
+   "date_to": "2006-12",
+   "transaction_date": "2006-12",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KZM06"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H310"
+   ],
+   "hypothesis_id": [],
+   "asset": "zhez",
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "claim:H310"
+   ],
+   "tables": [
+    "historical_claims"
+   ],
+   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC. До передачи у Perry Partners было около 7,1% Kazakhmys. Затем В. Ким передал 2,5% В. Ни, и 4,6% — остаток после этого",
+   "id": "Gf212a64a76"
+  },
+  {
+   "source_id": "cha_yk",
+   "target_id": "vl_kim",
+   "relation_type": "sale",
+   "date_from": "2006-12",
+   "date_to": "2006-12",
+   "transaction_date": "2006-12",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KZM06"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H310"
+   ],
+   "hypothesis_id": [],
+   "asset": "zhez",
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "claim:H310"
+   ],
+   "tables": [
+    "historical_claims"
+   ],
+   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC. До передачи у Perry Partners было около 7,1% Kazakhmys. Затем В. Ким передал 2,5% В. Ни, и 4,6% — остаток после этого",
+   "id": "G8605cb92a3"
   },
   {
    "source_id": "chaparral",
@@ -50233,6 +51340,45 @@
    ],
    "note": "Названо продажей; посольство пишет, что договора нет",
    "id": "Gc9162501e4"
+  },
+  {
+   "source_id": "condesa_pacific",
+   "target_id": "kaznickel",
+   "relation_type": "acquire",
+   "date_from": "2004-09-22",
+   "date_to": "2004-09-22",
+   "transaction_date": "2004-09-22",
+   "amount": 750000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BEKEM04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4597"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4597"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "300 тыс. деньгами, 450 тыс. акциями",
+   "id": "G46ac9de35f"
   },
   {
    "source_id": "consolidated_mines_kazakhstan",
@@ -54524,6 +55670,57 @@
    ],
    "note": "Аким",
    "id": "Gb8087966e2"
+  },
+  {
+   "source_id": "d_suleimenov",
+   "target_id": "vitol",
+   "relation_type": "jv",
+   "date_from": "2009",
+   "date_to": "2021",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_FTMVITOL"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4630"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "event_ids": [
+    "text:H4630"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "через Ingma Holding B.V., доли не названы",
+   "id": "Gf92a368c1d"
   },
   {
    "source_id": "d_yurchenko",
@@ -61231,6 +62428,357 @@
    "id": "G6dc5fe2b9d"
   },
   {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "ak_nar_brewery",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 4000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4657"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4657"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "вложение в акции; год вложения не назван",
+   "id": "G9ade9faa22"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "bauta",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 2100000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4658"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4658"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G5b14188404"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "foodmaster",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 2800000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4658"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4658"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G64338e2364"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "kazintel",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 6500000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4659"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4659"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "вложение в акции; дата — по обзору",
+   "id": "Gbfe4161404"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "rainbow_paint",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 3900000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4659"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4659"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G450282c84f"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "romat",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 3000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4659"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4659"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и конвертируемый заём; дата — по обзору",
+   "id": "G9ba581f7cf"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "rustam_ukg",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 700000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4658"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4658"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G934aa064af"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "spectrum_radio_almaty",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 2200000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4659"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4659"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G99867171f1"
+  },
+  {
+   "source_id": "eagle_kazakhstan_fund",
+   "target_id": "ukpf",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 3900000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4658"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4658"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции и заём вместе; дата — по обзору",
+   "id": "G9c4aefb23c"
+  },
+  {
    "source_id": "east_hides_group",
    "target_id": "petropavlovskii_kozhevennyi_zavod",
    "relation_type": "acquire",
@@ -61436,6 +62984,82 @@
   },
   {
    "source_id": "ebrd",
+   "target_id": "aitas_sauda",
+   "relation_type": "sale",
+   "date_from": "2004-11-24",
+   "date_to": "2004-11-24",
+   "transaction_date": "2004-11-24",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE165313"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4676"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4676"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции птицефабрики; продавцов двое, цена не названа",
+   "id": "G5c5c21e1d7"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "atf",
+   "relation_type": "guarantee",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": 1640000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4661"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4661"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "прежнее имя банка; дата не указана",
+   "id": "G83e6f9b492"
+  },
+  {
+   "source_id": "ebrd",
    "target_id": "atf",
    "relation_type": "suspected",
    "date_from": "2006-11-13",
@@ -61556,6 +63180,121 @@
    ],
    "note": "инвестор фондов, не акционер банка",
    "id": "Gb4bb73bfd3"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "bta_leasing",
+   "relation_type": "loan",
+   "date_from": "2001-11-15",
+   "date_to": "2001-11-15",
+   "transaction_date": "2001-11-15",
+   "amount": 5000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_PAN0144"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4680"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4680"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "кредитное соглашение на пять лет",
+   "id": "G5f79f09220"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "eagle_kazakhstan_fund",
+   "relation_type": "invest",
+   "date_from": "2003-01",
+   "date_to": "2003-01",
+   "transaction_date": "2003-01",
+   "amount": 30000000.0,
+   "currency": "EUR",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4656"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4656"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "капитал фонда; дата — по обзору",
+   "id": "Gdaf3b2a6e9"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "halyk",
+   "relation_type": "guarantee",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": 8830000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4661"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4661"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "лимит торговых гарантий; дата не указана",
+   "id": "G88f30b337d"
   },
   {
    "source_id": "ebrd",
@@ -61869,7 +63608,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "15% голосующих акций (12,92% всего капитала) по 88,95 ₸ за акцию; контроль, по словам банка, остаётся у менеджмента. В 2014 году ЕБРР продал пакет Н. Субханбердину (вне периода)",
+   "note": "15% голосующих акций (12,92% всего капитала); по договору ЕБРР заплатит 30,6 млн долларов. Цена размещения 88,95 ₸ за акцию названа раньше, 15 мая 2003 года, и тогда такой пакет оценивали примерно в 38 млн долларов; контроль, по словам банка, остаётся у менеджмента. В 2014 году ЕБРР продал пакет Н. Субханбердину (вне периода)",
    "id": "G825463f1fa"
   },
   {
@@ -62184,6 +63923,80 @@
   },
   {
    "source_id": "ebrd",
+   "target_id": "tsesnabank",
+   "relation_type": "guarantee",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": 1330000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4661"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4661"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "лимит торговых гарантий; дата не указана",
+   "id": "G6ba776724b"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "turanalem",
+   "relation_type": "guarantee",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": 4420000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4661"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4661"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "лимит торговых гарантий; дата не указана",
+   "id": "G32a8e5f0c3"
+  },
+  {
+   "source_id": "ebrd",
    "target_id": "turanalem",
    "relation_type": "invest",
    "date_from": "2001-11",
@@ -62299,6 +64112,45 @@
    ],
    "note": "намерение: подавал заявку, отказался",
    "id": "G51f986f68e"
+  },
+  {
+   "source_id": "ebrd",
+   "target_id": "ukpf",
+   "relation_type": "own",
+   "date_from": "2003-02-14",
+   "date_to": "2003-02-14",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 84.24,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KASE107721"
+   ],
+   "evidence_type": "D",
+   "modality": "reported",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4675"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4675"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по реестру акционеров, вместе с привилегированными акциями",
+   "id": "G2075546637"
   },
   {
    "source_id": "ecolo_investments",
@@ -63218,6 +65070,45 @@
    "id": "Gcba257b3fb"
   },
   {
+   "source_id": "emps_corp",
+   "target_id": "bmb_munai",
+   "relation_type": "own",
+   "date_from": "2003-09-10",
+   "date_to": "2003-09-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 1.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_EMPS03"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4594"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4594"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "плата за заём; тогда BMB Holding, Inc.",
+   "id": "G4d6cf4e12e"
+  },
+  {
    "source_id": "encore_international",
    "target_id": "new_links_energy_resources",
    "relation_type": "own",
@@ -63614,6 +65505,45 @@
    ],
    "note": "акции Nelson, по заявлению противника",
    "id": "Gadba52c1e8"
+  },
+  {
+   "source_id": "enrc",
+   "target_id": "enrc_founders",
+   "relation_type": "payment",
+   "date_from": "2007",
+   "date_to": "2007",
+   "transaction_date": "2007",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC1201"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4615"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2007
+   ],
+   "event_ids": [
+    "text:H4615"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дивиденды акционерам, в основном троим; сумма не названа",
+   "id": "G658b47c580"
   },
   {
    "source_id": "enrc",
@@ -64024,6 +65954,84 @@
   },
   {
    "source_id": "enrc_founders",
+   "target_id": "imr_ag",
+   "relation_type": "beneficial",
+   "date_from": "2006-09-11",
+   "date_to": "2006-09-11",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC2553"
+   ],
+   "evidence_type": "A",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4617"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4617"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "через семейные трасты; показания адвоката Arduina",
+   "id": "G8394383071"
+  },
+  {
+   "source_id": "enrc_founders",
+   "target_id": "kmrc_bvi",
+   "relation_type": "beneficial",
+   "date_from": "2001-07-30",
+   "date_to": "2001-07-30",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_VERN0730"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4652"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4652"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по словам американских заявителей; ведомство не подтвердило",
+   "id": "Ga9e62982ec"
+  },
+  {
+   "source_id": "enrc_founders",
    "target_id": "paz",
    "relation_type": "acquire",
    "date_from": "2003-04-25",
@@ -64220,6 +66228,45 @@
    "id": "G00bf39618d"
   },
   {
+   "source_id": "enrc_loan_syndicate_2007",
+   "target_id": "enrc",
+   "relation_type": "loan",
+   "date_from": "2006-12-15",
+   "date_to": "2007-04-12",
+   "transaction_date": "2006-12-15",
+   "amount": 1480000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC1201"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4615"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4615"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "заёмщик ENRC Marketing AG; организаторы ABN AMRO, Barclays, Deutsche Bank",
+   "id": "Gb39a23797e"
+  },
+  {
    "source_id": "enrc_nv",
    "target_id": "gornoe_buro",
    "relation_type": "loan",
@@ -64413,6 +66460,45 @@
    ],
    "note": "Все простые и 3 602 привилегированные акции",
    "id": "G9c42eeee17"
+  },
+  {
+   "source_id": "enrc_prior_shareholders",
+   "target_id": "enrc_ipo_investors",
+   "relation_type": "sale",
+   "date_from": "2007-12-12",
+   "date_to": "2007-12-12",
+   "transaction_date": "2007-12-12",
+   "amount": 3100000000.0,
+   "currency": "USD",
+   "ownership_pct": 20.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC1201"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4616"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2007
+   ],
+   "event_ids": [
+    "text:H4616"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "продавцы названы только словом «акционеры»",
+   "id": "G74a5488964"
   },
   {
    "source_id": "equity_trust_curacao_n_v",
@@ -65595,6 +67681,46 @@
   },
   {
    "source_id": "eurasia_gold",
+   "target_id": "andas_altyn",
+   "relation_type": "own",
+   "date_from": "1998",
+   "date_to": "1999",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_MUKUR99"
+   ],
+   "evidence_type": "D",
+   "modality": "reported",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4628"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    1998,
+    1999
+   ],
+   "event_ids": [
+    "text:H4628"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дочерняя фирма, рудник «Центральный Мукур»",
+   "id": "G1ccf2e4975"
+  },
+  {
+   "source_id": "eurasia_gold",
    "target_id": "charaltyn",
    "relation_type": "own",
    "date_from": "2006-08-01",
@@ -66751,6 +68877,279 @@
    "id": "G3d0a22c374"
   },
   {
+   "source_id": "eximbank_us",
+   "target_id": "alliance_bank",
+   "relation_type": "guarantee",
+   "date_from": "2006-10-10",
+   "date_to": "2006-10-10",
+   "transaction_date": "2006-10-10",
+   "amount": 18200000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_EXIM06"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4666"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4666"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "покупка 1000 банкоматов Diebold",
+   "id": "G192b8ff03b"
+  },
+  {
+   "source_id": "eximbank_us",
+   "target_id": "kkb",
+   "relation_type": "guarantee",
+   "date_from": "2005-05-25",
+   "date_to": "2005-05-25",
+   "transaction_date": "2005-05-25",
+   "amount": 48000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_EXIM05"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4665"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4665"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "сеть «Казахтелекома» в Астане; платит банк",
+   "id": "G301a821a2d"
+  },
+  {
+   "source_id": "eximbank_us",
+   "target_id": "ktz",
+   "relation_type": "guarantee",
+   "date_from": "2003-12-19",
+   "date_to": "2003-12-19",
+   "transaction_date": "2003-12-19",
+   "amount": 33100000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_EXIM03"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4663"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4663"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "покупка 54 комплектов General Electric",
+   "id": "Gd8fda23d8a"
+  },
+  {
+   "source_id": "eximbank_us",
+   "target_id": "ktz",
+   "relation_type": "guarantee",
+   "date_from": "2004-10-07",
+   "date_to": "2004-10-07",
+   "transaction_date": "2004-10-07",
+   "amount": 121700000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_EXIM04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4664"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4664"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "200 комплектов General Electric; залог — тепловозы",
+   "id": "Gdaa5ce319c"
+  },
+  {
+   "source_id": "exploration_venture",
+   "target_id": "mol",
+   "relation_type": "sale",
+   "date_from": "2005-02-23",
+   "date_to": "2005-02-23",
+   "transaction_date": "2005-02-23",
+   "amount": 3820000.0,
+   "currency": "USD",
+   "ownership_pct": 5.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_07"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4598"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4598"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "5% «Урал Ойл энд Газ»; дата сообщения",
+   "id": "G2f3875de27"
+  },
+  {
+   "source_id": "exploration_venture",
+   "target_id": "ural_oil_gas",
+   "relation_type": "own",
+   "date_from": "2005-09-09",
+   "date_to": "2005-09-09",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_07"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4598"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4598"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля после продажи 5%",
+   "id": "Ga38c1ffc7d"
+  },
+  {
+   "source_id": "extraplast_td",
+   "target_id": "sat_company",
+   "relation_type": "sale",
+   "date_from": "2004-05",
+   "date_to": "2004-05",
+   "transaction_date": "2004-05",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117GW_PAN05_05"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4610"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4610"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "заложенное имущество Актауского завода, продано на торгах",
+   "id": "G1edb5e6aed"
+  },
+  {
    "source_id": "f_makhmudov",
    "target_id": "orbis",
    "relation_type": "own",
@@ -67195,6 +69594,45 @@
    "id": "G68e677e356"
   },
   {
+   "source_id": "feld",
+   "target_id": "ttg_group",
+   "relation_type": "manage",
+   "date_from": "2001",
+   "date_to": "2001",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_OC_TTG"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4575"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4575"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "председатель совета, по биографии в статье",
+   "id": "Gdc438ede13"
+  },
+  {
    "source_id": "ferrokhrom",
    "target_id": "akturbo",
    "relation_type": "acquire",
@@ -67608,6 +70046,123 @@
    ],
    "note": "ОАО, Алматы; бенефициар не раскрыт",
    "id": "Gb399ae95de"
+  },
+  {
+   "source_id": "fintur",
+   "target_id": "gsm_kazakhstan",
+   "relation_type": "acquire",
+   "date_from": "2000-05",
+   "date_to": "2000-05",
+   "transaction_date": "2000-05",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 51.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_TEL07"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4672"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4672"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "передача внутри группы, условия не названы",
+   "id": "Gb455f94997"
+  },
+  {
+   "source_id": "fintur",
+   "target_id": "turkcell",
+   "relation_type": "affiliate",
+   "date_from": "2000-05",
+   "date_to": "2000-05",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_TEL07"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4672"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4672"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "обзор называет Fintur связанной фирмой Turkcell",
+   "id": "G04f1d1defe"
+  },
+  {
+   "source_id": "first_international_oil",
+   "target_id": "ural_oil_gas",
+   "relation_type": "own",
+   "date_from": "2005-02-23",
+   "date_to": "2005-09-09",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 22.5,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_07"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4598"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4598"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "третий участник",
+   "id": "G4513256831"
   },
   {
    "source_id": "fixoil_establishment",
@@ -70231,6 +72786,45 @@
    "id": "Gb594c528dc"
   },
   {
+   "source_id": "gimv",
+   "target_id": "aitas_sauda",
+   "relation_type": "sale",
+   "date_from": "2004-11-24",
+   "date_to": "2004-11-24",
+   "transaction_date": "2004-11-24",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE165313"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4676"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4676"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции птицефабрики; продавцов двое, цена не названа",
+   "id": "G7f3404607a"
+  },
+  {
    "source_id": "ginatulin",
    "target_id": "cap",
    "relation_type": "manage",
@@ -71240,6 +73834,46 @@
    "source_id": "glencore",
    "target_id": "kazzinc",
    "relation_type": "own",
+   "date_from": "2005-12-16",
+   "date_to": "2006-07-31",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 99.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118X_KASE185126"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4636"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    2005,
+    2006
+   ],
+   "event_ids": [
+    "text:H4636"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по материалам самой Glencore, через дочерние предприятия; не выписка из реестра",
+   "id": "G11b4973d31"
+  },
+  {
+   "source_id": "glencore",
+   "target_id": "kazzinc",
+   "relation_type": "own",
    "date_from": "2010-02",
    "date_to": "2010-02",
    "transaction_date": "",
@@ -71313,6 +73947,45 @@
    ],
    "note": "доля после закрытия сделки",
    "id": "Gdc06f49200"
+  },
+  {
+   "source_id": "glencore",
+   "target_id": "kazzinc",
+   "relation_type": "payment",
+   "date_from": "1997",
+   "date_to": "1997",
+   "transaction_date": "1997",
+   "amount": 40.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KDB21"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4564"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4564"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "долги поставщикам и по зарплате; поздний пересказ",
+   "id": "G16c1462b9a"
   },
   {
    "source_id": "global_investment_group",
@@ -71395,6 +74068,45 @@
    "id": "G1b7b2f957c"
   },
   {
+   "source_id": "gold_lion",
+   "target_id": "jenington",
+   "relation_type": "sale",
+   "date_from": "2009-08",
+   "date_to": "2009-08",
+   "transaction_date": "2009-08",
+   "amount": 254000000.0,
+   "currency": "USD",
+   "ownership_pct": 50.1,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC821"
+   ],
+   "evidence_type": "A",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4629"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    2009
+   ],
+   "event_ids": [
+    "text:H4629"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "50,1% KazakhGold; сумма из пересказа иска покупателя",
+   "id": "Ge263042e8d"
+  },
+  {
    "source_id": "gold_pool",
    "target_id": "kazakhaltyn",
    "relation_type": "manage",
@@ -71430,6 +74142,45 @@
    ],
    "note": "управление госпакетом до расторжения контракта",
    "id": "G8aa8b18cf0"
+  },
+  {
+   "source_id": "goldbelt",
+   "target_id": "pegasus_gold",
+   "relation_type": "jv",
+   "date_from": "1995-03-10",
+   "date_to": "1995-03-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_SPOK95"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4627"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1995
+   ],
+   "event_ids": [
+    "text:H4627"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "проект Kazgold, отвалы в Лениногорске",
+   "id": "G1fed2c32a3"
   },
   {
    "source_id": "golden_eagle_partners",
@@ -72279,6 +75030,45 @@
    ],
    "note": "вместе 100% простых акций",
    "id": "Gbbc90a9275"
+  },
+  {
+   "source_id": "greenoak_cy",
+   "target_id": "ugs41",
+   "relation_type": "acquire",
+   "date_from": "2007-03-23",
+   "date_to": "2007-03-23",
+   "transaction_date": "2007-03-23",
+   "amount": 17700000.0,
+   "currency": "GBP",
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC2521"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4614"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2007
+   ],
+   "event_ids": [
+    "text:H4614"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "покупка всей фирмы — владельца недвижимости",
+   "id": "G12a4327ec9"
   },
   {
    "source_id": "gruppa_aton",
@@ -78802,9 +81592,9 @@
    "source_id": "handoxx",
    "target_id": "merix",
    "relation_type": "loan",
-   "date_from": "2007",
-   "date_to": "2007",
-   "transaction_date": "2007",
+   "date_from": "2007-03-30",
+   "date_to": "2007-03-30",
+   "transaction_date": "2007-03-30",
    "amount": 283000000.0,
    "currency": "USD",
    "ownership_pct": null,
@@ -78812,16 +81602,18 @@
    "group_currency": null,
    "evidence_ids": [
     "PE_TIKU_REPLY",
+    "S118Y_EWHC2521",
     "VITOLPE18"
    ],
-   "evidence_type": "C",
+   "evidence_type": "A",
    "modality": "reported",
    "confidence": "средняя",
    "tier": "B",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "claim_ids": [
     "H2548",
-    "H2550"
+    "H2550",
+    "H4613"
    ],
    "hypothesis_id": [
     "H-HALYK-2004-BLOCK-RETURN",
@@ -78836,14 +81628,15 @@
    ],
    "event_ids": [
     "text:H2548",
-    "text:H2550"
+    "text:H2550",
+    "text:H4613"
    ],
    "tables": [
     "claims_text",
     "wikileaks_evidence"
    ],
-   "note": "Public Eye: траст Credit Suisse; документы не опубликованы",
-   "id": "G278991cd24"
+   "note": "заём на покупку недвижимости; вся сумма не названа",
+   "id": "G6e9c8fc25b"
   },
   {
    "source_id": "hanseo_pharm",
@@ -81466,6 +84259,45 @@
   },
   {
    "source_id": "ifc",
+   "target_id": "alautransgaz",
+   "relation_type": "loan",
+   "date_from": "1999-11",
+   "date_to": "1999-11",
+   "transaction_date": "1999-11",
+   "amount": 20000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117U_PAN9944"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4681"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1999
+   ],
+   "event_ids": [
+    "text:H4681"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "восемь лет, LIBOR плюс 5%, право на акции",
+   "id": "Gdbc1be6d25"
+  },
+  {
+   "source_id": "ifc",
    "target_id": "baring",
    "relation_type": "invest",
    "date_from": "2006-05-16",
@@ -82405,6 +85237,45 @@
    "id": "G07ca50a18f"
   },
   {
+   "source_id": "imr_ag",
+   "target_id": "arduina",
+   "relation_type": "own",
+   "date_from": "2006-09-11",
+   "date_to": "2006-09-11",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC2553"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4617"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4617"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "единственный акционер по регистрационным данным",
+   "id": "G07aed910ba"
+  },
+  {
    "source_id": "imr_ii_bv",
    "target_id": "kozhan",
    "relation_type": "own",
@@ -83136,6 +86007,84 @@
    ],
    "note": "цена в сообщении не названа",
    "id": "G1704313306"
+  },
+  {
+   "source_id": "intertrade_aktobe",
+   "target_id": "zhyluenergia",
+   "relation_type": "own",
+   "date_from": "2001-11-09",
+   "date_to": "2001-11-09",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.9,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_KASE98581"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4601"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4601"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по справке биржи; возможно, держание для других",
+   "id": "G0c651b414c"
+  },
+  {
+   "source_id": "intertrade_aktobe",
+   "target_id": "zhyluenergia",
+   "relation_type": "own",
+   "date_from": "2002-01-01",
+   "date_to": "2002-01-01",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 31.2,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_KASE98581"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4601"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2002
+   ],
+   "event_ids": [
+    "text:H4601"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "18 726 акций по выписке реестра",
+   "id": "G4b4d91a8f5"
   },
   {
    "source_id": "investcapital",
@@ -84259,7 +87208,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "Посольство датирует покупку той же датой. Продавались только активы; отдельно названы 50 млн долларов на неотложные долги. Входят ли они в цену, не сказано. По словам Л. Миттала в феврале 1996 года, 450 млн — плата за активы и часть обязательств, а ещё около 500 млн он намеревался вложить.",
+   "note": "Посольство датирует покупку той же датой. Продавались только активы; отдельно названы 50 млн долларов на неотложные долги. По постановлению № 1564, их даёт «Испат Кармет»; входят ли они в цену, не сказано. Английский суд в 2006 году написал, что цена была около 225 млн долларов и Казахстан её получил; платёжных документов в решении нет. По словам Л. Миттала в феврале 1996 года, 450 млн — плата за ",
    "id": "Ged7f9f9ff3"
   },
   {
@@ -84370,6 +87319,45 @@
    ],
    "note": "",
    "id": "G4cfc2775bf"
+  },
+  {
+   "source_id": "ispat",
+   "target_id": "state_kz",
+   "relation_type": "payment",
+   "date_from": "1995",
+   "date_to": "1999",
+   "transaction_date": "1995",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KDB21"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4561"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1995
+   ],
+   "event_ids": [
+    "text:H4561"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "поздний пересказ: рассрочка, деньги комбината; уплаченная сумма не показана",
+   "id": "G3a94c70a4c"
   },
   {
    "source_id": "ispat_karmet",
@@ -86083,6 +89071,43 @@
    ],
    "note": "названа аффилированной",
    "id": "Gde9088112d"
+  },
+  {
+   "source_id": "jasindo",
+   "target_id": "pt_rekasaran_utama",
+   "relation_type": "guarantee",
+   "date_from": "",
+   "date_to": "2001-01-25",
+   "transaction_date": "",
+   "amount": 200.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_PM_JAS"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4571"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4571"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дана за несколько лет до заметки; точная дата не названа",
+   "id": "G4d1309c7ab"
   },
   {
    "source_id": "jasindo",
@@ -90089,6 +93114,43 @@
    "id": "Ge608ac63d0"
   },
   {
+   "source_id": "karazhanbas",
+   "target_id": "nations_petroleum_dev",
+   "relation_type": "own",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_ICIJ_NPD"
+   ],
+   "evidence_type": "D",
+   "modality": "reported",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4574"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [],
+   "event_ids": [
+    "text:H4574"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля и дата в карточке не указаны",
+   "id": "G7a96ce9cc5"
+  },
+  {
    "source_id": "karibzhanov",
    "target_id": "global_kazkommerts",
    "relation_type": "manage",
@@ -91056,6 +94118,84 @@
    ],
    "note": "Отец и дочь",
    "id": "Gdbb27f800f"
+  },
+  {
+   "source_id": "karison_ag",
+   "target_id": "kazzinc",
+   "relation_type": "own",
+   "date_from": "2005-07-01",
+   "date_to": "2005-07-01",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 7.55,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_42"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4599"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4599"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "1 559 114 акций по выписке реестра",
+   "id": "Ge213580da8"
+  },
+  {
+   "source_id": "karison_ag",
+   "target_id": "kazzinc",
+   "relation_type": "own",
+   "date_from": "2005-10-26",
+   "date_to": "2005-10-26",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 12.94,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_42"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4599"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4599"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "2 671 447 акций по выписке реестра",
+   "id": "G6e5c1a10bd"
   },
   {
    "source_id": "karkara",
@@ -92538,7 +95678,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "Переход к «Казахмысу» в 2001 году цитата не подтверждает",
+   "note": "Диссертация пишет, что рудники стояли, пока в 2001 году не перешли к «Казахмысу»",
    "id": "G6102c7dbc9"
   },
   {
@@ -92767,8 +95907,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H4279"
@@ -95535,6 +98675,45 @@
   {
    "source_id": "kazakhtelecom",
    "target_id": "gsm_kazakhstan",
+   "relation_type": "found",
+   "date_from": "1998-09",
+   "date_to": "1998-09",
+   "transaction_date": "1998-09",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 49.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_TEL07"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4672"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1998
+   ],
+   "event_ids": [
+    "text:H4672"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля при создании",
+   "id": "G9fda4f5a2e"
+  },
+  {
+   "source_id": "kazakhtelecom",
+   "target_id": "gsm_kazakhstan",
    "relation_type": "own",
    "date_from": "2001-12-31",
    "date_to": "2001-12-31",
@@ -96079,6 +99258,45 @@
    ],
    "note": "передано «до 90%» акций",
    "id": "Ge8dffa073f"
+  },
+  {
+   "source_id": "kazchrome",
+   "target_id": "enrc",
+   "relation_type": "guarantee",
+   "date_from": "2006-12-20",
+   "date_to": "2006-12-20",
+   "transaction_date": "2006-12-20",
+   "amount": 1000000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GY_K1013856"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4631"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4631"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "поручительство по займу ENRC Marketing AG",
+   "id": "Ge0d73831f9"
   },
   {
    "source_id": "kazchrome",
@@ -96845,6 +100063,45 @@
    "id": "Gc8f0e6f264"
   },
   {
+   "source_id": "kazintel",
+   "target_id": "arna",
+   "relation_type": "own",
+   "date_from": "2003-02-10",
+   "date_to": "2003-02-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 48.75,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE107346"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4677"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4677"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по выписке из реестра акционеров",
+   "id": "Gd858cb1f38"
+  },
+  {
    "source_id": "kazinvestkonsalting",
    "target_id": "karmet",
    "relation_type": "manage",
@@ -96998,6 +100255,45 @@
    ],
    "note": "вывоз металла через государственную фирму, советское время",
    "id": "G2e27fd5996"
+  },
+  {
+   "source_id": "kaznafta",
+   "target_id": "kazakhoil",
+   "relation_type": "sale",
+   "date_from": "2000-10",
+   "date_to": "2000-10",
+   "transaction_date": "2000-10",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN02_44"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4600"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4600"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля в Херсонском проекте; 34% завода или промежуточной фирмы",
+   "id": "G69b3d95dd8"
   },
   {
    "source_id": "kazneftekhim",
@@ -99648,6 +102944,45 @@
    ],
    "note": "образована на базе",
    "id": "G2b485e6dc7"
+  },
+  {
+   "source_id": "kazzinc",
+   "target_id": "atf",
+   "relation_type": "own",
+   "date_from": "2006-12-31",
+   "date_to": "2006-12-31",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 6.8,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4642"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4642"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по нашему расчёту, доля простых акций",
+   "id": "Ga8cbcaacfd"
   },
   {
    "source_id": "kazzinc",
@@ -103018,7 +106353,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "15% голосующих акций (12,92% всего капитала) по 88,95 ₸ за акцию; контроль, по словам банка, остаётся у менеджмента. В 2014 году ЕБРР продал пакет Н. Субханбердину (вне периода)",
+   "note": "15% голосующих акций (12,92% всего капитала); по договору ЕБРР заплатит 30,6 млн долларов. Цена размещения 88,95 ₸ за акцию названа раньше, 15 мая 2003 года, и тогда такой пакет оценивали примерно в 38 млн долларов; контроль, по словам банка, остаётся у менеджмента. В 2014 году ЕБРР продал пакет Н. Субханбердину (вне периода)",
    "id": "Gc1042ad047"
   },
   {
@@ -104406,6 +107741,45 @@
   },
   {
    "source_id": "kkb",
+   "target_id": "kazatomprom",
+   "relation_type": "loan",
+   "date_from": "1997-02-21",
+   "date_to": "1997-02-21",
+   "transaction_date": "1997-02-21",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S103A1_PAN9707"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4581"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4581"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "краткосрочные кредиты деньгами и электроэнергией",
+   "id": "Gf02835367b"
+  },
+  {
+   "source_id": "kkb",
    "target_id": "kazfosfor",
    "relation_type": "manage",
    "date_from": "1997-12-26",
@@ -104951,6 +108325,45 @@
    ],
    "note": "доля и сумма — на всех участников вместе. пытался работать вместе в проекте Nelson, интересы разошлись",
    "id": "Gd63df2b619"
+  },
+  {
+   "source_id": "kkb",
+   "target_id": "sat_company",
+   "relation_type": "loan",
+   "date_from": "2005-04-08",
+   "date_to": "2005-04-08",
+   "transaction_date": "2005-04-08",
+   "amount": 18600000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117GW_KASE184596"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4606"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4606"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "предел кредитной линии, не выданная сумма",
+   "id": "G8b1c1fec2e"
   },
   {
    "source_id": "kkb",
@@ -107037,6 +110450,45 @@
    ],
    "note": "назван владельцем",
    "id": "G036168dcfc"
+  },
+  {
+   "source_id": "kmrc_bvi",
+   "target_id": "kazchrome",
+   "relation_type": "own",
+   "date_from": "2001-07-30",
+   "date_to": "2001-07-30",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_VERN0730"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4652"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4652"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по словам американских заявителей; доля не названа",
+   "id": "G664a36dd98"
   },
   {
    "source_id": "kobda",
@@ -111898,6 +115350,45 @@
    "id": "Gdfd4966e9a"
   },
   {
+   "source_id": "lorgate_management",
+   "target_id": "vector_energy_west",
+   "relation_type": "loan",
+   "date_from": "2003-06-23",
+   "date_to": "2003-06-23",
+   "transaction_date": "2003-06-23",
+   "amount": 505000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_VECTOR04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4596"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4596"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "заём под 10% годовых",
+   "id": "G05543c3078"
+  },
+  {
    "source_id": "lotte_confectionery",
    "target_id": "rakhat",
    "relation_type": "acquire",
@@ -113446,6 +116937,45 @@
    ],
    "note": "президент по биографии в отчёте",
    "id": "Gc37ea9213f"
+  },
+  {
+   "source_id": "m_kunaev",
+   "target_id": "mb_invest",
+   "relation_type": "own",
+   "date_from": "2004-06-03",
+   "date_to": "2004-06-03",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 33.33,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BMB04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4593"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4593"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "участник ТОО, тогда BMB Munai LLC",
+   "id": "Gbc6cd41d63"
   },
   {
    "source_id": "m_kunaev",
@@ -117395,6 +120925,45 @@
    "source_id": "mb_invest",
    "target_id": "bmb_munai",
    "relation_type": "own",
+   "date_from": "2004-06-03",
+   "date_to": "2004-06-03",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 37.5,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_BMB04"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4593"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4593"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "7 657 143 акции американской компании",
+   "id": "G716bb2f460"
+  },
+  {
+   "source_id": "mb_invest",
+   "target_id": "bmb_munai",
+   "relation_type": "own",
    "date_from": "2005-10-19",
    "date_to": "2005-10-19",
    "transaction_date": "",
@@ -119375,6 +122944,45 @@
    ],
    "note": "аэропортовая группа, Россия",
    "id": "G5191668fae"
+  },
+  {
+   "source_id": "meridian",
+   "target_id": "ttg_group",
+   "relation_type": "beneficial",
+   "date_from": "2011-09-16",
+   "date_to": "2011-09-16",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_OC_TTG"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4573"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2011
+   ],
+   "event_ids": [
+    "text:H4573"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "право купить все акции за один доллар",
+   "id": "Gc075fc0858"
   },
   {
    "source_id": "meridian_management_services_ltd",
@@ -122524,6 +126132,45 @@
   },
   {
    "source_id": "mobil",
+   "target_id": "mercator_corp",
+   "relation_type": "payment",
+   "date_from": "1996-05-17",
+   "date_to": "1996-05-17",
+   "transaction_date": "1996-05-17",
+   "amount": 41.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "DOJW03"
+   ],
+   "evidence_type": "B",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4570"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    1996
+   ],
+   "event_ids": [
+    "text:H4570"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по обвинению; ранее уплачено ещё 10 млн",
+   "id": "Ge9bc63a085"
+  },
+  {
+   "source_id": "mobil",
    "target_id": "tco",
    "relation_type": "acquire",
    "date_from": "1996-05-03",
@@ -122761,6 +126408,45 @@
    ],
    "note": "номинальный держатель, Джерси",
    "id": "Gba7c955131"
+  },
+  {
+   "source_id": "mol",
+   "target_id": "ural_oil_gas",
+   "relation_type": "own",
+   "date_from": "2005-02-23",
+   "date_to": "2005-09-09",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 27.5,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_07"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4598"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4598"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля после покупки",
+   "id": "G348ea6908f"
   },
   {
    "source_id": "molodezhnyi_fond_zhaksylyk",
@@ -129542,6 +133228,45 @@
    "id": "G1c1ad89a70"
   },
   {
+   "source_id": "national_city_bank",
+   "target_id": "bcc",
+   "relation_type": "loan",
+   "date_from": "2007-12",
+   "date_to": "2007-12",
+   "transaction_date": "2007-12",
+   "amount": 30000000.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_PAN0801"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4682"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2007
+   ],
+   "event_ids": [
+    "text:H4682"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "семь лет, под гарантию американского агентства OPIC",
+   "id": "Gd9f7b61ce5"
+  },
+  {
    "source_id": "nations_energy",
    "target_id": "karazhanbas",
    "relation_type": "acquire",
@@ -129659,6 +133384,43 @@
    ],
    "note": "1 млн акций Central Asian Energy Company",
    "id": "G48190fffb8"
+  },
+  {
+   "source_id": "nations_energy",
+   "target_id": "nations_petroleum_dev",
+   "relation_type": "own",
+   "date_from": "",
+   "date_to": "",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_ICIJ_NPD"
+   ],
+   "evidence_type": "D",
+   "modality": "reported",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4574"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [],
+   "event_ids": [
+    "text:H4574"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля и дата в карточке не указаны",
+   "id": "G97995789bd"
   },
   {
    "source_id": "nations_energy",
@@ -131362,6 +135124,45 @@
    ],
    "note": "Доля простых акций",
    "id": "Gcb80e122a1"
+  },
+  {
+   "source_id": "new_development_telecom",
+   "target_id": "arna",
+   "relation_type": "own",
+   "date_from": "2003-02-10",
+   "date_to": "2003-02-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 51.25,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE107346"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4677"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4677"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "по выписке из реестра акционеров",
+   "id": "G4fc604441a"
   },
   {
    "source_id": "new_links_energy_resources",
@@ -134899,6 +138700,45 @@
    "id": "G621c24ae27"
   },
   {
+   "source_id": "ordabasy_corp",
+   "target_id": "ukaz_armatura",
+   "relation_type": "own",
+   "date_from": "2003-09-15",
+   "date_to": "2003-09-15",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 75.58,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117GW_KASE112336"
+   ],
+   "evidence_type": "B",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4605"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    2003
+   ],
+   "event_ids": [
+    "text:H4605"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "после покупки ещё 25%",
+   "id": "G8d8c3ad0ee"
+  },
+  {
    "source_id": "ordabasy_too",
    "target_id": "agroprombank",
    "relation_type": "invest",
@@ -136673,7 +140513,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC",
+   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC. До передачи у Perry Partners было около 7,1% Kazakhmys. Затем В. Ким передал 2,5% В. Ни, и 4,6% — остаток после этого",
    "id": "Gd3aa11089e"
   },
   {
@@ -136910,6 +140750,45 @@
    ],
    "note": "держатель по реестру",
    "id": "G8d12ef3395"
+  },
+  {
+   "source_id": "petroleum_group_services",
+   "target_id": "emps_corp",
+   "relation_type": "own",
+   "date_from": "2004-04-05",
+   "date_to": "2004-04-05",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 43.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_EMPS03"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4594"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4594"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "12 902 644 из 30 млн акций",
+   "id": "Gfd1c5862b8"
   },
   {
    "source_id": "petropavl_meat",
@@ -148739,7 +152618,7 @@
    "group_amount": null,
    "group_currency": null,
    "evidence_ids": [
-    "S114E_HETQ17"
+    "S117V_OC_MER"
    ],
    "evidence_type": "C",
    "modality": "reported",
@@ -151920,7 +155799,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "$700 млн вложений из первого прохода не подтвердились",
+   "note": "До 700 млн долларов вложений до 2000 года — обещание Samsung на тендере 6 февраля 1997 года, а не уплаченная цена («Панорама» № 6 за 1997 год)",
    "id": "Gb10835eefd"
   },
   {
@@ -152269,6 +156148,45 @@
    ],
    "note": "доли остальных в выписке нет",
    "id": "Gf58cd8075b"
+  },
+  {
+   "source_id": "samsung",
+   "target_id": "kazakhmys_corp",
+   "relation_type": "own",
+   "date_from": "2001-10",
+   "date_to": "2001-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 42.5,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_COMM0110"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4668"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4668"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля до намеченной продажи, по Reuters",
+   "id": "G34456e00c3"
   },
   {
    "source_id": "samsung",
@@ -153132,6 +157050,43 @@
   {
    "source_id": "samsung_de",
    "target_id": "kazakhmys_corp",
+   "relation_type": "loan",
+   "date_from": "",
+   "date_to": "1996",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KDB21"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4563"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [],
+   "event_ids": [
+    "text:H4563"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "крупнейший кредитор по позднему пересказу; вид и сумма долга неясны",
+   "id": "G680b9298b2"
+  },
+  {
+   "source_id": "samsung_de",
+   "target_id": "kazakhmys_corp",
    "relation_type": "own",
    "date_from": "2002",
    "date_to": "2002",
@@ -153864,6 +157819,45 @@
    "id": "G8bd37e0e3c"
   },
   {
+   "source_id": "sat_company",
+   "target_id": "ukaz_armatura",
+   "relation_type": "own",
+   "date_from": "2006-01-01",
+   "date_to": "2006-01-01",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 99.47,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_KASE189986"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4602"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2006
+   ],
+   "event_ids": [
+    "text:H4602"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "333 234 акции по выписке реестра",
+   "id": "Ga4f1283779"
+  },
+  {
    "source_id": "satbaev",
    "target_id": "halyk",
    "relation_type": "manage",
@@ -154251,6 +158245,84 @@
    ],
    "note": "редакция связывает с группой «Сеймар»",
    "id": "Gc64c931aeb"
+  },
+  {
+   "source_id": "seimar_circle",
+   "target_id": "b_zhunus",
+   "relation_type": "sale",
+   "date_from": "2004",
+   "date_to": "2004",
+   "transaction_date": "2004",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC3374"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4619"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4619"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "через Kagazy Invest; продавец ясен из контекста",
+   "id": "Gae7bb7448f"
+  },
+  {
+   "source_id": "seimar_circle",
+   "target_id": "m_arip",
+   "relation_type": "sale",
+   "date_from": "2004",
+   "date_to": "2004",
+   "transaction_date": "2004",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC3374"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4619"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2004
+   ],
+   "event_ids": [
+    "text:H4619"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "через Kagazy Invest; продавец ясен из контекста",
+   "id": "G20997338e8"
   },
   {
    "source_id": "seimar_concern",
@@ -157196,6 +161268,45 @@
    "id": "G5d37c210d9"
   },
   {
+   "source_id": "siemens",
+   "target_id": "kazakhtelecom",
+   "relation_type": "loan",
+   "date_from": "1999-03-29",
+   "date_to": "1999-03-29",
+   "transaction_date": "1999-03-29",
+   "amount": 58000000.0,
+   "currency": "DEM",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118GZ_KASE81707"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4678"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1999
+   ],
+   "event_ids": [
+    "text:H4678"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "пять лет, LIBOR плюс 2,5%, западная линия",
+   "id": "G46b06a6562"
+  },
+  {
    "source_id": "silverstand_bay_ltd",
    "target_id": "handoxx",
    "relation_type": "manage",
@@ -157510,6 +161621,45 @@
    ],
    "note": "Работа в государственной корпорации",
    "id": "Gca32fdc8a9"
+  },
+  {
+   "source_id": "smagulov",
+   "target_id": "prodcorp",
+   "relation_type": "manage",
+   "date_from": "2001-09-10",
+   "date_to": "2001-09-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_ECON0109"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4671"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4671"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "возглавлял корпорацию; тот же основатель «Астана Моторс»",
+   "id": "G4b5af4f137"
   },
   {
    "source_id": "smagulov",
@@ -158761,6 +162911,45 @@
    "source_id": "specialty_metals",
    "target_id": "uktmp",
    "relation_type": "own",
+   "date_from": "2001-12-10",
+   "date_to": "2001-12-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_UKTMP01"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4655"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4655"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "большинство акций, по письму юриста; доля не названа",
+   "id": "G3b5b944013"
+  },
+  {
+   "source_id": "specialty_metals",
+   "target_id": "uktmp",
+   "relation_type": "own",
    "date_from": "2002",
    "date_to": "2002",
    "transaction_date": "",
@@ -159898,8 +164087,8 @@
    ],
    "evidence_type": "B",
    "modality": "fact",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H483"
@@ -160001,6 +164190,45 @@
    ],
    "note": "исключительное право на копии таможенных деклараций",
    "id": "G417dd57322"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "akcept",
+   "relation_type": "privatization",
+   "date_from": "1994-08-23",
+   "date_to": "1994-08-23",
+   "transaction_date": "1994-08-23",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P950000209"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4582"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1994
+   ],
+   "event_ids": [
+    "text:H4582"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "договор о покупке акций АО «Рауан»",
+   "id": "G200947b368"
   },
   {
    "source_id": "state_kz",
@@ -160573,6 +164801,45 @@
    ],
    "note": "доля и сумма — на всех участников вместе. 340 ₸ за акцию; государство вышло полностью",
    "id": "Gd3e139b1b0"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "altynalmas",
+   "relation_type": "permit",
+   "date_from": "1997-10-09",
+   "date_to": "1997-10-09",
+   "transaction_date": "1997-10-09",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P970001429"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4589"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4589"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "поручено отдать в управление госпакет Акбакайского ГОКа",
+   "id": "G74ccbb1d65"
   },
   {
    "source_id": "state_kz",
@@ -161192,6 +165459,45 @@
   },
   {
    "source_id": "state_kz",
+   "target_id": "b_shayakhmetov",
+   "relation_type": "permit",
+   "date_from": "1995-10-04",
+   "date_to": "1995-10-04",
+   "transaction_date": "1995-10-04",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P950001297"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4587"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1995
+   ],
+   "event_ids": [
+    "text:H4587"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "разрешена продажа 5% от госпакета комбината",
+   "id": "Ge4f26d291f"
+  },
+  {
+   "source_id": "state_kz",
    "target_id": "bailanys",
    "relation_type": "own",
    "date_from": "1999-04-12",
@@ -161386,6 +165692,45 @@
    ],
    "note": "",
    "id": "Gd34d5342a6"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "bcc",
+   "relation_type": "own",
+   "date_from": "2001-06",
+   "date_to": "2001-06",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 11.7,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_GOK01"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4646"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4646"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля в уставном капитале, по ходатайству правительства",
+   "id": "G0ab50a54b9"
   },
   {
    "source_id": "state_kz",
@@ -164256,16 +168601,18 @@
    "group_currency": null,
    "evidence_ids": [
     "CCG99",
-    "S114J_P951564"
+    "S114J_P951564",
+    "S118Y_EWHC448"
    ],
    "evidence_type": "B",
    "modality": "fact",
    "confidence": "средняя",
    "tier": "B",
-   "independent_sources": 2,
+   "independent_sources": 3,
    "claim_ids": [
     "H017",
-    "H4154"
+    "H4154",
+    "H4621"
    ],
    "hypothesis_id": [],
    "asset": "karmet",
@@ -164276,13 +168623,14 @@
    ],
    "event_ids": [
     "claim:H017",
-    "text:H4154"
+    "text:H4154",
+    "text:H4621"
    ],
    "tables": [
     "claims_text",
     "historical_claims"
    ],
-   "note": "Посольство датирует покупку той же датой. Продавались только активы; отдельно названы 50 млн долларов на неотложные долги. Входят ли они в цену, не сказано. По словам Л. Миттала в феврале 1996 года, 450 млн — плата за активы и часть обязательств, а ещё около 500 млн он намеревался вложить.",
+   "note": "Посольство датирует покупку той же датой. Продавались только активы; отдельно названы 50 млн долларов на неотложные долги. По постановлению № 1564, их даёт «Испат Кармет»; входят ли они в цену, не сказано. Английский суд в 2006 году написал, что цена была около 225 млн долларов и Казахстан её получил; платёжных документов в решении нет. По словам Л. Миттала в феврале 1996 года, 450 млн — плата за ",
    "id": "Gd72de2b5b1"
   },
   {
@@ -164766,6 +169114,45 @@
    ],
    "note": "предоставлены недра месторождения Каракудук",
    "id": "G29cdfef2a6"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "karison_ag",
+   "relation_type": "privatization",
+   "date_from": "2005-08-08",
+   "date_to": "2005-08-08",
+   "transaction_date": "2005-08-08",
+   "amount": 26300000.0,
+   "currency": "USD",
+   "ownership_pct": 5.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_PAN05_42"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4599"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4599"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "1% и 4% «Казцинка»; покупатель по выводу газеты",
+   "id": "G78a7ec28e3"
   },
   {
    "source_id": "state_kz",
@@ -165427,6 +169814,45 @@
   },
   {
    "source_id": "state_kz",
+   "target_id": "kazakhoil",
+   "relation_type": "permit",
+   "date_from": "1997-06-17",
+   "date_to": "1997-06-17",
+   "transaction_date": "1997-06-17",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 85.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P970000979"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4585"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4585"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "85% «Эмбамунайгаза» и «Тенгизмунайгаза» внесены в перечень",
+   "id": "G7770f064bc"
+  },
+  {
+   "source_id": "state_kz",
    "target_id": "kazakhskii_torgovyi_dom_v_avstrii",
    "relation_type": "aid",
    "date_from": "1994-07-29",
@@ -165794,6 +170220,84 @@
    ],
    "note": "концессия Бухтарминской ГЭС",
    "id": "Ge2db48d50b"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "kazatomprom",
+   "relation_type": "permit",
+   "date_from": "1997-02-10",
+   "date_to": "1997-02-10",
+   "transaction_date": "1997-02-10",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P970000189"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4579"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4579"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "рекомендация согласиться с предложением Казкоммерцбанка",
+   "id": "G94095783d4"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "kazatomprom",
+   "relation_type": "permit",
+   "date_from": "1997-02-21",
+   "date_to": "1997-02-21",
+   "transaction_date": "1997-02-21",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P970000248"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4580"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4580"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "в рекомендации теперь назван Народный банк",
+   "id": "G4920d895a8"
   },
   {
    "source_id": "state_kz",
@@ -170067,6 +174571,45 @@
   },
   {
    "source_id": "state_kz",
+   "target_id": "rj_reynolds_int",
+   "relation_type": "privatization",
+   "date_from": "1994-07",
+   "date_to": "1994-07",
+   "transaction_date": "1994-07",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_MT_RJR1"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4559"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    1994
+   ],
+   "event_ids": [
+    "text:H4559"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "кондитерская фабрика; продавец виден из указа, цена не названа",
+   "id": "G25d653492b"
+  },
+  {
+   "source_id": "state_kz",
    "target_id": "sabton",
    "relation_type": "privatization",
    "date_from": "1999-04-16",
@@ -170186,7 +174729,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "$700 млн вложений из первого прохода не подтвердились",
+   "note": "До 700 млн долларов вложений до 2000 года — обещание Samsung на тендере 6 февраля 1997 года, а не уплаченная цена («Панорама» № 6 за 1997 год)",
    "id": "Gfd6329f10a"
   },
   {
@@ -170785,6 +175328,45 @@
    ],
    "note": "согласие передать госпакет в управление; экспорт с согласия фирмы",
    "id": "G6b8e13060f"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "specialty_metals",
+   "relation_type": "permit",
+   "date_from": "1997-07-04",
+   "date_to": "1997-07-04",
+   "transaction_date": "1997-07-04",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 36.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117W_P970001060"
+   ],
+   "evidence_type": "A",
+   "modality": "fact",
+   "confidence": "высокая",
+   "tier": "A",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4588"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "A",
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4588"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "поручена прямая продажа 36%; сделка не показана",
+   "id": "G6ef1411025"
   },
   {
    "source_id": "state_kz",
@@ -171982,6 +176564,84 @@
   {
    "source_id": "state_kz",
    "target_id": "turanalem",
+   "relation_type": "aid",
+   "date_from": "1997-01",
+   "date_to": "1997-01",
+   "transaction_date": "1997-01",
+   "amount": 30.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "WB98"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4565"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4565"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "государственные депозиты превращены в капитал",
+   "id": "G34fc3d1501"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "turanalem",
+   "relation_type": "aid",
+   "date_from": "1997-04",
+   "date_to": "1997-04",
+   "transaction_date": "1997-04",
+   "amount": 60.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "WB98"
+   ],
+   "evidence_type": "B",
+   "modality": "fact",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4565"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    1997
+   ],
+   "event_ids": [
+    "text:H4565"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "выплата; почти вся ушла на долги банка",
+   "id": "G2010e7024d"
+  },
+  {
+   "source_id": "state_kz",
+   "target_id": "turanalem",
    "relation_type": "invest",
    "date_from": "1997-01",
    "date_to": "1997-01",
@@ -172678,8 +177338,8 @@
    "source_id": "state_kz",
    "target_id": "whiteswan_ww",
    "relation_type": "privatization",
-   "date_from": "1996",
-   "date_to": "1996",
+   "date_from": "1996-08",
+   "date_to": "1996-08",
    "transaction_date": "1996",
    "amount": null,
    "currency": null,
@@ -172687,15 +177347,17 @@
    "group_amount": null,
    "group_currency": null,
    "evidence_ids": [
-    "KR5_P960287"
+    "KR5_P960287",
+    "S116M_PAN97_17"
    ],
    "evidence_type": "A",
    "modality": "fact",
    "confidence": "высокая",
    "tier": "A",
-   "independent_sources": 1,
+   "independent_sources": 2,
    "claim_ids": [
-    "H3416"
+    "H3416",
+    "H4603"
    ],
    "hypothesis_id": [
     "H-KRAMDS-CAPITAL-REDISTRIBUTION"
@@ -172707,13 +177369,14 @@
     1996
    ],
    "event_ids": [
-    "text:H3416"
+    "text:H3416",
+    "text:H4603"
    ],
    "tables": [
     "claims_text"
    ],
    "note": "два рудоуправления и «Керегетас»; покупатель из поля реестра",
-   "id": "G00c346db12"
+   "id": "G41870a808c"
   },
   {
    "source_id": "state_kz",
@@ -173043,6 +177706,45 @@
    ],
    "note": "бюджету поручено оплатить; поставщик «Мерхав»",
    "id": "Gf1035a55bf"
+  },
+  {
+   "source_id": "statoil",
+   "target_id": "north_caspian_project",
+   "relation_type": "own",
+   "date_from": "2001-09-05",
+   "date_to": "2001-09-05",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 4.76,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_ECON0109"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4670"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4670"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля до выхода, по агентству",
+   "id": "G89ff03e335"
   },
   {
    "source_id": "steiner_and_zingermann",
@@ -176272,8 +180974,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H485"
@@ -178886,6 +183588,45 @@
    ],
    "note": "Партнёры по активу",
    "id": "G1663c13cad"
+  },
+  {
+   "source_id": "t_kulibayev",
+   "target_id": "kazstroyservice",
+   "relation_type": "beneficial",
+   "date_from": "2024-12-10",
+   "date_to": "2024-12-10",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 50.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_LESPR24"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4626"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "C",
+   "shown_years": [
+    2024
+   ],
+   "event_ids": [
+    "text:H4626"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дата ответа; когда куплена доля, не сказано",
+   "id": "Gc653af7da4"
   },
   {
    "source_id": "t_kulibayev",
@@ -186284,6 +191025,45 @@
    "id": "G3f8e3ea5fc"
   },
   {
+   "source_id": "ttg_group",
+   "target_id": "meridian",
+   "relation_type": "payment",
+   "date_from": "2008",
+   "date_to": "2015",
+   "transaction_date": "2008",
+   "amount": 176.0,
+   "currency": "USD",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S117V_OC_TTG"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4576"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2008
+   ],
+   "event_ids": [
+    "text:H4576"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дивиденды, подсчёт журналистов, не меньше",
+   "id": "G7557dac665"
+  },
+  {
    "source_id": "turan_bank",
    "target_id": "karmet",
    "relation_type": "loan",
@@ -186567,6 +191347,45 @@
    ],
    "note": "анонимная книга, без платёжных документов",
    "id": "G3060932619"
+  },
+  {
+   "source_id": "turanalem",
+   "target_id": "bta_leasing",
+   "relation_type": "found",
+   "date_from": "2000-08-04",
+   "date_to": "2000-08-04",
+   "transaction_date": "2000-08-04",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_FIN03"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4662"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4662"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "дочерняя фирма банка",
+   "id": "G6ff72e00dc"
   },
   {
    "source_id": "turanalem",
@@ -187079,6 +191898,45 @@
    ],
    "note": "Таблица 5-A: акции Туран Банка до слияния проданы на бирже в августе 1995 года инвесторам из окружения руководства. Доля, цена и имена не названы. Программа 1995 года называла долю государства в Туранбанке 61% (апрель 1994)",
    "id": "G526f9cfdf8"
+  },
+  {
+   "source_id": "turkcell",
+   "target_id": "gsm_kazakhstan",
+   "relation_type": "found",
+   "date_from": "1998-09",
+   "date_to": "1998-09",
+   "transaction_date": "1998-09",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 51.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Z_TEL07"
+   ],
+   "evidence_type": "B",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4672"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    1998
+   ],
+   "event_ids": [
+    "text:H4672"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "доля при создании",
+   "id": "Gf89fe4b8ca"
   },
   {
    "source_id": "turkish_petroleum",
@@ -188433,6 +193291,45 @@
    "id": "G948d6604d4"
   },
   {
+   "source_id": "ugs41",
+   "target_id": "merix",
+   "relation_type": "sale",
+   "date_from": "2007-03-23",
+   "date_to": "2007-03-30",
+   "transaction_date": "2007-03-23",
+   "amount": 22000000.0,
+   "currency": "GBP",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_EWHC2521"
+   ],
+   "evidence_type": "A",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4613"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2007
+   ],
+   "event_ids": [
+    "text:H4613"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "коммерческая недвижимость в Лондоне, цена без налога",
+   "id": "Gcc2b51f87d"
+  },
+  {
    "source_id": "uk_compass",
    "target_id": "compass_global_investments",
    "relation_type": "manage",
@@ -188645,6 +193542,45 @@
    ],
    "note": "АТФ Банк: контроль",
    "id": "G3f029dc5a9"
+  },
+  {
+   "source_id": "unicredit",
+   "target_id": "kaznitrogengaz",
+   "relation_type": "sale",
+   "date_from": "2013-05-02",
+   "date_to": "2013-05-02",
+   "transaction_date": "2013-05-02",
+   "amount": 299700000.0,
+   "currency": "EUR",
+   "ownership_pct": 99.75,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S118Y_KURSATF20"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4625"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2013
+   ],
+   "event_ids": [
+    "text:H4625"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "АТФБанк; цена по отчёту продавца в пересказе газеты",
+   "id": "Ga01af6dcfc"
   },
   {
    "source_id": "unit_telecom",
@@ -192147,7 +197083,7 @@
    "tables": [
     "historical_claims"
    ],
-   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC",
+   "note": "доля и сумма — на всех участников вместе. Сообщение компании: весь капитал Perry Partners S.A. продан В. Киму по цене закрытия акций Kazakhmys на бирже; Perry Partners теперь полностью принадлежит ему и держит 4,6% Kazakhmys PLC. До передачи у Perry Partners было около 7,1% Kazakhmys. Затем В. Ким передал 2,5% В. Ни, и 4,6% — остаток после этого",
    "id": "G50db6e1a72"
   },
   {
@@ -198769,8 +203705,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H637"
@@ -198808,8 +203744,8 @@
    ],
    "evidence_type": "C",
    "modality": "reported",
-   "confidence": "низкая",
-   "tier": "C",
+   "confidence": "средняя",
+   "tier": "B",
    "independent_sources": 1,
    "claim_ids": [
     "H626"

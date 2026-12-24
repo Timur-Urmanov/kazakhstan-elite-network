@@ -9,15 +9,15 @@
     "B": 1,
     "C": 1
    },
-   "betweenness": 0.2924,
+   "betweenness": 0.28463,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 788,
-   "expected_by_degree": 0.27906,
-   "p": 0.23555,
-   "q": 0.77427,
+   "records": 816,
+   "expected_by_degree": 0.2766,
+   "p": 0.32773,
+   "q": 0.84754,
    "above_random": false,
    "rank_1996_2004": 1,
    "rank_2005_2026": 4,
@@ -32,15 +32,15 @@
     "B": 2,
     "C": 2
    },
-   "betweenness": 0.21304,
+   "betweenness": 0.20829,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 1099,
-   "expected_by_degree": 0.1542,
-   "p": 0.0002,
-   "q": 0.03566,
+   "records": 1104,
+   "expected_by_degree": 0.14937,
+   "p": 0.0004,
+   "q": 0.02779,
    "above_random": true,
    "rank_1996_2004": 2,
    "rank_2005_2026": 1,
@@ -55,42 +55,42 @@
     "B": 3,
     "C": 3
    },
-   "betweenness": 0.12983,
+   "betweenness": 0.1347,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 341,
-   "expected_by_degree": 0.10377,
-   "p": 0.022,
-   "q": 0.34611,
+   "records": 352,
+   "expected_by_degree": 0.10567,
+   "p": 0.0114,
+   "q": 0.20214,
    "above_random": false,
    "rank_1996_2004": 3,
    "rank_2005_2026": 5,
-   "rank_without_halyk_records": 7,
+   "rank_without_halyk_records": 5,
    "rank_tables_only": 9,
    "rank_other_deal_form": 3
   },
   {
    "id": "t_kulibayev",
    "ranks": {
-    "A": 27,
-    "B": 6,
+    "A": 31,
+    "B": 5,
     "C": 4
    },
-   "betweenness": 0.06849,
+   "betweenness": 0.06817,
    "versions_in_top15": 2,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 297,
-   "expected_by_degree": 0.04498,
-   "p": 0.0026,
-   "q": 0.10698,
+   "records": 300,
+   "expected_by_degree": 0.04301,
+   "p": 0.0016,
+   "q": 0.06842,
    "above_random": false,
-   "rank_1996_2004": 44,
+   "rank_1996_2004": 48,
    "rank_2005_2026": 3,
-   "rank_without_halyk_records": 11,
+   "rank_without_halyk_records": 12,
    "rank_tables_only": 17,
    "rank_other_deal_form": 4
   },
@@ -98,375 +98,467 @@
    "id": "atf",
    "ranks": {
     "A": 10,
-    "B": 8,
+    "B": 4,
     "C": 5
    },
-   "betweenness": 0.05974,
+   "betweenness": 0.06046,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 243,
-   "expected_by_degree": 0.06771,
-   "p": 0.80624,
+   "records": 248,
+   "expected_by_degree": 0.07405,
+   "p": 0.93301,
    "q": 1.0,
    "above_random": false,
    "rank_1996_2004": 7,
-   "rank_2005_2026": 21,
-   "rank_without_halyk_records": 16,
+   "rank_2005_2026": 18,
+   "rank_without_halyk_records": 9,
    "rank_tables_only": 15,
    "rank_other_deal_form": 5
-  },
-  {
-   "id": "kaspi_bank",
-   "ranks": {
-    "A": 7,
-    "B": 4,
-    "C": 6
-   },
-   "betweenness": 0.05744,
-   "versions_in_top15": 3,
-   "share_after_20pct_loss": 1.0,
-   "share_after_source_loss": 1.0,
-   "stable": true,
-   "records": 119,
-   "expected_by_degree": 0.05682,
-   "p": 0.44231,
-   "q": 0.99027,
-   "above_random": false,
-   "rank_1996_2004": 5,
-   "rank_2005_2026": 24,
-   "rank_without_halyk_records": 46,
-   "rank_tables_only": 36,
-   "rank_other_deal_form": 6
   },
   {
    "id": "turanalem",
    "ranks": {
     "A": 6,
     "B": 7,
-    "C": 7
+    "C": 6
    },
-   "betweenness": 0.05694,
+   "betweenness": 0.05629,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 153,
-   "expected_by_degree": 0.06045,
-   "p": 0.64327,
+   "records": 160,
+   "expected_by_degree": 0.05996,
+   "p": 0.65047,
    "q": 1.0,
+   "above_random": false,
+   "rank_1996_2004": 5,
+   "rank_2005_2026": 24,
+   "rank_without_halyk_records": 4,
+   "rank_tables_only": 3,
+   "rank_other_deal_form": 6
+  },
+  {
+   "id": "kaspi_bank",
+   "ranks": {
+    "A": 7,
+    "B": 6,
+    "C": 7
+   },
+   "betweenness": 0.05472,
+   "versions_in_top15": 3,
+   "share_after_20pct_loss": 1.0,
+   "share_after_source_loss": 1.0,
+   "stable": true,
+   "records": 119,
+   "expected_by_degree": 0.05492,
+   "p": 0.4793,
+   "q": 0.96169,
    "above_random": false,
    "rank_1996_2004": 6,
    "rank_2005_2026": 23,
-   "rank_without_halyk_records": 5,
-   "rank_tables_only": 3,
+   "rank_without_halyk_records": 52,
+   "rank_tables_only": 36,
    "rank_other_deal_form": 7
   },
   {
    "id": "alliance_bank",
    "ranks": {
     "A": 8,
-    "B": 11,
+    "B": 8,
     "C": 8
    },
-   "betweenness": 0.05089,
+   "betweenness": 0.04905,
    "versions_in_top15": 3,
    "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 31,
-   "expected_by_degree": 0.03993,
-   "p": 0.06539,
-   "q": 0.518,
+   "records": 32,
+   "expected_by_degree": 0.03992,
+   "p": 0.09158,
+   "q": 0.55352,
    "above_random": false,
    "rank_1996_2004": 10,
    "rank_2005_2026": 78,
-   "rank_without_halyk_records": 4,
+   "rank_without_halyk_records": 6,
    "rank_tables_only": 10,
    "rank_other_deal_form": 8
-  },
-  {
-   "id": "centraldep",
-   "ranks": {
-    "A": 4,
-    "B": 5,
-    "C": 9
-   },
-   "betweenness": 0.04809,
-   "versions_in_top15": 3,
-   "share_after_20pct_loss": 0.82,
-   "share_after_source_loss": 1.0,
-   "stable": true,
-   "records": 35,
-   "expected_by_degree": 0.00594,
-   "p": 0.0002,
-   "q": 0.03566,
-   "above_random": true,
-   "rank_1996_2004": 4,
-   "rank_2005_2026": 165,
-   "rank_without_halyk_records": 22,
-   "rank_tables_only": 55,
-   "rank_other_deal_form": 10
   },
   {
    "id": "kazakhmys_corp",
    "ranks": {
     "A": 11,
     "B": 9,
-    "C": 10
+    "C": 9
    },
-   "betweenness": 0.04337,
+   "betweenness": 0.04191,
    "versions_in_top15": 3,
-   "share_after_20pct_loss": 0.99,
+   "share_after_20pct_loss": 1.0,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 120,
-   "expected_by_degree": 0.03643,
-   "p": 0.13517,
-   "q": 0.73048,
+   "records": 122,
+   "expected_by_degree": 0.035,
+   "p": 0.13317,
+   "q": 0.71071,
    "above_random": false,
-   "rank_1996_2004": 9,
-   "rank_2005_2026": 126,
+   "rank_1996_2004": 8,
+   "rank_2005_2026": 128,
    "rank_without_halyk_records": 18,
    "rank_tables_only": 23,
-   "rank_other_deal_form": 11
+   "rank_other_deal_form": 10
   },
   {
    "id": "mmg",
    "ranks": {
-    "A": 5,
-    "B": 10,
-    "C": 11
+    "A": 4,
+    "B": 11,
+    "C": 10
    },
-   "betweenness": 0.04293,
+   "betweenness": 0.04093,
    "versions_in_top15": 3,
-   "share_after_20pct_loss": 0.995,
+   "share_after_20pct_loss": 0.985,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 203,
-   "expected_by_degree": 0.02266,
-   "p": 0.0008,
-   "q": 0.06113,
-   "above_random": false,
+   "records": 205,
+   "expected_by_degree": 0.02179,
+   "p": 0.0006,
+   "q": 0.03335,
+   "above_random": true,
    "rank_1996_2004": 11,
-   "rank_2005_2026": 53,
-   "rank_without_halyk_records": 14,
+   "rank_2005_2026": 54,
+   "rank_without_halyk_records": 16,
    "rank_tables_only": 16,
-   "rank_other_deal_form": 13
+   "rank_other_deal_form": 12
   },
   {
    "id": "almex",
    "ranks": {
     "A": 12,
-    "B": 14,
-    "C": 12
+    "B": 15,
+    "C": 11
    },
-   "betweenness": 0.04253,
+   "betweenness": 0.04078,
    "versions_in_top15": 3,
-   "share_after_20pct_loss": 1.0,
+   "share_after_20pct_loss": 0.97,
    "share_after_source_loss": 1.0,
    "stable": true,
-   "records": 497,
-   "expected_by_degree": 0.04646,
-   "p": 0.69346,
+   "records": 498,
+   "expected_by_degree": 0.04485,
+   "p": 0.69286,
    "q": 1.0,
    "above_random": false,
-   "rank_1996_2004": 8,
-   "rank_2005_2026": 31,
-   "rank_without_halyk_records": 36,
+   "rank_1996_2004": 9,
+   "rank_2005_2026": 34,
+   "rank_without_halyk_records": 39,
    "rank_tables_only": 46,
    "rank_other_deal_form": 9
   },
   {
-   "id": "temirbank",
-   "ranks": {
-    "A": 9,
-    "B": 12,
-    "C": 14
-   },
-   "betweenness": 0.03382,
-   "versions_in_top15": 3,
-   "share_after_20pct_loss": 0.895,
-   "share_after_source_loss": 1.0,
-   "stable": true,
-   "records": 65,
-   "expected_by_degree": 0.03485,
-   "p": 0.53129,
-   "q": 1.0,
-   "above_random": false,
-   "rank_1996_2004": 12,
-   "rank_2005_2026": 108,
-   "rank_without_halyk_records": 6,
-   "rank_tables_only": 7,
-   "rank_other_deal_form": 14
-  },
-  {
    "id": "samruk",
    "ranks": {
-    "A": 19,
-    "B": 21,
-    "C": 13
+    "A": 20,
+    "B": 20,
+    "C": 12
    },
-   "betweenness": 0.03946,
+   "betweenness": 0.03633,
    "versions_in_top15": 1,
-   "share_after_20pct_loss": 0.97,
+   "share_after_20pct_loss": 0.94,
    "share_after_source_loss": 1.0,
    "stable": false,
    "records": 90,
-   "expected_by_degree": 0.00813,
+   "expected_by_degree": 0.00786,
    "p": 0.0002,
-   "q": 0.03566,
+   "q": 0.02224,
    "above_random": true,
    "rank_1996_2004": null,
    "rank_2005_2026": 2,
    "rank_without_halyk_records": 3,
    "rank_tables_only": 6,
-   "rank_other_deal_form": 12
+   "rank_other_deal_form": 13
   },
   {
-   "id": "bcc",
+   "id": "centraldep",
    "ranks": {
-    "A": 18,
-    "B": 16,
+    "A": 5,
+    "B": 10,
+    "C": 13
+   },
+   "betweenness": 0.03302,
+   "versions_in_top15": 3,
+   "share_after_20pct_loss": 0.56,
+   "share_after_source_loss": 1.0,
+   "stable": false,
+   "records": 35,
+   "expected_by_degree": 0.00578,
+   "p": 0.0002,
+   "q": 0.02224,
+   "above_random": true,
+   "rank_1996_2004": 4,
+   "rank_2005_2026": 172,
+   "rank_without_halyk_records": 96,
+   "rank_tables_only": 55,
+   "rank_other_deal_form": 14
+  },
+  {
+   "id": "ebrd",
+   "ranks": {
+    "A": 178,
+    "B": 14,
+    "C": 14
+   },
+   "betweenness": 0.03148,
+   "versions_in_top15": 2,
+   "share_after_20pct_loss": 0.575,
+   "share_after_source_loss": 0.95,
+   "stable": false,
+   "records": 69,
+   "expected_by_degree": 0.0137,
+   "p": 0.0002,
+   "q": 0.02224,
+   "above_random": true,
+   "rank_1996_2004": 13,
+   "rank_2005_2026": 29,
+   "rank_without_halyk_records": 8,
+   "rank_tables_only": 71,
+   "rank_other_deal_form": 11
+  },
+  {
+   "id": "temirbank",
+   "ranks": {
+    "A": 9,
+    "B": 13,
     "C": 15
    },
-   "betweenness": 0.02644,
-   "versions_in_top15": 1,
-   "share_after_20pct_loss": 0.345,
-   "share_after_source_loss": 0.925,
+   "betweenness": 0.03061,
+   "versions_in_top15": 3,
+   "share_after_20pct_loss": 0.755,
+   "share_after_source_loss": 1.0,
    "stable": false,
-   "records": 49,
-   "expected_by_degree": 0.02258,
-   "p": 0.19856,
-   "q": 0.77427,
+   "records": 65,
+   "expected_by_degree": 0.03365,
+   "p": 0.67546,
+   "q": 1.0,
    "above_random": false,
-   "rank_1996_2004": 16,
-   "rank_2005_2026": 48,
-   "rank_without_halyk_records": 8,
-   "rank_tables_only": 18,
-   "rank_other_deal_form": 15
+   "rank_1996_2004": 12,
+   "rank_2005_2026": 108,
+   "rank_without_halyk_records": 14,
+   "rank_tables_only": 7,
+   "rank_other_deal_form": 16
   },
   {
    "id": "kazakhtelecom",
    "ranks": {
-    "A": 37,
-    "B": 13,
+    "A": 29,
+    "B": 12,
     "C": 16
    },
-   "betweenness": 0.02514,
+   "betweenness": 0.02857,
    "versions_in_top15": 1,
-   "share_after_20pct_loss": 0.44,
+   "share_after_20pct_loss": 0.655,
    "share_after_source_loss": 0.05,
    "stable": false,
-   "records": 52,
-   "expected_by_degree": 0.01959,
-   "p": 0.10298,
-   "q": 0.59241,
+   "records": 57,
+   "expected_by_degree": 0.02051,
+   "p": 0.04779,
+   "q": 0.44107,
    "above_random": false,
-   "rank_1996_2004": 26,
+   "rank_1996_2004": 17,
    "rank_2005_2026": 7,
-   "rank_without_halyk_records": 9,
+   "rank_without_halyk_records": 10,
    "rank_tables_only": 4,
-   "rank_other_deal_form": 20
+   "rank_other_deal_form": 17
   },
   {
-   "id": "astel",
+   "id": "abuov",
    "ranks": {
-    "A": 17,
-    "B": 15,
-    "C": 17
-   },
-   "betweenness": 0.02506,
-   "versions_in_top15": 1,
-   "share_after_20pct_loss": 0.155,
-   "share_after_source_loss": 0.025,
-   "stable": false,
-   "records": 33,
-   "expected_by_degree": 0.01295,
-   "p": 0.0042,
-   "q": 0.11207,
-   "above_random": false,
-   "rank_1996_2004": 24,
-   "rank_2005_2026": 6,
-   "rank_without_halyk_records": 24,
-   "rank_tables_only": 11,
-   "rank_other_deal_form": 23
-  },
-  {
-   "id": "eurasian_bank",
-   "ranks": {
-    "A": 15,
-    "B": 20,
+    "A": 13,
+    "B": 18,
     "C": 20
    },
-   "betweenness": 0.02051,
-   "versions_in_top15": 1,
-   "share_after_20pct_loss": 0.125,
-   "share_after_source_loss": 0.0,
-   "stable": false,
-   "records": 29,
-   "expected_by_degree": 0.01972,
-   "p": 0.38972,
-   "q": 0.96977,
-   "above_random": false,
-   "rank_1996_2004": 15,
-   "rank_2005_2026": 51,
-   "rank_without_halyk_records": 17,
-   "rank_tables_only": 12,
-   "rank_other_deal_form": 21
-  },
-  {
-   "id": "nurbank",
-   "ranks": {
-    "A": 14,
-    "B": 25,
-    "C": 26
-   },
-   "betweenness": 0.01606,
+   "betweenness": 0.02242,
    "versions_in_top15": 1,
    "share_after_20pct_loss": 0.005,
    "share_after_source_loss": 0.0,
    "stable": false,
-   "records": 53,
-   "expected_by_degree": 0.01971,
-   "p": 0.81024,
+   "records": 64,
+   "expected_by_degree": 0.00891,
+   "p": 0.0002,
+   "q": 0.02224,
+   "above_random": true,
+   "rank_1996_2004": null,
+   "rank_2005_2026": 85,
+   "rank_without_halyk_records": 49,
+   "rank_tables_only": null,
+   "rank_other_deal_form": 18
+  },
+  {
+   "id": "nurbank",
+   "ranks": {
+    "A": 15,
+    "B": 27,
+    "C": 27
+   },
+   "betweenness": 0.01539,
+   "versions_in_top15": 1,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 54,
+   "expected_by_degree": 0.0189,
+   "p": 0.80044,
    "q": 1.0,
    "above_random": false,
-   "rank_1996_2004": 27,
+   "rank_1996_2004": 28,
    "rank_2005_2026": 30,
-   "rank_without_halyk_records": 29,
+   "rank_without_halyk_records": 30,
    "rank_tables_only": 67,
-   "rank_other_deal_form": 31
+   "rank_other_deal_form": 32
+  },
+  {
+   "id": "global_pharm",
+   "ranks": {
+    "A": 398,
+    "B": 53,
+    "C": 28
+   },
+   "betweenness": 0.01512,
+   "versions_in_top15": 0,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 25,
+   "expected_by_degree": 0.00475,
+   "p": 0.0008,
+   "q": 0.04043,
+   "above_random": true,
+   "rank_1996_2004": 23,
+   "rank_2005_2026": 143,
+   "rank_without_halyk_records": null,
+   "rank_tables_only": null,
+   "rank_other_deal_form": 26
+  },
+  {
+   "id": "kazazot",
+   "ranks": {
+    "A": null,
+    "B": 25,
+    "C": 29
+   },
+   "betweenness": 0.01475,
+   "versions_in_top15": 0,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 5,
+   "expected_by_degree": 0.00296,
+   "p": 0.0004,
+   "q": 0.02779,
+   "above_random": true,
+   "rank_1996_2004": null,
+   "rank_2005_2026": 39,
+   "rank_without_halyk_records": 40,
+   "rank_tables_only": 51,
+   "rank_other_deal_form": 181
+  },
+  {
+   "id": "white_hill",
+   "ranks": {
+    "A": 23,
+    "B": 41,
+    "C": 41
+   },
+   "betweenness": 0.0108,
+   "versions_in_top15": 0,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 2,
+   "expected_by_degree": 0.00067,
+   "p": 0.0006,
+   "q": 0.03335,
+   "above_random": true,
+   "rank_1996_2004": null,
+   "rank_2005_2026": null,
+   "rank_without_halyk_records": null,
+   "rank_tables_only": null,
+   "rank_other_deal_form": 42
+  },
+  {
+   "id": "central_asian_metals",
+   "ranks": {
+    "A": 28,
+    "B": 44,
+    "C": 49
+   },
+   "betweenness": 0.00973,
+   "versions_in_top15": 0,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 10,
+   "expected_by_degree": 0.00143,
+   "p": 0.0004,
+   "q": 0.02779,
+   "above_random": true,
+   "rank_1996_2004": null,
+   "rank_2005_2026": 215,
+   "rank_without_halyk_records": null,
+   "rank_tables_only": null,
+   "rank_other_deal_form": 50
   },
   {
    "id": "kss_plc",
    "ranks": {
-    "A": 13,
-    "B": 35,
-    "C": 46
+    "A": 14,
+    "B": 38,
+    "C": 53
    },
-   "betweenness": 0.0093,
+   "betweenness": 0.00892,
    "versions_in_top15": 1,
    "share_after_20pct_loss": 0.0,
    "share_after_source_loss": 0.0,
    "stable": false,
    "records": 18,
-   "expected_by_degree": 0.01172,
-   "p": 0.76325,
+   "expected_by_degree": 0.01128,
+   "p": 0.77245,
    "q": 1.0,
    "above_random": false,
    "rank_1996_2004": null,
-   "rank_2005_2026": 42,
+   "rank_2005_2026": 31,
    "rank_without_halyk_records": null,
    "rank_tables_only": null,
-   "rank_other_deal_form": 51
+   "rank_other_deal_form": 59
+  },
+  {
+   "id": "ekibastuzpromservis",
+   "ranks": {
+    "A": 365,
+    "B": 58,
+    "C": 65
+   },
+   "betweenness": 0.00758,
+   "versions_in_top15": 0,
+   "share_after_20pct_loss": 0.0,
+   "share_after_source_loss": 0.0,
+   "stable": false,
+   "records": 2,
+   "expected_by_degree": 0.00067,
+   "p": 0.0002,
+   "q": 0.02224,
+   "above_random": true,
+   "rank_1996_2004": 162,
+   "rank_2005_2026": null,
+   "rank_without_halyk_records": 117,
+   "rank_tables_only": null,
+   "rank_other_deal_form": 68
   }
  ],
  "spearman": {
-  "A–B": 0.7724,
-  "A–C": 0.7396,
-  "B–C": 0.9295
+  "A–B": 0.7722,
+  "A–C": 0.7389,
+  "B–C": 0.9314
  },
  "sources": [
   {
@@ -474,44 +566,28 @@
    "edges_supported": 13,
    "edges_lost": 12,
    "left_top15": [],
-   "spearman": 0.9931
+   "spearman": 0.9934
   },
   {
    "source": "elite:F20",
    "edges_supported": 28,
    "edges_lost": 4,
    "left_top15": [],
-   "spearman": 0.9962
+   "spearman": 0.9964
   },
   {
    "source": "https://kase.kz/files/emitters/ASTL/astlf7_2006.pdf",
    "edges_supported": 12,
    "edges_lost": 9,
-   "left_top15": [
-    "bcc"
-   ],
-   "spearman": 0.9968
+   "left_top15": [],
+   "spearman": 0.997
   },
   {
    "source": "https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf",
    "edges_supported": 16,
    "edges_lost": 16,
    "left_top15": [],
-   "spearman": 0.9972
-  },
-  {
-   "source": "DOE99",
-   "edges_supported": 41,
-   "edges_lost": 36,
-   "left_top15": [],
-   "spearman": 0.9976
-  },
-  {
-   "source": "elite:F13",
-   "edges_supported": 25,
-   "edges_lost": 5,
-   "left_top15": [],
-   "spearman": 0.9976
+   "spearman": 0.9974
   },
   {
    "source": "elite:F26",
@@ -521,48 +597,62 @@
    "spearman": 0.9977
   },
   {
+   "source": "DOE99",
+   "edges_supported": 41,
+   "edges_lost": 36,
+   "left_top15": [],
+   "spearman": 0.9977
+  },
+  {
+   "source": "elite:F13",
+   "edges_supported": 25,
+   "edges_lost": 5,
+   "left_top15": [
+    "ebrd"
+   ],
+   "spearman": 0.9978
+  },
+  {
    "source": "beyond:ARI",
    "edges_supported": 43,
    "edges_lost": 19,
-   "left_top15": [
-    "bcc"
-   ],
-   "spearman": 0.9977
+   "left_top15": [],
+   "spearman": 0.9979
   },
   {
    "source": "elite:P25",
    "edges_supported": 19,
    "edges_lost": 10,
    "left_top15": [],
-   "spearman": 0.9981
+   "spearman": 0.9982
   },
   {
    "source": "https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf",
    "edges_supported": 17,
    "edges_lost": 13,
    "left_top15": [],
-   "spearman": 0.9981
+   "spearman": 0.9982
   },
   {
    "source": "elite:P26",
    "edges_supported": 12,
    "edges_lost": 5,
    "left_top15": [],
-   "spearman": 0.9981
+   "spearman": 0.9982
   },
   {
    "source": "https://www.italaw.com/sites/default/files/case-documents/ita0728.pdf",
    "edges_supported": 35,
    "edges_lost": 29,
    "left_top15": [],
-   "spearman": 0.9983
+   "spearman": 0.9984
   },
   {
    "source": "https://old.adilet.zan.kz/rus/docs/P980000419_",
    "edges_supported": 13,
    "edges_lost": 13,
    "left_top15": [],
-   "spearman": 0.9984
+   "spearman": 0.9985
   },
   {
    "source": "https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf",
@@ -579,59 +669,59 @@
    "spearman": 0.9988
   }
  ],
- "studied_vs_betweenness": 0.5753,
+ "studied_vs_betweenness": 0.5761,
  "random_graphs": {
   "reps": 5000,
-  "tested": 535,
-  "top1_mean": 0.2791
+  "tested": 556,
+  "top1_mean": 0.2766
  },
  "null": [
   {
    "seed": 11,
-   "modularity": 0.6924
+   "modularity": 0.6921
   },
   {
    "seed": 23,
-   "modularity": 0.6954
+   "modularity": 0.6924
   },
   {
    "seed": 37,
-   "modularity": 0.6901
+   "modularity": 0.6896
   },
   {
    "seed": 41,
-   "modularity": 0.6946
+   "modularity": 0.6904
   },
   {
    "seed": 59,
-   "modularity": 0.6852
+   "modularity": 0.6946
   },
   {
    "seed": 61,
-   "modularity": 0.6903
+   "modularity": 0.6985
   },
   {
    "seed": 73,
-   "modularity": 0.6944
+   "modularity": 0.6934
   },
   {
    "seed": 89,
-   "modularity": 0.692
+   "modularity": 0.6871
   },
   {
    "seed": 97,
-   "modularity": 0.6978
+   "modularity": 0.6914
   },
   {
    "seed": 101,
-   "modularity": 0.6839
+   "modularity": 0.6951
   }
  ],
  "observed": {
-  "top1": 0.2924,
-  "modularity": 0.7839
+  "top1": 0.2846,
+  "modularity": 0.7832
  },
- "overlap_top15_other_deal_form": 15,
+ "overlap_top15_other_deal_form": 14,
  "overlap_top15_tables_only": 8,
  "overlap_top15_late": 5
 }

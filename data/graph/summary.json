@@ -1,32 +1,32 @@
 {
- "step": 117,
- "raw": 6002,
- "edges": 4973,
- "nodes": 1928,
+ "step": 118,
+ "raw": 6130,
+ "edges": 5099,
+ "nodes": 1994,
  "tiers": {
-  "A": 2009,
-  "B": 1897,
-  "C": 911,
+  "A": 2043,
+  "B": 1979,
+  "C": 921,
   "D": 156
  },
- "clusters": 27,
- "stable_clusters": 6,
+ "clusters": 30,
+ "stable_clusters": 9,
  "patterns": {
   "all": {
-   "sales": 338,
-   "sales_price_known": 112,
+   "sales": 348,
+   "sales_price_known": 119,
    "sales_money_shown": 41,
-   "local_sales": 113,
-   "local_sales_owner_shown": 40,
+   "local_sales": 117,
+   "local_sales_owner_shown": 44,
    "local_sales_list": [],
-   "deals": 384,
-   "price_known": 111,
+   "deals": 395,
+   "price_known": 118,
    "money_shown": 41,
-   "legal_buyers": 256,
-   "owner_shown": 74,
-   "person_or_state_shown": 48,
-   "local_buyers": 138,
-   "local_owner_shown": 42
+   "legal_buyers": 266,
+   "owner_shown": 83,
+   "person_or_state_shown": 51,
+   "local_buyers": 142,
+   "local_owner_shown": 46
   },
   "state": {
    "sales": 40,
@@ -108,20 +108,20 @@
    "local_owner_shown": 4
   },
   "banks": {
-   "sales": 63,
-   "sales_price_known": 17,
+   "sales": 66,
+   "sales_price_known": 21,
    "sales_money_shown": 11,
-   "local_sales": 33,
-   "local_sales_owner_shown": 17,
+   "local_sales": 36,
+   "local_sales_owner_shown": 20,
    "local_sales_list": [],
-   "deals": 91,
-   "price_known": 17,
+   "deals": 94,
+   "price_known": 21,
    "money_shown": 11,
-   "legal_buyers": 60,
-   "owner_shown": 19,
-   "person_or_state_shown": 17,
-   "local_buyers": 54,
-   "local_owner_shown": 19
+   "legal_buyers": 63,
+   "owner_shown": 22,
+   "person_or_state_shown": 19,
+   "local_buyers": 57,
+   "local_owner_shown": 22
   },
   "by_period": {
    "1991–1995": {
@@ -368,20 +368,20 @@
     "local_owner_shown": 4
    },
    "1999–2011": {
-    "sales": 156,
-    "sales_price_known": 56,
+    "sales": 166,
+    "sales_price_known": 63,
     "sales_money_shown": 29,
-    "local_sales": 67,
-    "local_sales_owner_shown": 29,
+    "local_sales": 71,
+    "local_sales_owner_shown": 33,
     "local_sales_list": [],
-    "deals": 188,
-    "price_known": 56,
+    "deals": 199,
+    "price_known": 63,
     "money_shown": 29,
-    "legal_buyers": 150,
-    "owner_shown": 57,
-    "person_or_state_shown": 36,
-    "local_buyers": 91,
-    "local_owner_shown": 31
+    "legal_buyers": 160,
+    "owner_shown": 66,
+    "person_or_state_shown": 39,
+    "local_buyers": 95,
+    "local_owner_shown": 35
    },
    "2012–2025": {
     "sales": 93,
@@ -556,7 +556,7 @@
   "foreign_buyers": {
    "1991–1995": 9,
    "1996–1998": 41,
-   "1999–2011": 60,
+   "1999–2011": 66,
    "2012–2025": 9
   },
   "foreign_exits": {
@@ -567,8 +567,8 @@
   }
  },
  "holding": {
-  "cases": 35,
-  "median_years": 4,
+  "cases": 36,
+  "median_years": 4.0,
   "up_to_2": 14
  },
  "stable_subjects": [
@@ -577,41 +577,39 @@
   "kkb",
   "t_kulibayev",
   "atf",
-  "kaspi_bank",
   "turanalem",
+  "kaspi_bank",
   "alliance_bank",
-  "centraldep",
   "kazakhmys_corp",
   "mmg",
-  "almex",
-  "temirbank"
+  "almex"
  ],
  "anomalies": {
   "broker": 2,
-  "short_lived": 6,
+  "short_lived": 7,
   "cycle": 6,
   "sync_change": 1,
-  "funding_gap": 93,
-  "history_gap": 133,
+  "funding_gap": 97,
+  "history_gap": 137,
   "shared_head": 38,
   "repeat_intermediary": 1,
   "address": 19
  },
  "time_order": {
-  "observed": 151,
-  "same_month": 24,
-  "forward": 127,
-  "reverse": 148,
-  "expected": 110.4,
-  "p_value": 0.004,
-  "subjects": 31
+  "observed": 166,
+  "same_month": 34,
+  "forward": 132,
+  "reverse": 151,
+  "expected": 116.7,
+  "p_value": 0.002,
+  "subjects": 34
  },
  "structure_economic_C": {
-  "nodes": 1489,
-  "edges": 2055,
-  "weak_components": 84,
-  "largest_share": 0.8455,
-  "articulation_points": 327,
-  "bridges": 919
+  "nodes": 1554,
+  "edges": 2144,
+  "weak_components": 88,
+  "largest_share": 0.8449,
+  "articulation_points": 343,
+  "bridges": 958
  }
 }

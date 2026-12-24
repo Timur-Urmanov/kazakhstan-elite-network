@@ -1,10 +1,10 @@
 {
  "hypotheses": 24,
  "rejected": 29,
- "cases": 39,
- "triage_total": 244,
+ "cases": 43,
+ "triage_total": 246,
  "triage_taken": 135,
- "anomalies": 52,
+ "anomalies": 56,
  "losses": 39,
  "banks": 66,
  "banks_control": 48,

@@ -139,7 +139,8 @@
    "url": "https://documents1.worldbank.org/curated/en/891381468272046760/pdf/multi-page.pdf",
    "locator": "раздел о банках",
    "depends_on": [
-    "MFDB"
+    "MFDB",
+    "WB18013T"
    ]
   },
   {
@@ -281,6 +282,7 @@
    "locator": "разделы о ТуранАлеме и банках",
    "depends_on": [
     "MFDB",
+    "WB18013T",
     "WB98"
    ]
   },
@@ -1494,12 +1496,28 @@
    "id": "GW10",
    "title": "Questions still remain over who controls Kazakhmys plc",
    "publisher": "Global Witness",
-   "published": "2010",
+   "published": "2011-05-19",
    "doc_class": "аналитический пересказ",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc",
    "locator": "пресс-релиз",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2010",
+     "new": "2011-05-19",
+     "why": "Дата стоит на странице."
+    },
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Прочитан полный текст."
+    }
+   ]
   },
   {
    "id": "EWHC13B",
@@ -2484,12 +2502,23 @@
    "id": "GW14",
    "title": "Questions still remain over who controls Kazakhmys plc",
    "publisher": "Global Witness",
-   "published": "2014",
+   "published": "2011-05-19",
    "doc_class": "аналитический пересказ",
    "read_as": "выдержка в поиске",
    "url": "https://www.globalwitness.org/library/questions-still-remain-over-who-controls-kazakhmys-plc",
    "locator": "со ссылкой на сообщения компании",
-   "depends_on": []
+   "depends_on": [
+    "GW10"
+   ],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2014",
+     "new": "2011-05-19",
+     "why": "Тот же пресс-релиз под старым адресом; 2014 год ничем не подтверждён."
+    }
+   ]
   },
   {
    "id": "SWI10",
@@ -2629,10 +2658,19 @@
    "publisher": "Высокий суд Англии, судья Ваксман",
    "published": "2023-12-21",
    "doc_class": "свидетельство участника",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280",
    "locator": "заголовок и краткое изложение",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "автоматическая выписка",
+     "why": "Открыт полный текст, прочитан частично."
+    }
+   ]
   },
   {
    "id": "EWHC22A",
@@ -3592,10 +3630,19 @@
    "publisher": "Academic",
    "published": "2010",
    "doc_class": "аналитический пересказ",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://dic.academic.ru/dic.nsf/ruwiki/1276064",
    "locator": "раздел «История»",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Страница прочитана."
+    }
+   ]
   },
   {
    "id": "BAIDTG",
@@ -3634,12 +3681,28 @@
    "id": "P961241",
    "title": "Постановление Правительства РК от 1996 г. № 1241 «О приватизации акционерного общества „Акбакайский горно-обогатительный комбинат“» (утратило силу 09.10.1997, № 1429)",
    "publisher": "Әділет",
-   "published": "1996",
+   "published": "1996-10-08",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://adilet.zan.kz/rus/docs/P960001241_",
    "locator": "п. 1",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Прочитано на old.adilet.zan.kz."
+    },
+    {
+     "step": 118,
+     "field": "published",
+     "old": "1996",
+     "new": "1996-10-08",
+     "why": "День принятия постановления."
+    }
+   ]
   },
   {
    "id": "FORBESALM",
@@ -3656,12 +3719,28 @@
    "id": "FORBESGOLD",
    "title": "Forbes Kazakhstan: «Золотая лихорадка»",
    "publisher": "Forbes Kazakhstan",
-   "published": "2024",
+   "published": "2013-07-03",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://forbes.kz/articles/zolotaya_lihoradka_1",
    "locator": "раздел о Бакырчике и «Алтыналмасе»",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2024",
+     "new": "2013-07-03",
+     "why": "Дата стоит на странице. От неё зависят даты публикации записей H485 и H4298."
+    },
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Прочитан полный текст."
+    }
+   ]
   },
   {
    "id": "HSBK09M",
@@ -3716,7 +3795,9 @@
    "read_as": "выдержка в поиске",
    "url": "https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf",
    "locator": "раздел о Национальной программе приватизации",
-   "depends_on": []
+   "depends_on": [
+    "P6554"
+   ]
   },
   {
    "id": "WBSALICR",
@@ -4566,10 +4647,19 @@
    "publisher": "ЦБ РФ / НБ РК (текст на lawrussia.ru)",
    "published": "1993-11-18",
    "doc_class": "обзор госоргана или международной организации",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "http://www.lawrussia.ru/texts/legal_213/doc21a852x905.htm",
    "locator": "фрагмент поисковой выдачи: корреспондентский счёт в рублях, открытый НБ РК с 1 июля 1992 года",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Соглашение прочитано целиком."
+    }
+   ]
   },
   {
    "id": "CBRNBK93O",
@@ -4773,12 +4863,35 @@
    "id": "KDB21",
    "title": "«Как менялась казахстанская металлургия последние 30 лет» // Банк развития Казахстана, около 2021 года",
    "publisher": "Банк развития Казахстана",
-   "published": "2021",
+   "published": "2021-06-24",
    "doc_class": "аналитический пересказ",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://www.kdb.kz/pc/news/news/8887/",
-   "locator": "строки поисковой выдачи; страница не открылась",
-   "depends_on": []
+   "locator": "весь текст; статья за подписью автора в новостях банка",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2021",
+     "new": "2021-06-24",
+     "why": "Дата стоит на странице."
+    },
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Статья прочитана целиком."
+    },
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "строки поисковой выдачи; страница не открылась",
+     "new": "весь текст; статья за подписью автора в новостях банка",
+     "why": "Прежняя помета о сбое снята."
+    }
+   ]
   },
   {
    "id": "KASE04KZN",
@@ -5037,12 +5150,28 @@
    "id": "KURSIV18",
    "title": "«Земельный участок обанкротившегося АО „ПК „Южполиметалл“ продали за 15 млн тенге» // Курсив, 12.2018",
    "publisher": "Курсив",
-   "published": "2018-12",
+   "published": "2018-12-14",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kursiv.kz/news/vlast-i-biznes/2018-12/zemelnyy-uchastok-obankrotivshegosya-ao-pk-yuzhpolimetall-prodali-za-15",
    "locator": "строки поисковой выдачи",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Статья прочитана целиком."
+    },
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2018-12",
+     "new": "2018-12-14",
+     "why": "Дата стоит на странице."
+    }
+   ]
   },
   {
    "id": "PECK04SH",
@@ -5083,10 +5212,19 @@
    "publisher": "Курсив",
    "published": "2018-12",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://kursiv.kz/news/obschestvo/2018-12/mnogotonnaya-konstrukciya-mogla-obrushitsya-v-lyuboy-moment-v-shymkente",
    "locator": "строки поисковой выдачи",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "read_as",
+     "old": "выдержка в поиске",
+     "new": "текст оригинала",
+     "why": "Статья прочитана целиком."
+    }
+   ]
   },
   {
    "id": "TENGRI16YPM",
@@ -26408,8 +26546,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1997/06.htm",
-   "locator": "статья о Карачаганаке",
-   "depends_on": []
+   "locator": "статья о Карачаганаке; заметка Н. Дрозда о тендере по «Балхашмысу»",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "статья о Карачаганаке",
+     "new": "статья о Карачаганаке; заметка Н. Дрозда о тендере по «Балхашмысу»",
+     "why": "Из того же номера взята ещё одна статья."
+    }
+   ]
   },
   {
    "id": "S102R2_PAN9722",
@@ -26584,8 +26731,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1997/07.htm",
-   "locator": "абзац о ТОО «Акцепт»",
-   "depends_on": []
+   "locator": "абзац о ТОО «Акцепт»; статья о «Казатомпроме» и Казкоммерцбанке",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "абзац о ТОО «Акцепт»",
+     "new": "абзац о ТОО «Акцепт»; статья о «Казатомпроме» и Казкоммерцбанке",
+     "why": "Из того же номера взята ещё одна статья."
+    }
+   ]
   },
   {
    "id": "S103A1_PAN9918",
@@ -29609,8 +29765,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1997/08.htm",
-   "locator": "№ 8",
-   "depends_on": []
+   "locator": "№ 8; также заметка о тендере по Акбакайскому комбинату",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "№ 8",
+     "new": "№ 8; также заметка о тендере по Акбакайскому комбинату",
+     "why": "Из того же номера взята ещё одна статья."
+    }
+   ]
   },
   {
    "id": "S114K_KASE127476",
@@ -30401,8 +30566,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1997/17.htm",
-   "locator": "заметка из Южно-Казахстанской области",
-   "depends_on": []
+   "locator": "заметка из Южно-Казахстанской области; заметка М. Поповой о павлодарских ТЭЦ",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "заметка из Южно-Казахстанской области",
+     "new": "заметка из Южно-Казахстанской области; заметка М. Поповой о павлодарских ТЭЦ",
+     "why": "Из того же номера взята ещё одна статья."
+    }
+   ]
   },
   {
    "id": "S116M_RFERL97",
@@ -30423,8 +30597,17 @@
    "doc_class": "аналитический пересказ",
    "read_as": "выдержка в поиске",
    "url": "https://globalwitness.org/en/blog/questions-remain-kazakhmys-plc-over-ownership-of-poisonous-smelter",
-   "locator": "поисковая выдержка; сайт закрыт для чтения",
-   "depends_on": []
+   "locator": "поисковая выдержка; статья по адресу не отдаётся, вместо неё открывается главная страница",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "locator",
+     "old": "поисковая выдержка; сайт закрыт для чтения",
+     "new": "поисковая выдержка; статья по адресу не отдаётся, вместо неё открывается главная страница",
+     "why": "Это не запрет чтения."
+    }
+   ]
   },
   {
    "id": "S116M_INBIZ17",
@@ -32553,12 +32736,21 @@
    "id": "S117U_PAN0244",
    "title": "3-й таксопарк Алматы закупит 50 автобусов [«Панорама» № 44]",
    "publisher": "«Панорама» (Алматы)",
-   "published": "2002-11",
+   "published": "2002-11-15",
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2002/44.htm",
    "locator": "раздел «Разное»; слова директора парка",
-   "depends_on": []
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 118,
+     "field": "published",
+     "old": "2002-11",
+     "new": "2002-11-15",
+     "why": "Тот же номер газеты, другая статья. Это один выпуск, а не два независимых источника."
+    }
+   ]
   },
   {
    "id": "S117U_P951312",
@@ -32679,6 +32871,853 @@
    "read_as": "текст оригинала",
    "url": "https://forbes.kz/articles/u_gostinitsyi_almaty_novyiy_vladelets",
    "locator": "абзац об истории покупки",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_MT_RJR1",
+   "title": "RJR Buys Kazakh Plant",
+   "publisher": "The Moscow Times",
+   "published": "1994-07-08",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.themoscowtimes.com/1994/07/08/rjr-buys-kazakh-plant-a350651",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_MT_RJR2",
+   "title": "RJR Sells to Turkey",
+   "publisher": "The Moscow Times",
+   "published": "1994-11-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.themoscowtimes.com/1994/11/01/rjr-sells-to-turkey-a346556",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_MT_KARMET",
+   "title": "Indian Firm Rescues Kazakh Steel Plant",
+   "publisher": "The Moscow Times",
+   "published": "1998-03-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.themoscowtimes.com/1998/03/24/indian-firm-rescues-kazakh-steel-plant-a293550",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_MT_KRAMDS",
+   "title": "Almaty Clamps Down on Banks",
+   "publisher": "The Moscow Times",
+   "published": "1996-11-14",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.themoscowtimes.com/1996/11/14/almaty-clamps-down-on-banks-a316108",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_MT_OIL",
+   "title": "Oil Barons Fear Kazakh Sell-Off",
+   "publisher": "The Moscow Times",
+   "published": "1997-02-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.themoscowtimes.com/1997/02/06/oil-barons-fear-kazakh-sell-off-a312241",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_PM_JAS",
+   "title": "Medco Group has settled debts to Jasindo",
+   "publisher": "Petromindo со ссылкой на Bisnis Indonesia",
+   "published": "2001-01-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.petromindo.com/news/article/medco-group-has-settled-debts-to-jasindo",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_PM_CLAIM",
+   "title": "Medco plans to sell claims to affiliated companies worth Rp 781.15 billion",
+   "publisher": "Petromindo",
+   "published": "2002-08-31",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.petromindo.com/news/article/medco-plans-to-sell-claims-to-affiliated-companies-worth-rp-781-15-billion",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_OC_TTG",
+   "title": "Расследование OCCRP о группе TTG и Meridian Capital (серия Paradise Papers)",
+   "publisher": "OCCRP",
+   "published": "2017-11-14",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.occrp.org/en/project/paradise-papers/top-kazakhstani-official-holds-stake-in-secretive-transportation-empire",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_ICIJ_NPD",
+   "title": "Карточка Nations Petroleum Development Limited, Offshore Leaks Database",
+   "publisher": "ICIJ",
+   "published": "без даты",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/82011182",
+   "locator": "таблица связей",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970000189",
+   "title": "Постановление № 189 о дополнительных мерах в урановой промышленности",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-02-10",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000189_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970000248",
+   "title": "Постановление № 248 об изменении актов об урановой промышленности",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-02-21",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000248_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P950000209",
+   "title": "Постановление № 209 о продаже акций АО «Рауан» по индивидуальному проекту",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1995-03-02",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P950000209_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970000279",
+   "title": "Постановление № 279 об отмене пункта 2 акта о продаже «Рауана»",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-02-28",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000279_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970000979",
+   "title": "Постановление № 979 об изменении перечней «Казахойла» и споре об акциях Атырауского НПЗ",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-06-17",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000979_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P980000684",
+   "title": "Постановление № 684 «Некоторые вопросы ОАО „Казахтелеком“»",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1998-07-22",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P980000684_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P950001297",
+   "title": "Постановление № 1297 о продаже части госпакета президенту Усть-Каменогорского титано-магниевого комбината",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1995-10-04",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P950001297_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970001060",
+   "title": "Постановление № 1060 о продаже госпакета Усть-Каменогорского титано-магниевого комбината",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-07-04",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970001060_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970001429",
+   "title": "Постановление № 1429 о золоторудных месторождениях Акбакайского региона и Васильковском",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-10-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970001429_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P960000789",
+   "title": "Постановление № 789 о приватизации Павлодарской ТЭЦ-1",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1996-06-25",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P960000789_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117GW_PAN99_03",
+   "title": "«Алюминий Казахстана» не намерен бесплатно отапливать Павлодар",
+   "publisher": "«Панорама»",
+   "published": "1999-01-22",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/1999/03.htm",
+   "locator": "№ 3; местная копия",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_P970000080",
+   "title": "Постановление № 80 о производстве меди и имуществе «Балхашмыса»",
+   "publisher": "ИПС «Әділет» (Правительство РК)",
+   "published": "1997-01-16",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000080_",
+   "locator": "текст акта",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_BMB04",
+   "title": "BMB Munai Inc., форма 10-KSB за год по 31.03.2004",
+   "publisher": "SEC EDGAR",
+   "published": "2004-06-29",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/0001038838-04-000543.txt",
+   "locator": "разделы 11 и 12, примечание C; через WebFetch",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_EMPS03",
+   "title": "EMPS Corp., форма 10-KSB за 2003 год",
+   "publisher": "SEC EDGAR",
+   "published": "2004-04-14",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1093430/0001038838-04-000333.txt",
+   "locator": "разделы 11 и 12; примечание 4 о займе BMB Holding: ставка, 1% акций, право выкупа; через WebFetch, выдержки",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_CEV0405",
+   "title": "China Energy Ventures, форма 10-QSB за I квартал 2004 года",
+   "publisher": "SEC EDGAR",
+   "published": "2004-05-24",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075247/0001044764-04-000094.txt",
+   "locator": "примечание 5 «Business Combination» и примечание 16 о событиях после отчётной даты; через WebFetch, выдержки",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_VECTOR04",
+   "title": "China Energy Ventures, форма 8-K о покупке Vector Energy West",
+   "publisher": "SEC EDGAR",
+   "published": "2004-05-18",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075247/000104476404000089/f8kvectordealv7final.htm",
+   "locator": "пункт 2 и список приложений: продавцы, договор уступки долга, оценка лицензий; через WebFetch, выдержки",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_BEKEM04",
+   "title": "Bekem Metals, форма 10-KSB за 2004 год",
+   "publisher": "SEC EDGAR",
+   "published": "2005-04-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1223550/0001038838-05-000440.txt",
+   "locator": "описание бизнеса, раздел 11, примечание 9; через WebFetch",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_PAN05_07",
+   "title": "MOL увеличила до 27,5% долю в проекте Фёдоровского блока",
+   "publisher": "«Панорама»",
+   "published": "2005-02-25",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2005/07.htm",
+   "locator": "№ 7",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_PAN05_42",
+   "title": "Госпакет «Казцинка» и его покупатель",
+   "publisher": "«Панорама»",
+   "published": "2005-11-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2005/42.htm",
+   "locator": "№ 42",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_PAN02_44",
+   "title": "Российские компании хотят купить у «КазМунайГаза» акции Херсонского НПК",
+   "publisher": "«Панорама»",
+   "published": "2002-11-15",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2002/44.htm",
+   "locator": "№ 44",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_KASE98581",
+   "title": "Справка KASE: ОАО «Жылуэнергия», капитал и акционеры",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-11-09",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/98581/",
+   "locator": "сохранённая лента KASE; страница сайта не перечитывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S117W_KASE189986",
+   "title": "Выписка из реестра акционеров Усть-Каменогорского арматурного завода",
+   "publisher": "KASE / ИРБИС",
+   "published": "2006-03-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/189986/",
+   "locator": "сохранённая лента KASE; страница сайта не перечитывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S117GW_KASE112336",
+   "title": "Корпорация «Ордабасы» докупила 25% Усть-Каменогорского арматурного завода",
+   "publisher": "KASE, пресс-релиз покупателя",
+   "published": "2003-09-15",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/112336/",
+   "locator": "сохранённая лента KASE; страница сайта не перечитывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S117GW_KASE184596",
+   "title": "Усть-Каменогорский арматурный завод: собрание акционеров о сделке с Казкоммерцбанком",
+   "publisher": "KASE",
+   "published": "2005-12-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/184596/",
+   "locator": "сохранённая лента KASE; страница сайта не перечитывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S117GW_PAN02_13",
+   "title": "«Казатомпром»: кредитные линии и вексельная программа (описание для биржи)",
+   "publisher": "«Панорама»",
+   "published": "2002-04-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2002/13.htm",
+   "locator": "№ 13; местная копия",
+   "depends_on": []
+  },
+  {
+   "id": "S117GW_PAN05_05",
+   "title": "История Актауского завода пластмасс и его покупателей [описание статьи]",
+   "publisher": "«Панорама»",
+   "published": "2005-02-11",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2005/05.htm",
+   "locator": "№ 5; местная копия",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_NELSON00",
+   "title": "Пресс-релиз Nelson Gold Corporation Limited от 13 марта 2000 года о предполагаемом союзе с Central Asian Industrial Investments N.V. (копия на форуме)",
+   "publisher": "Silicon Investor, сообщение 13209231",
+   "published": "2000-03-13",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=13209231",
+   "locator": "копия на форуме от 15 марта 2000 года; подлинник релиза не найден",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC2521",
+   "title": "Решение Высокого суда Англии [2016] EWHC 2521 (Ch)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2016-10-14",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2016/2521",
+   "locator": "пп. 22, 88; решение по жалобе на отклонение исков, предварительная оценка документов",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC1201",
+   "title": "Решение Высокого суда Англии [2014] EWHC 1201 (Comm)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2014-04-16",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2014/1201",
+   "locator": "пп. 1, 2, 10, 12, 55, 88",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC2553",
+   "title": "Решение Высокого суда Англии [2006] EWHC 2553 (Comm)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2006-09-11",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2006/2553",
+   "locator": "пп. 2, 13–18",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC3374",
+   "title": "Решение Высокого суда Англии [2017] EWHC 3374 (Comm)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2017-12-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2017/3374",
+   "locator": "пп. 6–9, 564",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC448",
+   "title": "Решение Высокого суда Англии [2006] EWHC 448 (Comm)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2006-04-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2006/448",
+   "locator": "пп. 13–21, 73, 84; перевод постановления в п. 73 расходится с подлинником",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_SCC122",
+   "title": "Решения по делу Арбитражного института Торговой палаты Стокгольма № 122/2001 (выдержки, стороны обезличены)",
+   "publisher": "Stockholm International Arbitration Review 2005:1; копия arbitration.org",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://arbitration.org/sites/default/files/awards/arb1308.pdf",
+   "locator": "с. 123–178",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_KURSATF20",
+   "title": "Чем запомнился АТФ",
+   "publisher": "Курсив",
+   "published": "2020-11-11",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kz.kursiv.media/2020-11-11/chem-zapomnilsya-atf/",
+   "locator": "разделы о покупках банков и о продаже 2013 года",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_LESPR24",
+   "title": "L’oligarca con un tesoro da 10 miliardi",
+   "publisher": "L’Espresso, часть расследования ICIJ Caspian Cabals",
+   "published": "2024-12-10",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://lespresso.it/c/archivio/2024/12/10/loligarca-con-un-tesoro-da-10-miliardi/52406",
+   "locator": "абзацы о KazStroyService",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_SPOK95",
+   "title": "Pegasus Restructures Goldbelt Agreement",
+   "publisher": "The Spokesman-Review",
+   "published": "1995-03-11",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://spokesman.com/stories/1995/mar/11/pegasus-restructures-goldbelt-agreement",
+   "locator": "вся заметка",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_MUKUR99",
+   "title": "The Central Mukur Gold Project (аннотация доклада)",
+   "publisher": "OneTunnel",
+   "published": "1999",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.onetunnel.org/documents/the-central-mukur-gold-project",
+   "locator": "аннотация",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_EWHC821",
+   "title": "Решение Высокого суда Англии [2014] EWHC 821 (QB)",
+   "publisher": "The National Archives, Find Case Law",
+   "published": "2014-03-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2014/821",
+   "locator": "пп. 58, 67",
+   "depends_on": []
+  },
+  {
+   "id": "S118Y_FTMVITOL",
+   "title": "Vitol en Kazachstaanse corruptie",
+   "publisher": "Follow the Money",
+   "published": "2024-08-22",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.ftm.nl/artikelen/vitol-en-kazachstaanse-corruptie",
+   "locator": "раздел о совместном предприятии",
+   "depends_on": []
+  },
+  {
+   "id": "S118GY_K1013856",
+   "title": "ENRC подписала соглашение о синдицированном предэкспортном кредите на 1,0 млрд долларов на пять лет",
+   "publisher": "KASE, пересказ пресс-релиза ENRC",
+   "published": "2006-12-20",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/1013856/",
+   "locator": "текст сообщения",
+   "depends_on": []
+  },
+  {
+   "id": "S118GY_K1018906",
+   "title": "ENRC может увеличить кредит в полтора раза, до 1,5 млрд долларов, ставка LIBOR+1,5%",
+   "publisher": "KASE / Интерфакс-АФИ",
+   "published": "2007-03-11",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/1018906/",
+   "locator": "текст сообщения",
+   "depends_on": []
+  },
+  {
+   "id": "S118X_KASE185126",
+   "title": "Швейцарская Glencore увеличила долю в «Казцинке» до 99%",
+   "publisher": "KASE / Интерфакс",
+   "published": "2005-12-20",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/185126/",
+   "locator": "сохранённая лента KASE; страница сайта не открывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S118X_PAN98_29",
+   "title": "«Алюминий Казахстана» за долги обещает оставить Павлодар без горячей воды и тепла",
+   "publisher": "«Панорама»",
+   "published": "1998-07-31",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/1998/29.htm",
+   "locator": "№ 29; местная копия, страница сайта не открывалась",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_MET01",
+   "title": "Письмо министра экономики и торговли Казахстана министру торговли США с дополнительными сведениями к ходатайству о рыночном статусе",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107064413mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/met-gok-nme-cmts.pdf",
+   "locator": "приложение без подписи, пункты 4 и 5; подписано только сопроводительное письмо; прочитан английский перевод",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_GOK01",
+   "title": "Ходатайство Правительства Республики Казахстан о признании рыночной экономики",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-07-09",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107065216mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/gok-kaz-nme-cmts.pdf",
+   "locator": "разделы 4 и 5, с. 7–9; текст составлен до 26 июня 2001 года, подан 9 июля",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_FR0128226",
+   "title": "Предварительное решение по силикомарганцу из Казахстана, 66 FR 56639",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-11-09",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107153828mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/01-28226.txt",
+   "locator": "разделы Kazakhstan-Wide Rate и Constructed Export Price; решение предварительное",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_FR027954",
+   "title": "Окончательное решение по силикомарганцу из Казахстана, 67 FR 15535",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2002-04-02",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081105223848mp_/http://ia.ita.doc.gov/frn/summary/kazakhstan/02-7954.txt",
+   "locator": "разделы о рыночном статусе и таблица пошлин",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_VERN0730",
+   "title": "Письмо юристов американских заявителей против рыночного статуса Казахстана",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-07-30",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107153833mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/verner/verner-7-30-kaz-nme-ltr.pdf",
+   "locator": "с. 19, примечания 77–79; доводы противной стороны, справочник Roskill пересказан",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_VERN0829",
+   "title": "Второе письмо юристов американских заявителей, ответ «Казхрому»",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-08-29",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107153856mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/verner/verner-8-29-kaz-nme-ltr.pdf",
+   "locator": "с. 18–19; доводы противной стороны, доклад Freedom House только в выдержках",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_MEMO0124750",
+   "title": "Записка с обоснованием окончательного решения по горячекатаному прокату из Казахстана (дело A-834-806)",
+   "publisher": "Министерство торговли США; копия в архиве Университета Северного Техаса",
+   "published": "2001-10-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081105223842mp_/http://ia.ita.doc.gov/frn/summary/kazakhstan/01-24750-1.txt",
+   "locator": "замечание 6 и раздел о нераскрытых связанных лицах",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_UKTMP01",
+   "title": "Письмо Усть-Каменогорского титано-магниевого комбината через фирму Squire, Sanders & Dempsey",
+   "publisher": "Министерство торговли США, дело A-834-807; копия в архиве Университета Северного Техаса",
+   "published": "2001-12-10",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081107065123mp_/http://ia.ita.doc.gov/download/kazakhstan-nme-status/uktmp-kaz-nme-cmts.pdf",
+   "locator": "с. 2; скан, текст распознан программой",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_FIN03",
+   "title": "Kazakhstan: обзор источников финансирования, январь 2003 года",
+   "publisher": "BISNIS, Министерство торговли США; копия в архиве Университета Северного Техаса",
+   "published": "2003-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081011101927mp_/http://bisnis.doc.gov/bisnis/fq2003/Kazakhstan/Kazakhstan.htm",
+   "locator": "разделы о фондах, лизинге, IFC, ЕБРР и TDA; пересказ сведений самих организаций, та же часть повторена в обзоре 2004 года",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_EXIM03",
+   "title": "EX-IM BANK SUPPORTS RAILWAY MODERNIZATION IN KAZAKHSTAN",
+   "publisher": "Экспортно-импортный банк США; копия в архиве Университета Северного Техаса",
+   "published": "2003-12-19",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2012/20121017140259mp_/http://www.exim.gov/newsandevents/releases/2006andprior/2003/ex-im-bank-supports-railway-modernization-in-kazakhstan.cfm",
+   "locator": "весь релиз",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_EXIM04",
+   "title": "EX-IM BANK BACKS GE SALE OF 200 LOCOMOTIVE KITS TO KAZAKHSTAN",
+   "publisher": "Экспортно-импортный банк США; копия в архиве Университета Северного Техаса",
+   "published": "2004-10-07",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2012/20121017133032mp_/http://www.exim.gov/newsandevents/releases/2006andprior/2004/ex-im-bank-backs-ge-sale-of-200-locomotive-kits-to-kazakhstan.cfm",
+   "locator": "весь релиз",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_EXIM05",
+   "title": "Ex-Im Bank $48 Million Guarantee Supports U.S. Exports to Build State-Of-The-Art Telecom Network in Kazakhstan",
+   "publisher": "Экспортно-импортный банк США; копия в архиве Университета Северного Техаса",
+   "published": "2005-05-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2012/20121017103745mp_/http://www.exim.gov/newsandevents/releases/2006andprior/2005/ex-im-bank-48-million-guarantee-supports-u-s-exports-to-build-state-of-the-art-telecom-network-in-kazakhstan.cfm",
+   "locator": "весь релиз",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_EXIM06",
+   "title": "Ex-Im Bank-backed $20 Million Sale of Diebold ATMs to Kazakhstan supports U.S Jobs, Kazakhstan's Banking Infrastructure",
+   "publisher": "Экспортно-импортный банк США; копия в архиве Университета Северного Техаса",
+   "published": "2006-10-10",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2012/20121017104959mp_/http://www.exim.gov/newsandevents/releases/2006andprior/2006/ex-im-bank-backed-20-million-sale-of-diebold-atms-to-kazakhstan-supports-u-s-jobs-kazakhstans-banking-infrastructure.cfm",
+   "locator": "весь релиз",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_OPIC08",
+   "title": "Bank Halyk: сводка проекта",
+   "publisher": "OPIC, американское агентство страхования зарубежных инвестиций; копия в архиве Университета Северного Техаса",
+   "published": "2008",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090507205107mp_/http://www.opic.gov/news/project_profiles/documents/bank_halyk_kazakhstan_sf.pdf",
+   "locator": "вся сводка; заём предлагаемый, а не выданный",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_COMM0110",
+   "title": "Коммерческие новости Казахстана, октябрь 2001 года",
+   "publisher": "BISNIS, Министерство торговли США; копия в архиве Университета Северного Техаса",
+   "published": "2001-10",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081012231238mp_/http://bisnis.doc.gov/bisnis/isa/011001KazComm.htm",
+   "locator": "заметка о «Казахмысе»; пересказ Reuters, само сообщение не прочитано",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_KASE97337",
+   "title": "\"Казахтелеком\" и Siemens договорились о строительстве восточной волоконно-оптической линии связи",
+   "publisher": "KASE / GSRW",
+   "published": "2001-09-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/api/news/97337?language=ru",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_ECON0109",
+   "title": "Экономические и энергетические новости Казахстана за 3–14 сентября 2001 года: обзор местной прессы",
+   "publisher": "BISNIS, Министерство торговли США; копия в архиве Университета Северного Техаса",
+   "published": "2001-09-25",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081012223129mp_/http://bisnis.doc.gov/bisnis/isa/010925kazenergy9314.htm",
+   "locator": "пункты 5, 6–8 и 9; обзор местной прессы, заметка о «Казахтелекоме» неточна",
+   "depends_on": []
+  },
+  {
+   "id": "S118Z_TEL07",
+   "title": "Обзор рынка информационных технологий и связи Казахстана, 2007 год",
+   "publisher": "BISNIS, Министерство торговли США; копия в архиве Университета Северного Техаса",
+   "published": "2007",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://webarchive.library.unt.edu/eot2008/20081009185313mp_/http://www.bisnis.doc.gov/bisnis/bisdoc/0707ITTelecomKZ.htm",
+   "locator": "раздел о мобильной связи",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_KASE165313",
+   "title": "ОАО \"УСТЬ-КАМЕНОГОРСКАЯ ПТИЦЕФАБРИКА\" (Казахстан) сообщило о смене акционеров",
+   "publisher": "KASE, изложение письма компании",
+   "published": "2004-12-01",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/api/news/165313?language=ru",
+   "locator": "исправленное сообщение, весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_KASE107346",
+   "title": "ОАО \"АРНА\" (Казахстан) предоставило на KASE выписку из реестра акционеров по состоянию на 10 февраля 2003 года",
+   "publisher": "KASE",
+   "published": "2003-02-12",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/api/news/107346?language=ru",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_KASE81707",
+   "title": "Казахстан начал строительство линии связи стоимостью DM58 млн",
+   "publisher": "KASE / Reuters",
+   "published": "1999-03-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/api/news/81707?language=ru",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_KASE154196",
+   "title": "Сделка АО \"НК \"КТЖ\" (Казахстан) с ABN AMRO BANK N.V. признана журналом Trade Finance Magazine \"Сделкой 2003 года\"",
+   "publisher": "KASE / ИРБИС, пересказ релиза компании",
+   "published": "2004-05-04",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/api/news/154196?language=ru",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_PAN0144",
+   "title": "ЕБРР предоставляет заем лизинговой компании — «Панорама» № 44 за 2001 год",
+   "publisher": "«Панорама» (Алматы)",
+   "published": "2001-11-16",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2001/44.htm",
+   "locator": "рубрика «Банки»",
+   "depends_on": []
+  },
+  {
+   "id": "S118GZ_PAN0801",
+   "title": "«Банк ЦентрКредит привлек два займа на сумму $70 млн под гарантии государственных институтов развития США и Германии» — «Панорама» № 1 за 2008 год",
+   "publisher": "«Панорама» (Алматы), пересказ пресс-службы банка",
+   "published": "2008-01-18",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2008/01.htm",
+   "locator": "заметка о ЦентрКредите",
+   "depends_on": []
+  },
+  {
+   "id": "S117V_OC_MER",
+   "title": "Kazakhstan's Secret Billionaires",
+   "publisher": "OCCRP",
+   "published": "2017-11-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.occrp.org/en/project/paradise-papers/kazakhstans-secret-billionaires",
+   "locator": "раздел о владельцах 2006 года",
    "depends_on": []
   }
  ],
@@ -33233,6 +34272,21 @@
    "source": "TEB02GDR",
    "depends_on": "TEB02L",
    "basis": "события смены контроля по сообщениям эмитента; Reuters отдельно передаёт пресс-конференцию"
+  },
+  {
+   "source": "GW14",
+   "depends_on": "GW10",
+   "basis": "Один источник с GW10; старый адрес отвечает 404."
+  },
+  {
+   "source": "WBSAL95",
+   "depends_on": "P6554",
+   "basis": "Один документ P-6554-KZ, один адрес. Поля записи H492 не меняются."
+  },
+  {
+   "source": "WB98",
+   "depends_on": "WB18013T",
+   "basis": "Один отчёт № 18013. Записи H095, H348 и H3352 не подтверждают друг друга."
   }
  ]
 }

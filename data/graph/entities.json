@@ -364,7 +364,7 @@
     "А. Тику"
    ],
    "label": "А. Тику",
-   "records": 35
+   "records": 36
   },
   {
    "id": "a_tungushbaev",
@@ -606,7 +606,7 @@
     "ABN AMRO"
    ],
    "label": "ABN AMRO",
-   "records": 19
+   "records": 23
   },
   {
    "id": "abn_kz",
@@ -1253,6 +1253,18 @@
    "records": 1
   },
   {
+   "id": "aitas_sauda",
+   "name": "Айтас-Сауда",
+   "type": "company",
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "ТОО из Усть-Каменогорска, покупатель птицефабрики 24 ноября 2004 года.",
+   "original_names": [],
+   "label": "Айтас-Сауда",
+   "records": 1
+  },
+  {
    "id": "ak_lada",
    "name": "Ак-Лада",
    "type": "company",
@@ -1280,7 +1292,7 @@
     "Ак-нар"
    ],
    "label": "Ак-нар",
-   "records": 2
+   "records": 3
   },
   {
    "id": "ak_nar_brewery",
@@ -1292,7 +1304,7 @@
    "basis": "в прочитанных статьях о торгах 2001 года отрасль участника не названа",
    "original_names": [],
    "label": "Ак-Нар",
-   "records": 1
+   "records": 2
   },
   {
    "id": "ak_zhol",
@@ -1368,7 +1380,7 @@
     "Акцепт"
    ],
    "label": "Акцепт",
-   "records": 38
+   "records": 40
   },
   {
    "id": "akenteva",
@@ -1719,6 +1731,18 @@
    "records": 16
   },
   {
+   "id": "alautransgaz",
+   "name": "Алаутрансгаз",
+   "type": "company",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "OCCRP: региональная транспортная монополия с бывшим государственным имуществом",
+   "original_names": [],
+   "label": "Алаутрансгаз",
+   "records": 3
+  },
+  {
    "id": "alel_agro",
    "name": "Алель Агро",
    "type": "company",
@@ -1925,7 +1949,7 @@
     "Альянс Банк, прежде Иртышбизнесбанк"
    ],
    "label": "Альянс Банк, прежде Иртышбизнесбанк",
-   "records": 31
+   "records": 32
   },
   {
    "id": "alliance_consortium",
@@ -1947,6 +1971,18 @@
    ],
    "label": "консорциум казахстанских компаний",
    "records": 2
+  },
+  {
+   "id": "alloy_2000",
+   "name": "Alloy 2000 S.A.",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Страна в открытом тексте не названа.",
+   "original_names": [],
+   "label": "Alloy 2000 S.A.",
+   "records": 1
   },
   {
    "id": "allur",
@@ -2290,7 +2326,7 @@
     "ТОО Фирма Алмэкс"
    ],
    "label": "Алмэкс",
-   "records": 497
+   "records": 498
   },
   {
    "id": "almex_asset_management",
@@ -2620,7 +2656,7 @@
     "АК Алтыналмас"
    ],
    "label": "АК «Алтыналмас»",
-   "records": 22
+   "records": 24
   },
   {
    "id": "altynalmas_gold_ltd",
@@ -2650,7 +2686,7 @@
     "ТОО Алтыналмас"
    ],
    "label": "ТОО Алтыналмас",
-   "records": 19
+   "records": 21
   },
   {
    "id": "altynex",
@@ -2681,7 +2717,7 @@
     "Алюминий Казахстана"
    ],
    "label": "Алюминий Казахстана",
-   "records": 12
+   "records": 15
   },
   {
    "id": "alvz",
@@ -2919,6 +2955,18 @@
    "records": 3
   },
   {
+   "id": "andas_altyn",
+   "name": "Андас-Алтын",
+   "type": "company",
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "аннотация 1999 года",
+   "original_names": [],
+   "label": "Андас-Алтын",
+   "records": 1
+  },
+  {
    "id": "anglo_dutch",
    "name": "Anglo-Dutch",
    "type": "foreign_company",
@@ -3007,7 +3055,7 @@
     "АО Алма"
    ],
    "label": "АО Алма",
-   "records": 323
+   "records": 326
   },
   {
    "id": "ao_family_trust",
@@ -3135,7 +3183,7 @@
     "банк Апогей"
    ],
    "label": "Банк «Апогей»",
-   "records": 5
+   "records": 6
   },
   {
    "id": "aquila",
@@ -3211,6 +3259,18 @@
    "records": 1
   },
   {
+   "id": "arduina",
+   "name": "Arduina Holding B.V.",
+   "type": "foreign_company",
+   "country": "NL",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "решение 2006 года",
+   "original_names": [],
+   "label": "Arduina Holding B.V.",
+   "records": 1
+  },
+  {
    "id": "ark_petroleum",
    "name": "ARK Petroleum",
    "type": "company",
@@ -3283,7 +3343,7 @@
     "Арман"
    ],
    "label": "Арман",
-   "records": 13
+   "records": 14
   },
   {
    "id": "arna",
@@ -3298,7 +3358,7 @@
     "Арна"
    ],
    "label": "ЗАО «Арна»",
-   "records": 7
+   "records": 9
   },
   {
    "id": "arna_sprint",
@@ -3590,7 +3650,7 @@
     "«Астана»"
    ],
    "label": "ИПФ «Астана»",
-   "records": 83
+   "records": 85
   },
   {
    "id": "astana_lrt",
@@ -3617,7 +3677,7 @@
    "basis": "в H2812 подписана отдельно от «Астана-Холдинга»; не сливать",
    "original_names": [],
    "label": "Астана Моторс",
-   "records": 4
+   "records": 6
   },
   {
    "id": "astana_tv",
@@ -3765,7 +3825,7 @@
     "Алматинский торгово-финансовый банк"
    ],
    "label": "АТФБанк",
-   "records": 243
+   "records": 248
   },
   {
    "id": "atf_two_persons",
@@ -4120,7 +4180,7 @@
    "basis": "Борис Чердабаев. Тождество вице-президента «Казахойла» 1999 года и председателя BMB Munai вероятно по полному имени и отрасли, но биография в этой проверке не прочитана.",
    "original_names": [],
    "label": "Б. Чердабаев",
-   "records": 4
+   "records": 5
   },
   {
    "id": "b_dzholaman",
@@ -4207,7 +4267,7 @@
    "basis": "Б. М. Шаяхметов, президент комбината, назван в протоколах 1998 и 2007 годов и в выписках 2008 и 2012 годов",
    "original_names": [],
    "label": "Б. Шаяхметов",
-   "records": 2
+   "records": 3
   },
   {
    "id": "b_utemuratov",
@@ -4223,7 +4283,19 @@
     "Утемуратов Б.Ж."
    ],
    "label": "Б. Утемуратов",
-   "records": 41
+   "records": 42
+  },
+  {
+   "id": "b_zhunus",
+   "name": "Б. Жунус",
+   "type": "person",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "не объединять с узлом «Жунусов»: второго признака нет",
+   "original_names": [],
+   "label": "Б. Жунус",
+   "records": 3
   },
   {
    "id": "baden_w_rttembergische_bank",
@@ -4327,7 +4399,7 @@
     "Б. Байсеитов"
    ],
    "label": "Байсеитов",
-   "records": 8
+   "records": 9
   },
   {
    "id": "baiterek",
@@ -4437,7 +4509,7 @@
     "Балхашский медный комбинат"
    ],
    "label": "Балхашский медный комбинат",
-   "records": 3
+   "records": 4
   },
   {
    "id": "balkhashmed",
@@ -4526,7 +4598,7 @@
     "Bank Austria"
    ],
    "label": "Bank Austria Creditanstalt",
-   "records": 11
+   "records": 13
   },
   {
    "id": "bank_kitaya",
@@ -4541,7 +4613,7 @@
     "Банк Китая"
    ],
    "label": "Банк Китая",
-   "records": 5
+   "records": 6
   },
   {
    "id": "bank_rbk",
@@ -4572,6 +4644,18 @@
     "Российский кредит"
    ],
    "label": "Банк «Российский кредит»",
+   "records": 1
+  },
+  {
+   "id": "bank_sibir_omsk",
+   "name": "Омский банк «Сибирь»",
+   "type": "bank",
+   "country": "RU",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "не связан с одноимённой финансовой группой",
+   "original_names": [],
+   "label": "Омский банк «Сибирь»",
    "records": 1
   },
   {
@@ -4687,6 +4771,18 @@
    "records": 1
   },
   {
+   "id": "bauta",
+   "name": "Баута",
+   "type": "company",
+   "country": "KZ",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "Завод питьевой воды в Баутино.",
+   "original_names": [],
+   "label": "Баута",
+   "records": 1
+  },
+  {
    "id": "baverstock",
    "name": "Baverstock",
    "type": "foreign_company",
@@ -4755,7 +4851,7 @@
     "41,38% Банка ЦентрКредит"
    ],
    "label": "Банк ЦентрКредит",
-   "records": 49
+   "records": 55
   },
   {
    "id": "beatrice_alliance",
@@ -4782,7 +4878,7 @@
     "Bekem Metals"
    ],
    "label": "Bekem Metals",
-   "records": 5
+   "records": 7
   },
   {
    "id": "bekshenov",
@@ -4909,9 +5005,23 @@
    "sector": "нефть и газ",
    "confidence": "established",
    "basis": "Компания из Невады.",
-   "original_names": [],
+   "original_names": [
+    "China Energy Ventures"
+   ],
    "label": "Big Sky Energy",
-   "records": 2
+   "records": 4
+  },
+  {
+   "id": "big_sky_energy_atyrau",
+   "name": "Big Sky Energy Atyrau Ltd",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "75% у China Energy Ventures; страна не показана.",
+   "original_names": [],
+   "label": "Big Sky Energy Atyrau Ltd",
+   "records": 1
   },
   {
    "id": "big_sky_energy_kazakhstan",
@@ -4923,7 +5033,7 @@
    "basis": "Канадская дочерняя фирма, покупатель КоЖаН.",
    "original_names": [],
    "label": "Big Sky Energy Kazakhstan Ltd",
-   "records": 1
+   "records": 2
   },
   {
    "id": "bilim",
@@ -5052,7 +5162,7 @@
     "BMB Munai"
    ],
    "label": "BMB Munai",
-   "records": 6
+   "records": 9
   },
   {
    "id": "bna_development",
@@ -5244,6 +5354,18 @@
    "records": 1
   },
   {
+   "id": "bp",
+   "name": "BP",
+   "type": "foreign_company",
+   "country": "GB",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Участник проекта до 2001 года.",
+   "original_names": [],
+   "label": "BP",
+   "records": 1
+  },
+  {
    "id": "bramex_management",
    "name": "Bramex Management",
    "type": "foreign_company",
@@ -5254,6 +5376,18 @@
    "original_names": [],
    "label": "Bramex Management",
    "records": 2
+  },
+  {
+   "id": "brisa_equities",
+   "name": "Brisa Equities Corporation",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Держатель 54,8% Bekem; страна не показана.",
+   "original_names": [],
+   "label": "Brisa Equities Corporation",
+   "records": 1
   },
   {
    "id": "brk",
@@ -5268,7 +5402,7 @@
     "Банк развития Казахстана"
    ],
    "label": "Банк развития Казахстана",
-   "records": 18
+   "records": 23
   },
   {
    "id": "bsb",
@@ -5295,6 +5429,18 @@
    "basis": "закрыт в сентябре 1997 года; связь с иностранной фирмой BSB не показана",
    "original_names": [],
    "label": "BSB банк",
+   "records": 2
+  },
+  {
+   "id": "bta_leasing",
+   "name": "БТА Лизинг",
+   "type": "company",
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Дочерняя фирма ТуранАлема; отрасль как у узла «Халык Лизинг».",
+   "original_names": [],
+   "label": "БТА Лизинг",
    "records": 2
   },
   {
@@ -5570,7 +5716,7 @@
     "ЦАИК"
    ],
    "label": "Central Asian Investment Company",
-   "records": 20
+   "records": 21
   },
   {
    "id": "caih",
@@ -5587,7 +5733,7 @@
     "Central Asian Industrial Investments N.V., связанная с Казкоммерцбанком"
    ],
    "label": "Central Asian Industrial Holdings",
-   "records": 45
+   "records": 47
   },
   {
    "id": "cam_finance_sa",
@@ -5632,7 +5778,7 @@
     "cap"
    ],
    "label": "Central Asia Petroleum Ltd.",
-   "records": 106
+   "records": 107
   },
   {
    "id": "cap_chair",
@@ -5979,7 +6125,7 @@
    "basis": "в H078 — CCL Oil, США, Павлодарский нефтезавод; газета называет её то американской, то российско-швейцарской. CCL Oil и CCL Oil Refinery — вероятно, одна группа: в № 1 за 1998 год владелец тех же станций назван CCL Oil",
    "original_names": [],
    "label": "CCL Oil Refinery",
-   "records": 2
+   "records": 3
   },
   {
    "id": "celltrion_pharm",
@@ -6149,7 +6295,7 @@
     "Ю. К. Ча"
    ],
    "label": "Ю. К. Ча",
-   "records": 5
+   "records": 6
   },
   {
    "id": "chaparral",
@@ -6467,6 +6613,30 @@
    ],
    "label": "Compass Global Investments",
    "records": 4
+  },
+  {
+   "id": "condesa_pacific",
+   "name": "Condesa Pacific",
+   "type": "foreign_company",
+   "country": "VG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Condesa Pacific S.A.; страну сборщик взял из того же отчёта.",
+   "original_names": [],
+   "label": "Condesa Pacific",
+   "records": 1
+  },
+  {
+   "id": "considar",
+   "name": "Considar Inc.",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Агент в Северной Америке.",
+   "original_names": [],
+   "label": "Considar Inc.",
+   "records": 1
   },
   {
    "id": "consolidated_mines_kazakhstan",
@@ -6806,6 +6976,18 @@
    "records": 1
   },
   {
+   "id": "d_suleimenov",
+   "name": "Д. Сулейменов",
+   "type": "person",
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "руководил «КазМунайГазом» в 2004–2006 годах; не Т. Сулейменов",
+   "original_names": [],
+   "label": "Д. Сулейменов",
+   "records": 1
+  },
+  {
    "id": "d_yurchenko",
    "name": "Д. Юрченко",
    "type": "person",
@@ -6834,7 +7016,7 @@
     "Daewoo, Корея"
    ],
    "label": "Daewoo",
-   "records": 9
+   "records": 10
   },
   {
    "id": "dakot",
@@ -7792,6 +7974,18 @@
    "records": 1
   },
   {
+   "id": "eagle_kazakhstan_fund",
+   "name": "Eagle Kazakhstan Fund",
+   "type": "fund",
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Прежнее имя GIMV Kazakhstan Post-Privatization Fund внести как другое написание. С Golden Eagle Partners не связан.",
+   "original_names": [],
+   "label": "Eagle Kazakhstan Fund",
+   "records": 4
+  },
+  {
    "id": "east_hides_group",
    "name": "East Hides Group",
    "type": "foreign_company",
@@ -7861,7 +8055,7 @@
     "ЕБРР"
    ],
    "label": "ЕБРР",
-   "records": 61
+   "records": 69
   },
   {
    "id": "ecolo_investments",
@@ -8104,7 +8298,7 @@
    "basis": "Продавец части 12%; не путать с «Атыраумунайонимдери»",
    "original_names": [],
    "label": "Эмбамунайгаз",
-   "records": 2
+   "records": 3
   },
   {
    "id": "embaneft",
@@ -8134,6 +8328,18 @@
    "records": 5
   },
   {
+   "id": "emps_corp",
+   "name": "EMPS Corporation",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Американская компания, позднее Caspian Services Inc. (тот же регистрант). Не то же, что её дочерняя caspian_services_group и что EMPS Research (Bekem Metals).",
+   "original_names": [],
+   "label": "EMPS Corporation",
+   "records": 3
+  },
+  {
    "id": "encore_international",
    "name": "Encore International",
    "type": "foreign_company",
@@ -8161,6 +8367,18 @@
     "Энергоинститут"
    ],
    "label": "Энергоинститут",
+   "records": 1
+  },
+  {
+   "id": "energobank_kg",
+   "name": "Энергобанк (Киргизия)",
+   "type": "bank",
+   "country": "KG",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "не «Казкоммерц-Энергобанк»",
+   "original_names": [],
+   "label": "Энергобанк (Киргизия)",
    "records": 1
   },
   {
@@ -8283,7 +8501,7 @@
     "группа ENRC"
    ],
    "label": "ENRC",
-   "records": 39
+   "records": 45
   },
   {
    "id": "enrc_founders",
@@ -8305,7 +8523,19 @@
     "будущая группа ENRC, основатели"
    ],
    "label": "Основатели ENRC (группа Шодиева)",
-   "records": 11
+   "records": 16
+  },
+  {
+   "id": "enrc_ipo_investors",
+   "name": "Инвесторы размещения ENRC 2007 года",
+   "type": "unknown_party",
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "покупатели на размещении не названы",
+   "original_names": [],
+   "label": "Инвесторы размещения ENRC 2007 года",
+   "records": 1
   },
   {
    "id": "enrc_kz_holding",
@@ -8323,6 +8553,18 @@
    "records": 4
   },
   {
+   "id": "enrc_loan_syndicate_2007",
+   "name": "Синдикат банков, заём ENRC 2007 года",
+   "type": "unknown_party",
+   "country": null,
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "полный состав банков не назван; организаторы — ABN AMRO, Barclays Capital, Deutsche Bank",
+   "original_names": [],
+   "label": "Синдикат банков, заём ENRC 2007 года",
+   "records": 1
+  },
+  {
    "id": "enrc_nv",
    "name": "ENRC N.V.",
    "type": "foreign_company",
@@ -8333,6 +8575,18 @@
    "original_names": [],
    "label": "ENRC N.V.",
    "records": 6
+  },
+  {
+   "id": "enrc_prior_shareholders",
+   "name": "Прежние акционеры ENRC (не названы)",
+   "type": "unknown_party",
+   "country": null,
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "заменяет основателей как продавца в факте 6",
+   "original_names": [],
+   "label": "Прежние акционеры ENRC (не названы)",
+   "records": 1
   },
   {
    "id": "equity_trust_curacao_n_v",
@@ -8508,7 +8762,7 @@
     "Eurasia Gold"
    ],
    "label": "Eurasia Gold",
-   "records": 5
+   "records": 6
   },
   {
    "id": "eurasia_ins",
@@ -8712,7 +8966,7 @@
     "Эксимбанк Казахстана"
    ],
    "label": "Эксимбанк Казахстан",
-   "records": 29
+   "records": 35
   },
   {
    "id": "eximbank_us",
@@ -8727,7 +8981,31 @@
     "Эксимбанк США"
    ],
    "label": "Эксимбанк США",
-   "records": 3
+   "records": 7
+  },
+  {
+   "id": "exploration_venture",
+   "name": "Exploration Venture Limited",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "В одной заметке Ventures; один участник по доле и проекту.",
+   "original_names": [],
+   "label": "Exploration Venture Limited",
+   "records": 1
+  },
+  {
+   "id": "extraplast_td",
+   "name": "Торговый дом «Экстрапласт»",
+   "type": "foreign_company",
+   "country": "RU",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Российское ООО, прежний владелец завода.",
+   "original_names": [],
+   "label": "Торговый дом «Экстрапласт»",
+   "records": 1
   },
   {
    "id": "exxon",
@@ -8825,10 +9103,11 @@
    "active_to": null,
    "original_names": [
     "Фельд",
-    "Е. Фельд"
+    "Е. Фельд",
+    "Фельд Е. Д., член комиссии (1997)"
    ],
    "label": "Фельд",
-   "records": 3
+   "records": 5
   },
   {
    "id": "ferrokhrom",
@@ -8916,6 +9195,30 @@
    ],
    "label": "Финтрейд",
    "records": 16
+  },
+  {
+   "id": "fintur",
+   "name": "Fintur",
+   "type": "foreign_company",
+   "country": "NL",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Нидерландская фирма, связанная с Turkcell.",
+   "original_names": [],
+   "label": "Fintur",
+   "records": 1
+  },
+  {
+   "id": "first_international_oil",
+   "name": "First International Oil Corporation",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Участник с 22,5%.",
+   "original_names": [],
+   "label": "First International Oil Corporation",
+   "records": 1
   },
   {
    "id": "five_nominee_cos",
@@ -9177,7 +9480,7 @@
     "Фонд приватизации"
    ],
    "label": "Фонд приватизации",
-   "records": 131
+   "records": 137
   },
   {
    "id": "fond_tahnoon_al_nahyan",
@@ -9205,6 +9508,18 @@
    ],
    "label": "Фондовый сервис",
    "records": 2
+  },
+  {
+   "id": "foodmaster",
+   "name": "FoodMaster",
+   "type": "company",
+   "country": "KZ",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "Алматинская компания; юридическая связь с «ФудМастер-Шымкент» не прочитана.",
+   "original_names": [],
+   "label": "FoodMaster",
+   "records": 1
   },
   {
    "id": "fortebank",
@@ -9334,7 +9649,7 @@
     "ФудМастер-Шымкент"
    ],
    "label": "ФудМастер-Шымкент",
-   "records": 1
+   "records": 2
   },
   {
    "id": "fyucher_kepital",
@@ -9595,6 +9910,18 @@
    "records": 1
   },
   {
+   "id": "gimv",
+   "name": "GIMV",
+   "type": "foreign_company",
+   "country": "BE",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Бельгийская инвестиционная фирма, акционер птицефабрики в 2004 году (KASE154741).",
+   "original_names": [],
+   "label": "GIMV",
+   "records": 3
+  },
+  {
    "id": "ginatulin",
    "name": "Гинатулин",
    "type": "person",
@@ -9656,7 +9983,7 @@
     "Комитет госимущества"
    ],
    "label": "Госкомимущество",
-   "records": 72
+   "records": 74
   },
   {
    "id": "glencore",
@@ -9671,7 +9998,7 @@
     "Glencore International AG"
    ],
    "label": "Glencore International AG",
-   "records": 18
+   "records": 20
   },
   {
    "id": "global_investment_group",
@@ -9744,6 +10071,18 @@
    "records": 1
   },
   {
+   "id": "gold_lion",
+   "name": "Gold Lion Holdings",
+   "type": "foreign_company",
+   "country": "JE",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "решение 2014 года",
+   "original_names": [],
+   "label": "Gold Lion Holdings",
+   "records": 1
+  },
+  {
    "id": "gold_pool",
    "name": "Gold Pool",
    "type": "foreign_company",
@@ -9780,6 +10119,18 @@
    "basis": "Проект Кенгир",
    "original_names": [],
    "label": "ТОО «Gold Stone»",
+   "records": 1
+  },
+  {
+   "id": "goldbelt",
+   "name": "Goldbelt Resources",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "страна в заметке не указана",
+   "original_names": [],
+   "label": "Goldbelt Resources",
    "records": 1
   },
   {
@@ -9923,6 +10274,18 @@
    "records": 1
   },
   {
+   "id": "greenoak_cy",
+   "name": "Компания группы Greenoak (Кипр)",
+   "type": "foreign_company",
+   "country": "CY",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "имя компании в связи не раскрывать, достаточно группы",
+   "original_names": [],
+   "label": "Компания группы Greenoak (Кипр)",
+   "records": 1
+  },
+  {
    "id": "gres1",
    "name": "Экибастузская ГРЭС-1",
    "type": "company",
@@ -9977,7 +10340,7 @@
     "GSM Казахстан"
    ],
    "label": "GSM Казахстан",
-   "records": 1
+   "records": 2
   },
   {
    "id": "gyural",
@@ -10063,7 +10426,7 @@
     "Новые акции банка"
    ],
    "label": "Народный банк Казахстана (Halyk)",
-   "records": 1099
+   "records": 1104
   },
   {
    "id": "halyk_buyers_2001",
@@ -10148,7 +10511,7 @@
     "Халык-Лизинг"
    ],
    "label": "Халык Лизинг",
-   "records": 8
+   "records": 9
   },
   {
    "id": "halyk_npf",
@@ -10211,7 +10574,7 @@
     "Handoxx Investments Limited"
    ],
    "label": "Фонд Handoxx",
-   "records": 11
+   "records": 12
   },
   {
    "id": "hanseo_pharm",
@@ -10576,7 +10939,7 @@
     "А. Ибрагимов"
    ],
    "label": "Ибрагимов А.",
-   "records": 9
+   "records": 10
   },
   {
    "id": "ibragimov_family",
@@ -10666,7 +11029,7 @@
     "IFC"
    ],
    "label": "IFC",
-   "records": 10
+   "records": 11
   },
   {
    "id": "igilik",
@@ -10786,6 +11149,18 @@
     "Имантау"
    ],
    "label": "Имантау",
+   "records": 1
+  },
+  {
+   "id": "imr_ag",
+   "name": "International Mineral Resources AG (Швейцария)",
+   "type": "foreign_company",
+   "country": "CH",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "не нидерландская International Mineral Resources B.V. из H318",
+   "original_names": [],
+   "label": "International Mineral Resources AG (Швейцария)",
    "records": 1
   },
   {
@@ -11005,6 +11380,18 @@
     "Интертич"
    ],
    "label": "Интертич",
+   "records": 1
+  },
+  {
+   "id": "intertrade_aktobe",
+   "name": "Интертрейд (Актобе)",
+   "type": "company",
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Брокер. С «Фест-Альпине Интертрейдинг» не связан.",
+   "original_names": [],
+   "label": "Интертрейд (Актобе)",
    "records": 1
   },
   {
@@ -11356,7 +11743,7 @@
     "Ispat"
    ],
    "label": "Ispat",
-   "records": 14
+   "records": 17
   },
   {
    "id": "ispat_karmet",
@@ -11368,10 +11755,11 @@
    "active_from": "1995-11",
    "active_to": null,
    "original_names": [
-    "Испат-Кармет"
+    "Испат-Кармет",
+    "Испат Кармет"
    ],
    "label": "Испат-Кармет",
-   "records": 14
+   "records": 19
   },
   {
    "id": "ispat_karmet_holdings",
@@ -11544,7 +11932,7 @@
     "Jasindo"
    ],
    "label": "Jasindo",
-   "records": 13
+   "records": 14
   },
   {
    "id": "jbic",
@@ -11559,6 +11947,18 @@
     "JBIC"
    ],
    "label": "JBIC",
+   "records": 1
+  },
+  {
+   "id": "jenington",
+   "name": "Jenington",
+   "type": "foreign_company",
+   "country": "VG",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "компания группы «Полюс»",
+   "original_names": [],
+   "label": "Jenington",
    "records": 1
   },
   {
@@ -12167,7 +12567,7 @@
     "Каражанбасмунай"
    ],
    "label": "Каражанбасмунай",
-   "records": 10
+   "records": 11
   },
   {
    "id": "karazhanbass_oil_company",
@@ -12244,6 +12644,18 @@
    "records": 1
   },
   {
+   "id": "karison_ag",
+   "name": "Karison AG",
+   "type": "foreign_company",
+   "country": "CH",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "По KASE — Станс, Швейцария.",
+   "original_names": [],
+   "label": "Karison AG",
+   "records": 2
+  },
+  {
    "id": "karkara",
    "name": "Каркара",
    "type": "company",
@@ -12268,10 +12680,11 @@
    "active_from": null,
    "active_to": "1995-11",
    "original_names": [
-    "Карагандинский меткомбинат"
+    "Карагандинский меткомбинат",
+    "Карметкомбинат"
    ],
    "label": "Карагандинский меткомбинат",
-   "records": 23
+   "records": 28
   },
   {
    "id": "karshakhtostroi",
@@ -12476,7 +12889,7 @@
    "basis": "государственная компания",
    "original_names": [],
    "label": "КАТЭП",
-   "records": 2
+   "records": 3
   },
   {
    "id": "katgor_ventures",
@@ -12676,7 +13089,7 @@
     "«Казахинстрах»"
    ],
    "label": "Казахинстрах",
-   "records": 67
+   "records": 68
   },
   {
    "id": "kazakhintorg",
@@ -12711,7 +13124,7 @@
     "сама компания, большая часть"
    ],
    "label": "Казахмыс",
-   "records": 120
+   "records": 122
   },
   {
    "id": "kazakhmys_ins",
@@ -12759,7 +13172,7 @@
     "Казахойл"
    ],
    "label": "ННК «Казахойл»",
-   "records": 85
+   "records": 88
   },
   {
    "id": "kazakhoil_aktobe",
@@ -12904,7 +13317,7 @@
    "basis": "узла нет; бумажный комбинат, позднее эмитент облигаций на бирже",
    "original_names": [],
    "label": "Казахстан Кагазы",
-   "records": 1
+   "records": 4
   },
   {
    "id": "kazakhstan_kommertsiya",
@@ -12949,7 +13362,7 @@
     "Казахстан Сауда"
    ],
    "label": "Казахстан Сауда",
-   "records": 3
+   "records": 4
   },
   {
    "id": "kazakhstan_today",
@@ -13125,7 +13538,7 @@
     "28% «Казахтелекома»"
    ],
    "label": "Казахтелеком",
-   "records": 52
+   "records": 57
   },
   {
    "id": "kazakhtenge",
@@ -13182,7 +13595,7 @@
     "Казатомпром"
    ],
    "label": "Казатомпром",
-   "records": 13
+   "records": 17
   },
   {
    "id": "kazavtozhol",
@@ -13244,7 +13657,7 @@
     "«Казхром»: Донской ГОК и ферросплавы"
    ],
    "label": "Казхром",
-   "records": 28
+   "records": 34
   },
   {
    "id": "kazdorbank",
@@ -13404,6 +13817,18 @@
    "records": 10
   },
   {
+   "id": "kazintel",
+   "name": "Казинтел",
+   "type": "holding",
+   "country": "KZ",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Холдинг декабря 1998 года. Вместо имени сборщика «Казинтел (Арна и Ратель)». Позднее общая марка Ducat.",
+   "original_names": [],
+   "label": "Казинтел",
+   "records": 3
+  },
+  {
    "id": "kazinteretnos",
    "name": "Казинтерэтнос",
    "type": "company",
@@ -13549,6 +13974,18 @@
    "records": 4
   },
   {
+   "id": "kaznafta",
+   "name": "Казнафта",
+   "type": "company",
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Страна вероятна по контексту. С «Казнефтехимом» и другими сходными именами не объединять.",
+   "original_names": [],
+   "label": "Казнафта",
+   "records": 1
+  },
+  {
    "id": "kazneftekhim",
    "name": "Казнефтехим",
    "type": "company",
@@ -13579,6 +14016,18 @@
    "records": 1
   },
   {
+   "id": "kaznickel",
+   "name": "Kaznickel",
+   "type": "company",
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "ТОО с правами на Горностай.",
+   "original_names": [],
+   "label": "Kaznickel",
+   "records": 1
+  },
+  {
    "id": "kaznitrogengaz",
    "name": "ТОО «КазНитрогенГаз» (KNG Finance)",
    "type": "company",
@@ -13588,7 +14037,7 @@
    "basis": "тождество двух имён — вывод по общему владельцу и доле",
    "original_names": [],
    "label": "ТОО «КазНитрогенГаз» (KNG Finance)",
-   "records": 1
+   "records": 2
   },
   {
    "id": "kazpetrodrilling",
@@ -13828,7 +14277,7 @@
     "КазСтройСервис"
    ],
    "label": "КазСтройСервис",
-   "records": 39
+   "records": 40
   },
   {
    "id": "kazsvyaztekhnika",
@@ -13918,7 +14367,7 @@
     "KazTransCom"
    ],
    "label": "KazTransCom",
-   "records": 67
+   "records": 68
   },
   {
    "id": "kaztransgas",
@@ -14040,7 +14489,7 @@
     "Казцинк"
    ],
    "label": "Казцинк",
-   "records": 33
+   "records": 37
   },
   {
    "id": "kbc",
@@ -14553,7 +15002,7 @@
     "Медеу-банк"
    ],
    "label": "Казкоммерцбанк",
-   "records": 341
+   "records": 352
   },
   {
    "id": "kkb_borrowers",
@@ -14643,7 +15092,7 @@
     "НК «КазМунайГаз»"
    ],
    "label": "НК «КазМунайГаз»",
-   "records": 102
+   "records": 104
   },
   {
    "id": "kmr_corporation_too",
@@ -14656,6 +15105,18 @@
    "original_names": [],
    "label": "Казахстан Минерал Ресорсиз Корпорейшн (ТОО)",
    "records": 1
+  },
+  {
+   "id": "kmrc_bvi",
+   "name": "Kazakhstan Mineral Resources Corporation",
+   "type": "foreign_company",
+   "country": "VG",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Не объединять с алматинским ТОО (kmr_corporation_too): об этом есть прямая пометка в графе. Страна — со слов стороны спора.",
+   "original_names": [],
+   "label": "Kazakhstan Mineral Resources Corporation",
+   "records": 2
   },
   {
    "id": "knb",
@@ -14948,7 +15409,7 @@
     "Корпорация Акцепт"
    ],
    "label": "Корпорация Акцепт",
-   "records": 34
+   "records": 36
   },
   {
    "id": "korporatsiya_atameken",
@@ -15078,7 +15539,7 @@
    "basis": "Создано 28 апреля 2001 года; дата совпадает в отчётах продавца и покупателя.",
    "original_names": [],
    "label": "КоЖаН",
-   "records": 5
+   "records": 6
   },
   {
    "id": "kpmg_janat",
@@ -15125,7 +15586,7 @@
     "КРАМДС-банк"
    ],
    "label": "КРАМДС-банк",
-   "records": 80
+   "records": 81
   },
   {
    "id": "kramds_chermet",
@@ -15155,7 +15616,7 @@
     "Корпорация КРАМДС"
    ],
    "label": "Корпорация (АО) «КРАМДС»",
-   "records": 178
+   "records": 179
   },
   {
    "id": "kramds_elkom",
@@ -15322,7 +15783,7 @@
     "НАК КРАМДС"
    ],
    "label": "НАК «КРАМДС»",
-   "records": 179
+   "records": 180
   },
   {
    "id": "kramds_novinvest",
@@ -15439,7 +15900,7 @@
     "Казкоммерц Секьюритиз"
    ],
    "label": "Казкоммерц Секьюритиз",
-   "records": 20
+   "records": 21
   },
   {
    "id": "kss_global",
@@ -15560,7 +16021,7 @@
     "КТЖ"
    ],
    "label": "Казахстан темир жолы",
-   "records": 15
+   "records": 18
   },
   {
    "id": "kuanysheva_a_a",
@@ -15839,7 +16300,7 @@
     "Л. Миттал"
    ],
    "label": "Л. Миттал",
-   "records": 4
+   "records": 5
   },
   {
    "id": "lancaster",
@@ -16195,6 +16656,18 @@
    "records": 1
   },
   {
+   "id": "lorgate_management",
+   "name": "Lorgate Management Inc.",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Кредитор Vector Energy West; страна не показана.",
+   "original_names": [],
+   "label": "Lorgate Management Inc.",
+   "records": 1
+  },
+  {
    "id": "lotte_confectionery",
    "name": "Lotte Confectionery",
    "type": "foreign_company",
@@ -16325,6 +16798,18 @@
    "records": 3
   },
   {
+   "id": "m_arip",
+   "name": "М. Арип",
+   "type": "person",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "решение 2017 года",
+   "original_names": [],
+   "label": "М. Арип",
+   "records": 2
+  },
+  {
    "id": "m_derkavskii",
    "name": "М. Дерькавский",
    "type": "person",
@@ -16424,7 +16909,7 @@
    "basis": "Миргали Кунаев; тождество в BMB и Caspian Services подтверждает отчёт BMB о связанных сторонах. Связь с семьёй Д. А. Кунаева не показана.",
    "original_names": [],
    "label": "М. Кунаев",
-   "records": 2
+   "records": 4
   },
   {
    "id": "m_mukhambetov",
@@ -16738,7 +17223,7 @@
     "Максат"
    ],
    "label": "Максат",
-   "records": 2
+   "records": 4
   },
   {
    "id": "maktaaral",
@@ -16854,7 +17339,7 @@
     "Марченко"
    ],
    "label": "Г. Марченко",
-   "records": 32
+   "records": 33
   },
   {
    "id": "marubeni",
@@ -16898,7 +17383,7 @@
     "Машкевич А."
    ],
    "label": "Машкевич",
-   "records": 11
+   "records": 13
   },
   {
    "id": "mashkevich_alla",
@@ -17012,9 +17497,11 @@
    "sector": "инвестиции",
    "confidence": "established",
    "basis": "Прежде ТОО BMB Munai; не смешивать с американской BMB Munai.",
-   "original_names": [],
+   "original_names": [
+    "BMB Munai LLC"
+   ],
    "label": "MB-Invest LLC",
-   "records": 2
+   "records": 3
   },
   {
    "id": "mcm_consulting",
@@ -17087,7 +17574,7 @@
     "Medco Energy"
    ],
    "label": "Medco Energy",
-   "records": 18
+   "records": 19
   },
   {
    "id": "medco_b_v",
@@ -17117,7 +17604,7 @@
     "Medco Central Asia"
    ],
    "label": "Medco Central Asia",
-   "records": 11
+   "records": 12
   },
   {
    "id": "medco_group",
@@ -17133,7 +17620,7 @@
     "Medco Group"
    ],
    "label": "Группа Medco",
-   "records": 32
+   "records": 34
   },
   {
    "id": "medeu_emsash_alatau",
@@ -17297,6 +17784,18 @@
    "records": 2
   },
   {
+   "id": "mercator_corp",
+   "name": "Mercator Corporation",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "сторона в H300 и H301; в самом документе по этому факту не назван",
+   "original_names": [],
+   "label": "Mercator Corporation",
+   "records": 3
+  },
+  {
    "id": "mercury",
    "name": "ТОО «Меркурий», участник аукциона 2001 года",
    "type": "company",
@@ -17369,7 +17868,7 @@
     "Meridian Capital"
    ],
    "label": "Meridian Capital",
-   "records": 9
+   "records": 12
   },
   {
    "id": "meridian_management_services_ltd",
@@ -17399,7 +17898,7 @@
     "MERIX International Ventures Ltd"
    ],
    "label": "MERIX International Ventures Ltd",
-   "records": 12
+   "records": 14
   },
   {
    "id": "merkhav",
@@ -17639,7 +18138,7 @@
     "Минфин"
    ],
    "label": "Министерство финансов",
-   "records": 110
+   "records": 111
   },
   {
    "id": "ministerstvo_promyshlennosti_i_torgovli",
@@ -17753,7 +18252,7 @@
     "Мангистаумунайгаз"
    ],
    "label": "Мангистаумунайгаз",
-   "records": 203
+   "records": 205
   },
   {
    "id": "mmg_consortium",
@@ -17778,7 +18277,7 @@
     "консорциум"
    ],
    "label": "консорциум с Мангистаумунайгазом",
-   "records": 158
+   "records": 160
   },
   {
    "id": "mmg_head_after",
@@ -17824,7 +18323,7 @@
     "Mobil Oil"
    ],
    "label": "Mobil",
-   "records": 11
+   "records": 13
   },
   {
    "id": "mobile_telecom_service",
@@ -17851,6 +18350,18 @@
    "basis": "Номинальный держатель, Джерси.",
    "original_names": [],
    "label": "Mohul Nominees Ltd",
+   "records": 1
+  },
+  {
+   "id": "mol",
+   "name": "MOL",
+   "type": "foreign_company",
+   "country": "HU",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Венгерская компания; в сентябре 2005 года участником названа MOL Caspian.",
+   "original_names": [],
+   "label": "MOL",
    "records": 1
   },
   {
@@ -18408,7 +18919,7 @@
     "Субханбердин"
    ],
    "label": "Н. Субханбердин",
-   "records": 38
+   "records": 39
   },
   {
    "id": "n_tungushbaeva",
@@ -18521,6 +19032,18 @@
    "records": 4
   },
   {
+   "id": "national_city_bank",
+   "name": "National City Bank",
+   "type": "bank",
+   "country": "US",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "Кредитор ЦентрКредита в 2007 году.",
+   "original_names": [],
+   "label": "National City Bank",
+   "records": 2
+  },
+  {
    "id": "nations_energy",
    "name": "Nations Energy",
    "type": "foreign_company",
@@ -18533,7 +19056,19 @@
     "Nations Energy"
    ],
    "label": "Nations Energy",
-   "records": 15
+   "records": 16
+  },
+  {
+   "id": "nations_petroleum_dev",
+   "name": "Nations Petroleum Development Limited",
+   "type": "foreign_company",
+   "country": "KY",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "карточка ICIJ; отдельно от Nations Petroleum Company Ltd",
+   "original_names": [],
+   "label": "Nations Petroleum Development Limited",
+   "records": 1
   },
   {
    "id": "natsionalnaya_komissiya_po_tsennym_bumagam",
@@ -18622,7 +19157,7 @@
     "Центральный банк, по Всемирному банку"
    ],
    "label": "Национальный банк Казахстана",
-   "records": 241
+   "records": 243
   },
   {
    "id": "nbkr",
@@ -18727,7 +19262,7 @@
     "Nelson Gold"
    ],
    "label": "Nelson Gold",
-   "records": 11
+   "records": 13
   },
   {
    "id": "neowice_llp",
@@ -18767,6 +19302,18 @@
    "original_names": [],
    "label": "New Asia Investment Group",
    "records": 1
+  },
+  {
+   "id": "new_development_telecom",
+   "name": "New Development Telecommunication Ltd.",
+   "type": "foreign_company",
+   "country": "VG",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Держатель 51,25% «Арны» на 10 февраля 2003 года; владельцы не раскрыты.",
+   "original_names": [],
+   "label": "New Development Telecommunication Ltd.",
+   "records": 2
   },
   {
    "id": "new_links_energy_resources",
@@ -18961,6 +19508,18 @@
     "Nordex"
    ],
    "label": "Nordex",
+   "records": 1
+  },
+  {
+   "id": "north_caspian_project",
+   "name": "Северо-Каспийский проект",
+   "type": "asset",
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Прежнее имя консорциума — ОКИОК; не путать с узлом «Казахстанкаспийшельф».",
+   "original_names": [],
+   "label": "Северо-Каспийский проект",
    "records": 1
   },
   {
@@ -19182,7 +19741,7 @@
     "Нурбанк"
    ],
    "label": "Нурбанк",
-   "records": 53
+   "records": 54
   },
   {
    "id": "nurbulak",
@@ -19557,7 +20116,7 @@
     "Ордабасы"
    ],
    "label": "Ордабасы",
-   "records": 4
+   "records": 5
   },
   {
    "id": "ordabasy_corp",
@@ -19569,7 +20128,7 @@
    "basis": "В «Панораме» и сообщении KASE названа АО «Корпорация „Ордабасы“» (Алматы). Тождество с одноимёнными фирмами не показано, поэтому узел отдельный",
    "original_names": [],
    "label": "Корпорация «Ордабасы» (Алматы)",
-   "records": 1
+   "records": 2
   },
   {
    "id": "ordabasy_too",
@@ -19581,7 +20140,7 @@
    "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка; тождество с одноимённой фирмой реестра не показано",
    "original_names": [],
    "label": "ТОО «Ордабасы»",
-   "records": 4
+   "records": 5
   },
   {
    "id": "ordabasymunaigas",
@@ -19894,6 +20453,18 @@
    "records": 1
   },
   {
+   "id": "pavlodar_tec1",
+   "name": "Павлодарская ТЭЦ-1",
+   "type": "asset",
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Станция; с ТЭЦ-2 и ТЭЦ-3 не смешивать.",
+   "original_names": [],
+   "label": "Павлодарская ТЭЦ-1",
+   "records": 4
+  },
+  {
    "id": "pavlodar_tets23",
    "name": "Павлодарские ТЭЦ-2 и ТЭЦ-3",
    "type": "asset",
@@ -20023,6 +20594,18 @@
    "records": 11
   },
   {
+   "id": "pegasus_gold",
+   "name": "Pegasus Gold",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "заметка 1995 года",
+   "original_names": [],
+   "label": "Pegasus Gold",
+   "records": 1
+  },
+  {
    "id": "perfetto_investments_b_v",
    "name": "Perfetto Investments B.V.",
    "type": "foreign_company",
@@ -20082,6 +20665,18 @@
    ],
    "label": "Петрокоммерц Казахстан",
    "records": 3
+  },
+  {
+   "id": "petroleum_group_services",
+   "name": "Petroleum Group Services Limited",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Держатель акций EMPS; страна в прочитанном не показана.",
+   "original_names": [],
+   "label": "Petroleum Group Services Limited",
+   "records": 1
   },
   {
    "id": "petropavl_meat",
@@ -20352,7 +20947,7 @@
     "ПНХЗ"
    ],
    "label": "Павлодарский НПЗ",
-   "records": 13
+   "records": 14
   },
   {
    "id": "pole_co",
@@ -20579,7 +21174,7 @@
     "Продкорпорация"
    ],
    "label": "Продкорпорация",
-   "records": 11
+   "records": 12
   },
   {
    "id": "promsyreimport",
@@ -20669,7 +21264,7 @@
     "PT Rekasaran Utama"
    ],
    "label": "PT Rekasaran Utama",
-   "records": 1
+   "records": 2
   },
   {
    "id": "pttepo",
@@ -20954,6 +21549,18 @@
    "records": 16
   },
   {
+   "id": "rainbow_paint",
+   "name": "Rainbow Paint",
+   "type": "company",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Завод красок.",
+   "original_names": [],
+   "label": "Rainbow Paint",
+   "records": 1
+  },
+  {
    "id": "rakhat",
    "name": "Рахат",
    "type": "company",
@@ -21221,7 +21828,7 @@
     "государственный реабилитационный банк"
    ],
    "label": "Реабилитационный банк",
-   "records": 31
+   "records": 34
   },
   {
    "id": "reiz_al",
@@ -21251,7 +21858,7 @@
     "Rekasaran"
    ],
    "label": "Rekasaran",
-   "records": 9
+   "records": 10
   },
   {
    "id": "reno_holding",
@@ -21545,6 +22152,18 @@
    "records": 4
   },
   {
+   "id": "rj_reynolds_int",
+   "name": "R.J. Reynolds Tobacco International",
+   "type": "foreign_company",
+   "country": "US",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "две заметки 1994 года и отчёт материнской RJR Nabisco",
+   "original_names": [],
+   "label": "R.J. Reynolds Tobacco International",
+   "records": 2
+  },
+  {
    "id": "rjr_nabisco",
    "name": "RJR Nabisco",
    "type": "foreign_company",
@@ -21608,6 +22227,18 @@
     "Родник ИНК"
    ],
    "label": "Родник ИНК",
+   "records": 1
+  },
+  {
+   "id": "romat",
+   "name": "Ромат",
+   "type": "company",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Павлодарская фармацевтическая компания.",
+   "original_names": [],
+   "label": "Ромат",
    "records": 1
   },
   {
@@ -21736,6 +22367,18 @@
    "basis": "названа «Курсивом»",
    "original_names": [],
    "label": "Русская медная компания",
+   "records": 1
+  },
+  {
+   "id": "rustam_ukg",
+   "name": "Рустам, Усть-Каменогорск",
+   "type": "company",
+   "country": "KZ",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "Крупяное производство; город оставить, чтобы не спутать с именем человека.",
+   "original_names": [],
+   "label": "Рустам, Усть-Каменогорск",
    "records": 1
   },
   {
@@ -22018,7 +22661,7 @@
     "С. Мынбаев"
    ],
    "label": "С. Мынбаев",
-   "records": 10
+   "records": 11
   },
   {
    "id": "s_nyusupov",
@@ -22317,7 +22960,7 @@
     "Samsung (продажа части пакета)"
    ],
    "label": "Samsung",
-   "records": 56
+   "records": 62
   },
   {
    "id": "samsung_almaty_service_co",
@@ -22347,7 +22990,7 @@
     "Samsung C&T"
    ],
    "label": "Samsung C&T",
-   "records": 17
+   "records": 18
   },
   {
    "id": "samsung_de",
@@ -22362,7 +23005,7 @@
     "Samsung Deutschland"
    ],
    "label": "Samsung Deutschland",
-   "records": 7
+   "records": 8
   },
   {
    "id": "samsung_el",
@@ -22495,6 +23138,18 @@
    ],
    "label": "Оператор аэропорта Сары-Арка",
    "records": 1
+  },
+  {
+   "id": "sat_company",
+   "name": "SAT & Company",
+   "type": "company",
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "ТОО, с 15 августа 2006 года АО.",
+   "original_names": [],
+   "label": "SAT & Company",
+   "records": 4
   },
   {
    "id": "satbaev",
@@ -22665,7 +23320,7 @@
     "группа Сеймар"
    ],
    "label": "Группа «Сеймар»",
-   "records": 1
+   "records": 2
   },
   {
    "id": "seimar_concern",
@@ -22722,7 +23377,7 @@
     "Сеймар"
    ],
    "label": "«Сеймар»",
-   "records": 20
+   "records": 21
   },
   {
    "id": "seisembaev_family",
@@ -23116,10 +23771,11 @@
    "active_from": null,
    "active_to": null,
    "original_names": [
-    "Шаяхметов"
+    "Шаяхметов",
+    "Шаяхметов Б. М., кандидат в председатели «Казатомпрома» (1996)"
    ],
    "label": "Шаяхметов",
-   "records": 2
+   "records": 3
   },
   {
    "id": "shell",
@@ -23195,7 +23851,7 @@
     "П. Шодиев"
    ],
    "label": "Шодиев",
-   "records": 13
+   "records": 14
   },
   {
    "id": "shodiev_group_ebg",
@@ -23384,6 +24040,18 @@
    "records": 1
   },
   {
+   "id": "siemens",
+   "name": "Siemens",
+   "type": "foreign_company",
+   "country": "DE",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Кредитор западной линии.",
+   "original_names": [],
+   "label": "Siemens",
+   "records": 2
+  },
+  {
    "id": "silverstand_bay_ltd",
    "name": "Silverstand Bay Ltd",
    "type": "foreign_company",
@@ -23510,10 +24178,11 @@
    "active_from": null,
    "active_to": null,
    "original_names": [
-    "Смагулов"
+    "Смагулов",
+    "Нурлан Смагулов, глава Продкорпорации"
    ],
    "label": "Смагулов",
-   "records": 15
+   "records": 16
   },
   {
    "id": "smailov",
@@ -23540,7 +24209,7 @@
    "basis": "Назван одним из крупнейших французских банков.",
    "original_names": [],
    "label": "Societe Generale",
-   "records": 2
+   "records": 4
   },
   {
    "id": "sofya_sarsenova",
@@ -23572,6 +24241,18 @@
    ],
    "label": "СОГДА",
    "records": 2
+  },
+  {
+   "id": "sohibkorbank",
+   "name": "Сохибкорбанк (Таджикистан)",
+   "type": "bank",
+   "country": "TJ",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "«Курсив», 2020",
+   "original_names": [],
+   "label": "Сохибкорбанк (Таджикистан)",
+   "records": 1
   },
   {
    "id": "solodchenko",
@@ -23755,7 +24436,7 @@
     "Specialty Metals"
    ],
    "label": "Specialty Metals",
-   "records": 13
+   "records": 15
   },
   {
    "id": "specialty_metals_holding",
@@ -23768,6 +24449,18 @@
    "original_names": [],
    "label": "Specialty Metals Holding Company",
    "records": 3
+  },
+  {
+   "id": "spectrum_radio_almaty",
+   "name": "Spectrum, радиосвязь",
+   "type": "company",
+   "country": "KZ",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Алматинская радиосеть; уточнение в имени нужно, слово частое.",
+   "original_names": [],
+   "label": "Spectrum, радиосвязь",
+   "records": 1
   },
   {
    "id": "spk_esil",
@@ -23894,7 +24587,7 @@
     "Кабинет министров РК"
    ],
    "label": "Государство",
-   "records": 788
+   "records": 816
   },
   {
    "id": "state_uranium_unnamed",
@@ -23910,6 +24603,18 @@
    ],
    "label": "Урановая компания Казахстана, не названа",
    "records": 1
+  },
+  {
+   "id": "statoil",
+   "name": "Statoil",
+   "type": "foreign_company",
+   "country": "NO",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Участник проекта до 2001 года.",
+   "original_names": [],
+   "label": "Statoil",
+   "records": 2
   },
   {
    "id": "steiner_and_zingermann",
@@ -23954,7 +24659,7 @@
     "Steppe Capital"
    ],
    "label": "Steppe Capital",
-   "records": 1
+   "records": 2
   },
   {
    "id": "steppe_resources",
@@ -24179,7 +24884,7 @@
    "basis": "по форме B.V.; «Курсив» пишет просто Sumeru",
    "original_names": [],
    "label": "Sumeru Gold B.V.",
-   "records": 1
+   "records": 2
   },
   {
    "id": "sumitomo_fujikura_consortium",
@@ -24368,7 +25073,7 @@
     "Кулибаев Т.А."
    ],
    "label": "Т. Кулибаев",
-   "records": 297
+   "records": 300
   },
   {
    "id": "t_li",
@@ -24651,7 +25356,7 @@
     "Тенгизшевройл"
    ],
    "label": "Тенгизшевройл",
-   "records": 11
+   "records": 12
   },
   {
    "id": "teck_consortium_1996",
@@ -24874,7 +25579,7 @@
     "Telf AG"
    ],
    "label": "Telf AG",
-   "records": 14
+   "records": 15
   },
   {
    "id": "telsim",
@@ -25016,7 +25721,7 @@
    "basis": "Продавец части 12%",
    "original_names": [],
    "label": "Тенгизмунайгаз",
-   "records": 2
+   "records": 3
   },
   {
    "id": "tengizneftegaz",
@@ -25173,6 +25878,18 @@
    "basis": "производитель фосфора",
    "original_names": [],
    "label": "Thermphos International B.V.",
+   "records": 1
+  },
+  {
+   "id": "theta_inv",
+   "name": "Theta Investment Holdings Limited",
+   "type": "foreign_company",
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "покупатель доли; владельца, частное лицо, не называть",
+   "original_names": [],
+   "label": "Theta Investment Holdings Limited",
    "records": 1
   },
   {
@@ -25492,7 +26209,7 @@
     "Trans World Group; какая её компания — спорно"
    ],
    "label": "Trans World Group",
-   "records": 10
+   "records": 11
   },
   {
    "id": "trans_world_plants",
@@ -25700,7 +26417,7 @@
    "basis": "Не объединять с банком и семейным узлом.",
    "original_names": [],
    "label": "Корпорация «Цесна»",
-   "records": 4
+   "records": 5
   },
   {
    "id": "tsesna_corporation",
@@ -25727,7 +26444,19 @@
     "Цеснабанк"
    ],
    "label": "Цеснабанк",
-   "records": 4
+   "records": 5
+  },
+  {
+   "id": "ttg_group",
+   "name": "TTG Group",
+   "type": "foreign_company",
+   "country": "NL",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "OCCRP: голландский холдинг, владеет «ТенгизТрансГазом»",
+   "original_names": [],
+   "label": "TTG Group",
+   "records": 3
   },
   {
    "id": "turan_agro",
@@ -25776,7 +26505,7 @@
     "БТА Банк"
    ],
    "label": "Банк ТуранАлем",
-   "records": 153
+   "records": 160
   },
   {
    "id": "turanalem_consortium",
@@ -25826,6 +26555,18 @@
    ],
    "label": "Тургайское бокситовое рудоуправление",
    "records": 1
+  },
+  {
+   "id": "turkcell",
+   "name": "Turkcell",
+   "type": "foreign_company",
+   "country": "TR",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Учредитель «GSM Казахстан».",
+   "original_names": [],
+   "label": "Turkcell",
+   "records": 2
   },
   {
    "id": "turkish_petroleum",
@@ -25978,6 +26719,18 @@
    "records": 8
   },
   {
+   "id": "ugs41",
+   "name": "41 UGS Inc",
+   "type": "foreign_company",
+   "country": "PA",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "панамская фирма, решение 2016 года",
+   "original_names": [],
+   "label": "41 UGS Inc",
+   "records": 2
+  },
+  {
    "id": "uk_compass",
    "name": "УК Compass",
    "type": "company",
@@ -25993,6 +26746,18 @@
    "records": 3
   },
   {
+   "id": "ukaz_armatura",
+   "name": "Усть-Каменогорский арматурный завод",
+   "type": "company",
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "С семипалатинским «Арматурным заводом» не смешивать.",
+   "original_names": [],
+   "label": "Усть-Каменогорский арматурный завод",
+   "records": 2
+  },
+  {
    "id": "ukpf",
    "name": "УКПФ",
    "type": "company",
@@ -26002,10 +26767,11 @@
    "active_from": null,
    "active_to": null,
    "original_names": [
-    "УКПФ"
+    "УКПФ",
+    "Усть-Каменогорская птицефабрика"
    ],
    "label": "УКПФ",
-   "records": 2
+   "records": 5
   },
   {
    "id": "uktmp",
@@ -26020,7 +26786,7 @@
     "Усть-Каменогорский титано-магниевый"
    ],
    "label": "Усть-Каменогорский титано-магниевый",
-   "records": 10
+   "records": 11
   },
   {
    "id": "ulan",
@@ -26065,7 +26831,7 @@
     "UniCredit"
    ],
    "label": "UniCredit",
-   "records": 12
+   "records": 13
   },
   {
    "id": "unit_telecom",
@@ -26131,6 +26897,18 @@
    "basis": "газеты: офшорная фирма Айзенберга; Панама — по перечню стран участников, регистрация не проверена",
    "original_names": [],
    "label": "Universal Supply",
+   "records": 1
+  },
+  {
+   "id": "ural_oil_gas",
+   "name": "Урал Ойл энд Газ",
+   "type": "company",
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "ТОО, Фёдоровский блок.",
+   "original_names": [],
+   "label": "Урал Ойл энд Газ",
    "records": 1
   },
   {
@@ -26291,7 +27069,7 @@
     "В. Ни"
    ],
    "label": "В. Ни",
-   "records": 1
+   "records": 2
   },
   {
    "id": "v_shcherbovich",
@@ -26447,6 +27225,18 @@
    ],
    "label": "ВЭА Казахстан",
    "records": 3
+  },
+  {
+   "id": "vector_energy_west",
+   "name": "Vector Energy West",
+   "type": "company",
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Казахстанское ТОО с двумя лицензиями.",
+   "original_names": [],
+   "label": "Vector Energy West",
+   "records": 1
   },
   {
    "id": "vega",
@@ -26744,7 +27534,7 @@
     "Витол"
    ],
    "label": "Витол",
-   "records": 2
+   "records": 3
   },
   {
    "id": "vk_rec",
@@ -26996,7 +27786,7 @@
    "active_to": null,
    "original_names": [],
    "label": "Whiteswan Ltd.",
-   "records": 1
+   "records": 2
   },
   {
    "id": "whiteswan_ww",
@@ -27013,7 +27803,7 @@
     "Whiteswan Worldwide"
    ],
    "label": "Whiteswan Worldwide",
-   "records": 17
+   "records": 18
   },
   {
    "id": "world_bank",
@@ -27445,7 +28235,7 @@
     "З. Какимжанов"
    ],
    "label": "З. Какимжанов",
-   "records": 13
+   "records": 14
   },
   {
    "id": "zairov",
@@ -27590,7 +28380,7 @@
     "Ж. Кулекеев"
    ],
    "label": "Ж. Кулекеев",
-   "records": 1
+   "records": 2
   },
   {
    "id": "zh_nurabaev",
@@ -27972,7 +28762,19 @@
     "Н. Жусупова"
    ],
    "label": "Жусупова",
-   "records": 10
+   "records": 11
+  },
+  {
+   "id": "zhyluenergia",
+   "name": "Жылуэнергия",
+   "type": "company",
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Актюбинская теплосеть.",
+   "original_names": [],
+   "label": "Жылуэнергия",
+   "records": 1
   },
   {
    "id": "zijin",

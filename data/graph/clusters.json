@@ -2,7 +2,7 @@
  "clusters": [
   {
    "id": "K01",
-   "size": 136,
+   "size": 137,
    "members": [
     "halyk",
     "almex",
@@ -10,12 +10,12 @@
     "kmg",
     "ya_tskhai",
     "kaztransoil",
+    "ktz",
     "d_kulibayeva",
     "kazstroyservice",
-    "ktz",
+    "minfin",
     "kazakhinstrakh",
     "kaztransgas",
-    "minfin",
     "nbk",
     "mercury_properties",
     "mmg_consortium",
@@ -49,6 +49,7 @@
     "dakot",
     "dostar_kommerts",
     "dostar_oil_service",
+    "eximbank_us",
     "halyk_insurance",
     "halyk_leasing",
     "karat24",
@@ -141,30 +142,29 @@
     "waterford",
     "zavod_bakhus"
    ],
-   "jaccard_runs": 0.671,
-   "jaccard_louvain": 0.568,
-   "jaccard_version_B": 0.739,
-   "jaccard_loss20": 0.466,
-   "mean": 0.466,
+   "jaccard_runs": 0.587,
+   "jaccard_louvain": 0.513,
+   "jaccard_version_B": 0.779,
+   "jaccard_loss20": 0.464,
+   "mean": 0.464,
    "stable": false,
-   "inner_edges": 192,
-   "cut_edges": 118,
+   "inner_edges": 194,
+   "cut_edges": 122,
    "name": "Народный банк Казахстана (Halyk) · Алмэкс · Т. Кулибаев"
   },
   {
    "id": "K02",
-   "size": 130,
+   "size": 131,
    "members": [
     "state_kz",
     "mvs",
     "eximbank_kz",
-    "alem_bank",
     "agroprombank",
+    "alem_bank",
     "aluminium_kz",
     "ispat_karmet",
     "karmet",
     "turan_bank",
-    "alemsystem",
     "bereke_firm",
     "ispat",
     "kanematsu",
@@ -174,8 +174,8 @@
     "ulan",
     "vea_kz",
     "agrosauda",
+    "alemsystem",
     "atyrauenergo",
-    "eximbank_us",
     "fosfor",
     "kazagrovneshtorg",
     "kazakhintorg",
@@ -265,12 +265,14 @@
     "or_power_1",
     "ordabasy_too",
     "otyrar",
+    "pavlodar_tec1",
     "pavlodarenergo",
     "pavlodarskii_traktornyi_zavod",
     "pavlodartraktor",
     "petropavlovskii_zavod_ispolnitelnykh_mekhanizmov",
     "prana",
     "pribor_almatroniks",
+    "rj_reynolds_int",
     "roskontrakt",
     "sary_arka",
     "saur",
@@ -286,19 +288,19 @@
     "world_bank",
     "zhemis"
    ],
-   "jaccard_runs": 0.995,
-   "jaccard_louvain": 0.833,
-   "jaccard_version_B": 0.769,
-   "jaccard_loss20": 0.577,
-   "mean": 0.577,
-   "stable": false,
+   "jaccard_runs": 0.961,
+   "jaccard_louvain": 0.662,
+   "jaccard_version_B": 0.817,
+   "jaccard_loss20": 0.611,
+   "mean": 0.611,
+   "stable": true,
    "inner_edges": 146,
-   "cut_edges": 95,
+   "cut_edges": 98,
    "name": "Государство · Министерство внешнеэкономических связей · Эксимбанк Казахстан"
   },
   {
    "id": "K03",
-   "size": 94,
+   "size": 102,
    "members": [
     "kkb",
     "kazakhtelecom",
@@ -312,16 +314,22 @@
     "caic",
     "mangistau_terra_international",
     "rakishev",
+    "ramstor",
     "abn_amro",
     "alnair",
     "alshinbaev",
-    "ebrd",
+    "gsm_kazakhstan",
     "hurricane",
-    "kazvit",
+    "ifc",
+    "kazakhstan_kagazy",
     "raimbek_firm",
+    "ttg_group",
     "zhusupova",
     "agrotsentr_astana",
+    "alautransgaz",
     "altel",
+    "arna",
+    "brk",
     "daewoo",
     "dardana_limited",
     "darka_petrol",
@@ -330,9 +338,9 @@
     "g_koksal",
     "haileybury_almaty",
     "haileybury_astana",
-    "kazakhstan_kagazy",
     "kazkommerts_ziraat_interneshnl_bank",
     "kazpochtabank",
+    "kazvit",
     "kramds_mangistau",
     "ks_kazkom",
     "nurieva",
@@ -345,25 +353,23 @@
     "aktyubinskii_khromovyi_zavod",
     "alibi_holding",
     "amz_holding",
-    "arna",
-    "balykshi",
     "bank_astana_holding",
     "bodam_bv",
     "bony",
+    "butya_holding",
     "capital_investments_ltd",
     "central_asia_financing_investment",
     "central_asian_holding",
     "eir_kazakhstan",
     "energosber",
     "feld",
+    "fintur",
     "fond_tahnoon_al_nahyan",
-    "gsm_kazakhstan",
     "k_satybaldy",
     "kazakh_zangar_trade_center",
     "kazakhstan_kommertsiya",
     "kazakhtenge",
     "kazakhturkmunai",
-    "kazeksportastyk_holding",
     "kaznet",
     "kazpochtabank_subs",
     "kazpolmunai",
@@ -372,10 +378,12 @@
     "kkb_borrowers",
     "lavion",
     "mestnoe_predpriyatie_pepsi_1996",
+    "migros_turk",
     "mobile_telecom_service",
     "morgan_stanley_re_fund",
     "munaigaz",
     "n_klinchev",
+    "new_development_telecom",
     "nk_cayman",
     "novaport",
     "novoselskoe_too",
@@ -383,44 +391,48 @@
     "nursat",
     "overseas_consulting_services",
     "raimbek_grain",
+    "ram_dis_ticaret",
     "rsb_kazakhstan",
     "satori",
     "shell_capital",
+    "siemens",
     "tenge_development",
     "troitsk_khp",
-    "vitol",
+    "turkcell",
     "wtc",
     "yuzhneftegaz",
     "zhambyl_gres",
     "zhuldyz",
     "ziraat_bank"
    ],
-   "jaccard_runs": 0.948,
-   "jaccard_louvain": 0.87,
-   "jaccard_version_B": 0.804,
-   "jaccard_loss20": 0.565,
-   "mean": 0.565,
+   "jaccard_runs": 0.889,
+   "jaccard_louvain": 0.852,
+   "jaccard_version_B": 0.745,
+   "jaccard_loss20": 0.519,
+   "mean": 0.519,
    "stable": false,
-   "inner_edges": 120,
-   "cut_edges": 73,
+   "inner_edges": 131,
+   "cut_edges": 74,
    "name": "Казкоммерцбанк · Казахтелеком · Central Asian Industrial Holdings"
   },
   {
    "id": "K04",
-   "size": 88,
+   "size": 83,
    "members": [
     "kaspi_bank",
-    "tsesnabank",
     "zao_kaspiyskiy",
-    "agromashkholding",
     "caspian_group",
-    "aziya_avto",
+    "agromashkholding",
+    "global_pharm",
     "yu_tskhai",
+    "almapharm_invest",
+    "hanseo_pharm",
     "kuat",
-    "ak_nar_brewery",
     "allur",
     "caspian_group_b_v",
+    "dostar_firm",
     "floodgate_holding_b_v",
+    "hanwha_dostar",
     "lavrentev",
     "overseas_capital_b_v",
     "space_leader_corporation",
@@ -428,44 +440,41 @@
     "vyach_kim",
     "ayaks",
     "aziya_tv",
+    "bady_ltd",
     "baring",
     "caspian_holding_b_v",
     "caspian_real_estate",
-    "centraldep",
-    "dzhaksybekov_family",
+    "celltrion_pharm",
+    "dostar_corp_ltd",
+    "dostar_group",
+    "dostar_kholding",
     "evraz_caspian_steel",
-    "jusan",
+    "hanwha_energy",
     "magnum",
-    "tsesna_corp",
-    "adite",
+    "abdi_ibrahim",
     "agromashkholding_rossiya",
-    "ai_mak",
     "almatinskaya_mezhdunarodnaya_strakhovaya_gruppa",
     "amsg",
     "assotsiatsiya_koreitsev_kazakhstana",
-    "astana_finance",
     "atg",
     "baikonur_kosmodrom",
-    "balushkin",
-    "bbh",
     "blooming_market_estate_inc",
     "caspian_is",
     "caspian_real_estate_ltd",
     "dallah_al_baraka_holding",
-    "dostar_kholding",
     "evraz",
     "fantaziya",
     "garber",
     "gic",
     "gidromashservis",
+    "hanwha_corporation",
     "igor_kim",
     "industriya_investstroi",
-    "kanon_too",
+    "jusan",
     "karkara",
     "kazakhskaya_respublikanskaya_assotsiatsiya_sodeistviya_oon",
     "kazakhstanskaya_toplivnaya_kompaniya",
     "kazdorbank",
-    "khleborob",
     "khlizing_astana",
     "konsaltingovoe_byuro",
     "kostanaidizel",
@@ -475,7 +484,6 @@
     "lomtadze",
     "lukoil_kazakhstan",
     "madoc",
-    "mandiev_e_o",
     "md_mt_group",
     "nauryz_sk",
     "o_nam",
@@ -484,33 +492,30 @@
     "palixol_business_ltd",
     "petrokommerts_kazakhstan",
     "planeta_electroniki",
-    "popov_v_o",
     "promyshlennye_investory",
     "qarmet",
     "s_kamel",
+    "samal_farm",
     "sibakadembank",
     "sibmashkholding",
+    "sp_nam",
     "sulpak",
-    "tamgrit",
-    "treti_taim",
-    "tsesintorg",
     "vasilkovskoe_zoloto",
-    "west_asia_fin",
-    "zhaksybek_da"
+    "west_asia_fin"
    ],
-   "jaccard_runs": 0.656,
-   "jaccard_louvain": 0.707,
-   "jaccard_version_B": 0.655,
-   "jaccard_loss20": 0.553,
-   "mean": 0.553,
-   "stable": false,
-   "inner_edges": 96,
-   "cut_edges": 29,
-   "name": "Банк Каспийский / Kaspi Bank · Цеснабанк · Аль-Барака Казахстан"
+   "jaccard_runs": 0.836,
+   "jaccard_louvain": 0.858,
+   "jaccard_version_B": 0.873,
+   "jaccard_loss20": 0.619,
+   "mean": 0.619,
+   "stable": true,
+   "inner_edges": 94,
+   "cut_edges": 25,
+   "name": "Банк Каспийский / Kaspi Bank · Аль-Барака Казахстан · Caspian Group"
   },
   {
    "id": "K05",
-   "size": 83,
+   "size": 82,
    "members": [
     "atf",
     "kazphosphate",
@@ -519,9 +524,8 @@
     "esenov",
     "bayan_sulu",
     "b_utemuratov",
-    "premier_development_company",
-    "unit_telecom",
     "kaznitrogengaz",
+    "unit_telecom",
     "kazsabton",
     "n_galmor",
     "a_esim",
@@ -535,9 +539,9 @@
     "gaydamak",
     "kassa_nova",
     "leviev_group",
-    "maikuben_vest",
     "mukhanov_m_s",
     "transtelecom",
+    "unicredit",
     "vasilkovskoe",
     "aktaustroyinvest",
     "aktsept_agro",
@@ -545,11 +549,13 @@
     "apex_osnabrueck",
     "apogey_aozt_kostanay",
     "asbi_ltd",
+    "astana_motors",
     "atf_two_persons",
     "atos",
     "aviata",
     "baikonur_engineering",
     "balliana_capital",
+    "bank_sibir_omsk",
     "beronia_enterprises",
     "bilim",
     "bloomtrade_international",
@@ -559,13 +565,13 @@
     "crowtonney",
     "disport_international",
     "drewes_management",
+    "energobank_kg",
     "fintrade",
     "flemington_group",
     "fortebank",
     "global_investment_group",
     "home_credit",
     "israeli_manager",
-    "joint_resources",
     "kaz_chemicals",
     "kazprombank",
     "kennon_finance",
@@ -573,8 +579,6 @@
     "kin_securities",
     "korgau_invest",
     "london_almaty",
-    "maikuben_vest_holding",
-    "maikuben_west_holding_bv",
     "meespierson",
     "myrzakent",
     "n_bizakov",
@@ -587,20 +591,20 @@
     "sadykov_t_m",
     "sary_arka_airport",
     "seisembaev_family",
+    "sohibkorbank",
     "state_uranium_unnamed",
     "stroy_kontrakt",
     "thermphos",
     "ticketon",
     "tns_plus",
-    "unicredit",
     "verny_holding",
     "zhelaevskiy_khp"
    ],
-   "jaccard_runs": 0.944,
-   "jaccard_louvain": 0.817,
-   "jaccard_version_B": 0.685,
-   "jaccard_loss20": 0.553,
-   "mean": 0.553,
+   "jaccard_runs": 0.848,
+   "jaccard_louvain": 0.746,
+   "jaccard_version_B": 0.628,
+   "jaccard_loss20": 0.511,
+   "mean": 0.511,
    "stable": false,
    "inner_edges": 90,
    "cut_edges": 41,
@@ -608,96 +612,6 @@
   },
   {
    "id": "K06",
-   "size": 75,
-   "members": [
-    "turanalem",
-    "temirbank",
-    "astana_holding",
-    "kustanayasbest_oao",
-    "ablyazov",
-    "ramstor",
-    "astyk_ak",
-    "bramex_management",
-    "caspi_neft_tme",
-    "transmeridian_exploration",
-    "alpha_corporation_ltd",
-    "astana_holding_cos",
-    "ifc",
-    "melkombinat_oao",
-    "prg_bottlers",
-    "resmi_group",
-    "seeria_alliance",
-    "turanalem_consortium",
-    "yerzhan_tatishev",
-    "ablyazov_bvi5",
-    "ablyazov_cos",
-    "aikhal",
-    "aina_company",
-    "amankaragai_elevator",
-    "araltuz_oao",
-    "aton_international",
-    "butya_holding",
-    "deg",
-    "dostar_kapital",
-    "drey",
-    "esso",
-    "eximbank_korea",
-    "fmo",
-    "gruppa_aton",
-    "igrim",
-    "ilga",
-    "ineximbank_kg",
-    "investcapital",
-    "kaspiy_neft",
-    "kazstroiproekt_ltd",
-    "kfw",
-    "kobda",
-    "mailan",
-    "makhta_aral_2",
-    "maktaaral",
-    "medservis",
-    "migros_turk",
-    "molodezhnyi_fond_zhaksylyk",
-    "molodezhnyi_fond_zhastar",
-    "o_kononenko",
-    "offshore17",
-    "ordzhonikidze_elevator",
-    "pavlodarskaya_oblast",
-    "pavlodarskii_khimzavod",
-    "raiffeisen",
-    "ram_dis_ticaret",
-    "rehab_bank",
-    "rg_brands_too_1997",
-    "ruza",
-    "semipal_melkombinat",
-    "semipal_mukomol",
-    "shymkent_makaron_oao",
-    "smagulov",
-    "sogda",
-    "st_aktiv",
-    "strident",
-    "t_isataev",
-    "tekhnomarket",
-    "temirbank_founders_1992",
-    "tracer_petroleum",
-    "valaxis",
-    "visor_ng",
-    "yasy",
-    "yu_maltsev",
-    "yumer"
-   ],
-   "jaccard_runs": 0.951,
-   "jaccard_louvain": 0.798,
-   "jaccard_version_B": 0.816,
-   "jaccard_loss20": 0.504,
-   "mean": 0.504,
-   "stable": false,
-   "inner_edges": 82,
-   "cut_edges": 35,
-   "name": "Банк ТуранАлем · Темирбанк · ТОО «Астана-Холдинг»"
-  },
-  {
-   "id": "K07",
    "size": 74,
    "members": [
     "nurbank",
@@ -715,6 +629,7 @@
     "medco",
     "alma_tv",
     "new_links_energy_resources",
+    "jasindo",
     "ktk",
     "medco_ca",
     "sugar_center",
@@ -726,11 +641,11 @@
     "falcon_oil",
     "gas_development",
     "greatex_trade_invest",
-    "jasindo",
     "karavan",
     "kominvest",
     "panorama_capital_malta",
     "pnhz",
+    "pt_rekasaran_utama",
     "sarsenov_family",
     "sofya_sarsenova",
     "swift_bright_capital_malta",
@@ -764,7 +679,6 @@
     "novoe_pokolenie",
     "novyi_mir_limited",
     "panigoro_family",
-    "pt_rekasaran_utama",
     "pttepo",
     "seldco_group",
     "setdco",
@@ -775,114 +689,110 @@
     "terra_kholding",
     "verteks_dostar"
    ],
-   "jaccard_runs": 0.835,
-   "jaccard_louvain": 0.483,
-   "jaccard_version_B": 0.934,
-   "jaccard_loss20": 0.555,
-   "mean": 0.555,
+   "jaccard_runs": 0.743,
+   "jaccard_louvain": 0.468,
+   "jaccard_version_B": 0.925,
+   "jaccard_loss20": 0.503,
+   "mean": 0.503,
    "stable": false,
-   "inner_edges": 101,
+   "inner_edges": 102,
    "cut_edges": 25,
    "name": "Нурбанк · Мангистаумунайгаз · Central Asia Petroleum Ltd."
   },
   {
-   "id": "K08",
-   "size": 74,
+   "id": "K07",
+   "size": 70,
    "members": [
-    "kazakhmys_corp",
-    "kazakhmys_plc",
-    "samsung",
-    "vl_kim",
-    "matin",
-    "d_idrisov",
-    "kaz_samsung",
-    "ogay",
-    "perry",
-    "ablazimov",
-    "bank_rbk",
-    "charaltyn",
-    "copper_technology",
-    "cuprum",
-    "eurasia_gold",
-    "harper_finance",
-    "kazakh_power_partners",
-    "kazazot",
-    "novachuk",
-    "artykbaev",
-    "cha_yk",
-    "kozhan",
-    "samsung_de",
-    "sino_science_nl",
-    "tka_corporation",
-    "big_sky_energy",
-    "big_sky_energy_kazakhstan",
-    "enrc_kz_holding",
-    "fond_kulturnyi",
-    "ipc_uk",
-    "karagandaugol",
-    "mukashev_family",
-    "samsung_ct",
-    "ust_kamenogorskii_svintsovo_tsinkovyi_kombinat",
-    "abn_kz",
-    "abr_plus",
-    "abt_ltd_llp",
-    "altynex",
-    "ambuliek_trading",
-    "balkhash",
-    "bonita_group",
-    "borly",
-    "credit_suisse_first_boston",
-    "dilon_enterprises",
-    "dostybaev",
-    "e_prime",
-    "fk_aktobe",
-    "folin",
-    "fyucher_kepital",
-    "imr_ii_bv",
-    "karagaily",
-    "katgor_ventures",
-    "kazakhaltyn",
-    "kcell",
-    "kz_petrochem",
-    "lux_service",
-    "maikuben_buyer_2011",
-    "neal_holding",
-    "ordabasymunaigas",
-    "rego_inc",
-    "russkaya_mednaya_kompaniya",
-    "samsung_hk",
-    "sberbank_russia",
-    "sitibank_kazakhstan",
-    "stroitelnaya_birzha_kazakhstan",
-    "towerplas_holdings",
-    "ubs",
-    "ubs_brunswick",
-    "ulytau_nan",
-    "valut_tranzit_fond",
-    "virazh",
-    "vladislav_kim",
-    "vostochno_kazakhstanskii_medno_khimicheskii_kombinat",
-    "zhetymshoky"
+    "turanalem",
+    "temirbank",
+    "astana_holding",
+    "kustanayasbest_oao",
+    "ablyazov",
+    "astyk_ak",
+    "bramex_management",
+    "caspi_neft_tme",
+    "transmeridian_exploration",
+    "alpha_corporation_ltd",
+    "astana_holding_cos",
+    "melkombinat_oao",
+    "prg_bottlers",
+    "resmi_group",
+    "seeria_alliance",
+    "turanalem_consortium",
+    "yerzhan_tatishev",
+    "ablyazov_bvi5",
+    "ablyazov_cos",
+    "aikhal",
+    "aina_company",
+    "amankaragai_elevator",
+    "araltuz_oao",
+    "aton_international",
+    "deg",
+    "dostar_kapital",
+    "drey",
+    "esso",
+    "eximbank_korea",
+    "fmo",
+    "gruppa_aton",
+    "igrim",
+    "ilga",
+    "ineximbank_kg",
+    "investcapital",
+    "kaspiy_neft",
+    "kazstroiproekt_ltd",
+    "kfw",
+    "kobda",
+    "mailan",
+    "makhta_aral_2",
+    "maktaaral",
+    "medservis",
+    "molodezhnyi_fond_zhaksylyk",
+    "molodezhnyi_fond_zhastar",
+    "o_kononenko",
+    "offshore17",
+    "ordzhonikidze_elevator",
+    "pavlodarskaya_oblast",
+    "pavlodarskii_khimzavod",
+    "raiffeisen",
+    "rehab_bank",
+    "rg_brands_too_1997",
+    "ruza",
+    "semipal_melkombinat",
+    "semipal_mukomol",
+    "shymkent_makaron_oao",
+    "smagulov",
+    "sogda",
+    "st_aktiv",
+    "strident",
+    "t_isataev",
+    "tekhnomarket",
+    "temirbank_founders_1992",
+    "tracer_petroleum",
+    "valaxis",
+    "visor_ng",
+    "yasy",
+    "yu_maltsev",
+    "yumer"
    ],
-   "jaccard_runs": 0.713,
-   "jaccard_louvain": 0.871,
-   "jaccard_version_B": 0.486,
-   "jaccard_loss20": 0.6,
-   "mean": 0.486,
+   "jaccard_runs": 0.761,
+   "jaccard_louvain": 0.629,
+   "jaccard_version_B": 0.69,
+   "jaccard_loss20": 0.458,
+   "mean": 0.458,
    "stable": false,
-   "inner_edges": 99,
-   "cut_edges": 31,
-   "name": "Казахмыс · Kazakhmys PLC · Samsung"
+   "inner_edges": 77,
+   "cut_edges": 34,
+   "name": "Банк ТуранАлем · Темирбанк · ТОО «Астана-Холдинг»"
   },
   {
-   "id": "K09",
-   "size": 68,
+   "id": "K08",
+   "size": 67,
    "members": [
     "alliance_bank",
     "rakhat",
     "almaty_kus",
-    "yuzhpolimetall",
     "seimar_concern",
+    "yuzhpolimetall",
     "kazhegeldin",
     "altyn_alma_juice",
     "altyn_dirmen",
@@ -915,7 +825,6 @@
     "bayt",
     "bisai_llp",
     "bolashak_a",
-    "brk",
     "bumtrans",
     "chelyabenergo",
     "e_seisembaev",
@@ -947,34 +856,113 @@
     "zhezkent",
     "zhitikara_khlebprodukt"
    ],
-   "jaccard_runs": 0.995,
-   "jaccard_louvain": 0.996,
-   "jaccard_version_B": 0.98,
-   "jaccard_loss20": 0.69,
-   "mean": 0.69,
+   "jaccard_runs": 0.987,
+   "jaccard_louvain": 0.973,
+   "jaccard_version_B": 0.96,
+   "jaccard_loss20": 0.696,
+   "mean": 0.696,
    "stable": true,
-   "inner_edges": 70,
-   "cut_edges": 13,
+   "inner_edges": 69,
+   "cut_edges": 14,
    "name": "Альянс Банк, прежде Иртышбизнесбанк · Рахат · Алматы Кус"
   },
   {
+   "id": "K09",
+   "size": 64,
+   "members": [
+    "kazakhmys_corp",
+    "kazakhmys_plc",
+    "samsung",
+    "vl_kim",
+    "eurasia_gold",
+    "kaz_samsung",
+    "ogay",
+    "perry",
+    "charaltyn",
+    "copper_technology",
+    "cuprum",
+    "harper_finance",
+    "kazakh_power_partners",
+    "novachuk",
+    "premier_development_company",
+    "artykbaev",
+    "cha_yk",
+    "samsung_de",
+    "tka_corporation",
+    "enrc_kz_holding",
+    "fond_kulturnyi",
+    "ipc_uk",
+    "karagandaugol",
+    "maikuben_vest",
+    "mukashev_family",
+    "samsung_ct",
+    "ust_kamenogorskii_svintsovo_tsinkovyi_kombinat",
+    "abn_kz",
+    "ambuliek_trading",
+    "andas_altyn",
+    "balkhash",
+    "bonita_group",
+    "borly",
+    "centraldep",
+    "credit_suisse_first_boston",
+    "dilon_enterprises",
+    "e_prime",
+    "fk_aktobe",
+    "folin",
+    "fyucher_kepital",
+    "joint_resources",
+    "karagaily",
+    "katgor_ventures",
+    "kazakhaltyn",
+    "kcell",
+    "lux_service",
+    "maikuben_buyer_2011",
+    "maikuben_vest_holding",
+    "maikuben_west_holding_bv",
+    "neal_holding",
+    "rego_inc",
+    "russkaya_mednaya_kompaniya",
+    "samsung_hk",
+    "sitibank_kazakhstan",
+    "stroitelnaya_birzha_kazakhstan",
+    "towerplas_holdings",
+    "ubs",
+    "ubs_brunswick",
+    "ulytau_nan",
+    "valut_tranzit_fond",
+    "virazh",
+    "vladislav_kim",
+    "vostochno_kazakhstanskii_medno_khimicheskii_kombinat",
+    "zhetymshoky"
+   ],
+   "jaccard_runs": 0.912,
+   "jaccard_louvain": 0.752,
+   "jaccard_version_B": 0.589,
+   "jaccard_loss20": 0.591,
+   "mean": 0.589,
+   "stable": false,
+   "inner_edges": 85,
+   "cut_edges": 38,
+   "name": "Казахмыс · Kazakhmys PLC · Samsung"
+  },
+  {
    "id": "K10",
-   "size": 60,
+   "size": 64,
    "members": [
     "eurasian_bank",
     "kramds_nak",
     "kazchrome",
+    "enrc",
     "erg",
+    "enrc_founders",
     "eurasia_ins",
     "japan_chrome",
     "paz",
     "trans_world",
-    "enrc",
     "eurasia_life",
     "shodiev",
     "whiteswan_ww",
     "efpk",
-    "enrc_founders",
     "ibragimov_a",
     "mashkevich",
     "donskoi_gok",
@@ -987,14 +975,18 @@
     "mashkevich_larisa",
     "ssgpo",
     "akturbo",
+    "imr_ag",
+    "kmrc_bvi",
     "kramds_khromit",
     "nevada_semipalatinsk_centre",
     "adal",
+    "arduina",
     "atamkulov_b",
     "atasuruda",
     "barnstable_international",
     "bashneft",
     "eek",
+    "enrc_loan_syndicate_2007",
     "ermakovskii_zavod",
     "evraziiskoe_kreditnoe_tovarishchestvo",
     "gki",
@@ -1023,63 +1015,59 @@
     "zalogbank"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.945,
-   "jaccard_version_B": 0.981,
-   "jaccard_loss20": 0.614,
-   "mean": 0.614,
+   "jaccard_louvain": 0.566,
+   "jaccard_version_B": 0.926,
+   "jaccard_loss20": 0.683,
+   "mean": 0.683,
    "stable": true,
-   "inner_edges": 89,
+   "inner_edges": 96,
    "cut_edges": 21,
    "name": "Евразийский банк · НАК «КРАМДС» · Казхром"
   },
   {
    "id": "K11",
-   "size": 53,
+   "size": 49,
    "members": [
     "kss_global",
     "kss_plc",
-    "abuov",
     "central_asia_mining_corp",
     "a_tiku",
+    "abuov",
     "eu_guardline_llp",
     "oilex_xena",
+    "merix",
     "yedilbayev_a",
     "bapy_mining",
-    "bekem_metals",
-    "central_asian_metals",
     "energy_investments_international",
     "handoxx",
     "kss_holding_bvi",
-    "latimer_assets",
-    "merix",
     "sparti",
-    "asia_invest_nickel",
     "aver_international",
     "credit_suisse",
     "elq_investors",
     "jonquil",
     "kazak_iron",
-    "kazakh_metals_inc",
     "kss_holding_b_v",
     "kss_infrastructure_b_v",
     "oilex_investments",
     "qazaq_iron",
     "selvart",
     "serene",
-    "white_hill",
+    "ugs41",
+    "vitol",
     "aktobe_temir_vs",
     "cis_drilling",
     "claremont",
     "compass_global_investments",
     "cornhill_nominees",
     "credit_suisse_trust",
+    "d_suleimenov",
     "fraseli_investments",
     "gapparov_camc",
     "gold_stone_kz",
     "goldman_sachs",
+    "greenoak_cy",
     "kazstroy_infrastructure_bvi",
-    "koitas",
-    "kyzyl_kain_mamyt",
     "l_mittal",
     "mercury_development_group",
     "meridian_management_services_ltd",
@@ -1090,19 +1078,78 @@
     "visor_capital",
     "zhaikmunai"
    ],
-   "jaccard_runs": 0.921,
-   "jaccard_louvain": 0.644,
-   "jaccard_version_B": 0.913,
-   "jaccard_loss20": 0.546,
-   "mean": 0.546,
+   "jaccard_runs": 0.694,
+   "jaccard_louvain": 0.687,
+   "jaccard_version_B": 0.882,
+   "jaccard_loss20": 0.562,
+   "mean": 0.562,
    "stable": false,
-   "inner_edges": 69,
-   "cut_edges": 17,
-   "name": "KazStroyService Global B.V. · KazStroyService PLC · М. Абуов"
+   "inner_edges": 64,
+   "cut_edges": 19,
+   "name": "KazStroyService Global B.V. · KazStroyService PLC · Central Asia Mining Corporation Ltd"
   },
   {
    "id": "K12",
-   "size": 40,
+   "size": 44,
+   "members": [
+    "eagle_kazakhstan_fund",
+    "tsesnabank",
+    "ebrd",
+    "karazhanbas",
+    "nations_energy",
+    "aziya_avto",
+    "ak_nar_brewery",
+    "ukpf",
+    "carey_overseas_petroleum",
+    "dzhaksybekov_family",
+    "ecolo_investments",
+    "karazhanbass_oil_company",
+    "nations_petroleum_dev",
+    "triton_vuko",
+    "tsesna_corp",
+    "adite",
+    "ai_mak",
+    "aitas_sauda",
+    "astana_finance",
+    "balushkin",
+    "balykshi",
+    "bauta",
+    "bbh",
+    "bta_leasing",
+    "carey_energy",
+    "central_asian_energy_company",
+    "citic_group",
+    "delta_vko",
+    "foodmaster",
+    "kanon_too",
+    "kazeksportastyk_holding",
+    "kazintel",
+    "kh_dzhoiokhadikusumo",
+    "khleborob",
+    "mandiev_e_o",
+    "popov_v_o",
+    "rainbow_paint",
+    "romat",
+    "rustam_ukg",
+    "spectrum_radio_almaty",
+    "tamgrit",
+    "treti_taim",
+    "tsesintorg",
+    "zhaksybek_da"
+   ],
+   "jaccard_runs": 0.639,
+   "jaccard_louvain": 0.439,
+   "jaccard_version_B": 0.683,
+   "jaccard_loss20": 0.393,
+   "mean": 0.393,
+   "stable": false,
+   "inner_edges": 48,
+   "cut_edges": 16,
+   "name": "Eagle Kazakhstan Fund · Цеснабанк · ЕБРР"
+  },
+  {
+   "id": "K13",
+   "size": 42,
    "members": [
     "kazakhoil",
     "nelson",
@@ -1114,8 +1161,8 @@
     "cott",
     "kazakhoil_emba",
     "kazmunaigaz_telf",
-    "tenge_sp",
     "mobil",
+    "tenge_sp",
     "nelson_gold",
     "oryx_energy",
     "telf_ag",
@@ -1133,9 +1180,11 @@
     "fixoil_establishment",
     "imantau",
     "kazakhoil_kommertsiya",
+    "kaznafta",
     "kazpromstavba",
     "lukoil_overseas",
     "mangistauneftegazgeologiya",
+    "mercator_corp",
     "phsng",
     "ramsay",
     "shell",
@@ -1145,18 +1194,18 @@
     "vaeko_europe",
     "zyat_unnamed"
    ],
-   "jaccard_runs": 0.671,
-   "jaccard_louvain": 0.299,
-   "jaccard_version_B": 0.451,
-   "jaccard_loss20": 0.397,
-   "mean": 0.397,
+   "jaccard_runs": 0.515,
+   "jaccard_louvain": 0.426,
+   "jaccard_version_B": 0.522,
+   "jaccard_loss20": 0.346,
+   "mean": 0.346,
    "stable": false,
-   "inner_edges": 43,
+   "inner_edges": 45,
    "cut_edges": 28,
    "name": "ННК «Казахойл» · Nelson Resources · Атырауский НПЗ"
   },
   {
-   "id": "K13",
+   "id": "K14",
    "size": 39,
    "members": [
     "altynalmas",
@@ -1199,19 +1248,19 @@
     "ye_nigmatullin_z",
     "yuzhny_holding"
    ],
-   "jaccard_runs": 0.542,
-   "jaccard_louvain": 0.438,
-   "jaccard_version_B": 0.277,
-   "jaccard_loss20": 0.444,
-   "mean": 0.277,
+   "jaccard_runs": 0.609,
+   "jaccard_louvain": 0.429,
+   "jaccard_version_B": 0.309,
+   "jaccard_loss20": 0.617,
+   "mean": 0.309,
    "stable": false,
    "inner_edges": 43,
    "cut_edges": 13,
    "name": "АК «Алтыналмас» · ТОО «Кипрос» · Bakyrchik Gold PLC"
   },
   {
-   "id": "K14",
-   "size": 36,
+   "id": "K15",
+   "size": 37,
    "members": [
     "kazzinc",
     "nakosta",
@@ -1240,6 +1289,7 @@
     "ipf_dikhan",
     "ipf_tutynushy",
     "karagandinskii_margarinovyi_zavod",
+    "karison_ag",
     "kazastur_tsink_a_g",
     "leninogorskii_polimetallicheskii_kombinat",
     "pasar",
@@ -1250,27 +1300,29 @@
     "tekeli_kombinat",
     "zyryanovskii_svintsovyi_kombinat"
    ],
-   "jaccard_runs": 0.955,
-   "jaccard_louvain": 0.721,
-   "jaccard_version_B": 0.623,
-   "jaccard_loss20": 0.524,
-   "mean": 0.524,
+   "jaccard_runs": 0.813,
+   "jaccard_louvain": 0.627,
+   "jaccard_version_B": 0.514,
+   "jaccard_loss20": 0.555,
+   "mean": 0.514,
    "stable": false,
-   "inner_edges": 45,
-   "cut_edges": 19,
+   "inner_edges": 46,
+   "cut_edges": 20,
    "name": "Казцинк · Nakosta AG · Казпотребсоюз"
   },
   {
-   "id": "K15",
-   "size": 31,
+   "id": "K16",
+   "size": 37,
    "members": [
     "bcc",
     "bmb_munai",
     "mb_invest",
     "standard_life",
     "baiseitov",
+    "caspian_services_group",
     "alzhanov_t_k",
     "b_cherdabaev",
+    "emps_corp",
     "m_kunaev",
     "oil_ins",
     "v_lee",
@@ -1280,13 +1332,17 @@
     "alzhanova_t_m",
     "atameken_fpg",
     "delta_trade",
+    "elcan_nominees",
     "emir_oil",
     "gold_project_unnamed",
     "integratsiya_fond",
     "kib_asset_management",
     "kredsotsbank",
+    "mohul_nominees",
+    "national_city_bank",
     "nippon_avto",
     "palaeontol_bv",
+    "petroleum_group_services",
     "senim",
     "soyuz_kooperativov_almaatinskoi_oblasti",
     "t_tolmakov",
@@ -1297,17 +1353,17 @@
     "zhilstroybank"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.987,
-   "jaccard_version_B": 0.972,
-   "jaccard_loss20": 0.724,
-   "mean": 0.724,
+   "jaccard_louvain": 0.984,
+   "jaccard_version_B": 0.994,
+   "jaccard_loss20": 0.733,
+   "mean": 0.733,
    "stable": true,
-   "inner_edges": 34,
+   "inner_edges": 40,
    "cut_edges": 6,
    "name": "Банк ЦентрКредит · BMB Munai · MB-Invest LLC"
   },
   {
-   "id": "K16",
+   "id": "K17",
    "size": 30,
    "members": [
     "astel",
@@ -1341,60 +1397,15 @@
     "tekhnoteks",
     "telekom_aziya"
    ],
-   "jaccard_runs": 0.819,
-   "jaccard_louvain": 0.672,
-   "jaccard_version_B": 0.481,
-   "jaccard_loss20": 0.384,
-   "mean": 0.384,
+   "jaccard_runs": 0.705,
+   "jaccard_louvain": 0.698,
+   "jaccard_version_B": 0.518,
+   "jaccard_loss20": 0.364,
+   "mean": 0.364,
    "stable": false,
    "inner_edges": 37,
    "cut_edges": 13,
    "name": "ASTEL · Родник · KazTransCom"
-  },
-  {
-   "id": "K17",
-   "size": 30,
-   "members": [
-    "lancaster",
-    "global_pharm",
-    "almapharm_invest",
-    "hanseo_pharm",
-    "akcept",
-    "bi_group",
-    "dostar_firm",
-    "hanwha_dostar",
-    "bady_ltd",
-    "celltrion_pharm",
-    "dostar_corp_ltd",
-    "dostar_group",
-    "hanwha_energy",
-    "kaniev",
-    "n_kapparov",
-    "pak",
-    "quantum_stem",
-    "rakhimbaev",
-    "abdi_ibrahim",
-    "aidabulskii_spirtzavod",
-    "b_giller",
-    "dosaeva",
-    "hanwha_corporation",
-    "isabaev",
-    "kapparova",
-    "kbk_corporation",
-    "omarov_bi",
-    "samal_farm",
-    "sp_nam",
-    "ye_dosaev"
-   ],
-   "jaccard_runs": 0.631,
-   "jaccard_louvain": 0.509,
-   "jaccard_version_B": 0.6,
-   "jaccard_loss20": 0.381,
-   "mean": 0.381,
-   "stable": false,
-   "inner_edges": 32,
-   "cut_edges": 10,
-   "name": "Lancaster Group · СП «Глобал Фарм» (Global Pharm) · AlmaPharm Invest"
   },
   {
    "id": "K18",
@@ -1428,11 +1439,11 @@
     "sual",
     "ya_klebanov"
    ],
-   "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.9,
-   "jaccard_version_B": 0.891,
-   "jaccard_loss20": 0.546,
-   "mean": 0.546,
+   "jaccard_runs": 0.944,
+   "jaccard_louvain": 0.789,
+   "jaccard_version_B": 0.711,
+   "jaccard_loss20": 0.506,
+   "mean": 0.506,
    "stable": false,
    "inner_edges": 29,
    "cut_edges": 7,
@@ -1440,6 +1451,41 @@
   },
   {
    "id": "K19",
+   "size": 20,
+   "members": [
+    "matin",
+    "d_idrisov",
+    "ablazimov",
+    "kazazot",
+    "bank_rbk",
+    "big_sky_energy",
+    "big_sky_energy_atyrau",
+    "kozhan",
+    "sino_science_nl",
+    "big_sky_energy_kazakhstan",
+    "lorgate_management",
+    "vector_energy_west",
+    "abr_plus",
+    "abt_ltd_llp",
+    "altynex",
+    "dostybaev",
+    "imr_ii_bv",
+    "kz_petrochem",
+    "ordabasymunaigas",
+    "sberbank_russia"
+   ],
+   "jaccard_runs": 1.0,
+   "jaccard_louvain": 0.744,
+   "jaccard_version_B": 0.88,
+   "jaccard_loss20": 0.441,
+   "mean": 0.441,
+   "stable": false,
+   "inner_edges": 24,
+   "cut_edges": 2,
+   "name": "Матен Петролеум · Идрисов · Аблазимов"
+  },
+  {
+   "id": "K20",
    "size": 20,
    "members": [
     "kartel",
@@ -1464,17 +1510,17 @@
     "uzbekistan"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.94,
-   "jaccard_version_B": 0.989,
-   "jaccard_loss20": 0.607,
-   "mean": 0.607,
+   "jaccard_louvain": 0.785,
+   "jaccard_version_B": 1.0,
+   "jaccard_loss20": 0.815,
+   "mean": 0.815,
    "stable": true,
    "inner_edges": 23,
    "cut_edges": 6,
    "name": "КаР-Тел · VimpelCom · М. Сейсембаев"
   },
   {
-   "id": "K20",
+   "id": "K21",
    "size": 19,
    "members": [
     "aktobemunaigas",
@@ -1497,18 +1543,75 @@
     "n_varenko",
     "uzen"
    ],
-   "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.945,
-   "jaccard_version_B": 0.343,
-   "jaccard_loss20": 0.39,
-   "mean": 0.343,
+   "jaccard_runs": 0.875,
+   "jaccard_louvain": 0.836,
+   "jaccard_version_B": 0.349,
+   "jaccard_loss20": 0.393,
+   "mean": 0.349,
    "stable": false,
    "inner_edges": 19,
    "cut_edges": 8,
    "name": "Актобемунайгаз · Б. Абилов · Фирма «Бутя»"
   },
   {
-   "id": "K21",
+   "id": "K22",
+   "size": 16,
+   "members": [
+    "lancaster",
+    "akcept",
+    "bi_group",
+    "kaniev",
+    "n_kapparov",
+    "pak",
+    "quantum_stem",
+    "rakhimbaev",
+    "aidabulskii_spirtzavod",
+    "b_giller",
+    "dosaeva",
+    "isabaev",
+    "kapparova",
+    "kbk_corporation",
+    "omarov_bi",
+    "ye_dosaev"
+   ],
+   "jaccard_runs": 0.643,
+   "jaccard_louvain": 1.0,
+   "jaccard_version_B": 0.938,
+   "jaccard_loss20": 0.463,
+   "mean": 0.463,
+   "stable": false,
+   "inner_edges": 15,
+   "cut_edges": 9,
+   "name": "Lancaster Group · Акцепт · BI Group"
+  },
+  {
+   "id": "K23",
+   "size": 11,
+   "members": [
+    "bekem_metals",
+    "central_asian_metals",
+    "latimer_assets",
+    "asia_invest_nickel",
+    "condesa_pacific",
+    "kazakh_metals_inc",
+    "brisa_equities",
+    "kaznickel",
+    "koitas",
+    "kyzyl_kain_mamyt",
+    "white_hill"
+   ],
+   "jaccard_runs": 0.706,
+   "jaccard_louvain": 0.689,
+   "jaccard_version_B": 0.767,
+   "jaccard_loss20": 0.632,
+   "mean": 0.632,
+   "stable": true,
+   "inner_edges": 11,
+   "cut_edges": 1,
+   "name": "Bekem Metals · Central Asian Metals · Latimer Assets"
+  },
+  {
+   "id": "K24",
    "size": 11,
    "members": [
     "uktmp",
@@ -1524,42 +1627,17 @@
     "specialty_metals_holding"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.634,
+   "jaccard_louvain": 0.54,
    "jaccard_version_B": 1.0,
-   "jaccard_loss20": 0.455,
-   "mean": 0.455,
-   "stable": false,
+   "jaccard_loss20": 0.7,
+   "mean": 0.7,
+   "stable": true,
    "inner_edges": 10,
    "cut_edges": 2,
    "name": "Усть-Каменогорский титано-магниевый · Б. Шаяхметов · Irwood Commercial Ltd"
   },
   {
-   "id": "K22",
-   "size": 10,
-   "members": [
-    "karazhanbas",
-    "nations_energy",
-    "carey_overseas_petroleum",
-    "ecolo_investments",
-    "karazhanbass_oil_company",
-    "triton_vuko",
-    "carey_energy",
-    "central_asian_energy_company",
-    "citic_group",
-    "kh_dzhoiokhadikusumo"
-   ],
-   "jaccard_runs": 1.0,
-   "jaccard_louvain": 1.0,
-   "jaccard_version_B": 1.0,
-   "jaccard_loss20": 0.758,
-   "mean": 0.758,
-   "stable": true,
-   "inner_edges": 11,
-   "cut_edges": 4,
-   "name": "Каражанбасмунай · Nations Energy · Carey Overseas Petroleum"
-  },
-  {
-   "id": "K23",
+   "id": "K25",
    "size": 9,
    "members": [
     "aes",
@@ -1573,17 +1651,17 @@
     "vk_rec"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 1.0,
+   "jaccard_louvain": 0.676,
    "jaccard_version_B": 1.0,
-   "jaccard_loss20": 0.702,
-   "mean": 0.702,
+   "jaccard_loss20": 0.617,
+   "mean": 0.617,
    "stable": true,
    "inner_edges": 11,
    "cut_edges": 2,
    "name": "AES · AES Suntree Power Limited · Tau Power B.V."
   },
   {
-   "id": "K24",
+   "id": "K26",
    "size": 6,
    "members": [
     "alvz",
@@ -1593,10 +1671,10 @@
     "toreks",
     "vega"
    ],
-   "jaccard_runs": 0.377,
-   "jaccard_louvain": 0.34,
+   "jaccard_runs": 0.48,
+   "jaccard_louvain": 0.248,
    "jaccard_version_B": 0.0,
-   "jaccard_loss20": 0.476,
+   "jaccard_loss20": 0.567,
    "mean": 0.0,
    "stable": false,
    "inner_edges": 5,
@@ -1604,7 +1682,7 @@
    "name": "АО «Алматинский ликеро-водочный завод» · Бином-С · Нукер"
   },
   {
-   "id": "K25",
+   "id": "K27",
    "size": 6,
    "members": [
     "efes_sinai_yatirim",
@@ -1614,18 +1692,39 @@
     "efes_karaganda",
     "tonus"
    ],
-   "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.333,
-   "jaccard_version_B": 1.0,
-   "jaccard_loss20": 0.473,
-   "mean": 0.473,
+   "jaccard_runs": 0.788,
+   "jaccard_louvain": 0.809,
+   "jaccard_version_B": 0.905,
+   "jaccard_loss20": 0.5,
+   "mean": 0.5,
    "stable": false,
    "inner_edges": 5,
    "cut_edges": 1,
    "name": "Efes Sinai Yatirim ve Ticaret A.S. · Efes Breweries International B.V. · MIGA"
   },
   {
-   "id": "K26",
+   "id": "K28",
+   "size": 6,
+   "members": [
+    "kks_ao",
+    "ordabasy_corp",
+    "sat_company",
+    "ukaz_armatura",
+    "dunie_corp",
+    "extraplast_td"
+   ],
+   "jaccard_runs": 0.896,
+   "jaccard_louvain": 0.811,
+   "jaccard_version_B": 0.032,
+   "jaccard_loss20": 0.557,
+   "mean": 0.032,
+   "stable": false,
+   "inner_edges": 5,
+   "cut_edges": 1,
+   "name": "Казахстанские коммунальные системы · Корпорация «Ордабасы» (Алматы) · SAT & Company"
+  },
+  {
+   "id": "K29",
    "size": 5,
    "members": [
     "cameco",
@@ -1635,17 +1734,17 @@
     "uranerzbergbau"
    ],
    "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.809,
-   "jaccard_version_B": 0.01,
-   "jaccard_loss20": 0.627,
-   "mean": 0.01,
+   "jaccard_louvain": 0.905,
+   "jaccard_version_B": 0.011,
+   "jaccard_loss20": 0.662,
+   "mean": 0.011,
    "stable": false,
    "inner_edges": 6,
-   "cut_edges": 1,
+   "cut_edges": 2,
    "name": "Cameco · СП «Инкай» · КАТЭП"
   },
   {
-   "id": "K27",
+   "id": "K30",
    "size": 5,
    "members": [
     "galaz",
@@ -1654,11 +1753,11 @@
     "nurzhanov",
     "yerkin_tatishev"
    ],
-   "jaccard_runs": 1.0,
-   "jaccard_louvain": 0.531,
+   "jaccard_runs": 0.897,
+   "jaccard_louvain": 0.435,
    "jaccard_version_B": 1.0,
-   "jaccard_loss20": 0.506,
-   "mean": 0.506,
+   "jaccard_loss20": 0.47,
+   "mean": 0.47,
    "stable": false,
    "inner_edges": 6,
    "cut_edges": 1,
@@ -1689,6 +1788,7 @@
     "G3a8588de53",
     "G3bb57ef0e5",
     "G3c73d7fe0a",
+    "G3d0a22c374",
     "G3d807cf8c9",
     "G4aa74b0eeb",
     "G52cc84cfd2",
@@ -1700,6 +1800,7 @@
     "G954f9985ad",
     "G97909076c8",
     "G9a42b2fb6f",
+    "G9bdcc07c11",
     "G9c6f825a8e",
     "G9ef51f79bc",
     "Ga777cb9bc4",
@@ -1707,7 +1808,6 @@
     "Gb38a8003e7",
     "Gb5908b7fb8",
     "Gbd4278e602",
-    "Gc12de21b1f",
     "Gc26d42914b",
     "Gd53c1b1c4d",
     "Gd8e41ce8d3",
@@ -1724,28 +1824,26 @@
     "Gf92c7d7b26",
     "Gf9d906483e"
    ],
-   "count": 53
+   "count": 54
   },
   {
    "a": "K01",
    "b": "K03",
    "edges": [
     "G0840feea1d",
-    "G0b504ddaa1",
     "G0c7f59be0f",
     "G10d9ed7117",
     "G1180eae350",
     "G14430271b4",
-    "G18420f035f",
     "G1a70b72d40",
     "G1dd716a124",
     "G234592b2ca",
+    "G301a821a2d",
     "G31a6776b52",
     "G38679461bf",
     "G3a3a47df56",
     "G3b1d6bb8a8",
     "G3efc61c18f",
-    "G4ec152ec4d",
     "G5060372bef",
     "G53e7b83267",
     "G5a70b27bca",
@@ -1763,15 +1861,15 @@
     "G9beecd33d0",
     "Gb09696efdc",
     "Gbb96fa133c",
-    "Gbecab98c95",
     "Gd1679b655a",
     "Gd7e300f1a3",
+    "Gd96724db3a",
     "Gd9d0505d43",
     "Ge0b6390848",
     "Gf991f04891",
     "Gfefe4c1bc0"
    ],
-   "count": 40
+   "count": 38
   },
   {
    "a": "K01",
@@ -1790,7 +1888,6 @@
     "G3558353f1f",
     "G4689fc628c",
     "G5d5b6dcbfa",
-    "G7b90d36f59",
     "G7d80c4b893",
     "G83e0af3355",
     "G908b1264a7",
@@ -1812,7 +1909,7 @@
     "Gfa0ba1b5e3",
     "Gff3d470eb8"
    ],
-   "count": 34
+   "count": 33
   },
   {
    "a": "K01",
@@ -1849,19 +1946,19 @@
   },
   {
    "a": "K03",
-   "b": "K06",
+   "b": "K07",
    "edges": [
-    "G0bc7b0283f",
-    "G255e81c8bf",
+    "G14ef67c0e4",
+    "G16939c73d8",
+    "G19abf9560f",
     "G417d70e43f",
+    "G640e85ca3b",
     "G652dd2cd66",
     "G76829c4870",
-    "G78a4b2cdad",
     "G7f1f3a0238",
     "G8fef137c84",
     "G923d525413",
     "G9304781cb3",
-    "G95d95c2f7e",
     "G97c6b5a481",
     "Gcd14c802aa",
     "Gcd47a01d51",
@@ -1873,11 +1970,10 @@
   },
   {
    "a": "K02",
-   "b": "K06",
+   "b": "K07",
    "edges": [
     "G04f2444d7b",
     "G0ffa132879",
-    "G158cd7f990",
     "G34b8007eb6",
     "G3dcb13f8f6",
     "G5330156415",
@@ -1892,13 +1988,14 @@
     "Gdf1777fccc",
     "Ge664eb2f85"
    ],
-   "count": 16
+   "count": 15
   },
   {
    "a": "K02",
    "b": "K10",
    "edges": [
     "G407bea3a1a",
+    "G41870a808c",
     "G55c1bef1ff",
     "G5ab54ba7a3",
     "G63dde5ff67",
@@ -1913,11 +2010,31 @@
     "Gcd14ba28aa",
     "Gfca1a0c5e5"
    ],
-   "count": 14
+   "count": 15
+  },
+  {
+   "a": "K01",
+   "b": "K09",
+   "edges": [
+    "G0b170c64d3",
+    "G5bf0c13c9b",
+    "G5fc7d95e96",
+    "G7b90d36f59",
+    "G7de67bead1",
+    "G860c0dc0e0",
+    "G8df0b1efc1",
+    "G927b28852e",
+    "Gb0c6a6d939",
+    "Gb45bf9ff83",
+    "Gbc9605457e",
+    "Gc89175bc7a",
+    "Gdfa49ad92c"
+   ],
+   "count": 13
   },
   {
    "a": "K02",
-   "b": "K08",
+   "b": "K09",
    "edges": [
     "G0997a064a9",
     "G1134b17557",
@@ -1937,7 +2054,7 @@
   },
   {
    "a": "K01",
-   "b": "K12",
+   "b": "K13",
    "edges": [
     "G1e2745e88e",
     "G254037778d",
@@ -1956,7 +2073,7 @@
   },
   {
    "a": "K03",
-   "b": "K12",
+   "b": "K13",
    "edges": [
     "G0d9d0779cc",
     "G208e3931f6",
@@ -1974,42 +2091,40 @@
    "count": 12
   },
   {
-   "a": "K01",
-   "b": "K04",
-   "edges": [
-    "G0b170c64d3",
-    "G10464fe97d",
-    "G29dc90de9d",
-    "G5bf0c13c9b",
-    "G860c0dc0e0",
-    "G88e5ce5885",
-    "G927b28852e",
-    "Gb0c6a6d939",
-    "Gb45bf9ff83",
-    "Gbc9605457e"
-   ],
-   "count": 10
-  },
-  {
    "a": "K02",
    "b": "K03",
    "edges": [
+    "G158cd7f990",
     "G1bdec5a7fd",
     "G2a446bcc6c",
     "G2e1a28509d",
     "G36a222cade",
-    "G3b83a9bed0",
-    "G5de3d9292d",
     "G8b658fce47",
     "G90509124df",
     "Gd277f7019e",
     "Gf38ee6a5c5"
    ],
-   "count": 10
+   "count": 9
+  },
+  {
+   "a": "K03",
+   "b": "K12",
+   "edges": [
+    "G6214bc0e1e",
+    "G62c4a92c92",
+    "G7a4d126ab1",
+    "G825463f1fa",
+    "G8ee035e1a5",
+    "G900e42a651",
+    "G9c914872d9",
+    "Gd858cb1f38",
+    "Ge8bda80815"
+   ],
+   "count": 9
   },
   {
    "a": "K01",
-   "b": "K13",
+   "b": "K14",
    "edges": [
     "G08c56b172a",
     "G1a1ff6183f",
@@ -2024,7 +2139,7 @@
   },
   {
    "a": "K01",
-   "b": "K16",
+   "b": "K17",
    "edges": [
     "G12dec417a6",
     "G40ff5cff95",
@@ -2039,7 +2154,7 @@
   },
   {
    "a": "K02",
-   "b": "K07",
+   "b": "K06",
    "edges": [
     "G2b93302ebd",
     "G69f38d3e70",
@@ -2054,7 +2169,7 @@
   },
   {
    "a": "K01",
-   "b": "K19",
+   "b": "K20",
    "edges": [
     "G34437dec53",
     "G47080c1db8",
@@ -2067,21 +2182,22 @@
    "count": 7
   },
   {
-   "a": "K01",
-   "b": "K06",
+   "a": "K02",
+   "b": "K15",
    "edges": [
-    "G73e585e08d",
-    "G7db946c1e5",
-    "G8952aee639",
-    "G9992d66ba5",
-    "Ge40b9be31e",
-    "Gffda98cbcd"
+    "G1990385ff3",
+    "G564929b28c",
+    "G5fb7465005",
+    "G646d03ae3d",
+    "G6488859650",
+    "G78a7ec28e3",
+    "Gd46c08e399"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "a": "K01",
-   "b": "K07",
+   "b": "K06",
    "edges": [
     "G005677a58e",
     "G18ca62fd41",
@@ -2094,27 +2210,27 @@
   },
   {
    "a": "K01",
-   "b": "K08",
+   "b": "K07",
    "edges": [
-    "G1663c13cad",
-    "G5fc7d95e96",
-    "G7de67bead1",
-    "G8df0b1efc1",
-    "Gc89175bc7a",
-    "Gdfa49ad92c"
+    "G73e585e08d",
+    "G7db946c1e5",
+    "G8952aee639",
+    "G9992d66ba5",
+    "Ge40b9be31e",
+    "Gffda98cbcd"
    ],
    "count": 6
   },
   {
-   "a": "K02",
-   "b": "K14",
+   "a": "K01",
+   "b": "K12",
    "edges": [
-    "G1990385ff3",
-    "G564929b28c",
-    "G5fb7465005",
-    "G646d03ae3d",
-    "G6488859650",
-    "Gd46c08e399"
+    "G0b504ddaa1",
+    "G18420f035f",
+    "G4c6a472c87",
+    "G4ec152ec4d",
+    "G88f30b337d",
+    "Gbecab98c95"
    ],
    "count": 6
   },
@@ -2124,23 +2240,36 @@
    "edges": [
     "G0a325a1f6c",
     "G315f2c574f",
+    "G3701021f61",
     "G396973a1ac",
     "G7a5eee3117",
-    "G89c7ddc4fb",
-    "Gb4bb73bfd3"
+    "Ga6b5dc7981"
    ],
    "count": 6
   },
   {
    "a": "K03",
-   "b": "K08",
+   "b": "K09",
    "edges": [
     "G3488085b0d",
+    "G89c7ddc4fb",
     "G96f7c527d9",
     "G9b879ed785",
     "G9c9b5abc73",
-    "Ga447cb3037",
-    "Gb0478f19b6"
+    "Ga447cb3037"
+   ],
+   "count": 6
+  },
+  {
+   "a": "K05",
+   "b": "K15",
+   "edges": [
+    "G553d529f8f",
+    "G686a94562b",
+    "G6ea57ced5d",
+    "Ga8cbcaacfd",
+    "Gb6312d41f5",
+    "Gdbd62d03e3"
    ],
    "count": 6
   },
@@ -2158,7 +2287,7 @@
   },
   {
    "a": "K02",
-   "b": "K13",
+   "b": "K14",
    "edges": [
     "G5c112b1739",
     "G5ddcfa718d",
@@ -2169,50 +2298,38 @@
    "count": 5
   },
   {
+   "a": "K02",
+   "b": "K16",
+   "edges": [
+    "G02d17f59d2",
+    "G0ab50a54b9",
+    "G197f42e11e",
+    "G696cfcdeda",
+    "Gd34d5342a6"
+   ],
+   "count": 5
+  },
+  {
    "a": "K03",
-   "b": "K09",
+   "b": "K08",
    "edges": [
     "G10f0f3d9ff",
+    "G18424d4361",
     "G1fe3a35d03",
     "G6fb0d3fb81",
-    "Gd356b27732",
     "Gdb2b257582"
    ],
    "count": 5
   },
   {
-   "a": "K04",
-   "b": "K06",
-   "edges": [
-    "G05822f17db",
-    "G4a2721d802",
-    "G7e20b71055",
-    "G844e45ca38",
-    "Ga6b5dc7981"
-   ],
-   "count": 5
-  },
-  {
-   "a": "K04",
-   "b": "K08",
-   "edges": [
-    "G0070728f1a",
-    "G84086d8ab2",
-    "G86fed32c34",
-    "G8702bcbee0",
-    "Gb92925d0fa"
-   ],
-   "count": 5
-  },
-  {
    "a": "K05",
-   "b": "K14",
+   "b": "K09",
    "edges": [
-    "G553d529f8f",
-    "G686a94562b",
-    "G6ea57ced5d",
-    "Gb6312d41f5",
-    "Gdbd62d03e3"
+    "G3497a7da86",
+    "G42d649419b",
+    "G8966ecb0ac",
+    "G95ac625b69",
+    "Ga9b6e95d30"
    ],
    "count": 5
   },
@@ -2229,17 +2346,6 @@
   },
   {
    "a": "K02",
-   "b": "K15",
-   "edges": [
-    "G02d17f59d2",
-    "G197f42e11e",
-    "G696cfcdeda",
-    "Gd34d5342a6"
-   ],
-   "count": 4
-  },
-  {
-   "a": "K02",
    "b": "K18",
    "edges": [
     "G13f89aff94",
@@ -2251,7 +2357,7 @@
   },
   {
    "a": "K03",
-   "b": "K16",
+   "b": "K17",
    "edges": [
     "G0c3b92c9f7",
     "G20bbfe298b",
@@ -2262,18 +2368,18 @@
   },
   {
    "a": "K04",
-   "b": "K05",
+   "b": "K09",
    "edges": [
-    "G3497a7da86",
-    "G3f94d29e18",
-    "G92cebb6dba",
-    "Gd8ecd2edc4"
+    "G2f701be7ab",
+    "G84086d8ab2",
+    "G8702bcbee0",
+    "Gacab52afc1"
    ],
    "count": 4
   },
   {
    "a": "K05",
-   "b": "K06",
+   "b": "K07",
    "edges": [
     "G1507257656",
     "G172fea0376",
@@ -2283,19 +2389,8 @@
    "count": 4
   },
   {
-   "a": "K05",
-   "b": "K08",
-   "edges": [
-    "G42d649419b",
-    "G5c597f708c",
-    "G8966ecb0ac",
-    "G95ac625b69"
-   ],
-   "count": 4
-  },
-  {
-   "a": "K07",
-   "b": "K12",
+   "a": "K06",
+   "b": "K13",
    "edges": [
     "G755dd8edec",
     "Gb3d831067a",
@@ -2305,7 +2400,18 @@
    "count": 4
   },
   {
-   "a": "K08",
+   "a": "K07",
+   "b": "K12",
+   "edges": [
+    "G0bc7b0283f",
+    "G255e81c8bf",
+    "G32a8e5f0c3",
+    "G6ff72e00dc"
+   ],
+   "count": 4
+  },
+  {
+   "a": "K09",
    "b": "K10",
    "edges": [
     "G541179ce68",
@@ -2317,7 +2423,7 @@
   },
   {
    "a": "K11",
-   "b": "K14",
+   "b": "K15",
    "edges": [
     "G78d99fa3e8",
     "G7c69971b4e",
@@ -2328,7 +2434,17 @@
   },
   {
    "a": "K01",
-   "b": "K15",
+   "b": "K04",
+   "edges": [
+    "G10464fe97d",
+    "G29dc90de9d",
+    "G88e5ce5885"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K01",
+   "b": "K16",
    "edges": [
     "G1a769b7a77",
     "G41071ef511",
@@ -2338,7 +2454,17 @@
   },
   {
    "a": "K02",
-   "b": "K16",
+   "b": "K12",
+   "edges": [
+    "G3b83a9bed0",
+    "G3cc94ef1d9",
+    "G5de3d9292d"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K02",
+   "b": "K17",
    "edges": [
     "G0887283f5d",
     "G81b649a4be",
@@ -2348,7 +2474,7 @@
   },
   {
    "a": "K03",
-   "b": "K07",
+   "b": "K06",
    "edges": [
     "G704bd79ebe",
     "Gbe4f96e6f4",
@@ -2368,7 +2494,7 @@
   },
   {
    "a": "K03",
-   "b": "K14",
+   "b": "K15",
    "edges": [
     "G19ae269f00",
     "G4cf3af5ed9",
@@ -2377,8 +2503,38 @@
    "count": 3
   },
   {
-   "a": "K05",
+   "a": "K04",
+   "b": "K05",
+   "edges": [
+    "G3f94d29e18",
+    "G92cebb6dba",
+    "Gd8ecd2edc4"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K04",
    "b": "K07",
+   "edges": [
+    "G05822f17db",
+    "G7e20b71055",
+    "G844e45ca38"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K04",
+   "b": "K12",
+   "edges": [
+    "G0fbd80d87f",
+    "G3f8e3ea5fc",
+    "Gb4bb73bfd3"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K05",
+   "b": "K06",
    "edges": [
     "G9bcb10e512",
     "Gd126790a27",
@@ -2387,8 +2543,8 @@
    "count": 3
   },
   {
-   "a": "K07",
-   "b": "K14",
+   "a": "K06",
+   "b": "K15",
    "edges": [
     "G2a42969611",
     "G5d2d1443ab",
@@ -2397,14 +2553,43 @@
    "count": 3
   },
   {
+   "a": "K08",
+   "b": "K09",
+   "edges": [
+    "G4510a8328b",
+    "G8f2357a486",
+    "Gd47ff563ba"
+   ],
+   "count": 3
+  },
+  {
+   "a": "K09",
+   "b": "K19",
+   "edges": [
+    "G050aeb9d18",
+    "G403b70e554",
+    "Gb41aa85722"
+   ],
+   "count": 3
+  },
+  {
    "a": "K10",
-   "b": "K14",
+   "b": "K15",
    "edges": [
     "G67b8115d8e",
     "G9a0e5af108",
     "Gaa57430a7f"
    ],
    "count": 3
+  },
+  {
+   "a": "K01",
+   "b": "K08",
+   "edges": [
+    "G192b8ff03b",
+    "G6f0b5cc607"
+   ],
+   "count": 2
   },
   {
    "a": "K01",
@@ -2417,7 +2602,7 @@
   },
   {
    "a": "K01",
-   "b": "K20",
+   "b": "K21",
    "edges": [
     "G2393a9b3dd",
     "Gee93c50503"
@@ -2426,7 +2611,7 @@
   },
   {
    "a": "K02",
-   "b": "K09",
+   "b": "K08",
    "edges": [
     "G07498c7a55",
     "G926caa1db7"
@@ -2435,7 +2620,7 @@
   },
   {
    "a": "K02",
-   "b": "K12",
+   "b": "K13",
    "edges": [
     "G97d176eec9",
     "Gfd02d8bd72"
@@ -2444,7 +2629,16 @@
   },
   {
    "a": "K02",
-   "b": "K21",
+   "b": "K22",
+   "edges": [
+    "G200947b368",
+    "G705ccba2dd"
+   ],
+   "count": 2
+  },
+  {
+   "a": "K02",
+   "b": "K24",
    "edges": [
     "G21ef670496",
     "G417d148b6b"
@@ -2453,7 +2647,7 @@
   },
   {
    "a": "K02",
-   "b": "K23",
+   "b": "K25",
    "edges": [
     "G95521a286f",
     "Gdcccb5a9d0"
@@ -2479,17 +2673,8 @@
    "count": 2
   },
   {
-   "a": "K03",
-   "b": "K22",
-   "edges": [
-    "G55e1ae7abf",
-    "G9c914872d9"
-   ],
-   "count": 2
-  },
-  {
    "a": "K04",
-   "b": "K12",
+   "b": "K13",
    "edges": [
     "Gbe0b7ce300",
     "Gf8e5119389"
@@ -2498,7 +2683,7 @@
   },
   {
    "a": "K04",
-   "b": "K14",
+   "b": "K15",
    "edges": [
     "G2d85b5b0bc",
     "G65538539a5"
@@ -2506,17 +2691,8 @@
    "count": 2
   },
   {
-   "a": "K04",
-   "b": "K17",
-   "edges": [
-    "G1b3007bdec",
-    "G3c68969153"
-   ],
-   "count": 2
-  },
-  {
    "a": "K05",
-   "b": "K09",
+   "b": "K08",
    "edges": [
     "G7c13196a50",
     "Ge6f25f1703"
@@ -2525,7 +2701,7 @@
   },
   {
    "a": "K05",
-   "b": "K16",
+   "b": "K17",
    "edges": [
     "G0ee4804bde",
     "Gbd4e4698eb"
@@ -2534,7 +2710,7 @@
   },
   {
    "a": "K05",
-   "b": "K17",
+   "b": "K22",
    "edges": [
     "G098ca726ee",
     "Gfd143c7e3d"
@@ -2543,16 +2719,7 @@
   },
   {
    "a": "K06",
-   "b": "K15",
-   "edges": [
-    "G20a283801c",
-    "G3060932619"
-   ],
-   "count": 2
-  },
-  {
-   "a": "K07",
-   "b": "K17",
+   "b": "K22",
    "edges": [
     "G96aab14647",
     "Gb8b4cadbac"
@@ -2560,11 +2727,20 @@
    "count": 2
   },
   {
-   "a": "K08",
-   "b": "K09",
+   "a": "K07",
+   "b": "K16",
    "edges": [
-    "G4510a8328b",
-    "G8f2357a486"
+    "G20a283801c",
+    "G3060932619"
+   ],
+   "count": 2
+  },
+  {
+   "a": "K09",
+   "b": "K12",
+   "edges": [
+    "Ga19d3e63a5",
+    "Gb0478f19b6"
    ],
    "count": 2
   },
@@ -2579,20 +2755,12 @@
   },
   {
    "a": "K11",
-   "b": "K12",
+   "b": "K13",
    "edges": [
     "G34ab118745",
     "Gadba52c1e8"
    ],
    "count": 2
-  },
-  {
-   "a": "K01",
-   "b": "K09",
-   "edges": [
-    "G6f0b5cc607"
-   ],
-   "count": 1
   },
   {
    "a": "K01",
@@ -2604,7 +2772,7 @@
   },
   {
    "a": "K01",
-   "b": "K14",
+   "b": "K15",
    "edges": [
     "G291261975a"
    ],
@@ -2612,15 +2780,15 @@
   },
   {
    "a": "K01",
-   "b": "K22",
+   "b": "K19",
    "edges": [
-    "G4c6a472c87"
+    "G1663c13cad"
    ],
    "count": 1
   },
   {
    "a": "K01",
-   "b": "K23",
+   "b": "K25",
    "edges": [
     "G3e189d1021"
    ],
@@ -2628,7 +2796,7 @@
   },
   {
    "a": "K01",
-   "b": "K24",
+   "b": "K26",
    "edges": [
     "Gf21734e0ee"
    ],
@@ -2636,7 +2804,7 @@
   },
   {
    "a": "K01",
-   "b": "K26",
+   "b": "K29",
    "edges": [
     "Gd400e483a0"
    ],
@@ -2644,15 +2812,7 @@
   },
   {
    "a": "K02",
-   "b": "K17",
-   "edges": [
-    "G705ccba2dd"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K02",
-   "b": "K19",
+   "b": "K20",
    "edges": [
     "G84506c973a"
    ],
@@ -2660,7 +2820,7 @@
   },
   {
    "a": "K02",
-   "b": "K20",
+   "b": "K21",
    "edges": [
     "Ge80a718ce6"
    ],
@@ -2668,15 +2828,7 @@
   },
   {
    "a": "K02",
-   "b": "K22",
-   "edges": [
-    "G3cc94ef1d9"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K02",
-   "b": "K25",
+   "b": "K27",
    "edges": [
     "G177939fcd6"
    ],
@@ -2684,7 +2836,15 @@
   },
   {
    "a": "K03",
-   "b": "K13",
+   "b": "K11",
+   "edges": [
+    "G802dec9f9e"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K03",
+   "b": "K14",
    "edges": [
     "Gebf0c850db"
    ],
@@ -2692,15 +2852,7 @@
   },
   {
    "a": "K03",
-   "b": "K17",
-   "edges": [
-    "G3701021f61"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K03",
-   "b": "K19",
+   "b": "K20",
    "edges": [
     "Gea8e91ec1f"
    ],
@@ -2708,7 +2860,7 @@
   },
   {
    "a": "K03",
-   "b": "K20",
+   "b": "K21",
    "edges": [
     "Ga9daf52832"
    ],
@@ -2716,17 +2868,33 @@
   },
   {
    "a": "K03",
-   "b": "K21",
+   "b": "K24",
    "edges": [
     "G7aebb8b914"
    ],
    "count": 1
   },
   {
-   "a": "K04",
-   "b": "K09",
+   "a": "K03",
+   "b": "K28",
    "edges": [
-    "Gd47ff563ba"
+    "G8b1c1fec2e"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K03",
+   "b": "K29",
+   "edges": [
+    "Gf02835367b"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K04",
+   "b": "K22",
+   "edges": [
+    "Gde3ed04f86"
    ],
    "count": 1
   },
@@ -2734,20 +2902,52 @@
    "a": "K05",
    "b": "K12",
    "edges": [
+    "G83e6f9b492"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K05",
+   "b": "K13",
+   "edges": [
     "G1e059ab576"
    ],
    "count": 1
   },
   {
    "a": "K06",
-   "b": "K09",
+   "b": "K08",
+   "edges": [
+    "Gf940a9015c"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K06",
+   "b": "K21",
+   "edges": [
+    "G6d853c61ba"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K07",
+   "b": "K08",
    "edges": [
     "G92478a0a03"
    ],
    "count": 1
   },
   {
-   "a": "K06",
+   "a": "K07",
+   "b": "K09",
+   "edges": [
+    "G4a2721d802"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K07",
    "b": "K10",
    "edges": [
     "G00e4ae0646"
@@ -2755,174 +2955,170 @@
    "count": 1
   },
   {
-   "a": "K06",
-   "b": "K13",
+   "a": "K07",
+   "b": "K14",
    "edges": [
     "Ged24cbc98c"
    ],
    "count": 1
   },
   {
-   "a": "K06",
-   "b": "K14",
+   "a": "K07",
+   "b": "K15",
    "edges": [
     "G4adbca9b04"
    ],
    "count": 1
   },
   {
-   "a": "K06",
-   "b": "K20",
+   "a": "K07",
+   "b": "K21",
    "edges": [
     "G8c6e32080e"
    ],
    "count": 1
   },
   {
-   "a": "K06",
-   "b": "K27",
+   "a": "K07",
+   "b": "K30",
    "edges": [
     "Gcbc5a6ad2c"
    ],
    "count": 1
   },
   {
-   "a": "K07",
-   "b": "K09",
-   "edges": [
-    "Gf940a9015c"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K07",
+   "a": "K08",
    "b": "K20",
-   "edges": [
-    "G6d853c61ba"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K08",
-   "b": "K13",
-   "edges": [
-    "G01d0f48c75"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K08",
-   "b": "K14",
-   "edges": [
-    "G8bb4304138"
-   ],
-   "count": 1
-  },
-  {
-   "a": "K09",
-   "b": "K19",
    "edges": [
     "G84bed67ab5"
    ],
    "count": 1
   },
   {
+   "a": "K09",
+   "b": "K14",
+   "edges": [
+    "G01d0f48c75"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K09",
+   "b": "K15",
+   "edges": [
+    "G8bb4304138"
+   ],
+   "count": 1
+  },
+  {
    "a": "K11",
-   "b": "K16",
+   "b": "K17",
    "edges": [
     "Gff001d48c1"
    ],
    "count": 1
   },
   {
-   "a": "K12",
-   "b": "K17",
+   "a": "K11",
+   "b": "K23",
+   "edges": [
+    "G90026a63c7"
+   ],
+   "count": 1
+  },
+  {
+   "a": "K13",
+   "b": "K22",
    "edges": [
     "Gd5e7329a9c"
    ],
    "count": 1
   },
   {
-   "a": "K14",
-   "b": "K20",
+   "a": "K15",
+   "b": "K21",
    "edges": [
     "Gafef2eb8d7"
    ],
    "count": 1
   },
   {
-   "a": "K16",
-   "b": "K17",
+   "a": "K17",
+   "b": "K21",
    "edges": [
-    "Gc98f0cbfa2"
+    "G3a4437db21"
    ],
    "count": 1
   },
   {
-   "a": "K16",
-   "b": "K20",
+   "a": "K17",
+   "b": "K22",
    "edges": [
-    "G3a4437db21"
+    "Gc98f0cbfa2"
    ],
    "count": 1
   }
  ],
  "modularity": {
   "A": {
-   "leiden": 0.788,
+   "leiden": 0.7881,
    "louvain": 0.7856
   },
   "B": {
-   "leiden": 0.7817,
-   "louvain": 0.7761
+   "leiden": 0.7807,
+   "louvain": 0.7752
   },
   "C": {
-   "leiden": 0.7665,
-   "louvain": 0.7618
+   "leiden": 0.7659,
+   "louvain": 0.7602
   }
  },
  "null_rule": [
   {
    "seed": 11,
-   "groups": 20,
-   "pass_runs": 4,
+   "groups": 24,
+   "pass_runs": 7,
    "pass_runs_and_loss": 0
   },
   {
    "seed": 23,
-   "groups": 22,
+   "groups": 23,
    "pass_runs": 4,
    "pass_runs_and_loss": 0
   },
   {
    "seed": 37,
    "groups": 23,
-   "pass_runs": 6,
+   "pass_runs": 7,
    "pass_runs_and_loss": 0
   },
   {
    "seed": 41,
-   "groups": 24,
-   "pass_runs": 4,
+   "groups": 25,
+   "pass_runs": 5,
    "pass_runs_and_loss": 0
   },
   {
    "seed": 59,
-   "groups": 25,
-   "pass_runs": 11,
+   "groups": 24,
+   "pass_runs": 1,
    "pass_runs_and_loss": 0
   }
  ],
- "bridges_total": 778,
- "bridges_to_single_link_subject": 681,
+ "bridges_total": 812,
+ "bridges_to_single_link_subject": 709,
  "graph_bridges_between_clusters": [
+  [
+   "abuov",
+   "white_hill"
+  ],
   [
    "almex",
    "alvz"
   ],
   [
-   "halyk",
-   "kazatomprom"
+   "kkb",
+   "sat_company"
   ],
   [
    "kustanayasbest_oao",

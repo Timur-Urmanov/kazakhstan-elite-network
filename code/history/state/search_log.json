@@ -13471,5 +13471,230 @@
   "state": "no_result",
   "reason": "основатель назвал партнёров, но на вопрос о начальных вложениях прямо не ответил",
   "next_strategy": "проспект облигаций RG Brands 1999 года"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "постановление № 1241, указ № 1290, закон № 82-1",
+  "where": "zakon.uchet.kz",
+  "state": "access_blocked",
+  "reason": "на четвёртом запросе сайт ответил 429, запросы к нему прекращены",
+  "next_strategy": "те же акты прочитаны на old.adilet.zan.kz, где их публикует само министерство"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "отчёты и проспекты «Алмэкса» 2004–2006 годов",
+  "where": "kase.kz",
+  "state": "document_absent",
+  "reason": "файлы ALMXFS04, ALMXFS05 и ALMX06P отвечают 404, страница эмитента списка не даёт",
+  "next_strategy": "запрос бирже или в депозитарий"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "ещё 16 файлов эмитентов из реестра",
+  "where": "kase.kz",
+  "state": "document_absent",
+  "reason": "404",
+  "next_strategy": "запрос бирже"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "приватизация и собственники в Казахстане",
+  "where": "webarchive.library.unt.edu",
+  "state": "no_result",
+  "reason": "каталог открылся, по теме найдены только общие обзоры",
+  "next_strategy": "не продолжать без точного адреса документа"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "покупка цистерн у «Алаутрансгаза» в 2001 году",
+  "where": "поиск в интернете",
+  "state": "no_result",
+  "reason": "кроме расследования OCCRP ничего не найдено",
+  "next_strategy": "отчёт Банка развития Казахстана за 2002 год"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "статьи «Курсива» о Народном банке",
+  "where": "kursiv.media",
+  "state": "url_unavailable",
+  "reason": "страница открывается, но текста статьи в ней нет",
+  "next_strategy": "открыть в обычном браузере"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "пять записей реестра по статьям Jamestown",
+  "where": "jamestown.org",
+  "state": "url_unavailable",
+  "reason": "сайт просит паузу 100 секунд, наш загрузчик отложил его по старому порогу",
+  "next_strategy": "скачать пять страниц с этой паузой: сайт чтение не запрещает"
+ },
+ {
+  "agent": "P48_V",
+  "pass": 48,
+  "query": "тексты на adilet.zan.kz",
+  "where": "adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "правила сайта не загрузились, связи нет",
+  "next_strategy": "old.adilet.zan.kz"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "№ 36, 38, 42 за 1996 год и № 27 за 1998 год",
+  "where": "panoramakz.com",
+  "state": "document_absent",
+  "reason": "вместо номера отдаётся статья 2015 года",
+  "next_strategy": "бумажная подшивка"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "№ 47, 48 за 1996, № 49 за 1997, № 50 за 2007 год",
+  "where": "panoramakz.com",
+  "state": "document_absent",
+  "reason": "ответ 404; часть номеров могла не выходить",
+  "next_strategy": "бумажная подшивка"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "акт P980001810",
+  "where": "old.adilet.zan.kz",
+  "state": "document_absent",
+  "reason": "адрес угадан по ссылке с опечаткой; верный номер — P970001810",
+  "next_strategy": "не нужен"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "казахстанские активы LNM Holdings в форме F-4",
+  "where": "SEC, отчёт 0000950137-04-004633",
+  "state": "no_result",
+  "reason": "прочитана только первая часть из 2,3 млн знаков; это выпуск облигаций американской дочерней фирмы",
+  "next_strategy": "форма 20-F Mittal Steel за 2004 год, уже есть в реестре"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "действующий бизнес Food and Beverage Masters (Kazakstan)",
+  "where": "SEC, форма SB-2",
+  "state": "no_result",
+  "reason": "активов в Казахстане не было, заявку отозвали в 2001 году",
+  "next_strategy": "не копать"
+ },
+ {
+  "agent": "P48_W",
+  "pass": 48,
+  "query": "связь Caspian Energy International с Казахстаном",
+  "where": "SEC, форма NT 10-Q 2002 года",
+  "state": "no_result",
+  "reason": "Казахстан в документе не упомянут",
+  "next_strategy": "форма 10-SB"
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Reson Holding AG, Reson AG, Nakosta: выписки кантона Цуг",
+  "where": "zg.chregister.ch",
+  "state": "access_blocked",
+  "reason": "Сайт отвечает 403.",
+  "next_strategy": "Открыть вручную или заказать выписку в реестре."
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Telf AG",
+  "where": "onlineinfo.ch",
+  "state": "access_blocked",
+  "reason": "Сайт отвечает 403.",
+  "next_strategy": "Открыть вручную."
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Sparti, Cormoto, Floodgate",
+  "where": "bedrijvenmonitor.info",
+  "state": "access_blocked",
+  "reason": "Проверка браузера.",
+  "next_strategy": "Выписки торгового реестра Нидерландов."
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Швейцарские корни казахстанского майонеза",
+  "where": "nur.kz",
+  "state": "url_unavailable",
+  "reason": "Страница отвечает 404.",
+  "next_strategy": "Искать перепечатку."
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Mangistaumunaigaz, Central Asia Petroleum",
+  "where": "caselaw.nationalarchives.gov.uk",
+  "state": "no_result",
+  "reason": "В ленте решений ноль совпадений.",
+  "next_strategy": "Искать решения других судов."
+ },
+ {
+  "agent": "P48_Y",
+  "pass": 48,
+  "query": "Aktau Petrol, TPAO, AIG Capital",
+  "where": "arbitration.org",
+  "state": "no_result",
+  "reason": "Поиск не показал текстов на этом сайте.",
+  "next_strategy": "Карточки ICSID."
+ },
+ {
+  "agent": "P48_Z",
+  "pass": 48,
+  "query": "Обзоры BISNIS 1994–1997 годов по Казахстану",
+  "where": "webarchive.library.unt.edu",
+  "state": "document_absent",
+  "reason": "В указателе архива их нет: сбор страниц шёл с 2008 года.",
+  "next_strategy": "Искать копии на iep.doc.gov 1997–2000 годов в других архивах и в бумажных бюллетенях."
+ },
+ {
+  "agent": "P48_Z",
+  "pass": 48,
+  "query": "Обзоры о банках, пищевой промышленности и Country Commercial Guide 2006",
+  "where": "webarchive.library.unt.edu",
+  "state": "url_unavailable",
+  "reason": "404 из-за пробела в адресе.",
+  "next_strategy": "Открыть вручную по указателю архива."
+ },
+ {
+  "agent": "P48_Z",
+  "pass": 48,
+  "query": "Новости Казахстана, август — октябрь 2001 года, папка country",
+  "where": "webarchive.library.unt.edu",
+  "state": "document_absent",
+  "reason": "Архив сохранил только страницу ошибки сайта.",
+  "next_strategy": "Искать рассылку BISNIS в других архивах."
+ },
+ {
+  "agent": "P48_Z",
+  "pass": 48,
+  "query": "Списки приватизированных предприятий с покупателями",
+  "where": "webarchive.library.unt.edu",
+  "state": "no_result",
+  "reason": "Правительство приложило к письму перечень актов и числа по отраслям, без покупателей.",
+  "next_strategy": "Приложения к ходатайству 2001 года в бумажном деле A-834-807."
+ },
+ {
+  "agent": "P48_Z",
+  "pass": 48,
+  "query": "Письмо американских заявителей от 19 июля 2001 года о владельцах «Казхрома»",
+  "where": "webarchive.library.unt.edu",
+  "state": "document_absent",
+  "reason": "На странице дела его нет.",
+  "next_strategy": "Запрос в архив дел Министерства торговли США."
  }
 ]
