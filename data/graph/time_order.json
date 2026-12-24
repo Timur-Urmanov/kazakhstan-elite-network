@@ -1,35 +1,44 @@
 {
  "windows": {
   "12": [
-   48,
-   44
+   49,
+   45
   ],
   "24": [
-   89,
-   99
+   90,
+   100
   ],
   "36": [
-   126,
-   146
+   127,
+   148
   ],
   "60": [
-   204,
-   248
+   205,
+   251
   ]
  },
- "money_edges": 527,
- "possible_pairs": 834,
- "observed": 145,
- "same_month": 19,
- "forward": 126,
- "reverse": 146,
- "expected": 107.4,
+ "money_edges": 577,
+ "possible_pairs": 846,
+ "observed": 151,
+ "same_month": 24,
+ "forward": 127,
+ "reverse": 148,
+ "expected": 110.4,
  "null_min": 75,
- "null_max": 151,
- "p_value": 0.01,
- "subjects": 26,
- "both_amounts_known": 26,
+ "null_max": 166,
+ "p_value": 0.004,
+ "subjects": 31,
+ "both_amounts_known": 30,
  "rows": [
+  {
+   "subject": "abt_ltd_llp",
+   "inflow": "G59fff024af",
+   "purchase": "Gf9dd5b07eb",
+   "gap_months": 0,
+   "inflow_usd": 12.056,
+   "purchase_usd": 34.05,
+   "enough": false
+  },
   {
    "subject": "almex",
    "inflow": "G1d52128165",
@@ -247,6 +256,15 @@
    "enough": null
   },
   {
+   "subject": "baverstock",
+   "inflow": "G8a05a52901",
+   "purchase": "Gb10a498042",
+   "gap_months": 0,
+   "inflow_usd": 190.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "bcc",
    "inflow": "G3060932619",
    "purchase": "Gcf1b79e7ea",
@@ -254,6 +272,24 @@
    "inflow_usd": 9.77,
    "purchase_usd": null,
    "enough": null
+  },
+  {
+   "subject": "bmb_munai",
+   "inflow": "G106f617784",
+   "purchase": "G8148586106",
+   "gap_months": 12,
+   "inflow_usd": 2.0,
+   "purchase_usd": 19.075,
+   "enough": false
+  },
+  {
+   "subject": "bmb_munai",
+   "inflow": "G23e4addcc7",
+   "purchase": "G8148586106",
+   "gap_months": 0,
+   "inflow_usd": 19.075,
+   "purchase_usd": 19.075,
+   "enough": true
   },
   {
    "subject": "caih",
@@ -1228,6 +1264,15 @@
    "enough": null
   },
   {
+   "subject": "roxi_petroleum",
+   "inflow": "Gb10a498042",
+   "purchase": "G8a05a52901",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 190.0,
+   "enough": null
+  },
+  {
    "subject": "samruk",
    "inflow": "G1dd716a124",
    "purchase": "Gea808b8589",
@@ -1316,6 +1361,15 @@
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
+  },
+  {
+   "subject": "t_tolmakov",
+   "inflow": "G8148586106",
+   "purchase": "G23e4addcc7",
+   "gap_months": 0,
+   "inflow_usd": 19.075,
+   "purchase_usd": 19.075,
+   "enough": true
   },
   {
    "subject": "uc_rusal",

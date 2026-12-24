@@ -2,11 +2,12 @@
  {
   "rule": "broker",
   "key": "broker:alliance_bank",
-  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 29 записях (медиана первых 50 — 36.5)",
+  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 31 записях (медиана первых 50 — 36)",
   "edges": [
    "G0da9d7554b",
    "G10f0f3d9ff",
    "G293fa33724",
+   "G4198b1922f",
    "G475b29ae25",
    "G47e5c42bac",
    "G52e18da1c9",
@@ -36,6 +37,7 @@
    "Gc7b902f67d",
    "Gc9d7bde32e",
    "Gcb89fe250c",
+   "Gcca3183828",
    "Gccf7a22970",
    "Gd47ff563ba",
    "Gd7f779d772",
@@ -72,7 +74,7 @@
  {
   "rule": "broker",
   "key": "broker:centraldep",
-  "what": "Центральный депозитарий: место 15 по посредничеству при 34 записях (медиана первых 50 — 36.5)",
+  "what": "Центральный депозитарий: место 9 по посредничеству при 35 записях (медиана первых 50 — 36)",
   "edges": [
    "G0070728f1a",
    "G0b170c64d3",
@@ -84,6 +86,7 @@
    "G86fed32c34",
    "G89c7ddc4fb",
    "G927b28852e",
+   "Ga19d3e63a5",
    "Gacab52afc1",
    "Gb0c6a6d939",
    "Gb45bf9ff83",
@@ -107,6 +110,18 @@
    "atf"
   ],
   "dismissed": "слабый источник"
+ },
+ {
+  "rule": "short_lived",
+  "key": "short_lived:floodgate_holding_b_v",
+  "what": "Floodgate Holding B.V.: участвует в сделке не позже чем через два года после учреждения",
+  "edges": [
+   "G63836ef8d9",
+   "Ge679e64587"
+  ],
+  "subjects": [
+   "floodgate_holding_b_v"
+  ]
  },
  {
   "rule": "short_lived",
@@ -818,6 +833,20 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:roxi_petroleum:2008-03-03:190",
+  "what": "Roxi Petroleum: покупка 190 млн долларов, 2008-03-03; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G8a05a52901",
+   "Gb10a498042"
+  ],
+  "subjects": [
+   "roxi_petroleum"
+  ],
+  "price_usd_m": 190.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:crowell_investments:2005-04-15:175",
   "what": "Crowell Investments Limited: покупка 175 млн долларов, 2005-04-15; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -840,6 +869,45 @@
    "sofya_sarsenova"
   ],
   "price_usd_m": 173.778,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:palaeontol_bv:2011-09-19:170",
+  "what": "Palaeontol B.V.: покупка 170 млн долларов, 2011-09-19; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G8232e82436"
+  ],
+  "subjects": [
+   "palaeontol_bv"
+  ],
+  "price_usd_m": 170.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:transmeridian_exploration:2005-12:168",
+  "what": "Transmeridian Exploration: покупка 168 млн долларов, 2005-12; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G7d166ab03d"
+  ],
+  "subjects": [
+   "transmeridian_exploration"
+  ],
+  "price_usd_m": 168.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:yukon_energy_holding:2009-08-27:164",
+  "what": "Yukon Energy Holding S.A.: покупка 164 млн долларов, 2009-08-27; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G6200bb57ef"
+  ],
+  "subjects": [
+   "yukon_energy_holding"
+  ],
+  "price_usd_m": 163.778,
   "found_usd_m": 0
  },
  {
@@ -1050,6 +1118,20 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:kaztransgas:2000-05:100",
+  "what": "КазТрансГаз: покупка 100 млн долларов, 2000-05; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gbd880e4b92"
+  ],
+  "subjects": [
+   "kaztransgas"
+  ],
+  "price_usd_m": 100.0,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:uc_rusal:2007-10:95",
   "what": "UC RUSAL: покупка 95 млн долларов, 2007-10; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1199,6 +1281,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:burgan_too:2006-01-18:57",
+  "what": "ТОО «Бурган»: покупка 57 млн долларов, 2006-01-18; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gfabdd71cc3"
+  ],
+  "subjects": [
+   "burgan_too"
+  ],
+  "price_usd_m": 57.079,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:turlov:2020-12-28:53",
   "what": "Турлов: покупка 53 млн долларов, 2020-12-28; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1319,6 +1414,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:bbh:2003-05:40",
+  "what": "Baltic Beverages Holding: покупка 40 млн долларов, 2003-05; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G275cca87f7"
+  ],
+  "subjects": [
+   "bbh"
+  ],
+  "price_usd_m": 40.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:access:1996-10:40",
   "what": "Access Industries: покупка 40 млн долларов, 1996-10; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1427,6 +1535,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:tau_power:1997-10:24",
+  "what": "Tau Power B.V.: покупка 24 млн долларов, 1997-10; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gf7a7225ed3"
+  ],
+  "subjects": [
+   "tau_power"
+  ],
+  "price_usd_m": 24.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:too_meridian_zangar:2002-02-13:24",
   "what": "ТОО «Меридиан»: покупка 24 млн долларов, 2002-02-13; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1508,6 +1629,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:bna_development:2005-12-22:17",
+  "what": "BNA Development: покупка 17 млн долларов, 2005-12-22; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gb52c9837c8"
+  ],
+  "subjects": [
+   "bna_development"
+  ],
+  "price_usd_m": 17.302,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:turlov:2022:16",
   "what": "Турлов: покупка 16 млн долларов, 2022; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1532,20 +1666,6 @@
   ],
   "price_usd_m": 14.97,
   "found_usd_m": 0
- },
- {
-  "rule": "funding_gap",
-  "key": "funding_gap:kaztransgas:2006:12",
-  "what": "КазТрансГаз: покупка 12 млн долларов, 2006; в графе за три года найдено поступлений 0 млн",
-  "edges": [
-   "G4120fd73ff"
-  ],
-  "subjects": [
-   "kaztransgas"
-  ],
-  "price_usd_m": 12.0,
-  "found_usd_m": 0,
-  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
   "rule": "funding_gap",
@@ -2007,6 +2127,20 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:bayan_sulu:1998-2020",
+  "what": "Баян Сулу: между 1998 и 2020 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G1267406562",
+   "G51b13ba333",
+   "Gbd83773d83",
+   "Ge53d78634c"
+  ],
+  "subjects": [
+   "bayan_sulu"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:bcc:2002-2005",
   "what": "Банк ЦентрКредит: между 2002 и 2005 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2095,6 +2229,23 @@
   ],
   "subjects": [
    "bi_group"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bmb_munai:2005-2011",
+  "what": "BMB Munai: между 2005 и 2011 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G01170c9965",
+   "G427e1cf0d0",
+   "G515b5ee4bb",
+   "G97dd941141",
+   "G9ff6fc1134",
+   "Gb3e59167fa",
+   "Gfbb9af4816"
+  ],
+  "subjects": [
+   "bmb_munai"
   ]
  },
  {
@@ -2936,6 +3087,19 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:kozhan:2005-2015",
+  "what": "КоЖаН: между 2005 и 2015 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G48bdc4a40a",
+   "G7e4a51847d",
+   "G9b343d749c"
+  ],
+  "subjects": [
+   "kozhan"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:ktk:1998-2007",
   "what": "КТК: между 1998 и 2007 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -3036,6 +3200,7 @@
   "edges": [
    "G63131915c9",
    "G89cb58d9ee",
+   "Gb3c3e5b14e",
    "Gf8d670e44d"
   ],
   "subjects": [
@@ -3227,6 +3392,20 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:rakhat:2003-2013",
+  "what": "Рахат: между 2003 и 2013 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G2a5ee2aa09",
+   "Ga288fbea6e",
+   "Gacb54db553",
+   "Ge87c2ca350"
+  ],
+  "subjects": [
+   "rakhat"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:rodnik:2012-2017",
   "what": "Родник: между 2012 и 2017 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -3351,6 +3530,37 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:tsesnabank:2003-2013",
+  "what": "Цеснабанк: между 2003 и 2013 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0caf9de497",
+   "G1983babc2c",
+   "G21023041df",
+   "G39652bbac4",
+   "G6870f36ccd",
+   "G84c61ca1b9",
+   "G9161568643",
+   "Gaa6d744a5b",
+   "Gd43374a8b1"
+  ],
+  "subjects": [
+   "tsesnabank"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:tsesnabank:2013-2018",
+  "what": "Цеснабанк: между 2013 и 2018 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0fbd80d87f",
+   "G39652bbac4"
+  ],
+  "subjects": [
+   "tsesnabank"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:turanalem:2004-2009",
   "what": "Банк ТуранАлем: между 2004 и 2009 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -3450,6 +3660,19 @@
   ],
   "subjects": [
    "unit_telecom"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:vasilkovskoe_zoloto:2000-2004",
+  "what": "Васильковское золото: между 2000 и 2004 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G20fdda2ef9",
+   "G5b65a4b0a8",
+   "Gb816c3eb77"
+  ],
+  "subjects": [
+   "vasilkovskoe_zoloto"
   ]
  },
  {
@@ -3731,6 +3954,24 @@
  },
  {
   "rule": "shared_head",
+  "key": "shared_head:kaniev",
+  "what": "Каниев: 1997–2005, одновременно KBK, KKM Holding, Lancaster Petroleum, Акцепт",
+  "edges": [
+   "G23908f9f1c",
+   "G52a6687676",
+   "Gbaad753d85",
+   "Gd25d0f4b31"
+  ],
+  "subjects": [
+   "kaniev",
+   "kbk_corporation",
+   "kkm_holding",
+   "lancaster_petroleum",
+   "akcept"
+  ]
+ },
+ {
+  "rule": "shared_head",
   "key": "shared_head:karibzhanov",
   "what": "А. Карибжанов: 2002–2004, одновременно VISOR Investment Solutions, Народный банк Казахстана (Halyk)",
   "edges": [
@@ -3913,6 +4154,20 @@
  },
  {
   "rule": "shared_head",
+  "key": "shared_head:pak",
+  "what": "Пак: 1997–1997, одновременно KBK, Акцепт",
+  "edges": [
+   "G6e7a81b904",
+   "Geead957975"
+  ],
+  "subjects": [
+   "pak",
+   "kbk_corporation",
+   "akcept"
+  ]
+ },
+ {
+  "rule": "shared_head",
   "key": "shared_head:r_gapparov",
   "what": "Р. Гаппаров: 2001–2001, одновременно ТОО «Дельта», ТОО «Фирма «АЛМЭКС ПЛЮС»",
   "edges": [
@@ -3966,20 +4221,6 @@
    "s_krymkulov",
    "mmg",
    "nurbank"
-  ]
- },
- {
-  "rule": "shared_head",
-  "key": "shared_head:sagdieva",
-  "what": "Сагдиева: 2006–2006, одновременно KazTransCom, Алатау",
-  "edges": [
-   "G7f21a37680",
-   "Gd9a64dc3a1"
-  ],
-  "subjects": [
-   "sagdieva",
-   "kaztranscom",
-   "alatau"
   ]
  },
  {
@@ -4161,20 +4402,6 @@
    "z_kakimzhanov",
    "nsbk_grupp",
    "halyk"
-  ]
- },
- {
-  "rule": "shared_head",
-  "key": "shared_head:zh_valieva",
-  "what": "Ж. Валиева: 2006–2006, одновременно KazTransCom, Родник",
-  "edges": [
-   "G1eeb9c8e9f",
-   "G4de3f20c98"
-  ],
-  "subjects": [
-   "zh_valieva",
-   "kaztranscom",
-   "rodnik"
   ]
  },
  {

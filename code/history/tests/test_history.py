@@ -1735,3 +1735,13 @@ def test_step116_second_round():
     r = json.loads((R/"code/history/state/round116.json").read_text(encoding="utf-8")); used = {c[3] for c in r["claims"]}
     assert set(r["sources"]) <= used and all("Ограничение:" in c[4] for c in r["claims"])
     assert not re.search(r"S116[A-P]_|\bG_[A-P]\b", json.dumps(X, ensure_ascii=False))
+
+
+def test_step117_third_round():
+    """Третий круг: проценты держателей и слова сторон не выданы за контроль, прежние истории не потеряны."""
+    C = {c["id"]: c for c in L("historical_claims")}; X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8"))
+    for f in json.loads((R/"code/history/state/fixes117.json").read_text(encoding="utf-8")): assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    S = [t["subject"] for t in X["timelines"]]; assert len(S) == len(set(S)) and len(S) >= 80, S
+    r = json.loads((R/"code/history/state/round117.json").read_text(encoding="utf-8")); used = {c[3] for c in r["claims"]}
+    assert set(r["sources"]) <= used and all("Ограничение:" in c[4] for c in r["claims"])
+    assert not re.search(r"S117[Q-U]_|\bG_[Q-U]\b", json.dumps(X, ensure_ascii=False))
