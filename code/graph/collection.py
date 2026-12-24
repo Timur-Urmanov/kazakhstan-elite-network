@@ -69,7 +69,7 @@ def compute(edges, nodes, clusters, claims, sources, runs=RUNS):
 def main():
     L = lambda n: json.loads((R / "data" / n).read_text(encoding="utf-8"))
     return compute(L("graph/multigraph.json")["edges"], L("graph/entities.json")["entities"], L("graph/clusters.json")["clusters"], L("history/historical_claims.json"), L("history/source_dependency.json")["sources"])
-def text(d, name, pre):
+def text(d, name, pre, was=None):
     """Отчёт reports/graph/19_COLLECTION.md; числа только из расчёта."""
     pct = lambda x: f"{100*x:.1f}%".replace(".", ",")
     def cell(x):
@@ -83,6 +83,10 @@ def text(d, name, pre):
         "Порог: третье место в расчётах A, B и C, пятое в расчёте D. Вывод «следствие выбора темы» относится к месту в сети, а не к сделкам и долям: записанные факты от него не меняются.",
         "## Что убирали", tab(["Расчёт", "Что осталось", "Связей"], [["полный граф", "всё", d["edges"]["full"]], *[[x, LABEL[x], d["edges"][x]] for x in "ABCD"]]),
         f"В расчёте B каждой группе случайно оставляли не больше {d['cap']} документов, {d['repeats']} раз; показаны среднее по порядку место и границы, в которые попали 80% повторов."]
+    if was:   # тот же расчёт до записей круга: видно, какие выводы держатся на одном месте разницы
+        pl = lambda x: "нет" if x >= 10**6 else f"{x}-е"; w = [v for v in FOCUS[1:] if was["verdict"][v] != d["verdict"][v]]
+        out += [f"## Насколько вывод устойчив", f"Тот же расчёт на графе шага {was['step']} и на нынешнем. Порядок мест: A, B, C, D.", tab(["Субъект", f"Шаг {was['step']}", "Вывод тогда", "Сейчас", "Вывод сейчас"], [[name[v], ", ".join(pl(was["places"][v][x]) for x in "ABCD"), was["verdict"][v], ", ".join(pl(d["places"][v][x]) for x in "ABCD"), d["verdict"][v]] for v in FOCUS[1:]]),
+            ("Вывод сменился: " + ", ".join(name[v] for v in w) + ". Место стоит на границе порога, поэтому оба вывода здесь ненадёжны; надёжен только сам разброс мест.") if w else "Выводы не изменились."]
     for p in PROJ: out += [f"## {title[p]}", tab(["Расчёт", *(name[v] for v in who)], [["полный граф", *(cell(d["full"][p][v]) for v in who)], *[[x + ": " + LABEL[x], *(cell(d["runs"][x][p][v]) for v in who)] for x in "ABCD"]])]
     out += ["## Чего эта проверка не доказывает", "\n".join("- " + c for c in pre["caveats"])]
     return "\n\n".join(out) + "\n"

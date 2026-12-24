@@ -31,3 +31,7 @@ def test_parallel_repeats_equal_plain():
     es = [e(str(i), a, b, ev=["s"]) for i, (a, b) in enumerate([("state_kz", "halyk"), ("halyk", "kkb"), ("kkb", "almex")])]
     for x in es: x.update(relation_type="own", tier="A", modality="fact", confidence=1.0, date_from=None, date_to=None, transaction_date=None, ownership_pct=None, amount=None)
     assert C.repeat([es] * 9) == [C.places(es)] * 9
+def test_report_shows_unstable_conclusion():
+    v = {k: "частично зависит от сбора" for k in C.FOCUS[1:]}; pl = {k: dict(A=1, B=5, C=1, D=9) for k in C.FOCUS}; one = {k: [1, .1] for k in C.FOCUS}; run = {p: one for p in C.PROJ}
+    d = dict(full=run, runs={x: run for x in "ABCD"}, edges=dict(full=1, A=1, B=1, C=1, D=1), cap=1, repeats=1, verdict=v, places=pl, falls={k: [] for k in v}); was = dict(step=120, places=pl, verdict={**v, "t_kulibayev": "место — следствие выбора темы"}); name = {k: k for k in C.FOCUS}
+    assert "Вывод сменился: t_kulibayev" in C.text(d, name, PRE, was) and "Выводы не изменились" in C.text(d, name, PRE, dict(was, verdict=v))
