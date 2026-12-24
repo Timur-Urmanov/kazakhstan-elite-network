@@ -1,27 +1,27 @@
 [
  {
   "assumption": "основной расчёт",
-  "total_usd_m": 6128.5,
-  "share_to_listed": 0.5125
+  "total_usd_m": 6268.5,
+  "share_to_listed": 0.5011
  },
  {
   "assumption": "у АТФ Банка только доли Булата и Алидара Утемуратовых на 01.01.2007",
-  "total_usd_m": 4548.9,
-  "share_to_listed": 0.6905
+  "total_usd_m": 4688.9,
+  "share_to_listed": 0.6699
  },
  {
   "assumption": "без сделок, закрытие которых не подтверждено",
-  "total_usd_m": 6067.8,
-  "share_to_listed": 0.5176
+  "total_usd_m": 6207.8,
+  "share_to_listed": 0.506
  },
  {
   "assumption": "приближённые курсы: тенге дороже на 10%",
-  "total_usd_m": 6140.8,
-  "share_to_listed": 0.5135
+  "total_usd_m": 6280.8,
+  "share_to_listed": 0.502
  },
  {
   "assumption": "приближённые курсы: тенге дешевле на 10%",
-  "total_usd_m": 6116.3,
-  "share_to_listed": 0.5115
+  "total_usd_m": 6256.3,
+  "share_to_listed": 0.5001
  }
 ]

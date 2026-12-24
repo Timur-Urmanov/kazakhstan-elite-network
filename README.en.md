@@ -14,7 +14,7 @@ The question: is the elite being renewed, or are earlier networks reproducing th
 - **Names change more than capital.** 23 of the 50 people on the 2013 list are still in the top 50. They hold 73% of its wealth.
 - **The top is more stable than the bottom.** Each year 1.5% of the top five leave the top 50, against 17% of those ranked 26–50.
 - **Grouping people barely changes this.** Using only ties known by 2013, 19 of 38 groups remain.
-- **About half of the assets sold stay within the circle.** Ranking members received 29 of 53 assets with a known buyer. There is no reliable answer by value, because few exact prices are public.
+- **About half of the assets sold stay within the circle.** Ranking members received 29 of 54 assets with a known buyer. There is no reliable answer by value, because few exact prices are public.
 - **Political ties and wealth cannot be separated.** These data do not show which came first.
 - **Little is known about how fortunes began.** First money is described for 16 of 127 people, never by a document.
 

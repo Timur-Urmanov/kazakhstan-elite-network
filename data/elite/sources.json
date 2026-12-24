@@ -3130,6 +3130,30 @@
   "edges": []
  },
  {
+  "id": "FFIN15FS",
+  "title": "АО «Фридом Финанс», финансовая отчётность за 2015 год",
+  "publisher": "Эмитент / KASE",
+  "date": "2016-04-25",
+  "type": "primary",
+  "url": "https://kase.kz/files/emitters/SEVEN/sevenf6_2015_rus_2.pdf",
+  "page": "примечание 1",
+  "page_url": "https://kase.kz/files/emitters/SEVEN/sevenf6_2015_rus_2.pdf",
+  "locator": "страница документа",
+  "edges": []
+ },
+ {
+  "id": "S120T_RU17",
+  "title": "ООО ИК «Фридом Финанс», отчётность за годы до 31.03.2017 и 31.03.2016, приложение 99.01 к 10-K",
+  "publisher": "ООО ИК «Фридом Финанс» / SEC, копия на сайте эмитента",
+  "date": "2017-06-29",
+  "type": "primary",
+  "url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001654954-17-006033/bmbm_ex9901.htm",
+  "page": "Отчёт об изменениях капитала; прочитано 24.12.2026",
+  "page_url": "https://ir.freedomholdingcorp.com/annual-reports/content/0001654954-17-006033/bmbm_ex9901.htm",
+  "locator": "страница документа",
+  "edges": []
+ },
+ {
   "id": "SEC8K17",
   "title": "Freedom Holding, отчёт 8-K о покупке Freedom RU",
   "publisher": "SEC",

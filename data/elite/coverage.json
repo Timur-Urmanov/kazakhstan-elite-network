@@ -3,33 +3,33 @@
   "table": "сделки",
   "field": "точная цена",
   "total": 96,
-  "known": 25,
-  "by_count": 0.2604,
-  "by_capital": 0.4234
+  "known": 27,
+  "by_count": 0.2812,
+  "by_capital": 0.4624
  },
  {
   "table": "сделки",
   "field": "точная цена, нижняя граница или оценка",
   "total": 96,
-  "known": 35,
-  "by_count": 0.3646,
-  "by_capital": 0.5502
+  "known": 36,
+  "by_count": 0.375,
+  "by_capital": 0.5698
  },
  {
   "table": "сделки",
   "field": "размер доли",
   "total": 96,
-  "known": 72,
-  "by_count": 0.75,
-  "by_capital": 0.7149
+  "known": 76,
+  "by_count": 0.7917,
+  "by_capital": 0.793
  },
  {
   "table": "сделки",
   "field": "переход контроля",
   "total": 96,
-  "known": 81,
-  "by_count": 0.8438,
-  "by_capital": 0.8721
+  "known": 84,
+  "by_count": 0.875,
+  "by_capital": 0.9307
  },
  {
   "table": "сделки",
@@ -43,9 +43,9 @@
   "table": "сделки",
   "field": "новый владелец назван",
   "total": 96,
-  "known": 76,
-  "by_count": 0.7917,
-  "by_capital": 0.8462
+  "known": 77,
+  "by_count": 0.8021,
+  "by_capital": 0.8658
  },
  {
   "table": "сделки",
@@ -67,9 +67,9 @@
   "table": "сделки",
   "field": "первичный документ или отчётность",
   "total": 96,
-  "known": 9,
-  "by_count": 0.0938,
-  "by_capital": 0.1202
+  "known": 15,
+  "by_count": 0.1562,
+  "by_capital": 0.2373
  },
  {
   "table": "происхождение, по наибольшей оценке",

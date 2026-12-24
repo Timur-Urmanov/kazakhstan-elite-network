@@ -160,7 +160,7 @@ W("PRICE_AUDIT.md",f'''# Проверка цен сделок
 
 '''+tb(["Вывод","Сделок"],[[k[0].upper()+k[1:],v] for k,v in rc.most_common()])+'''
 ## Что исправлено
-'''+"".join(f'- **{x["asset"]}, {x["date"]}.** Было: {x["before_audit"][0].lower() if not x["before_audit"].startswith("$") else x["before_audit"][0]}{x["before_audit"][1:]}. Стало: {num(x["price_usd_m"])} млн долларов за {num(x["price_covers_pct"])}%. {src(x["source_ids"])}\n' for x in PA if x["before_audit"])+'''- **Шесть покупок и продаж Freedom и Народного банка.** В реестре стояло «100%», но источник доли не называет. Доля убрана.
+'''+"".join(f'- **{x["asset"]}, {x["date"]}.** Было: {x["before_audit"][0].lower() if not x["before_audit"].startswith("$") else x["before_audit"][0]}{x["before_audit"][1:]}. Стало: {num(x["price_usd_m"])} млн долларов за {num(x["price_covers_pct"])}%. {src(x["source_ids"])}\n' for x in PA if x["before_audit"])+'''- **Шесть покупок и продаж Freedom и Народного банка.** В реестре стояло «100%», но источник доли не называет. Доля убрана. 24.12.2026 четыре из шести долей нашлись в отчётах самой Freedom Holding: по 100%. У PayBox и Halyk Bank Кыргызстан доля по-прежнему не названа.
 - **Aitas.** 14,34% выкупила сама компания, а не лично Толукпаев.
 
 ### АТФ Банк: три разных числа

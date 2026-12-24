@@ -3,7 +3,7 @@
 17.12.2026. Только Казахстан. Независимой проверки ещё не было. Веб-запросов: 20 из 20. Часть документов прочитана во фрагментах, это отмечено в `sources_v7_4`.
 
 ## Главное
-- **Цены меняют картину, но ненадёжно.** Точная цена найдена у 25 из 96 сделок. По числу участникам рейтингов досталось 55% активов, по точным ценам — 51%, с оценками — 32%.
+- **Цены меняют картину, но ненадёжно.** Точная цена найдена у 27 из 96 сделок. По числу участникам рейтингов досталось 54% активов, по точным ценам — 50%, с оценками — 32%.
 - **Управление — не собственность.** 9 из 46 событий приватизации были только передачей в управление. Проспект Kazakhmys прямо говорит это о Samsung.
 - **Действующая связь с властью не выглядит защитой.** Реже выпадают те, у кого связь была в прошлом. Выходов при действующей связи 5–8, поэтому вывод предварительный.
 - **Расхождение «21 из 36» устранено.** На странице и в отчётах теперь одно определение: 19 из 38 групп.
@@ -12,12 +12,12 @@
 ### Кому достались активы: по числу и по цене
 | Получатель | Продаж | По числу | С точной ценой | $ млн | Доля | С оценками | $ млн | Доля |
 |---|---|---|---|---|---|---|---|---|
-| участник рейтингов | 29 | 55% | 7 | 3 141 | 51% | 9 | 3 423 | 32% |
+| участник рейтингов | 29 | 54% | 7 | 3 141 | 50% | 9 | 3 423 | 32% |
 | государство | 9 | 17% | 0 | нет цен | — | 2 | 2 838 | 26% |
-| иностранная компания | 8 | 15% | 2 | 2 178 | 36% | 4 | 3 638 | 34% |
-| другой частный владелец | 5 | 9% | 0 | нет цен | — | 0 | нет цен | — |
-| публичный рынок | 2 | 4% | 2 | 810 | 13% | 2 | 810 | 8% |
-| получатель не установлен | 12 | — | 2 | 24 | — | 3 | 57 | — |
+| иностранная компания | 8 | 15% | 2 | 2 178 | 35% | 4 | 3 638 | 34% |
+| другой частный владелец | 6 | 11% | 1 | 140 | 2% | 1 | 140 | 1% |
+| публичный рынок | 2 | 4% | 2 | 810 | 13% | 2 | 810 | 7% |
+| получатель не установлен | 11 | — | 2 | 24 | — | 2 | 24 | — |
 
 Неизвестная цена в сумму не входит и нулём не считается. Доли посчитаны среди известных получателей.
 
@@ -25,8 +25,8 @@
 
 | Набор цен | Сделок | Всего, $ млн | Доля участников | 95% интервал | Без одной сделки | Доля трёх крупнейших |
 |---|---|---|---|---|---|---|
-| точные цены | 11 | 6 128 | 51% | 10%–96% | от 39% (без «ERG / ENRC») до 78% (без «АТФ Банк») | 73% |
-| все, включая оценки | 17 | 10 708 | 32% | 7%–74% | от 23% (без «ERG / ENRC») до 43% (без «Мангистаумунайгаз») | 57% |
+| точные цены | 12 | 6 268 | 50% | 8%–93% | от 38% (без «ERG / ENRC») до 76% (без «АТФ Банк») | 71% |
+| все, включая оценки | 18 | 10 848 | 32% | 6%–71% | от 23% (без «ERG / ENRC») до 42% (без «Мангистаумунайгаз») | 56% |
 
 - Возвраты государству идут без цены. Поэтому по деньгам государство почти не видно, хотя оно получило 9 активов.
 - Номинальная цена — не стоимость. Казкоммерцбанк продан по 1 ₸ за пакет, и покупатель обязался внести в него 185 млрд ₸. Такие сделки записаны отдельно.
@@ -36,11 +36,11 @@
 
 | Допущение | Всего, $ млн | Доля участников |
 |---|---|---|
-| основной расчёт | 6 128 | 51% |
-| у АТФ Банка только доли Булата и Алидара Утемуратовых на 01.01.2007 | 4 549 | 69% |
-| без сделок, закрытие которых не подтверждено | 6 068 | 52% |
-| приближённые курсы: тенге дороже на 10% | 6 141 | 51% |
-| приближённые курсы: тенге дешевле на 10% | 6 116 | 51% |
+| основной расчёт | 6 268 | 50% |
+| у АТФ Банка только доли Булата и Алидара Утемуратовых на 01.01.2007 | 4 689 | 67% |
+| без сделок, закрытие которых не подтверждено | 6 208 | 51% |
+| приближённые курсы: тенге дороже на 10% | 6 281 | 50% |
+| приближённые курсы: тенге дешевле на 10% | 6 256 | 50% |
 
 Каждая цена сверена с долей, к которой она относится: [PRICE_AUDIT.md](PRICE_AUDIT.md).
 
@@ -49,22 +49,22 @@
 
 | Канал | Сделок | С ценой | $ млн | Перешёл контроль |
 |---|---|---|---|---|
-| вне рейтингов → новичок | 17 | 10 | 310 | 10 |
+| вне рейтингов → новичок | 17 | 11 | 333 | 13 |
 | прежняя элита → прежняя элита | 16 | 3 | 1 884 | 7 |
 | прежняя элита → новичок | 10 | 4 | 1 331 | 7 |
 | вне рейтингов → прежняя элита | 10 | 4 | 556 | 5 |
-| новичок → получатель не установлен | 7 | 3 | 57 | 2 |
 | прежняя элита → иностранная компания | 6 | 2 | 2 178 | 3 |
+| новичок → получатель не установлен | 6 | 2 | 24 | 1 |
 | прежняя элита → государство | 5 | 0 | нет цен | 3 |
 | прежняя элита → получатель не установлен | 5 | 0 | нет цен | 4 |
 | прежняя элита → другой частный | 4 | 0 | нет цен | 1 |
 | новичок → государство | 4 | 0 | нет цен | 1 |
 | вне рейтингов → другой частный | 3 | 0 | нет цен | 2 |
 | новичок → иностранная компания | 2 | 0 | нет цен | 1 |
+| новичок → другой частный | 2 | 1 | 140 | 1 |
 | новичок → новичок | 2 | 0 | нет цен | 1 |
 | прежняя элита → публичный рынок | 2 | 2 | 810 | 0 |
 | внутри семьи | 1 | 0 | нет цен | 1 |
-| новичок → другой частный | 1 | 0 | нет цен | 0 |
 | новичок → прежняя элита | 1 | 1 | 5 | 1 |
 
 ### Был ли покупатель в рейтинге на дату сделки
@@ -78,12 +78,17 @@
 | неизвестно: год известен, месяц нет | 1 |
 
 ### Контроль, форма, деньги
-- Контроль перешёл в 49 сделках, не перешёл в 26, стал совместным в 6, не установлен в 15. Обычно это вывод из размера доли: больше 50% считается переходом.
+- Контроль перешёл в 52 сделках, не перешёл в 26, стал совместным в 6, не установлен в 12. Обычно это вывод из размера доли: больше 50% считается переходом.
 - Форма описана источником у 23 сделок, источник денег — у 10. Остальные записаны как «продажа, форма по прессе».
-- Конечный владелец после сделки назван у 76. Названный прессой владелец — ещё не подтверждённый бенефициар.
+- Конечный владелец после сделки назван у 77. Названный прессой владелец — ещё не подтверждённый бенефициар.
 
 ### Исправлено
 - **АТФ Банк**, 2013 → 2013-03-15. Дата объявления сделки уточнена до дня. [Forbes Kazakhstan](https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana), [Bloomberg / Forbes Kazakhstan](https://forbes.kz/articles/bulat_utemuratov_dal_intervyu_jurnalu_bloomberg), [Forbes Kazakhstan](https://forbes.kz/finances/markets/galimjan_esenov_kupil_atf_bank/), [Forbes Kazakhstan / Reuters](https://forbes.kz/finances/markets/unicredit_mojet_prodat_atf_bank_zyatyu_esimova_za_500_mln)
+- **PayBox Technologies**, 2022 → 2023-02-10. Закрытие по отчёту покупателя, Freedom Holding. [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm)
+- **Ticketon Events**, 2022 → 2022-09-30. Закрытие по отчёту покупателя, Freedom Holding. [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm)
+- **Лондон-Алматы**, 2022 → 2022-09-01. Закрытие по примечанию к отчётности покупателя, Freedom Holding; в описании бизнеса стоит 27 августа. [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm)
+- **Российская часть Freedom Holding**, 2023 → 2023-02-28. Сделка закрыта 28 февраля 2023 года; продавец — Freedom Holding, где у Турлова около 70%. [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm)
+- **Aviata и Chocotravel**, 2023-04 → 2023-04-26. Закрытие по отчёту покупателя, Freedom Holding. До сделки у Турлова было значительное влияние на обе фирмы. [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [Freedom Holding Corp. / SEC, копия на сайте эмитента](https://ir.freedomholdingcorp.com/all-sec-filings/content/0000924805-24-000041/frhc-20240331.htm), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm)
 - **Казахтелеком**, 2026-09 → 2026-04. Пакет выкупили в апреле 2026 года. 1 сентября Артыкбаев вышел из самой компании Telecom Systems, у которой акций уже не было. [Forbes Kazakhstan](https://forbes.kz/articles/nurlan-artykbaev-prodal-svoyu-dolyu-v-kazahtelekome-159f74), [Forbes Kazakhstan](https://forbes.kz/articles/nurlan-artykbaev-perestal-vladet-telecom-systems), [repost.news](https://repost.news/news/132431-polnaja_monopolizatcija_svjazi_kak_gosudarstvo_vykupilo_dolju_nurlana_artykbaeva_i_okonchateljno_podmjalo_pod_sebja_kazahtelekom), [National Business](https://nationalbusiness.kz/news/paket-za-48-milliardov/)
 - Добавлена сделка 96: 60% Bilim Group.
 
@@ -102,6 +107,7 @@
 | 2024-01 | Kaspi.kz | — | 334,4 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2025) |
 | 2007 | Eurasia Gold | 100 | 260,0 | оценка или расчёт | цена всех акций по предложению 14 мая 2007 года; 0,85 канадского доллара за акцию | [Forbes Kazakhstan](https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana), [Kazakhmys PLC / KASE](https://kase.kz/en/information/news/show/1023459/) |
 | 2026-04 | Kcell (KC Holding) | 14,87 | 202,84 | оценка или расчёт | биржевая стоимость пакета, а не цена сделки; приближённый курс 490, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a) |
+| 2023-02-28 | Российская часть Freedom Holding | 100 | 140,0 | точная цена | 88,5 млн — принятый покупателем долг, 51,5 млн — деньги; прежние 33 и 107 млн — оценка по осеннему курсу | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) |
 | 2024 | TNS+ | 49 | 137,5 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2025) |
 | 2026-04 | Казахтелеком | 9,2 | 87,76 | оценка или расчёт | середина расчёта 41–45 млрд ₸ по средней цене выкупа; приближённый курс 490, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/nurlan-artykbaev-prodal-svoyu-dolyu-v-kazahtelekome-159f74), [Forbes Kazakhstan](https://forbes.kz/articles/nurlan-artykbaev-perestal-vladet-telecom-systems), [repost.news](https://repost.news/news/132431-polnaja_monopolizatcija_svjazi_kak_gosudarstvo_vykupilo_dolju_nurlana_artykbaeva_i_okonchateljno_podmjalo_pod_sebja_kazahtelekom), [National Business](https://nationalbusiness.kz/news/paket-za-48-milliardov/) |
 | 2025-12 | Home Credit Bank | 26,8 | 87,08 | не меньше | только первые 26,8% банка; цена остальных 73,2% не раскрыта; приближённый курс 530, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/kak-biznesmeny-izspiska-forbes-kazakhstan-tasovali-bankovskuyu-kolodu) |
@@ -112,16 +118,16 @@
 | 2022-03 | Галаз и Компания | 99,9 | 47,3 | точная цена | 20,5 млрд ₸ | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
 | 2025-02 | Aitas KZ | 14,34 | 37,06 | точная цена | опционы 2019 года; приближённый курс 510, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2025) |
 | 2024-04 | Halyk Bank Кыргызстан | — | 35,03 | точная цена | аудиторский отчёт за 2024 год; приближённый курс 447, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2025) |
-| 2023 | Российская часть Freedom Holding | — | 33,0 | не меньше | ещё обязательства примерно на $107 млн | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
-| 2023-04 | Aviata и Chocotravel | — | 32,3 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
+| 2023-04-26 | Aviata и Chocotravel | 100 | 33,3 | точная цена | 31,318 млн за Aviata и около 2,0 млн за Internet-Tourism; до закрытия называли 32,3 млн | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [Freedom Holding Corp. / SEC, копия на сайте эмитента](https://ir.freedomholdingcorp.com/all-sec-filings/content/0000924805-24-000041/frhc-20240331.htm), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) |
+| 2025-04-30 | ASTEL | 100 | 22,64 | точная цена | 11,46 млрд ₸ | [Forbes Kazakhstan](https://forbes.kz/articles/freedom-telecom-peredal-sputnikovogo-operatora-v-druguyu-kompaniyu-006d1d), [Freedom Holding Corp. / SEC, копия на сайте эмитента](https://ir.freedomholdingcorp.com/all-sec-filings/content/0000924805-26-000012/frhc-20260331.htm) |
 | 2026-09-09 | Bilim Group | 60 | 19,82 | точная цена | — | [Digital Business](https://digitalbusiness.kz/2026-08-06/freedom-holding-corp-stal-osnovnim-vladeltsem-bilim-group/), [Forbes Kazakhstan](https://forbes.kz/articles/vkakuyu-summu-oboshlas-turlovu-dolya-vbilim-group), [Freedom Holding Corp. / SEC](https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000063/frhc-20260930.htm), [24.kz](https://24.kz/ru/news/social/809301-vosem-chasov-na-vosstanovlenie-kak-bilimclass-freedom-holding-timura-turlova-perezhil-nochnuyu-kiberataku) |
-| 2022 | Лондон-Алматы | — | 16,3 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
+| 2022-09-01 | Лондон-Алматы | 100 | 16,34 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) |
 | 2021-06 | ГК «Бенкала» | 43,27 | 14,97 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2022_1654464619) |
-| 2022 | PayBox Technologies | — | 11,5 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
+| 2023-02-10 | PayBox Technologies | — | 11,66 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) |
 | 2021-10 | ГК «Бенкала» | 26,73 | 9,46 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2022_1654464619) |
 | 2022-04 | СП «Жетымшокы» | 60 | 5,17 | точная цена | отчёт покупателя; приближённый курс 445, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
 | 2025 | IL-TOV | 100 | 4,04 | точная цена | приближённый курс 520, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a) |
-| 2022 | Ticketon Events | — | 3,0 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
+| 2022-09-30 | Ticketon Events | 100 | 3,0 | точная цена | — | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090), [SEC](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) |
 | 2022-06 | Люкс Сервис KZ | 50 | 2,95 | точная цена | отчёт покупателя; приближённый курс 440, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2023_1686157090) |
 | 2020-12 | Участки Карабау и Балкудук | — | 1,31 | точная цена | подписные бонусы государству за право недропользования, два участка; не цена компании; приближённый курс 420, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/dela_bogatyih_-_jurnal_may_2022_1654464619) |
 | 2026 | ФК «Актобе» | 100 | 0,74 | точная цена | приближённый курс 490, не сверен | [Forbes Kazakhstan](https://forbes.kz/articles/75-bogateyshih-biznesmenov-kazahstana-2026-1b488a) |
@@ -183,7 +189,7 @@
 |---|---|---|---|---|---|---|---|
 | Жезказганцветмет, «Казахмыс» | Samsung | 1995–1997 | Вл. Ким и партнёры | 2000–2002 | управление 35% с 2000 года и их покупка за $262 млн | условия выхода Samsung | [Ratel.kz](https://ratel.kz/outlook/kak_privatizirovali_kazahstan_chast_2), [Kazakhmys PLC / HKEX](https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0621/00847_1099895/e115.pdf) |
 | ССГПО, Казхром, алюминий | Trans World Group и связанные компании | 1994–1997 | группа Машкевича, Ибрагимова и Шодиева | после 1997 | отзыв 39% ССГПО у «Айведона» | цена и документ перехода; с 2007 года доли раскрывались при размещении ENRC | [CentralMedia24](https://centralmedia24.kz/privatizacziya-90-h-kak-prodavali-kazahstan-i-chto-stalo-s-aktivami-spustya-30-let/), [Геологическая служба США](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf) |
-| Карагандинский меткомбинат | Ispat, ArcelorMittal | 1995 | Лаврентьев | 2023 | передача через государственную компанию с отсрочкой платежа | цена; почему выбран покупатель | [Exclusive.kz](https://exclusive.kz/peredel-sobstvennosti-2-0-menjajutsja-li-v-kazahstane-realnye-hozjaeva-aktivov/), [Forbes Kazakhstan](https://forbes.kz/articles/v_qarmet_pokazali_novyiy_logotip) |
+| Карагандинский меткомбинат | Ispat, ArcelorMittal | 1995 | Лаврентьев | 2023 | передача через государственную компанию с отсрочкой платежа | условия передачи от государственного фонда инвестору; почему выбран покупатель | [Exclusive.kz](https://exclusive.kz/peredel-sobstvennosti-2-0-menjajutsja-li-v-kazahstane-realnye-hozjaeva-aktivov/), [Forbes Kazakhstan](https://forbes.kz/articles/v_qarmet_pokazali_novyiy_logotip) |
 | Экибастузская ГРЭС-1 | AES | 1996 | Kazakhmys, затем государство | до 2009, затем 2010–2014 | государство заплатило $681 млн за первую половину | цена покупки у AES | [Wikipedia](https://en.wikipedia.org/wiki/Ekibastuz_GRES-1), [Kazakhmys PLC / HKEX](https://www.hkexnews.hk/listedco/listconews/sehk/2014/0401/ltn201404012057.pdf) |
 | Мангистаумунайгаз | Central Asia Petroleum | 1997 | КазМунайГаз вместе с CNPC | 2009 | сделка двух государственных компаний | цена; кто стоял за Central Asia Petroleum, документом не подтверждено | [Казинформ / zakon.kz](https://online.zakon.kz/Document/?doc_id=30371274), [Курсив](https://kz.kursiv.media/2009-04-23/chey-mmg-bolshe/) |
 | Павлодарские ТЭЦ и НПЗ | CCL Oil | 1997 | Клебанов, С. Кан, Амирханов; НПЗ — государство | 2000 | местные участники работали в проекте с начала | кому принадлежала CCL Oil | [КазТАГ](https://kaztag.kz/ru/interview/samolety-nazarbaeva-uran-delo-dzhakisheva-raskryty-skhemy-oligarkhov-klebanova-i-kana), [Республика](https://respublika.kz.media/archives/26878) |
@@ -306,15 +312,15 @@
 ### Покрытие
 | Таблица | Что известно | Записей | По числу | По капиталу |
 |---|---|---|---|---|
-| сделки | точная цена | 25 из 96 | 26% | 42% |
-| сделки | точная цена, нижняя граница или оценка | 35 из 96 | 36% | 55% |
-| сделки | размер доли | 72 из 96 | 75% | 71% |
-| сделки | переход контроля | 81 из 96 | 84% | 87% |
+| сделки | точная цена | 27 из 96 | 28% | 46% |
+| сделки | точная цена, нижняя граница или оценка | 36 из 96 | 38% | 57% |
+| сделки | размер доли | 76 из 96 | 79% | 79% |
+| сделки | переход контроля | 84 из 96 | 88% | 93% |
 | сделки | прежний владелец назван | 71 из 96 | 74% | 79% |
-| сделки | новый владелец назван | 76 из 96 | 79% | 85% |
+| сделки | новый владелец назван | 77 из 96 | 80% | 87% |
 | сделки | источник денег | 10 из 96 | 10% | 19% |
 | сделки | форма сделки описана источником | 23 из 96 | 24% | 22% |
-| сделки | первичный документ или отчётность | 9 из 96 | 9% | 12% |
+| сделки | первичный документ или отчётность | 15 из 96 | 16% | 24% |
 | происхождение, по наибольшей оценке | первые деньги | 16 из 127 | 13% | 42% |
 | происхождение, список 2026 года | первые деньги | 15 из 75 | 20% | 53% |
 | происхождение, по наибольшей оценке | первое дело | 38 из 127 | 30% | 32% |

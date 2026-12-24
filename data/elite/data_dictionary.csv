@@ -38,11 +38,11 @@ careers,name,str,20,20,"Имя, как в реестре"
 careers,episodes,list,20,20,"Служебный или расчётный показатель, см. код и отчёт"
 careers,path,str,20,20,"Служебный или расчётный показатель, см. код и отчёт"
 careers,steps,list,20,20,"Служебный или расчётный показатель, см. код и отчёт"
-cases,person,str,22,22,Человек
-cases,phase,str,22,22,"Служебный или расчётный показатель, см. код и отчёт"
-cases,date,str,22,22,Дата
-cases,event,str,22,22,"Служебный или расчётный показатель, см. код и отчёт"
-cases,source_ids,list,22,22,Номера источников из таблицы sources
+cases,person,str,24,24,Человек
+cases,phase,str,24,24,"Служебный или расчётный показатель, см. код и отчёт"
+cases,date,str,24,24,Дата
+cases,event,str,24,24,"Служебный или расчётный показатель, см. код и отчёт"
+cases,source_ids,list,24,24,Номера источников из таблицы sources
 centrality_by_year,year,int,3912,3912,Год
 centrality_by_year,node,str,3912,3912,Узел реестра
 centrality_by_year,usd_m,int,3348,3912,"Состояние, $ млн"
@@ -521,16 +521,16 @@ social_ties,observed_years,list,30,145,"Годы, на которые есть �
 social_ties,termination_date,str,55,145,"Дата прекращения, если названа"
 social_ties,published,list,120,145,Годы публикации источников
 social_ties,source_ids,list,145,145,Номера источников из таблицы sources
-sources,id,str,217,217,Постоянный номер. Номера v3 сохранены
-sources,title,str,217,217,Название
-sources,publisher,str,217,217,Издатель
-sources,date,str,184,217,Дата
-sources,type,str,217,217,"Служебный или расчётный показатель, см. код и отчёт"
-sources,url,str,217,217,Ссылка
-sources,page,str,42,217,Место в документе
-sources,page_url,str,217,217,"Ссылка на страницу PDF, если страница известна"
-sources,locator,str,217,217,Насколько точна ссылка
-sources,edges,list,158,217,"Служебный или расчётный показатель, см. код и отчёт"
+sources,id,str,219,219,Постоянный номер. Номера v3 сохранены
+sources,title,str,219,219,Название
+sources,publisher,str,219,219,Издатель
+sources,date,str,186,219,Дата
+sources,type,str,219,219,"Служебный или расчётный показатель, см. код и отчёт"
+sources,url,str,219,219,Ссылка
+sources,page,str,44,219,Место в документе
+sources,page_url,str,219,219,"Ссылка на страницу PDF, если страница известна"
+sources,locator,str,219,219,Насколько точна ссылка
+sources,edges,list,158,219,"Служебный или расчётный показатель, см. код и отчёт"
 temporal_centrality,node,str,120,120,Узел реестра
 temporal_centrality,in_2026,bool,120,120,Участник 2026 года
 temporal_centrality,mode,str,120,120,"events, documented, interpolated, window, possible, cumulative — от строгого к мягкому"

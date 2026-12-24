@@ -1180,7 +1180,7 @@
    "Турлов"
   ],
   "recipient": "участник рейтингов",
-  "price": "$11,5 млн",
+  "price": "$11,659 млн; купил Freedom Holding",
   "seller_group_left": false,
   "any_seller_left": false,
   "buyer_listed_before": [
@@ -1188,7 +1188,8 @@
   ],
   "route": "обзоры Forbes",
   "source_ids": [
-   "D23"
+   "D23",
+   "SEC10K23"
   ],
   "note": "",
   "in_forbes_reviews": true,
@@ -1199,7 +1200,7 @@
   "date": "2022",
   "year": 2022,
   "asset": "Ticketon Events",
-  "stake": "в источнике не названа",
+  "stake": "100%",
   "sellers": [
    "не назван"
   ],
@@ -1211,7 +1212,7 @@
    "Турлов"
   ],
   "recipient": "участник рейтингов",
-  "price": "$3 млн",
+  "price": "$3,004 млн; купил Freedom Holding",
   "seller_group_left": false,
   "any_seller_left": false,
   "buyer_listed_before": [
@@ -1219,7 +1220,8 @@
   ],
   "route": "обзоры Forbes",
   "source_ids": [
-   "D23"
+   "D23",
+   "SEC10K23"
   ],
   "note": "",
   "in_forbes_reviews": true,
@@ -1230,7 +1232,7 @@
   "date": "2022",
   "year": 2022,
   "asset": "Лондон-Алматы",
-  "stake": "в источнике не названа",
+  "stake": "100%",
   "sellers": [
    "не назван"
   ],
@@ -1242,7 +1244,7 @@
    "Турлов"
   ],
   "recipient": "участник рейтингов",
-  "price": "$16,3 млн",
+  "price": "$16,343 млн; купил Freedom Holding",
   "seller_group_left": false,
   "any_seller_left": false,
   "buyer_listed_before": [
@@ -1250,7 +1252,8 @@
   ],
   "route": "обзоры Forbes",
   "source_ids": [
-   "D23"
+   "D23",
+   "SEC10K23"
   ],
   "note": "",
   "in_forbes_reviews": true,
@@ -1540,30 +1543,31 @@
   "date": "2023",
   "year": 2023,
   "asset": "Российская часть Freedom Holding",
-  "stake": "в источнике не названа",
+  "stake": "100%",
   "sellers": [
    "Турлов"
   ],
   "buyers": [
-   "покупатель в тексте не назван"
+   "М. Повалишин"
   ],
   "sellers_listed": [
    "Турлов"
   ],
   "buyers_listed": [],
-  "recipient": "получатель не установлен",
-  "price": "$33 млн и обязательства",
+  "recipient": "другой частный владелец",
+  "price": "$140 млн: 88,5 млн зачётом долга и 51,5 млн деньгами",
   "seller_group_left": false,
   "any_seller_left": false,
   "buyer_listed_before": [],
   "route": "обзоры Forbes",
   "source_ids": [
-   "D23"
+   "D23",
+   "SEC10K23"
   ],
-  "note": "",
+  "note": "Продавец — Freedom Holding, где у Турлова около 70%",
   "in_forbes_reviews": true,
   "id": "T050",
-  "move": "участник → получатель не установлен"
+  "move": "участник → другой частный"
  },
  {
   "date": "2023",
@@ -1600,7 +1604,7 @@
   "date": "2023-04",
   "year": 2023,
   "asset": "Aviata и Chocotravel",
-  "stake": "в источнике не названа",
+  "stake": "100%",
   "sellers": [
    "Chocofamily"
   ],
@@ -1612,7 +1616,7 @@
    "Турлов"
   ],
   "recipient": "участник рейтингов",
-  "price": "$32,3 млн",
+  "price": "$33,3 млн; купил Freedom Holding",
   "seller_group_left": false,
   "any_seller_left": false,
   "buyer_listed_before": [
@@ -1620,7 +1624,9 @@
   ],
   "route": "обзоры Forbes",
   "source_ids": [
-   "D23"
+   "D23",
+   "SEC10K23",
+   "S120T_K24"
   ],
   "note": "",
   "in_forbes_reviews": true,

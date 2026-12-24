@@ -2,9 +2,9 @@
  {
   "channel": "вне рейтингов → новичок",
   "deals": 17,
-  "with_price": 10,
-  "usd_m": 309.6,
-  "control_moved": 10
+  "with_price": 11,
+  "usd_m": 333.4,
+  "control_moved": 13
  },
  {
   "channel": "прежняя элита → прежняя элита",
@@ -28,18 +28,18 @@
   "control_moved": 5
  },
  {
-  "channel": "новичок → получатель не установлен",
-  "deals": 7,
-  "with_price": 3,
-  "usd_m": 57.4,
-  "control_moved": 2
- },
- {
   "channel": "прежняя элита → иностранная компания",
   "deals": 6,
   "with_price": 2,
   "usd_m": 2177.8,
   "control_moved": 3
+ },
+ {
+  "channel": "новичок → получатель не установлен",
+  "deals": 6,
+  "with_price": 2,
+  "usd_m": 24.4,
+  "control_moved": 1
  },
  {
   "channel": "прежняя элита → государство",
@@ -84,6 +84,13 @@
   "control_moved": 1
  },
  {
+  "channel": "новичок → другой частный",
+  "deals": 2,
+  "with_price": 1,
+  "usd_m": 140.0,
+  "control_moved": 1
+ },
+ {
   "channel": "новичок → новичок",
   "deals": 2,
   "with_price": 0,
@@ -103,13 +110,6 @@
   "with_price": 0,
   "usd_m": null,
   "control_moved": 1
- },
- {
-  "channel": "новичок → другой частный",
-  "deals": 1,
-  "with_price": 0,
-  "usd_m": null,
-  "control_moved": 0
  },
  {
   "channel": "новичок → прежняя элита",

@@ -1385,7 +1385,7 @@
  {
   "table": "sources_v7_4",
   "meaning": "Источники четвёртой итерации",
-  "rows": 52,
+  "rows": 54,
   "fields": [
    "accessed",
    "date",
@@ -1409,7 +1409,7 @@
  {
   "table": "price_audit",
   "meaning": "Проверка каждой известной цены: за какую долю она заплачена",
-  "rows": 37,
+  "rows": 38,
   "fields": [
    "asset",
    "before_audit",

@@ -1,6 +1,6 @@
 # Реестр источников
 
-Всего 217, первичных 34.
+Всего 219, первичных 36.
 
 | Код | Источник | Дата | Место |
 |---|---|---|---|
@@ -33,6 +33,8 @@
 | SEC8K20 | [Freedom Holding, отчёт 8-K о покупке Bank Kassa Nova](https://www.sec.gov/Archives/edgar/data/924805/000165495420013978/frhc-20201231.htm) — SEC | 2020-12-31 | не указано |
 | SEC8K26O | [Freedom Holding, отчёт 8-K об облигациях и гарантиях](https://www.sec.gov/Archives/edgar/data/0000924805/000092480526000055/frhc-20261029.htm) — SEC | 2026-10-29 | Freedom Bank Kazakhstan назван банком группы |
 | SECK16 | [Freedom Holding / BMB Munai, годовой отчёт 10-K за год до 31.03.2016](https://ir.freedomholdingcorp.com/annual-reports/content/0001038838-16-000272/k033116.htm) — SEC, сайт эмитента | 2016 | Item 1, Business; Item 1A |
+| FFIN15FS | [АО «Фридом Финанс», финансовая отчётность за 2015 год](https://kase.kz/files/emitters/SEVEN/sevenf6_2015_rus_2.pdf) — Эмитент / KASE | 2016-04-25 | примечание 1 |
+| S120T_RU17 | [ООО ИК «Фридом Финанс», отчётность за годы до 31.03.2017 и 31.03.2016, приложение 99.01 к 10-K](https://ir.freedomholdingcorp.com/annual-reports/content/0001654954-17-006033/bmbm_ex9901.htm) — ООО ИК «Фридом Финанс» / SEC, копия на сайте эмитента | 2017-06-29 | Отчёт об изменениях капитала; прочитано 24.12.2026 |
 | SEC8K17 | [Freedom Holding, отчёт 8-K о покупке Freedom RU](https://www.sec.gov/Archives/edgar/data/924805/000165495417008340/bmbm_8k.htm) — SEC | 2017-06-29 | не указано |
 | SEC10K23 | [Freedom Holding, 10-K за год до 31.03.2023](https://www.sec.gov/Archives/edgar/data/924805/000092480523000076/frhc-20230331.htm) — SEC | 2023 | раздел Our Corporate History |
 | SECQ15 | [BMB Munai, 10-Q за квартал до 31.12.2015](https://www.sec.gov/Archives/edgar/data/924805/000103883816000212/q123115.htm) — SEC | 2016-02 | примечание 1 |

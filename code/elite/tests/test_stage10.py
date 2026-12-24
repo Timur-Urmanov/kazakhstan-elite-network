@@ -38,7 +38,7 @@ def page_data():
     s=open(f"{DOCS}/v7/index.html",encoding="utf-8").read();i=s.index("const D=")+8;return s,json.JSONDecoder().raw_decode(s[i:])[0]
 def test_page_matches_json():
     s,P=page_data();G=L("groups_by_date_retention");assert [x["groups"] for x in P["keep"]]==[x["present"] for x in G]
-    assert f'осталось {G[-1]["present"]} групп из {G[-1]["groups_2013"]}' in s and "21 группа" not in s and "из 36" not in s
+    assert f'осталось {G[-1]["present"]} групп из {G[-1]["groups_2013"]}' in s and "21 группа" not in s and "групп из 36" not in s
     for k,t in (("vf","value_flows"),("cv","coverage"),("rc","recipient_shares"),("of","case_openai_facts"),("ct","causal_testability"),("ms","exit_by_size")): assert P[k]==L(t),k
     assert len(P["dl"])==sum(bool(x["sellers_listed"]) for x in D)
 def test_reports_match_json():

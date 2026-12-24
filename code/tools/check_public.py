@@ -5,7 +5,9 @@ P = {"токен": r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|(?<![A-Za-z0-
 # A published source has a URL path /home/article/, not a local home directory.
 # Exclude only the exact public URLs from the local-path rule; all secret/PII checks still see it.
 PUBLIC_ARTICLES = ("https://www.ogj.com/home/article/17234182/oil-pipelines-on-tap-to-connect-fields-in-western-kazakhstan",
-                   "https://www.ogj.com/home/article/17293340/part-1-geology-and-field-development-financial-economics-of-the-arman-oil-field-in-kazakhstan")
+                   "https://www.ogj.com/home/article/17293340/part-1-geology-and-field-development-financial-economics-of-the-arman-oil-field-in-kazakhstan",
+                   "https://www.ogj.com/home/article/17215786/kazakh-recovery-lifts-hurricane-tests-creditors",
+                   "https://www.ogj.com/home/article/17241804/fsu-megadeal-action-suddenly-heating-up")
 # Public library title contains the substring sk-i-kustanaj, not an API key.
 PUBLIC_KDZ_ARTICLE = "https://elib.skolib.kz/novosti/vedenko-v-po-puti-tekhnicheskogo-progressa-omsk-i-kustanaj-kazakhstanskaya-pravda-2003-g-22-aprelya-208"
 bad = []
