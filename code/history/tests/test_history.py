@@ -1722,4 +1722,6 @@ def test_step114_independent_histories():
     assert len(X["timelines"]) >= 25 and all(r["date"] and r["basis"] for t in X["timelines"] for r in t["rows"])
     refs = set(re.findall(r"\bH\d{3,4}\b", json.dumps(X, ensure_ascii=False))); assert refs <= set(C), refs - set(C)
     blob = json.dumps([c for c in C.values() if c["asset"] == "capital"], ensure_ascii=False) + json.dumps(X, ensure_ascii=False)
-    assert "Дуберман" not in blob and not re.search(r"S114[A-K]_|\bG_[A-K]\b", json.dumps(X, ensure_ascii=False))
+    import hashlib; held = "12f8373040d492afcca8fdf4e47291dc5296001c731b5984148620a1cce6a292"   # фамилия с неподтверждённым тождеством: сверяем отпечаток, само имя не публикуем
+    assert not any(hashlib.sha256(w[:8].encode()).hexdigest() == held for w in set(re.findall(r"[а-яё]{8,}", blob.lower())))
+    assert not re.search(r"S114[A-K]_|\bG_[A-K]\b", json.dumps(X, ensure_ascii=False))
