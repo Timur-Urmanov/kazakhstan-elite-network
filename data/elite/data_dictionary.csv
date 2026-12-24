@@ -553,13 +553,13 @@ temporal_decomposition,widest_source,str,12,12,"Служебный или рас
 temporal_decomposition,widest_source_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
 temporal_decomposition,widest_simultaneous_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
 temporal_decomposition,accumulated_share,float,12,12,"Служебный или расчётный показатель, см. код и отчёт"
-transfer_chains,kind,str,29,29,Вид записи
-transfer_chains,path,list,29,29,"Служебный или расчётный показатель, см. код и отчёт"
-transfer_chains,assets,list,29,29,"Служебный или расчётный показатель, см. код и отчёт"
-transfer_chains,dates,list,29,29,"Служебный или расчётный показатель, см. код и отчёт"
-transfer_chains,order_certain,bool,29,29,"Служебный или расчётный показатель, см. код и отчёт"
-transfer_reach,source,str,26,26,Начальный узел или источник
-transfer_reach,reaches,list,26,26,"Служебный или расчётный показатель, см. код и отчёт"
+transfer_chains,kind,str,27,27,Вид записи
+transfer_chains,path,list,27,27,"Служебный или расчётный показатель, см. код и отчёт"
+transfer_chains,assets,list,27,27,"Служебный или расчётный показатель, см. код и отчёт"
+transfer_chains,dates,list,27,27,"Служебный или расчётный показатель, см. код и отчёт"
+transfer_chains,order_certain,bool,27,27,"Служебный или расчётный показатель, см. код и отчёт"
+transfer_reach,source,str,25,25,Начальный узел или источник
+transfer_reach,reaches,list,25,25,"Служебный или расчётный показатель, см. код и отчёт"
 transfers,asset,str,38,38,Актив
 transfers,seller,str,37,38,Продавец
 transfers,buyer,str,38,38,Покупатель

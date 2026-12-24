@@ -450,22 +450,22 @@
   "date": "2012",
   "year": 2012,
   "asset": "KazPetroDrilling",
-  "stake_text": "контроль",
+  "stake_text": "контроль, покупатель — Dostar Oil Service",
   "stake_pct": null,
   "sellers": [
-   "Я. Цхай"
+   "Ракишев"
   ],
   "buyers": [
-   "Ракишев"
-  ],
-  "sellers_listed": [
    "Я. Цхай"
   ],
-  "buyers_listed": [
+  "sellers_listed": [
    "Ракишев"
   ],
+  "buyers_listed": [
+   "Я. Цхай"
+  ],
   "recipient": "участник рейтингов",
-  "channel": "новичок → прежняя элита",
+  "channel": "прежняя элита → новичок",
   "price_kind": "не раскрыта",
   "price_original": null,
   "currency": null,
@@ -486,10 +486,10 @@
   "owner_after": "назван",
   "financing": null,
   "buyer_status": {
-   "Ракишев": "неизвестно: год известен, месяц нет"
+   "Я. Цхай": "неизвестно: год известен, месяц нет"
   },
-  "seller_era": "новичок",
-  "buyer_era": "прежняя элита",
+  "seller_era": "прежняя элита",
+  "buyer_era": "новичок",
   "document_level": "пресса или справка",
   "previous_date": null,
   "correction": null,
@@ -1499,7 +1499,7 @@
   "date": "2021-05-25",
   "year": 2021,
   "asset": "Казфосфат",
-  "stake_text": "контроль, $611,2 млн",
+  "stake_text": "контроль, $611,2 млн; по отчётности продавца — 21.05.2021, $612,874 млн, прямой покупатель KAZ Chemicals",
   "stake_pct": null,
   "sellers": [
    "Есенов",
@@ -2397,7 +2397,7 @@
   "date": "2023",
   "year": 2023,
   "asset": "Allur",
-  "stake_text": "16,52%",
+  "stake_text": "16,52%, март; через Space Leader Corporation (75% у Лаврентьева, 25% у Ю. Цхая)",
   "stake_pct": 16.52,
   "sellers": [
    "Ю. Цхай"

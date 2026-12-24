@@ -273,24 +273,22 @@
   "asset": "KazPetroDrilling",
   "stake": "",
   "sellers": [
-   "Я. Цхай"
+   "Ракишев"
   ],
   "buyers": [
-   "Ракишев"
-  ],
-  "sellers_listed": [
    "Я. Цхай"
   ],
-  "buyers_listed": [
+  "sellers_listed": [
    "Ракишев"
+  ],
+  "buyers_listed": [
+   "Я. Цхай"
   ],
   "recipient": "участник рейтингов",
   "price": null,
   "seller_group_left": false,
   "any_seller_left": false,
-  "buyer_listed_before": [
-   "Ракишев"
-  ],
+  "buyer_listed_before": [],
   "route": "реестр прежних версий",
   "source_ids": [
    "FRAK"

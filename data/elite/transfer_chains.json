@@ -138,40 +138,6 @@
  {
   "kind": "разные активы",
   "path": [
-   "Я. Цхай",
-   "Ракишев",
-   "Вяч. Ким"
-  ],
-  "assets": [
-   "KazPetroDrilling",
-   "Magnum"
-  ],
-  "dates": [
-   "2012",
-   "2017-05"
-  ],
-  "order_certain": true
- },
- {
-  "kind": "разные активы",
-  "path": [
-   "Я. Цхай",
-   "Ракишев",
-   "Halyk Bank"
-  ],
-  "assets": [
-   "KazPetroDrilling",
-   "Казкоммерцбанк"
-  ],
-  "dates": [
-   "2012",
-   "2017-07"
-  ],
-  "order_certain": true
- },
- {
-  "kind": "разные активы",
-  "path": [
    "UniCredit",
    "Есенов",
    "Вл. Ким"
