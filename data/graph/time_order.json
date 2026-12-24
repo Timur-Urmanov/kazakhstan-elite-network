@@ -9,26 +9,26 @@
    98
   ],
   "36": [
-   121,
+   122,
    147
   ],
   "60": [
-   194,
+   197,
    247
   ]
  },
- "money_edges": 496,
- "possible_pairs": 768,
- "observed": 139,
+ "money_edges": 502,
+ "possible_pairs": 774,
+ "observed": 140,
  "same_month": 18,
- "forward": 121,
+ "forward": 122,
  "reverse": 147,
- "expected": 97.9,
- "null_min": 63,
- "null_max": 142,
- "p_value": 0.004,
+ "expected": 98.9,
+ "null_min": 51,
+ "null_max": 135,
+ "p_value": 0.002,
  "subjects": 24,
- "both_amounts_known": 25,
+ "both_amounts_known": 26,
  "rows": [
   {
    "subject": "almex",
@@ -495,6 +495,15 @@
    "purchase": "Ge2a76dad7f",
    "gap_months": 9,
    "inflow_usd": 8.494,
+   "purchase_usd": 2.54,
+   "enough": true
+  },
+  {
+   "subject": "halyk",
+   "inflow": "G676392b019",
+   "purchase": "Ge2a76dad7f",
+   "gap_months": 33,
+   "inflow_usd": 4.722,
    "purchase_usd": 2.54,
    "enough": true
   },

@@ -21701,6 +21701,106 @@
    "sector": "металлы и добыча",
    "confidence": "established",
    "basis": "«Ист Поинт» 1997 года и «Истпоинт Холдинг» 2000 года: совпадают комбинат и директор представительства."
+  },
+  {
+   "id": "neftebank",
+   "name": "Нефтебанк",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка"
+  },
+  {
+   "id": "ns_too",
+   "name": "ТОО «НС»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка; полное название не приведено"
+  },
+  {
+   "id": "imtrans",
+   "name": "ТОО «ИмТранс»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка"
+  },
+  {
+   "id": "ordabasy_too",
+   "name": "ТОО «Ордабасы»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка; тождество с одноимённой фирмой реестра не показано"
+  },
+  {
+   "id": "nauryzkapital",
+   "name": "ТОО «Наурызкапитал»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "единственный акционер Наурыз Банка в ноябре 2004 года, по сообщению надзора"
+  },
+  {
+   "id": "vtb_pension_funds",
+   "name": "пенсионные фонды (Валют-Транзит Банк)",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "пенсионные фонды, державшие вклады и бумаги Валют-Транзит Банка; поимённо не названы"
+  },
+  {
+   "id": "valut_tranzit_bank",
+   "name": "Валют-Транзит Банк",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "карагандинский банк, лицензия отозвана в конце 2006 года; «Панорама» № 7 за 2007 год"
+  },
+  {
+   "id": "akzholbank",
+   "name": "Акжолбанк",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "закрыт в сентябре 1997 года; «Панорама» № 36 за 1997 год"
+  },
+  {
+   "id": "bsb_bank_kz",
+   "name": "BSB банк",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "закрыт в сентябре 1997 года; связь с иностранной фирмой BSB не показана"
+  },
+  {
+   "id": "kazpochtabank_subs",
+   "name": "дочерние фирмы Казпочтабанка",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "названия фирм в источнике не указаны"
   }
  ],
  "collisions": [

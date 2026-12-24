@@ -5,7 +5,7 @@
     {
      "source": "инвестиции",
      "target": "банк",
-     "edges": 213
+     "edges": 214
     },
     {
      "source": "нефть и газ",
@@ -28,14 +28,14 @@
      "edges": 62
     },
     {
-     "source": "инвестиции",
-     "target": "металлы и добыча",
+     "source": "государство",
+     "target": "банк",
      "edges": 61
     },
     {
-     "source": "государство",
-     "target": "банк",
-     "edges": 60
+     "source": "инвестиции",
+     "target": "металлы и добыча",
+     "edges": 61
     },
     {
      "source": "связь",
@@ -238,6 +238,11 @@
      "edges": 6
     },
     {
+     "source": "банк",
+     "target": "торговля",
+     "edges": 5
+    },
+    {
      "source": "инвестиции",
      "target": "государство",
      "edges": 5
@@ -256,11 +261,6 @@
      "source": "строительство",
      "target": "банк",
      "edges": 5
-    },
-    {
-     "source": "банк",
-     "target": "торговля",
-     "edges": 4
     },
     {
      "source": "банк",
@@ -321,6 +321,11 @@
      "source": "страхование и пенсии",
      "target": "страхование и пенсии",
      "edges": 3
+    },
+    {
+     "source": "государство",
+     "target": "банки",
+     "edges": 2
     },
     {
      "source": "металлы и добыча",
@@ -393,6 +398,11 @@
      "edges": 2
     },
     {
+     "source": "банки",
+     "target": "банк",
+     "edges": 1
+    },
+    {
      "source": "государство",
      "target": "энергетика",
      "edges": 1
@@ -443,16 +453,16 @@
      "edges": 1
     }
    ],
-   "assortativity_sector": 0.2313,
-   "assortativity_type": -0.0131,
-   "known_sector_share": 0.747
+   "assortativity_sector": 0.2295,
+   "assortativity_type": -0.0133,
+   "known_sector_share": 0.746
   },
   "C": {
    "matrix": [
     {
      "source": "инвестиции",
      "target": "банк",
-     "edges": 256
+     "edges": 257
     },
     {
      "source": "нефть и газ",
@@ -477,7 +487,7 @@
     {
      "source": "государство",
      "target": "банк",
-     "edges": 79
+     "edges": 80
     },
     {
      "source": "инвестиции",
@@ -701,6 +711,11 @@
     },
     {
      "source": "банк",
+     "target": "торговля",
+     "edges": 5
+    },
+    {
+     "source": "банк",
      "target": "энергетика",
      "edges": 5
     },
@@ -722,11 +737,6 @@
     {
      "source": "банк",
      "target": "пищевая",
-     "edges": 4
-    },
-    {
-     "source": "банк",
-     "target": "торговля",
      "edges": 4
     },
     {
@@ -790,6 +800,11 @@
      "edges": 3
     },
     {
+     "source": "государство",
+     "target": "банки",
+     "edges": 2
+    },
+    {
      "source": "металлы и добыча",
      "target": "пищевая",
      "edges": 2
@@ -850,6 +865,11 @@
      "edges": 2
     },
     {
+     "source": "банки",
+     "target": "банк",
+     "edges": 1
+    },
+    {
      "source": "государство",
      "target": "энергетика",
      "edges": 1
@@ -895,17 +915,17 @@
      "edges": 1
     }
    ],
-   "assortativity_sector": 0.2321,
-   "assortativity_type": -0.0006,
-   "known_sector_share": 0.753
+   "assortativity_sector": 0.2306,
+   "assortativity_type": -0.0007,
+   "known_sector_share": 0.751
   }
  },
  "concentration": [
   {
    "relation": "own",
-   "edges": 1372,
-   "subjects": 751,
-   "gini": 0.5958,
+   "edges": 1373,
+   "subjects": 753,
+   "gini": 0.5957,
    "top": [
     [
      "halyk",
@@ -1164,13 +1184,13 @@
   },
   {
    "relation": "loan",
-   "edges": 216,
-   "subjects": 184,
-   "gini": 0.4855,
+   "edges": 221,
+   "subjects": 190,
+   "gini": 0.4858,
    "top": [
     [
      "halyk",
-     35
+     36
     ],
     [
      "kkb",
@@ -1185,17 +1205,17 @@
      12
     ],
     [
-     "atf",
-     9
+     "nbk",
+     10
     ]
    ],
-   "top5_share": 0.241
+   "top5_share": 0.24
   },
   {
    "relation": "deposit",
-   "edges": 28,
-   "subjects": 19,
-   "gini": 0.4624,
+   "edges": 29,
+   "subjects": 21,
+   "gini": 0.4647,
    "top": [
     [
      "halyk",
@@ -1218,13 +1238,13 @@
      4
     ]
    ],
-   "top5_share": 0.607
+   "top5_share": 0.586
   },
   {
    "relation": "payment",
-   "edges": 60,
-   "subjects": 68,
-   "gini": 0.3787,
+   "edges": 61,
+   "subjects": 70,
+   "gini": 0.374,
    "top": [
     [
      "state_kz",
@@ -1247,13 +1267,13 @@
      4
     ]
    ],
-   "top5_share": 0.342
+   "top5_share": 0.336
   },
   {
    "relation": "invest",
-   "edges": 43,
-   "subjects": 56,
-   "gini": 0.2986,
+   "edges": 48,
+   "subjects": 63,
+   "gini": 0.295,
    "top": [
     [
      "turanalem",
@@ -1264,19 +1284,19 @@
      6
     ],
     [
+     "agroprombank",
+     4
+    ],
+    [
      "almex",
      4
     ],
     [
      "baring",
      4
-    ],
-    [
-     "ebrd",
-     4
     ]
    ],
-   "top5_share": 0.291
+   "top5_share": 0.26
   },
   {
    "relation": "pledge",

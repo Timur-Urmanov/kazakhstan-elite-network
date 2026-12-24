@@ -919,8 +919,8 @@
     "Агропромбанк, выкуп собственных акций",
     "Агропромбанк"
    ],
-   "label": "Агропромбанк, выкуп собственных акций",
-   "records": 6
+   "label": "Агропромбанк",
+   "records": 9
   },
   {
    "id": "agrosauda",
@@ -1476,6 +1476,18 @@
     "Аквест"
    ],
    "label": "Аквест",
+   "records": 1
+  },
+  {
+   "id": "akzholbank",
+   "name": "Акжолбанк",
+   "type": "bank",
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "закрыт в сентябре 1997 года; «Панорама» № 36 за 1997 год",
+   "original_names": [],
+   "label": "Акжолбанк",
    "records": 1
   },
   {
@@ -4757,6 +4769,18 @@
    "records": 3
   },
   {
+   "id": "bsb_bank_kz",
+   "name": "BSB банк",
+   "type": "bank",
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "закрыт в сентябре 1997 года; связь с иностранной фирмой BSB не показана",
+   "original_names": [],
+   "label": "BSB банк",
+   "records": 1
+  },
+  {
    "id": "bukit_merah_ltd",
    "name": "Bukit Merah Ltd",
    "type": "foreign_company",
@@ -7774,7 +7798,7 @@
     "Эксимбанк"
    ],
    "label": "Эксимбанк Казахстан",
-   "records": 23
+   "records": 24
   },
   {
    "id": "eximbank_us",
@@ -8191,7 +8215,7 @@
     "Фонд приватизации"
    ],
    "label": "Фонд приватизации",
-   "records": 123
+   "records": 124
   },
   {
    "id": "fond_tahnoon_al_nahyan",
@@ -8981,7 +9005,7 @@
     "Новые акции банка"
    ],
    "label": "Народный банк Казахстана (Halyk)",
-   "records": 1087
+   "records": 1089
   },
   {
    "id": "halyk_buyers_2001",
@@ -9692,6 +9716,18 @@
     "Имантау"
    ],
    "label": "Имантау",
+   "records": 1
+  },
+  {
+   "id": "imtrans",
+   "name": "ТОО «ИмТранс»",
+   "type": "company",
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка",
+   "original_names": [],
+   "label": "ТОО «ИмТранс»",
    "records": 1
   },
   {
@@ -11729,7 +11765,7 @@
     "28% «Казахтелекома»"
    ],
    "label": "Казахтелеком",
-   "records": 51
+   "records": 52
   },
   {
    "id": "kazakhtenge",
@@ -12219,7 +12255,7 @@
     "Казпочта"
    ],
    "label": "Казпочта",
-   "records": 26
+   "records": 27
   },
   {
    "id": "kazpochtabank",
@@ -12234,7 +12270,19 @@
     "Казпочтабанк"
    ],
    "label": "Казпочтабанк",
-   "records": 5
+   "records": 6
+  },
+  {
+   "id": "kazpochtabank_subs",
+   "name": "дочерние фирмы Казпочтабанка",
+   "type": "unknown_party",
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "названия фирм в источнике не указаны",
+   "original_names": [],
+   "label": "дочерние фирмы Казпочтабанка",
+   "records": 1
   },
   {
    "id": "kazpolmunai",
@@ -13192,7 +13240,7 @@
     "Угольбанк"
    ],
    "label": "Комирбанк",
-   "records": 38
+   "records": 42
   },
   {
    "id": "komissiya_po_prosrochennym_kreditam",
@@ -13537,7 +13585,7 @@
     "КРАМДС-банк"
    ],
    "label": "КРАМДС-банк",
-   "records": 77
+   "records": 80
   },
   {
    "id": "kramds_chermet",
@@ -13567,7 +13615,7 @@
     "Корпорация КРАМДС"
    ],
    "label": "Корпорация (АО) «КРАМДС»",
-   "records": 174
+   "records": 177
   },
   {
    "id": "kramds_elkom",
@@ -13734,7 +13782,7 @@
     "НАК КРАМДС"
    ],
    "label": "НАК «КРАМДС»",
-   "records": 175
+   "records": 178
   },
   {
    "id": "kramds_novinvest",
@@ -16696,6 +16744,18 @@
    "records": 2
   },
   {
+   "id": "nauryzkapital",
+   "name": "ТОО «Наурызкапитал»",
+   "type": "company",
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "единственный акционер Наурыз Банка в ноябре 2004 года, по сообщению надзора",
+   "original_names": [],
+   "label": "ТОО «Наурызкапитал»",
+   "records": 1
+  },
+  {
    "id": "nbk",
    "name": "Национальный банк Казахстана",
    "type": "state",
@@ -16709,7 +16769,7 @@
     "Центральный банк, по Всемирному банку"
    ],
    "label": "Национальный банк Казахстана",
-   "records": 231
+   "records": 238
   },
   {
    "id": "nbkr",
@@ -16748,6 +16808,18 @@
    "basis": "По Global Witness, видимо, зарегистрирована в Нидерландах; с «Амбулиек Трейдинг» не объединять",
    "original_names": [],
    "label": "Neal Holding N.V.",
+   "records": 2
+  },
+  {
+   "id": "neftebank",
+   "name": "Нефтебанк",
+   "type": "bank",
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка",
+   "original_names": [],
+   "label": "Нефтебанк",
    "records": 2
   },
   {
@@ -17116,6 +17188,18 @@
     "НПФ УларУмит"
    ],
    "label": "НПФ УларУмит",
+   "records": 1
+  },
+  {
+   "id": "ns_too",
+   "name": "ТОО «НС»",
+   "type": "company",
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка; полное название не приведено",
+   "original_names": [],
+   "label": "ТОО «НС»",
    "records": 1
   },
   {
@@ -17500,7 +17584,19 @@
     "Ордабасы"
    ],
    "label": "Ордабасы",
-   "records": 1
+   "records": 2
+  },
+  {
+   "id": "ordabasy_too",
+   "name": "ТОО «Ордабасы»",
+   "type": "company",
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "«Панорама» № 12 за 2001 год: один из четырёх покупателей Казагропромбанка; тождество с одноимённой фирмой реестра не показано",
+   "original_names": [],
+   "label": "ТОО «Ордабасы»",
+   "records": 2
   },
   {
    "id": "orgkomitet_festivalya_altyn_alma_1989_goda",
@@ -18292,7 +18388,7 @@
     "Продкорпорация"
    ],
    "label": "Продкорпорация",
-   "records": 1
+   "records": 2
   },
   {
    "id": "promsyreimport",
@@ -21280,7 +21376,7 @@
     "Кабинет министров РК"
    ],
    "label": "Государство",
-   "records": 709
+   "records": 712
   },
   {
    "id": "state_uranium_unnamed",
@@ -22850,7 +22946,7 @@
     "БТА Банк"
    ],
    "label": "Банк ТуранАлем",
-   "records": 145
+   "records": 146
   },
   {
    "id": "turanalem_consortium",
@@ -23391,6 +23487,18 @@
    "records": 2
   },
   {
+   "id": "valut_tranzit_bank",
+   "name": "Валют-Транзит Банк",
+   "type": "bank",
+   "country": "KZ",
+   "sector": "банки",
+   "confidence": "established",
+   "basis": "карагандинский банк, лицензия отозвана в конце 2006 года; «Панорама» № 7 за 2007 год",
+   "original_names": [],
+   "label": "Валют-Транзит Банк",
+   "records": 11
+  },
+  {
    "id": "vasilkovskoe",
    "name": "Васильковское месторождение",
    "type": "asset",
@@ -23859,6 +23967,18 @@
    ],
    "label": "Разрез «Восточный»",
    "records": 2
+  },
+  {
+   "id": "vtb_pension_funds",
+   "name": "пенсионные фонды (Валют-Транзит Банк)",
+   "type": "unknown_party",
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "пенсионные фонды, державшие вклады и бумаги Валют-Транзит Банка; поимённо не названы",
+   "original_names": [],
+   "label": "пенсионные фонды (Валют-Транзит Банк)",
+   "records": 1
   },
   {
    "id": "vtorma",

@@ -27,7 +27,7 @@ jobs:
       - name: Полная пересборка основной модели
         run: python code/tools/rebuild.py
       - name: Пересборка выборки без Forbes
-        run: python code/beyond/build.py && python code/beyond/report.py && python code/procurement/build.py && python code/procurement/report.py && python code/history/build.py && python code/history/report.py && python code/graph/build.py && python code/graph/report.py
+        run: python code/beyond/build.py && python code/beyond/report.py && python code/procurement/build.py && python code/procurement/report.py && python code/history/build.py && python code/history/report.py && python code/graph/build.py && python code/graph/report.py && python code/forensic/build.py && python code/forensic/report.py
       - name: Пересборка ветки о Турлове, если она есть
         run: |
           if [ -d code/turlov ]; then

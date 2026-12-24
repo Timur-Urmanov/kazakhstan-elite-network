@@ -260,6 +260,7 @@ G7ffb165bcf,afn,sofya_sarsenova,permit,2010-04-26,2010-04-26,2010-04-26,,,,S114A
 G74dbf0d41e,afn,vyach_kim,permit,,,,,,,KASE1007103,A,fact,высокая,A,1,H1755,H-TSKHAI-CASPIAN
 Gf819eb5d86,afn,yu_tskhai,permit,,,,,,,KASE1007103,A,fact,высокая,A,1,H1755,H-TSKHAI-CASPIAN
 G5171d3ed05,africa_israel_investment,sabton,own,1999-04-16,1999-04-16,,,,,NTIKAZSAB,D,reported,низкая,C,1,H2544,
+G1786004518,agroprombank,prodcorp,payment,2005-05,2005-05,2005-05,509000000.0,KZT,,S115_PAN0535,C,reported,средняя,B,1,H4221,
 G15e628320a,agrotek,bereke_firm,loan,,1997-03-15,,,,,S105R1_PAN9710,C,reported,средняя,B,1,H3814,H-1990;H-GUARANTEED-CREDIT-1990S
 G67e4bad2c5,agrotsentr_astana,almaty_kus,joint,2001-06-20,2001-06-20,,,,,KASE96156,C,reported,средняя,B,1,H2226,H-ALMATYKUS-GROUP;H-CONSORTIUM-NET
 G2b8e537e36,agrotsentr_astana,seimar_oao,joint,2001-06-20,2001-06-20,,,,,KASE96156,C,reported,средняя,B,1,H3058,H-UNKNOWN-FIVE-2000
@@ -1872,6 +1873,7 @@ G56c6ebaa15,ilan_bank,akb_almaty,succession,,,,,,,S102R3_PANOR01_18,C,reported,�
 G74fdd799f8,ilga,temirbank,own,2001-07-01,2001-07-01,,,,8.73,TEB01CAPR,A,fact,высокая,A,1,H1339,H-TEMIR-ASTANA-BLOCK;H-TEMIR-DOSTAR-NOMINEE
 Gfdce57ae63,ilga,temirbank,own,2002-01-01,2002-01-01,,,,8.73,TEB02JAN,A,fact,высокая,A,1,H1340,H-TEMIR-ASTANA-BLOCK
 G07ca50a18f,imantau,atyrau_npz,own,1998-08-01,1998-08-01,,,,1.428,S102R2_PAN9832,C,reported,средняя,B,1,H3739,H-OIL
+G7804275b8b,imtrans,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
 G8175d3ad29,industriya_investstroi,kaspi_bank,own,2005-05-01,2005-05-01,,,,5.51,KASE173075,A,fact,высокая,A,1,H2136,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
 G5fed1395b9,industriya_investstroi,kaspi_bank,own,2005-06-01,2005-06-01,,,,5.27,KASE175006,A,fact,высокая,A,1,H2137,H-KUAT-CASPIAN-RE;H-KUAT-CREDIT
 Gd9e74bfa5c,ineko,alliance_bank,own,2003-02-17,2003-02-17,,,,9.58,KASE107638,A,fact,высокая,A,1,H191,
@@ -2152,7 +2154,7 @@ Gac79f93c39,kazakhtelecom,arna_sprint,own,1994-06-17,1994-06-17,,,,,KAZTEL94,A,f
 G20bbfe298b,kazakhtelecom,arna_sprint,own,2001-04-04,2001-04-04,,,,50.0,KZTKCH01,A,fact,высокая,A,1,H2311,
 G01e2d9f20a,kazakhtelecom,gsm_kazakhstan,own,2001-12-31,2001-12-31,,,,,KZTKFIN01,A,fact,высокая,A,1,H2312,
 G248d6d460a,kazakhtelecom,kaznet,own,2001-04-04,2001-04-04,,,,100.0,KZTKCH01,A,fact,высокая,A,1,H2311,
-G259287ee2c,kazakhtelecom,kazpochtabank,deposit,,1996,,,,,WL08AS1309,C,reported,средняя,B,1,H2492,
+G259287ee2c,kazakhtelecom,kazpochtabank,deposit,,1996,,,,,KR5_PAN9739;WL08AS1309,C,reported,средняя,B,2,H2492;H4230,
 G3f16f0606c,kazakhtelecom,kkb,deposit,1996,1996,1996,,,,WL08AS1309,C,reported,средняя,B,1,H2492,
 G94920d0fff,kazakhtelecom,kkb,professional,1996,1996,,,,,WL08AS1309,D,party,низкая,C,1,,
 G6c330ce33a,kazakhtelecom,klebanov,joint,2018,2018,,,,,elite:AZSAT,B,fact,средняя,B,1,,
@@ -2195,6 +2197,7 @@ Ge943c42b84,kazphosphate_limited_uk,halyk,pledge,2013-02-22,2021-10-26,2013-02-2
 G1e9ecf312f,kazphosphate_limited_uk,kaz_chemicals,sale,2021-05-21,2021-05-21,2021-05-21,612874000.0,USD,100.0,S114D_KP_ACC21,A,fact,высокая,A,1,H4041,
 G82ffa3594f,kazphosphate_limited_uk,kazphosphate,acquire,2007-06-19,2007-06-19,2007-06-19,120000000.0,USD,100.0,S114D_KP_AMD07,A,fact,высокая,A,1,H4031,
 G719491cbf2,kazphosphate_limited_uk,kazphosphate,own,2007-06-19,2021-05-21,,,,100.0,S114D_KP_AMD07,A,fact,высокая,A,1,H4031,
+G36f193d05c,kazpochtabank,kazpochtabank_subs,loan,,1996,,,,,KR5_PAN9739,C,party,низкая,C,1,H4230,
 Gaef01fa939,kazpotrebsoyuz,ipf_altyn_den,found,,,,,,,FBIS_950316,C,reported,средняя,B,1,H2806,H-1990;H-IPF-EXIT
 G3ec27b2b1d,kazpotrebsoyuz,ipf_auyl,found,,,,,,,FBIS_950316,C,reported,средняя,B,1,H2806,H-1990;H-IPF-EXIT
 Gcc4a39bec2,kazpotrebsoyuz,ipf_bereke,found,,,,,,,FBIS_950316,C,reported,средняя,B,1,H2806,H-1990;H-IPF-EXIT
@@ -2937,14 +2940,18 @@ G48190fffb8,nations_energy,karazhanbas,sale,2001-09-21,2001-09-21,2001-09-21,100
 G3cc94ef1d9,nations_energy,state_kz,payment,1997-04-10,2000-03-12,1997-04-10,45000000.0,USD,,S114K_KASE127478,A,fact,высокая,A,1,H4179,
 Gedb11499b1,nauryz_sk,kaspi_bank,own,2003-12-30,2003-12-30,,,,6.01,CSBN03DEC,A,fact,высокая,A,1,H1343,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
 Gd36e9382af,nauryz_sk,kaspi_bank,own,2004-10-01,2004-10-01,,,,5.63,KASE162400,A,fact,высокая,A,1,H2135,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
+G3160f5870d,nauryzkapital,agroprombank,own,,2004-11,,,,100.0,S115_PAN0444,C,reported,средняя,B,1,H4220,
+G39b85f0f78,nbk,akzholbank,loan,,1997-07-01,,158000000.0,KZT,,S115_PAN9736,C,reported,средняя,B,1,H4229,
 G6199f7412e,nbk,almex,permit,2002-09-02,2002-09-02,2002-09-02,,,,KASE105652;NBKKU01,A,fact,высокая,A,2,H1314;H1429;H3086,H-ACC;H-ATF;H-CONSORTIUM-NET;H-REGULATORY-CONTROL
 G4de40da939,nbk,arna_trade,suspected,1993-11-22,1993-11-22,,10000000000.0,RUR,,S102R1_P931166,A,fact,низкая,C,1,H3759,H-1990
 G508acd49e6,nbk,atf,aid,2017,2017,,,,,elite:KURGB;elite:NTGB,B,fact,средняя,B,2,,
 G7d662af526,nbk,bank_rbk,aid,2017,2017,,,,,elite:KURGB;elite:NTGB,B,fact,средняя,B,2,,
 Gd6edae737f,nbk,bcc,aid,2017,2017,,,,,elite:KURGB;elite:NTGB,B,fact,средняя,B,2,,
+G9c2e61a301,nbk,bsb_bank_kz,loan,,1997-09,,37000000.0,KZT,,S115_PAN9736,C,reported,средняя,B,1,H4229,
 Gc9e2c55900,nbk,eurasian_bank,aid,2017,2017,,,,,elite:KURGB;elite:NTGB,B,fact,средняя,B,2,,
 G41071ef511,nbk,gold_project_unnamed,loan,2000,2000,,,,,BCC00,A,fact,высокая,A,1,,
-G67b9cc02e0,nbk,halyk,loan,2001-12,2001-12,2001-12,2578000000.0,KZT,,KN99164,C,reported,средняя,B,1,H1394,H-AI
+G676392b019,nbk,halyk,loan,2000-12,2000-12,2000-12,671000000.0,KZT,,S115_PAN0048,C,reported,средняя,B,1,H4218,
+G67b9cc02e0,nbk,halyk,loan,2001-12,2001-12,2001-12,2578000000.0,KZT,,KN99164;S115_PAN0148,C,reported,средняя,B,2,H1394;H4224,H-AI
 G9029ef3eb8,nbk,halyk,permit,2003-09-19,2003-09-19,2003-09-19,,,,KASE112979,A,fact,высокая,A,1,H1396,H-KZIS;H-KZIS-2001-PRICE;H-NPF-BIRLIK
 G2d0607ef67,nbk,halyk,sale,2005,2005,2005,,,13.745,NBKNPC05RR,A,calc,низкая,C,1,H1247,H-NPC-STAKE
 G979e2b58c5,nbk,kazkommerts_ziraat_interneshnl_bank,found,1993-01,1993-01,1993-01,,,,R6_DAZ930116,C,reported,средняя,B,1,H3696,H-TRADE-FUND
@@ -2960,6 +2967,7 @@ Gffda98cbcd,nbk,turanalem,loan,2001-12-31,2001-12-31,,462,KZT млн,,BTA02F,A,f
 G82edf3f310,nbkr,kyrgyz_kramds,loan,,2002-12-09,,31300000.0,KGS,,KR3_NBKR02,A,fact,высокая,A,1,H3223,H-KRAMDS-CAPITAL-CONVERSION;H-KRAMDS-MANAGERIAL-CONTINUITY
 Gef0cb60e97,ndfz_kooperativ,kazphosphate,sale,2000,2000,2000,,,,S114D_PAN0050,C,reported,средняя,B,1,H4029,
 G0b7f4c2fdc,neal_holding,samsung_ct,sale,2000-11,2000-11,2000-11,110000000.0,USD,17.22,S114H_GW10,D,party,низкая,C,1,H4100,
+Gc56b4d48d5,neftebank,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
 G8d4ea30a08,nelson,arman,acquire,2004-11,2004-11-30,2004-11,1400000000.0,KZT,50.0,KASE165246,B,reported,средняя,B,1,H3478,H-OIL-NOTES
 G2316c7d058,nelson,caih,suspected,2000-10-10,2000-10-10,,,,31.0,WSJ001010,C,reported,низкая,C,1,H3523,H-CAIH-KKB-FUNDS;H-NELSON-ADVANCE
 G52254329e3,nelson,kazakhoil_aktobe,own,2001-12-05,2001-12-05,,,,50.0,KASE99047,C,reported,средняя,B,1,H1158,H-NELSON-HSBK
@@ -2984,6 +2992,7 @@ G63446adf10,novomundo_trading,karazhanbas,suspected,1999,2000,,,,,S114K_TXSD07,A
 G1433bc4bcc,novyi_mir_limited,nurbank,own,2004-01-01,2004-01-01,,,,7.94,S114A_KASENRB04,A,fact,высокая,A,1,H3934,
 Gd00e814a7f,novyi_mir_limited,nurbank,own,2005-01-01,2005-01-01,,,,5.18,S114A_KASENRB05,A,fact,высокая,A,1,H3954,
 G959c8becd9,novyi_mir_limited,nurbank,own,2006-10-01,2006-10-01,,,,8.17,S114A_KASENRB0610,A,fact,высокая,A,1,H3935,
+Ga5a481af33,ns_too,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
 G185bc658a3,nsbk_grupp,halyk,manage,1999-01-15,1999-01-15,,,,,U980004003,A,reported,средняя,B,1,H2951,H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
 G5ef06d5d4a,nsbk_grupp,halyk,suspected,1998-09-29,1998-09-29,,,,,S106R1_NSBK965,A,fact,низкая,C,1,H3827,H-DELTA;H-HALYK-STRATEGIC-TARGET
 G09ba82fe72,nuker,alvz,acquire,2000,2000,2000,,,,ALVZ06,A,fact,низкая,C,1,H532,
@@ -3047,6 +3056,7 @@ G3f75820c37,olzha_agro,ivolga,acquire,2018,2018,2018,,,,elite:IVWK,C,fact,сре
 G48b9e78a04,omarov_bi,bi_group,own,2003,2026,,,,,elite:F26;elite:FBI,B,fact,средняя,B,2,,
 G2f74265747,omarov_bi,rakhimbaev,joint,1991,2017,,,,,elite:FBI,B,party,низкая,C,1,,
 G6db9dc8c4f,ordabasy,altyn_alma_susyn,own,2002,2002,,,,78.0,PANOR02_30,C,reported,средняя,B,1,H2777,H-1990;H-ALTYN-ALMA-SURVIVAL
+G6b860e83bb,ordabasy_too,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
 G1aaf92c3c6,osalia_invest_trade_sa,kaspi_bank,own,2006-01-01,2006-01-01,,,,7.98,KASE188486,A,fact,высокая,A,1,H1753,H-TSKHAI-CASPIAN
 G84bdb233a8,oskolskii_elektrometallurgicheskii_kombinat,lebedinskii_gok,own,1998-08-06,1998-08-06,,,,,KOMM98LEB,B,reported,средняя,B,1,H573,
 G672da2c348,otyrar,trans_world,joint,1994,1994,,,,,FBIS_950113,C,party,низкая,C,1,H2823,H-1990
@@ -4335,6 +4345,9 @@ G3e6a616670,vneshtorgbank,caspian_holding_b_v,guarantee,2006-10-10,2006-10-10,20
 Ge33525cfc7,vneshtorgbank,overseas_capital_b_v,guarantee,2006-10-10,2006-10-10,2006-10-10,,,,KASE1009537,C,reported,средняя,B,1,H1757,H-TSKHAI-CASPIAN
 G111ae613e4,voest_alpine,karmet,manage,1995-05-25,1995-06,,,,,FBIS_950720,C,reported,средняя,B,1,H3736,H-1990;H-TRADE-FUND
 Gdd1096791a,voest_alpine_intertrading,fest_alpine_kazakhstan,found,1995-05-19,1995-05-19,1995-05-19,,,,S114J_FB0529,C,reported,средняя,B,1,H4148,
+G6805f39914,vtb_pension_funds,valut_tranzit_bank,deposit,,2007-01-01,,3248700000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
+Gcd3dc0659e,vtb_pension_funds,valut_tranzit_bank,invest,,2007-01-01,,2833100000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
+G9caf7d046d,vtb_pension_funds,valut_tranzit_bank,loan,,2007-01-01,,2553000000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
 Gb0c7974eae,vyach_kim,allur,manage,2016-05-27,2019,,,,,elite:FALS;elite:FVK;elite:KAPAL,B,fact,средняя,B,3,,
 G75f4ecafac,vyach_kim,artykbaev,sale,2026-04,2026-04,2026-04,202.84,USD млн,14.87,elite:F26;elite:P26,C,fact,средняя,B,2,,
 G62afec0460,vyach_kim,caspian_holding_b_v,suspected,2006-10-10,2006-10-10,,,,49.0,KASE1009537,C,reported,низкая,C,1,H1757,H-TSKHAI-CASPIAN

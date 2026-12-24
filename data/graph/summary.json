@@ -1,16 +1,16 @@
 {
- "step": 114,
- "raw": 5543,
- "edges": 4529,
- "nodes": 1670,
+ "step": 115,
+ "raw": 5558,
+ "edges": 4542,
+ "nodes": 1680,
  "tiers": {
   "A": 1856,
-  "B": 1681,
-  "C": 836,
+  "B": 1693,
+  "C": 837,
   "D": 156
  },
  "clusters": 27,
- "stable_clusters": 8,
+ "stable_clusters": 7,
  "patterns": {
   "all": {
    "sales": 304,
@@ -503,7 +503,6 @@
   "mmg",
   "kazakhmys_corp",
   "temirbank",
-  "kazakhtelecom",
   "alliance_bank"
  ],
  "anomalies": {
@@ -518,20 +517,20 @@
   "address": 19
  },
  "time_order": {
-  "observed": 139,
+  "observed": 140,
   "same_month": 18,
-  "forward": 121,
+  "forward": 122,
   "reverse": 147,
-  "expected": 97.9,
-  "p_value": 0.004,
+  "expected": 98.9,
+  "p_value": 0.002,
   "subjects": 24
  },
  "structure_economic_C": {
-  "nodes": 1245,
-  "edges": 1749,
-  "weak_components": 70,
-  "largest_share": 0.8562,
-  "articulation_points": 257,
-  "bridges": 762
+  "nodes": 1256,
+  "edges": 1759,
+  "weak_components": 71,
+  "largest_share": 0.8559,
+  "articulation_points": 259,
+  "bridges": 772
  }
 }

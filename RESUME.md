@@ -53,6 +53,7 @@
 
 - Шаг 113 (24.12.2026): структурный анализ всего графа. Код — `code/graph`, данные — `data/graph`, итог — `reports/graph/SUMMARY.md`, страница — `docs/graph/index.html`. Записи и статусы прежних гипотез не менялись. Десять новых гипотез лежат отдельно в `data/graph/hypotheses.json`. Сборка: `python code/graph/build.py && python code/graph/report.py` после сборки истории.
 - Шаг 114 (24.12.2026): истории других групп капитала, независимо от Народного банка. 283 записи (`round114.json`), 34 хронологии, 57 сделок с обеих сторон, 56 пересечений (`code/graph/input/expansion.json`), 28 гипотез, правки прежних записей (`fixes114.json`), аудит (`AUDIT_STEP114.md`). Очередь слабо изученных субъектов — `code/graph/frontier.py`, сравнение с прежним графом — `code/graph/shift.py`. Следующие направления — задачи T510–T547. Публикация — только с отдельного разрешения.
+- Шаг 115 (24.12.2026): финансовая ревизия спорных операций. Код и вход — `code/forensic`, данные — `data/forensic`, отчёты — `reports/forensic`, страница — `docs/forensic/index.html`. Новые факты — `round115.json`. Слой не меняет статусов исторических гипотез и не добавляет подозрения в граф. Сборка: `python code/forensic/build.py && python code/forensic/report.py` после истории и графа. Недостающие документы — задачи T548 и далее.
 
 Как продолжить:
 1. `python code/history/build.py && python code/history/report.py && python -m pytest -q code/history/tests`.

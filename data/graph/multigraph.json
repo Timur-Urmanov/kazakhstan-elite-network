@@ -10832,6 +10832,45 @@
    "id": "G5171d3ed05"
   },
   {
+   "source_id": "agroprombank",
+   "target_id": "prodcorp",
+   "relation_type": "payment",
+   "date_from": "2005-05",
+   "date_to": "2005-05",
+   "transaction_date": "2005-05",
+   "amount": 509000000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0535"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4221"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2005
+   ],
+   "event_ids": [
+    "text:H4221"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "имущество 12 филиалов в счёт долга по суду",
+   "id": "G1786004518"
+  },
+  {
    "source_id": "agrotek",
    "target_id": "bereke_firm",
    "relation_type": "loan",
@@ -76267,6 +76306,45 @@
    "id": "G07ca50a18f"
   },
   {
+   "source_id": "imtrans",
+   "target_id": "agroprombank",
+   "relation_type": "invest",
+   "date_from": "2001-03",
+   "date_to": "2001-03",
+   "transaction_date": "2001-03",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 25.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0112"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4219"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4219"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "равный взнос четырёх покупателей в капитал",
+   "id": "G7804275b8b"
+  },
+  {
    "source_id": "industriya_investstroi",
    "target_id": "kaspi_bank",
    "relation_type": "own",
@@ -87669,15 +87747,17 @@
    "group_amount": null,
    "group_currency": null,
    "evidence_ids": [
+    "KR5_PAN9739",
     "WL08AS1309"
    ],
    "evidence_type": "C",
    "modality": "reported",
    "confidence": "средняя",
    "tier": "B",
-   "independent_sources": 1,
+   "independent_sources": 2,
    "claim_ids": [
-    "H2492"
+    "H2492",
+    "H4230"
    ],
    "hypothesis_id": [],
    "asset": null,
@@ -87685,7 +87765,8 @@
    "value_tier": null,
    "shown_years": [],
    "event_ids": [
-    "text:H2492"
+    "text:H2492",
+    "text:H4230"
    ],
    "tables": [
     "claims_text"
@@ -89331,6 +89412,43 @@
    ],
    "note": "через голландские фирмы, с 2012 года напрямую",
    "id": "G719491cbf2"
+  },
+  {
+   "source_id": "kazpochtabank",
+   "target_id": "kazpochtabank_subs",
+   "relation_type": "loan",
+   "date_from": "",
+   "date_to": "1996",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "KR5_PAN9739"
+   ],
+   "evidence_type": "C",
+   "modality": "party",
+   "confidence": "низкая",
+   "tier": "C",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4230"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": null,
+   "shown_years": [],
+   "event_ids": [
+    "text:H4230"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "невозвращённые кредиты, названия фирм не указаны",
+   "id": "G36f193d05c"
   },
   {
    "source_id": "kazpotrebsoyuz",
@@ -119550,6 +119668,80 @@
    "id": "Gd36e9382af"
   },
   {
+   "source_id": "nauryzkapital",
+   "target_id": "agroprombank",
+   "relation_type": "own",
+   "date_from": "",
+   "date_to": "2004-11",
+   "transaction_date": "",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 100.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0444"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4220"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4220"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "единственный акционер перед закрытием банка",
+   "id": "G3160f5870d"
+  },
+  {
+   "source_id": "nbk",
+   "target_id": "akzholbank",
+   "relation_type": "loan",
+   "date_from": "",
+   "date_to": "1997-07-01",
+   "transaction_date": "",
+   "amount": 158000000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN9736"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4229"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4229"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "долг Акжолбанка перед Нацбанком",
+   "id": "G39b85f0f78"
+  },
+  {
    "source_id": "nbk",
    "target_id": "almex",
    "relation_type": "permit",
@@ -119755,6 +119947,43 @@
   },
   {
    "source_id": "nbk",
+   "target_id": "bsb_bank_kz",
+   "relation_type": "loan",
+   "date_from": "",
+   "date_to": "1997-09",
+   "transaction_date": "",
+   "amount": 37000000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN9736"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4229"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4229"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "основной долг; проценты и штрафы отдельно",
+   "id": "G9c2e61a301"
+  },
+  {
+   "source_id": "nbk",
    "target_id": "eurasian_bank",
    "relation_type": "aid",
    "date_from": "2017",
@@ -119832,6 +120061,45 @@
    "source_id": "nbk",
    "target_id": "halyk",
    "relation_type": "loan",
+   "date_from": "2000-12",
+   "date_to": "2000-12",
+   "transaction_date": "2000-12",
+   "amount": 671000000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0048"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4218"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2000
+   ],
+   "event_ids": [
+    "text:H4218"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "деньги для выплаты вкладчикам Казагропромбанка",
+   "id": "G676392b019"
+  },
+  {
+   "source_id": "nbk",
+   "target_id": "halyk",
+   "relation_type": "loan",
    "date_from": "2001-12",
    "date_to": "2001-12",
    "transaction_date": "2001-12",
@@ -119841,15 +120109,17 @@
    "group_amount": null,
    "group_currency": null,
    "evidence_ids": [
-    "KN99164"
+    "KN99164",
+    "S115_PAN0148"
    ],
    "evidence_type": "C",
    "modality": "reported",
    "confidence": "средняя",
    "tier": "B",
-   "independent_sources": 1,
+   "independent_sources": 2,
    "claim_ids": [
-    "H1394"
+    "H1394",
+    "H4224"
    ],
    "hypothesis_id": [
     "H-AI"
@@ -119861,7 +120131,8 @@
     2001
    ],
    "event_ids": [
-    "text:H1394"
+    "text:H1394",
+    "text:H4224"
    ],
    "tables": [
     "claims_text"
@@ -120472,6 +120743,45 @@
    ],
    "note": "17,22% «Казахмыса»; по письму от 10.06.2010",
    "id": "G0b7f4c2fdc"
+  },
+  {
+   "source_id": "neftebank",
+   "target_id": "agroprombank",
+   "relation_type": "invest",
+   "date_from": "2001-03",
+   "date_to": "2001-03",
+   "transaction_date": "2001-03",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 25.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0112"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4219"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4219"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "равный взнос четырёх покупателей в капитал",
+   "id": "Gc56b4d48d5"
   },
   {
    "source_id": "nelson",
@@ -121461,6 +121771,45 @@
    ],
    "note": "выписка из реестра",
    "id": "G959c8becd9"
+  },
+  {
+   "source_id": "ns_too",
+   "target_id": "agroprombank",
+   "relation_type": "invest",
+   "date_from": "2001-03",
+   "date_to": "2001-03",
+   "transaction_date": "2001-03",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 25.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0112"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4219"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4219"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "равный взнос четырёх покупателей в капитал",
+   "id": "Ga5a481af33"
   },
   {
    "source_id": "nsbk_grupp",
@@ -123993,6 +124342,45 @@
    ],
    "note": "доля и год из поля реестра",
    "id": "G6db9dc8c4f"
+  },
+  {
+   "source_id": "ordabasy_too",
+   "target_id": "agroprombank",
+   "relation_type": "invest",
+   "date_from": "2001-03",
+   "date_to": "2001-03",
+   "transaction_date": "2001-03",
+   "amount": null,
+   "currency": null,
+   "ownership_pct": 25.0,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0112"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4219"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [
+    2001
+   ],
+   "event_ids": [
+    "text:H4219"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "равный взнос четырёх покупателей в капитал",
+   "id": "G6b860e83bb"
   },
   {
    "source_id": "osalia_invest_trade_sa",
@@ -175773,6 +176161,117 @@
    ],
    "note": "один из трёх участников",
    "id": "Gdd1096791a"
+  },
+  {
+   "source_id": "vtb_pension_funds",
+   "target_id": "valut_tranzit_bank",
+   "relation_type": "deposit",
+   "date_from": "",
+   "date_to": "2007-01-01",
+   "transaction_date": "",
+   "amount": 3248700000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0707"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4226"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4226"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "пенсионные деньги во вкладах банка",
+   "id": "G6805f39914"
+  },
+  {
+   "source_id": "vtb_pension_funds",
+   "target_id": "valut_tranzit_bank",
+   "relation_type": "invest",
+   "date_from": "",
+   "date_to": "2007-01-01",
+   "transaction_date": "",
+   "amount": 2833100000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0707"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4226"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4226"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "акции банка у пенсионных фондов",
+   "id": "Gcd3dc0659e"
+  },
+  {
+   "source_id": "vtb_pension_funds",
+   "target_id": "valut_tranzit_bank",
+   "relation_type": "loan",
+   "date_from": "",
+   "date_to": "2007-01-01",
+   "transaction_date": "",
+   "amount": 2553000000.0,
+   "currency": "KZT",
+   "ownership_pct": null,
+   "group_amount": null,
+   "group_currency": null,
+   "evidence_ids": [
+    "S115_PAN0707"
+   ],
+   "evidence_type": "C",
+   "modality": "reported",
+   "confidence": "средняя",
+   "tier": "B",
+   "independent_sources": 1,
+   "claim_ids": [
+    "H4226"
+   ],
+   "hypothesis_id": [],
+   "asset": null,
+   "cash": true,
+   "value_tier": "B",
+   "shown_years": [],
+   "event_ids": [
+    "text:H4226"
+   ],
+   "tables": [
+    "claims_text"
+   ],
+   "note": "облигации банка у пенсионных фондов",
+   "id": "G9caf7d046d"
   },
   {
    "source_id": "vyach_kim",
