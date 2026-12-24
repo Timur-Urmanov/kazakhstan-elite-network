@@ -146,3 +146,31 @@ def test_every_decision_is_logged_with_a_rule(tmp_path):
     import json
     log = [json.loads(x) for x in (tmp_path / "s/decisions.jsonl").read_text(encoding="utf-8").splitlines()]
     assert len(log) == 2 and all(x["ok"] or (x["cls"] and x["rule"]) for x in log)
+
+
+def test_redirect_target_is_checked_before_it_is_opened(tmp_path):
+    """Старый короткий адрес не открывает раздел, закрытый владельцем: так 24 декабря прочли закрытую страницу gtreview.com."""
+    asked, robots = [], "User-agent: Claude-User\nDisallow: /news/*/*/\n"
+
+    def site(url, out):
+        asked.append(url)
+        if url.endswith("robots.txt"):
+            pathlib.Path(out).write_text(robots if "a.example" in url else "User-agent: *\nDisallow: /\n", encoding="utf-8")
+            return "200", url
+        pathlib.Path(out).write_text("тело", encoding="utf-8")
+        return {"/": ("301", "https://a.example/news/x/y/"), "/b": ("302", "https://b.example/page"), "/c": ("301", "/open"), "/open": ("200", ""), "/loop": ("301", "/loop")}[url[len("https://a.example"):].split("?")[0]]
+
+    go = lambda u: F.fetch(u, tmp_path / "p.html", state=tmp_path / "s", get=site, sleep=lambda s: None, now=lambda: 0)
+    d = go("https://a.example/?p=1")
+    assert d["cls"] == "owner_assistant" and "https://a.example/news/x/y/" not in asked
+    assert go("https://a.example/b")["cls"] == "owner_robots" and "https://b.example/page" not in asked
+    assert go("https://a.example/c")["ok"] and (tmp_path / "p.html").read_text(encoding="utf-8") == "тело"
+    assert go("https://a.example/loop")["rule"] == "слишком много переадресаций"
+    assert not go("https://a.example/news/x/y/")["sent"]
+
+
+def test_refusal_before_the_request_keeps_the_old_copy(tmp_path):
+    (tmp_path / "p.html").write_text("прежний документ", encoding="utf-8")
+    site = Site(("200", "User-agent: *\nDisallow: /\n"), {})
+    r, _ = run(tmp_path, site, "https://a.example/x")
+    assert not r[0]["ok"] and (tmp_path / "p.html").read_text(encoding="utf-8") == "прежний документ"

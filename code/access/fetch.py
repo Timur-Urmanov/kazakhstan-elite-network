@@ -19,13 +19,13 @@ import re
 import subprocess
 import sys
 import time
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 NAME = "open-records-reader"
 UA = f"{NAME}/1.0 (independent script run by an AI assistant at a user's request; single public pages; no crawling, no training)"
 ASSISTANT = "claude-user"  # запрет для этого имени обращён к чтению по просьбе пользователя, поэтому соблюдается, хотя программа этим роботом не является
 REASSIGNED = {"atfbank.kz": "банка больше нет, домен занят посторонним сайтом"}
-PAUSE, MAX_PAUSE = 2.0, 120.0
+PAUSE, MAX_PAUSE, MAX_HOPS = 2.0, 120.0, 4
 STATE = pathlib.Path(os.environ.get("ACCESS_STATE") or pathlib.Path.home() / ".cache" / NAME)
 
 
@@ -107,14 +107,32 @@ def decide(host, path, status, text=""):
 
 
 def curl(url, out):
-    """Один запрос с настоящим именем программы; проверка сертификата не отключается."""
-    r = subprocess.run(["curl", "-A", UA, "-sSL", "--max-redirs", "4", "-m", "90", "-o", str(out), "-w", "%{http_code} %{url_effective}", url],
+    """Один запрос с настоящим именем программы; проверка сертификата не отключается.
+
+    Переадресация страницы не выполняется, а возвращается: новый адрес сначала проверяют по правилам его сайта.
+    Для самого robots.txt она допустима (RFC 9309, 2.3.1.2)."""
+    follow = ["-L", "--max-redirs", "5"] if urlsplit(url).path == "/robots.txt" else []
+    r = subprocess.run(["curl", "-A", UA, "-sS", *follow, "-m", "90", "-o", str(out), "-w", "%{http_code} " + ("%{url_effective}" if follow else "%{redirect_url}"), url],
                        capture_output=True, text=True)
     code, _, final = r.stdout.partition(" ")
     return code or "000", final
 
 
 def fetch(url, out, state=None, get=curl, sleep=time.sleep, now=time.time):
+    """Страница и до четырёх переадресаций; каждый адрес проходит ту же проверку, что и первый."""
+    for _ in range(MAX_HOPS + 1):
+        d = step(url, out, state, get, sleep, now)
+        if not d.get("next"):
+            break
+        url = d["next"]
+    else:
+        d = dict(ok=False, cls="technical", rule="слишком много переадресаций", sent=True)
+    if not d["ok"] and d["sent"]:  # тело отказа или переадресации — не документ; без запроса прежний файл не трогаем
+        pathlib.Path(out).unlink(missing_ok=True)
+    return d
+
+
+def step(url, out, state, get, sleep, now):
     state = pathlib.Path(state or STATE)
     state.mkdir(parents=True, exist_ok=True)
     u = urlsplit(url)
@@ -159,10 +177,12 @@ def fetch(url, out, state=None, get=curl, sleep=time.sleep, now=time.time):
             if code == "429" or s["fail"] >= 2:
                 s["stop"] = f"сайт ответил {code}"
         save()
+        if code in ("301", "302", "303", "307", "308") and final:
+            return end(ok=False, cls="", rule="переадресация", sent=True, code=code, next=urljoin(url, final))
         if code.startswith("2"):
-            return end(ok=True, cls="", rule="", sent=True, code=code, final=final)
+            return end(ok=True, cls="", rule="", sent=True, code=code, final=url)
         refusal = code in ("401", "403", "429", "451")
-        return end(ok=False, cls="owner_refusal" if refusal else "technical", rule=f"страница ответила {code}", sent=True, code=code, final=final)
+        return end(ok=False, cls="owner_refusal" if refusal else "technical", rule=f"страница ответила {code}", sent=True, code=code, final=url)
 
 
 if __name__ == "__main__":

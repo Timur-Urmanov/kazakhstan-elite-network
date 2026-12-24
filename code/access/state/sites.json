@@ -1590,11 +1590,12 @@
   },
   {
    "site": "gtreview.com",
-   "class": "our_error_training",
+   "class": "owner_assistant",
    "robots_status": "200",
    "steps": [],
    "log_entries": 0,
-   "page_status": "200"
+   "page_status": "200",
+   "note": "разделы news, magazine и supplements закрыты владельцем для чтения помощником; остальное открыто"
   },
   {
    "site": "haaretz.com",
