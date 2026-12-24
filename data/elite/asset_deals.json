@@ -147,29 +147,26 @@
    "Мукашевы"
   ],
   "buyers": [
-   "Вл. Ким"
+   "Kazakhmys PLC"
   ],
   "sellers_listed": [
    "Мукашевы"
   ],
-  "buyers_listed": [
-   "Вл. Ким"
-  ],
-  "recipient": "участник рейтингов",
-  "price": "$270 млн за пакет",
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "price": "около $260 млн за 100%",
   "seller_group_left": false,
   "any_seller_left": false,
-  "buyer_listed_before": [
-   "Вл. Ким"
-  ],
+  "buyer_listed_before": [],
   "route": "статья о сделке",
   "source_ids": [
+   "KZEG",
    "F14T"
   ],
-  "note": "Покупатель — «Казахмыс»",
+  "note": "Купила публичная Kazakhmys PLC; Вл. Ким — её крупный акционер, а не покупатель. Forbes называл $270 млн",
   "in_forbes_reviews": false,
   "id": "T006",
-  "move": "участник → участник"
+  "move": "участник → иностранная компания"
  },
  {
   "date": "2007",

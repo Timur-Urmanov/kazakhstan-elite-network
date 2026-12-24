@@ -2,8 +2,8 @@
  {
   "prices": "точные цены",
   "recipient": "участник рейтингов",
-  "deals": 30,
-  "share_by_count": 0.566,
+  "deals": 29,
+  "share_by_count": 0.5472,
   "priced": 7,
   "usd_m": 3141.0,
   "share_by_value": 0.5125
@@ -20,8 +20,8 @@
  {
   "prices": "точные цены",
   "recipient": "иностранная компания",
-  "deals": 7,
-  "share_by_count": 0.1321,
+  "deals": 8,
+  "share_by_count": 0.1509,
   "priced": 2,
   "usd_m": 2177.8,
   "share_by_value": 0.3553
@@ -56,8 +56,8 @@
  {
   "prices": "точные цены и нижние границы",
   "recipient": "участник рейтингов",
-  "deals": 30,
-  "share_by_count": 0.566,
+  "deals": 29,
+  "share_by_count": 0.5472,
   "priced": 8,
   "usd_m": 3220.0,
   "share_by_value": 0.5187
@@ -74,8 +74,8 @@
  {
   "prices": "точные цены и нижние границы",
   "recipient": "иностранная компания",
-  "deals": 7,
-  "share_by_count": 0.1321,
+  "deals": 8,
+  "share_by_count": 0.1509,
   "priced": 2,
   "usd_m": 2177.8,
   "share_by_value": 0.3508
@@ -110,11 +110,11 @@
  {
   "prices": "все, включая оценки",
   "recipient": "участник рейтингов",
-  "deals": 30,
-  "share_by_count": 0.566,
-  "priced": 10,
-  "usd_m": 3692.8,
-  "share_by_value": 0.3445
+  "deals": 29,
+  "share_by_count": 0.5472,
+  "priced": 9,
+  "usd_m": 3422.8,
+  "share_by_value": 0.3196
  },
  {
   "prices": "все, включая оценки",
@@ -123,16 +123,16 @@
   "share_by_count": 0.1698,
   "priced": 2,
   "usd_m": 2837.8,
-  "share_by_value": 0.2648
+  "share_by_value": 0.265
  },
  {
   "prices": "все, включая оценки",
   "recipient": "иностранная компания",
-  "deals": 7,
-  "share_by_count": 0.1321,
-  "priced": 3,
-  "usd_m": 3377.8,
-  "share_by_value": 0.3151
+  "deals": 8,
+  "share_by_count": 0.1509,
+  "priced": 4,
+  "usd_m": 3637.8,
+  "share_by_value": 0.3397
  },
  {
   "prices": "все, включая оценки",

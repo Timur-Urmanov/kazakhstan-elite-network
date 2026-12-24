@@ -1385,7 +1385,7 @@
  {
   "table": "sources_v7_4",
   "meaning": "Источники четвёртой итерации",
-  "rows": 51,
+  "rows": 52,
   "fields": [
    "accessed",
    "date",

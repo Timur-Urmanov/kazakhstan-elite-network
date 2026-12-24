@@ -246,26 +246,24 @@
    "Мукашевы"
   ],
   "buyers": [
-   "Вл. Ким"
+   "Kazakhmys PLC"
   ],
   "sellers_listed": [
    "Мукашевы"
   ],
-  "buyers_listed": [
-   "Вл. Ким"
-  ],
-  "recipient": "участник рейтингов",
-  "channel": "прежняя элита → прежняя элита",
+  "buyers_listed": [],
+  "recipient": "иностранная компания",
+  "channel": "прежняя элита → иностранная компания",
   "price_kind": "оценка или расчёт",
-  "price_original": 270,
+  "price_original": 260,
   "currency": "USD млн",
-  "price_usd_m": 270.0,
-  "price_note": "весь проданный пакет, не только доля Мукашевых",
+  "price_usd_m": 260.0,
+  "price_note": "цена всех акций по предложению 14 мая 2007 года; 0,85 канадского доллара за акцию",
   "fx_basis": "цена в долларах",
-  "price_covers_pct": null,
-  "price_scope": "весь проданный пакет; доля Мукашевых в цене не выделена",
+  "price_covers_pct": 100,
+  "price_scope": "вся компания; доля Мукашевых — 79%",
   "price_check": "цена шире доли участников",
-  "implied_100_usd_m": null,
+  "implied_100_usd_m": 260.0,
   "closing": "возражений в источниках нет",
   "stake_value_kzt_bn": null,
   "stake_value_note": null,
@@ -273,18 +271,17 @@
   "form": "продажа, форма по прессе",
   "form_documented": false,
   "owner_before": "назван",
-  "owner_after": "назван",
+  "owner_after": "компания без раскрытого владельца",
   "financing": null,
-  "buyer_status": {
-   "Вл. Ким": "рейтинга ещё не было"
-  },
+  "buyer_status": {},
   "seller_era": "прежняя элита",
-  "buyer_era": "прежняя элита",
+  "buyer_era": null,
   "document_level": "пресса или справка",
   "previous_date": null,
   "correction": null,
   "source_ids": [
-   "F14T"
+   "F14T",
+   "KZEG"
   ]
  },
  {

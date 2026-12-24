@@ -180,7 +180,7 @@
 | Бекшенов | — | юридическая контора, затем Казкоммерцбанк | — | не описаны | пресса или справка | [Forbes Kazakhstan](https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana) |
 | Арм. Байтасов | — | телекомпания «31 канал» | после вуза | не описаны | пресса или справка | [Forbes Kazakhstan](https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana) |
 | И. Школьник | — | наёмная работа в Coalco, «КазТрансГазе» | 2000-е | не описаны; в 2011 году купил Орский НПЗ у «Русснефти» | пресса или справка | [Forbes Kazakhstan](https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana) |
-| Мукашевы | — | — | — | 79% Eurasia Gold в составе пакета, проданного «Казахмысу» за $270 млн в 2007 году | пресса или справка | [Forbes Kazakhstan](https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana) |
+| Мукашевы | — | — | — | 79% Eurasia Gold, проданные Kazakhmys PLC в 2007 году; вся компания оценена в 260 млн долларов | пресса или справка | [Forbes Kazakhstan](https://forbes.kz/articles/50_bogateyshih_biznesmenov_kazahstana) |
 
 Первые деньги описаны у 15; в 12 случаях это торговля. **Отсюда не следует, что крупные состояния выросли из торговли:** большинство источников — слова самих участников или справки о них, а путь от первых денег к первому крупному активу обычно не описан. Для остальных 112 участников первые деньги неизвестны.
 

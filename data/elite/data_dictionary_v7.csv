@@ -89,7 +89,7 @@ link_losses,Случаи потери связи,9,"[""end_documented"", ""ended
 link_dates,"Начало, окончание и первое упоминание каждой связи",315,"[""edge_id"", ""end_status"", ""ended"", ""first_documented"", ""layer"", ""source"", ""source_ids"", ""start_not_later"", ""started"", ""target"", ""years_to_document""]"
 groups_by_date_retention,Группы 2013 года по датированным связям: сколько осталось по годам,14,"[""capital_share"", ""groups_2013"", ""present"", ""share"", ""year""]"
 identity_register,Однофамильцы: кто есть кто,32,"[""basis"", ""decision"", ""people"", ""stem""]"
-sources_v7_4,Источники четвёртой итерации,51,"[""accessed"", ""date"", ""id"", ""kind"", ""publisher"", ""read_as"", ""title"", ""url""]"
+sources_v7_4,Источники четвёртой итерации,52,"[""accessed"", ""date"", ""id"", ""kind"", ""publisher"", ""read_as"", ""title"", ""url""]"
 not_read_4,Что не удалось прочитать в четвёртой итерации,7,"[""source"", ""why""]"
 price_audit,Проверка каждой известной цены: за какую долю она заплачена,37,"[""asset"", ""before_audit"", ""closing"", ""currency"", ""date"", ""id"", ""implied_100_usd_m"", ""price_covers_pct"", ""price_kind"", ""price_original"", ""price_usd_m"", ""result"", ""scope"", ""source_ids"", ""stake_pct""]"
 value_checks,Доля участников по цене при других допущениях,5,"[""assumption"", ""share_to_listed"", ""total_usd_m""]"

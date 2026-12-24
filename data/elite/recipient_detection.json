@@ -115,56 +115,56 @@
   "sample": "все продажи участников рейтингов",
   "assumption": "без поправки",
   "ratio": 1.0,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.566
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.5472
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "s = 0,7: 1,3 раза",
   "ratio": 1.3,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.5008
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.4817
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "s = 0,3: 1,7 раза",
   "ratio": 1.7,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.4342
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.4155
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "предел двойного упоминания: 2 раза",
   "ratio": 2.0,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.3947
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.3766
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "сделки внутри рейтинга замечают в 3 раза чаще",
   "ratio": 3.0,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.303
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.2871
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "в 5 раз чаще",
   "ratio": 5.0,
-  "to_listed": 30,
-  "other": 23,
-  "corrected_share": 0.2069
+  "to_listed": 29,
+  "other": 24,
+  "corrected_share": 0.1946
  },
  {
   "sample": "все продажи участников рейтингов",
   "assumption": "во сколько раз чаще нужно замечать, чтобы настоящая доля была 25%",
-  "ratio": 3.91,
-  "to_listed": 30,
-  "other": 23,
+  "ratio": 3.62,
+  "to_listed": 29,
+  "other": 24,
   "corrected_share": 0.25
  }
 ]

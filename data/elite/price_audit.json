@@ -4,18 +4,19 @@
   "date": "2007",
   "asset": "Eurasia Gold",
   "stake_pct": 79.0,
-  "price_usd_m": 270.0,
-  "price_original": 270,
+  "price_usd_m": 260.0,
+  "price_original": 260,
   "currency": "USD млн",
   "price_kind": "оценка или расчёт",
-  "price_covers_pct": null,
-  "scope": "весь проданный пакет; доля Мукашевых в цене не выделена",
+  "price_covers_pct": 100,
+  "scope": "вся компания; доля Мукашевых — 79%",
   "result": "цена шире доли участников",
-  "implied_100_usd_m": null,
+  "implied_100_usd_m": 260.0,
   "before_audit": null,
   "closing": "возражений в источниках нет",
   "source_ids": [
-   "F14T"
+   "F14T",
+   "KZEG"
   ]
  },
  {

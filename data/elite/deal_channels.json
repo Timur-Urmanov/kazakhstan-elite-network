@@ -8,10 +8,10 @@
  },
  {
   "channel": "прежняя элита → прежняя элита",
-  "deals": 17,
+  "deals": 16,
   "with_price": 3,
   "usd_m": 1884.2,
-  "control_moved": 8
+  "control_moved": 7
  },
  {
   "channel": "прежняя элита → новичок",
@@ -36,10 +36,10 @@
  },
  {
   "channel": "прежняя элита → иностранная компания",
-  "deals": 5,
+  "deals": 6,
   "with_price": 2,
   "usd_m": 2177.8,
-  "control_moved": 2
+  "control_moved": 3
  },
  {
   "channel": "прежняя элита → государство",

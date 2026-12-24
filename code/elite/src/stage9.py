@@ -45,7 +45,8 @@ def deals():
         if t["buyer"] not in k[1]: k[1].append(t["buyer"])
         k[2]|=set(t["source_ids"])
     def add(date,asset,stake,s,b,cls,price,src,route,note=""):
-        s=[p for x in s for p in PROXY.get(x,[x])];b=[p for x in b for p in PROXY.get(x,[x])];y=re.search(r"\d{4}",date or "");y=int(y.group()) if y else None;sp=[x for x in s if x in FIRST];bp=[x for x in b if x in FIRST]
+        # иностранного или публичного покупателя не подменяем его акционером
+        s=[p for x in s for p in PROXY.get(x,[x])];b=[p for x in b for p in (PROXY.get(x,[x]) if cls!=I else [x])];y=re.search(r"\d{4}",date or "");y=int(y.group()) if y else None;sp=[x for x in s if x in FIRST];bp=[x for x in b if x in FIRST]
         if cls==U and sp and bp and all(fam(x)==fam(z) for x in sp for z in bp): cls=FMLY
         D.append(dict(date=date,year=y,asset=asset,stake=stake,sellers=s,buyers=b,sellers_listed=sp,buyers_listed=bp,recipient=cls,price=price,seller_group_left=bool(sp) and all(is_former(x) for x in sp),any_seller_left=any(is_former(x) for x in sp),buyer_listed_before=[x for x in bp if y and FIRST[x]<=max(y,2013)],route=route,source_ids=src,note=note))
     for (a,d),(s,b,q) in m.items():
