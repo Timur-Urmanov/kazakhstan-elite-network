@@ -1,7 +1,7 @@
 """Ищет в файлах репозитория секреты, почту, телефоны и локальные пути."""
 import pathlib, re, subprocess, sys
 R = pathlib.Path(__file__).resolve().parents[2]
-P = {"токен": r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|sk-[A-Za-z0-9-]{20,}|AKIA[0-9A-Z]{16}|xox[abp]-\w+|AIza[\w-]{30,}", "ключ": r"-----BEGIN [A-Z ]*PRIVATE KEY", "почта": r"[\w.+-]+@[\w-]+\.(?:com|kz|ru|org|net)\b", "телефон": r"\+7[ (]*7\d\d[ )-]*\d{3}", "ИИН": r"(?i)\bИИН\D{0,5}\d{12}", "локальный путь": r"/(?:home|Users)/[a-z]\w+/"}
+P = {"токен": r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|(?<![A-Za-z0-9])sk-[A-Za-z0-9-]{20,}|AKIA[0-9A-Z]{16}|xox[abp]-\w+|AIza[\w-]{30,}", "ключ": r"-----BEGIN [A-Z ]*PRIVATE KEY", "почта": r"[\w.+-]+@[\w-]+\.(?:com|kz|ru|org|net)\b", "телефон": r"\+7[ (-]*7\d\d[ )-]*\d{3}[ -]*\d\d[ -]*\d\d(?!\d)", "ИИН": r"(?i)\bИИН\D{0,5}\d{12}", "локальный путь": r"/(?:home|Users)/[a-z]\w+/"}
 # A published source has a URL path /home/article/, not a local home directory.
 # Exclude only the exact public URL from the local-path rule; all secret/PII checks still see it.
 PUBLIC_ARTICLE = "https://www.ogj.com/home/article/17234182/oil-pipelines-on-tap-to-connect-fields-in-western-kazakhstan"
