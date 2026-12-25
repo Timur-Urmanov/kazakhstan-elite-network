@@ -1070,7 +1070,7 @@
  {
   "table": "sources_v7_3",
   "meaning": "Источники третьей итерации",
-  "rows": 30,
+  "rows": 33,
   "fields": [
    "accessed",
    "date",

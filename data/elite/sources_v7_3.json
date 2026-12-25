@@ -70,6 +70,36 @@
   "accessed": "2026-12-17"
  },
  {
+  "id": "SHUP925",
+  "title": "Отчётность «Шубарколь Премиум» за девять месяцев 2025 года",
+  "publisher": "АО «Шубарколь Премиум»",
+  "date": "2025",
+  "kind": "отчётность",
+  "url": "https://kase.kz/files/emitters/SHUP/shupf5m3_2025_cons_rus.pdf",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-25"
+ },
+ {
+  "id": "FSHP",
+  "title": "Шухрат Ибрагимов остался единственным владельцем «Шубарколь Премиум»",
+  "publisher": "Forbes Kazakhstan",
+  "date": "2025-11-28",
+  "kind": "пресса",
+  "url": "https://forbes.kz/articles/shuhrat-ibragimov-ostalsya-edinstvennym-vladeltsem-shubarkol-premium-03b8fa",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-25"
+ },
+ {
+  "id": "K1560121",
+  "title": "Акционеры «Шубарколь Премиум» на 1 января 2026 года",
+  "publisher": "Казахстанская фондовая биржа",
+  "date": "2026-02-04",
+  "kind": "биржа",
+  "url": "https://kase.kz/en/information/news/show/1560121",
+  "read_as": "фрагмент оригинала",
+  "accessed": "2026-12-25"
+ },
+ {
   "id": "RBKZ",
   "title": "О продаже «КазАзота»",
   "publisher": "РБК",

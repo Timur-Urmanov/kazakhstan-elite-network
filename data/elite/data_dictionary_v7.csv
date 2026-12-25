@@ -69,7 +69,7 @@ causal_link_changes,Десять случаев появления связи в
 causal_placebo,Проверка будущей связью,5,"[""fisher_p"", ""future_linked"", ""never_linked"", ""note"", ""people_future""]"
 causal_confounding,Какой силы нужна скрытая причина,2,"[""ci_high"", ""e_value"", ""e_value_ci"", ""model"", ""note"", ""odds_ratio""]"
 causal_selection_simulation,Учебная имитация отбора в список,3,"[""ability_gap_inside_list"", ""link_effect_on_entry"", ""median_risk_ratio_exit"", ""simulated""]"
-sources_v7_3,Источники третьей итерации,30,"[""accessed"", ""date"", ""id"", ""kind"", ""publisher"", ""read_as"", ""title"", ""url""]"
+sources_v7_3,Источники третьей итерации,33,"[""accessed"", ""date"", ""id"", ""kind"", ""publisher"", ""read_as"", ""title"", ""url""]"
 not_read,Что найти не удалось,5,"[""source"", ""why""]"
 deal_details,"Сделки: цена, доля, контроль, форма, владельцы до и после, деньги",96,"[""asset"", ""buyer_era"", ""buyer_status"", ""buyers"", ""buyers_listed"", ""channel"", ""closing"", ""control_transferred"", ""correction"", ""currency"", ""date"", ""document_level"", ""financing"", ""form"", ""form_documented"", ""fx_basis"", ""id"", ""implied_100_usd_m"", ""owner_after"", ""owner_before"", ""previous_date"", ""price_check"", ""price_covers_pct"", ""price_kind"", ""price_note"", ""price_original"", ""price_scope"", ""price_usd_m"", ""recipient"", ""seller_era"", ""sellers"", ""sellers_listed"", ""source_ids"", ""stake_pct"", ""stake_text"", ""stake_value_kzt_bn"", ""stake_value_note"", ""year""]"
 value_flows,Кому достались активы: по числу сделок и по цене,18,"[""deals"", ""priced"", ""prices"", ""recipient"", ""share_by_count"", ""share_by_value"", ""usd_m""]"
